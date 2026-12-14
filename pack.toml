@@ -1,0 +1,13 @@
+name = "ultracube"
+author = "Aedan Smith"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "225742dc661b72cf941c4aeae3d8fe60fb9acc714e900756e0b636197a9d583b"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

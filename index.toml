@@ -1,0 +1,32 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/compress-0.1.0.jar"
+hash = "823fc5b780c6d6bafd43ca761d26644b73d9a43364c2859521a4c53fa7e2a147"
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
+metafile = true
+
+[[files]]
+file = "mods/nether_cubed-0.1.0.jar"
+hash = "952fb80da8d5e8e3a10fc89e110b31f257da5dc13f2890094b2add0f6c89d46a"
+
+[[files]]
+file = "mods/projecte.pw.toml"
+hash = "2da434d8b3bd3dd3a4a918018f95e1f87959ac734ba3d25096813f24721fee8f"
+metafile = true
+
+[[files]]
+file = "mods/projectfe-0.1.0.jar"
+hash = "c82f30cb979956373a207b14316bd8cd50bd8f4318a80f9934f010ca5f101595"
+
+[[files]]
+file = "mods/projectnova-0.1.0.jar"
+hash = "76660fd752a8836519ae83c0cf40cbffe5d6563a2b01af9702de248a2e08a14c"
