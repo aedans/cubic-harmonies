@@ -21,6 +21,14 @@ file = "config/justdirethings-server.toml"
 hash = "6b9591cc930de0cfa7423a22071a9681e3ffe74851dcfffe4a51a6b6c447e0ec"
 
 [[files]]
+file = "config/soulshards/soulshards.json"
+hash = "8b5f019561a1ab4d44f0e52a8fe1dc0400a6001b8682bb14b5fbb5b0651fa5ec"
+
+[[files]]
+file = "config/soulshards/tiers.json"
+hash = "d04a9bf47e6dba3944fbbab3f6d3d9ce49a0bf4a42fe7a78d5c540c65c1b5598"
+
+[[files]]
 file = "config/tieredfurnaces-common.toml"
 hash = "a4ce4166b600aac7675433317d1a05c471a2d32dc51dde1718b9a3337e64cefd"
 
@@ -130,6 +138,11 @@ file = "mods/compress-0.1.0.jar"
 hash = "823fc5b780c6d6bafd43ca761d26644b73d9a43364c2859521a4c53fa7e2a147"
 
 [[files]]
+file = "mods/creeperhost-presents-soul-shards.pw.toml"
+hash = "9c94ed1c9ca6d3c74076593dc400cc977ce628fd10b6647d21f4502cbf45b8e2"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
@@ -192,6 +205,11 @@ metafile = true
 [[files]]
 file = "mods/nether_cubed-0.1.0.jar"
 hash = "952fb80da8d5e8e3a10fc89e110b31f257da5dc13f2890094b2add0f6c89d46a"
+
+[[files]]
+file = "mods/polylib.pw.toml"
+hash = "bb53e2c30a71e477476f8964b9a8c5294207969659c755b5c9993bca94139385"
+metafile = true
 
 [[files]]
 file = "mods/projecte.pw.toml"
