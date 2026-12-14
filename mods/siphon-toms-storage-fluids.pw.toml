@@ -1,0 +1,13 @@
+name = "Siphon - Tom's Storage Fluids"
+filename = "siphon-1.21.1-neoforge-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "56db4e09d87374a25722f46c21b9034654aaf71b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10250675
+project-id = 1752303
