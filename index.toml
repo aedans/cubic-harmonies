@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "auto.md"
+hash = "585622a43007bcb30f7efad2463f12ea4b3e196d7dafe1b408c975caff415f4b"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
 hash = "7df31470c28cb96c86337604808dc54ce7518769eb874621f3020a3a932e7617"
 
@@ -30,7 +34,7 @@ hash = "d04a9bf47e6dba3944fbbab3f6d3d9ce49a0bf4a42fe7a78d5c540c65c1b5598"
 
 [[files]]
 file = "config/tieredfurnaces-common.toml"
-hash = "a4ce4166b600aac7675433317d1a05c471a2d32dc51dde1718b9a3337e64cefd"
+hash = "f81aa3a1901f136325c57bdf7743ce6e9090d261b134c6a6f5b9e190af2978ef"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/the_cube.png"
@@ -62,7 +66,7 @@ hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "c3d493f7982d51778e99d7b3960ef4ca4ddd29ffafc41a9ab7cbfd8d803cd41a"
+hash = "98a8cc51078094461e09c19c46307333e59817e8be1443181764bbe4a2457637"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -86,7 +90,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "bf026026aa6552ccf5229b4515b79883605852847690c95b8df6ef207d9a3e09"
+hash = "cf52a389acf4216cd5ecf60ac237736c66a4ccd0afcf8bef9ddde0afdf33f17b"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -238,7 +242,7 @@ metafile = true
 
 [[files]]
 file = "mods/projectfe-0.1.0.jar"
-hash = "7d2cf1a98dd1a21a9a28b504e99f83c4476470312f9526b002eb851b398dd189"
+hash = "da543cc3aa5fdc43daff8b867e691a3181818a597a18d3d20f0f52da66cf08c5"
 
 [[files]]
 file = "mods/projectnova-0.1.0.jar"
@@ -288,6 +292,10 @@ metafile = true
 file = "mods/toms-storage.pw.toml"
 hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
 metafile = true
+
+[[files]]
+file = "mods/ultracube_tweaks-0.1.0.jar"
+hash = "efbe7900567ad145cf251c88ffa2059a4cbdaf049b9b232adfef77f4ff23c36f"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

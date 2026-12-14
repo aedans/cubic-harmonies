@@ -10,4 +10,8 @@ global.duplicates = [
   // Cognition's Experience Obelisk, which also collects orbs and stores XP as fluid
   'projecte:mind_stone',
   'justdirethings:experienceholder',
+  // Just Dire Things' Tier 2 Block Placer and Breaker, which pay FE per block. A row of
+  // free Tier 1s would do the same job.
+  'justdirethings:blockplacert1',
+  'justdirethings:blockbreakert1',
 ]

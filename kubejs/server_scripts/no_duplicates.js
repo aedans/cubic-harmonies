@@ -11,4 +11,17 @@ ServerEvents.recipes(event => {
     'projecte:watch_of_flowing_time',
     'projecte:black_hole_band',
   )
+
+  // The Tier 2 Block Placer and Breaker are made from the Tier 1s. They take the dispenser
+  // and observer the Tier 1s were built around instead.
+  event.replaceInput(
+    { output: 'justdirethings:blockplacert2' },
+    'justdirethings:blockplacert1',
+    'minecraft:dispenser',
+  )
+  event.replaceInput(
+    { output: 'justdirethings:blockbreakert2' },
+    'justdirethings:blockbreakert1',
+    'minecraft:observer',
+  )
 })
