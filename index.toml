@@ -17,6 +17,10 @@ file = "config/justabattery.json"
 hash = "6aedbc58afc333504968f0799ae1adc06be5cac7f35ba5bec008c12e3adf5bd4"
 
 [[files]]
+file = "config/justdirethings-server.toml"
+hash = "6b9591cc930de0cfa7423a22071a9681e3ffe74851dcfffe4a51a6b6c447e0ec"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/the_cube.png"
 hash = "4fa6ec15016ab6097783418bd3ce23990a6c17d0e37e7b37fcd33ea90999deb0"
 
