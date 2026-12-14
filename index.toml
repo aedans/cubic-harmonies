@@ -60,11 +60,6 @@ hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
-file = "mods/bonsai-trees.pw.toml"
-hash = "8105b7cb6eb06eca4be8e9a83406fe7fb7e7f62abea8501125fbe52b7e47d483"
-metafile = true
-
-[[files]]
 file = "mods/classic-pipes.pw.toml"
 hash = "d4abafebd17fc47003e1e3b44ffbb2dc3eea6b40c58082b15ac7fb0e319d6b19"
 metafile = true
@@ -111,11 +106,6 @@ metafile = true
 [[files]]
 file = "mods/nether_cubed-0.1.0.jar"
 hash = "952fb80da8d5e8e3a10fc89e110b31f257da5dc13f2890094b2add0f6c89d46a"
-
-[[files]]
-file = "mods/project-expansion.pw.toml"
-hash = "ba121331366ddcb960eeda4685ccc9c54c57faa6c9152b221a33c04fec7ba21b"
-metafile = true
 
 [[files]]
 file = "mods/projecte.pw.toml"
