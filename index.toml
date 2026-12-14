@@ -5,6 +5,10 @@ file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
+file = "kubejs/server_scripts/dump_missing_emc.js"
+hash = "0255425ae2027ac5b17da1e918af7036add1241a5aabfa46ff481ec9bce5fe52"
+
+[[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
@@ -57,6 +61,11 @@ hash = "76660fd752a8836519ae83c0cf40cbffe5d6563a2b01af9702de248a2e08a14c"
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
 metafile = true
 
 [[files]]
