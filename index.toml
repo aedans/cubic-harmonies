@@ -1,8 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/server_scripts/clamp_recipe_outputs.js"
+hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
+
+[[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
-hash = "f9a3eef032717deea0f79ee4e18d5d50fc80101544c46e960bf29ee859daa2ac"
+hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
