@@ -1,4 +1,4 @@
-const MAX_STACK_SIZE = 4
+const MAX_STACK_SIZE = 9
 
 ItemEvents.modification(event => {
   event.modify('*', modifications => {
