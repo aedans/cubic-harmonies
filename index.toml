@@ -21,6 +21,10 @@ file = "kubejs/assets/kubejs/textures/block/the_cube.png"
 hash = "4fa6ec15016ab6097783418bd3ce23990a6c17d0e37e7b37fcd33ea90999deb0"
 
 [[files]]
+file = "kubejs/client_scripts/no_duplicates.js"
+hash = "98bd92c592182c1e2cf2181c4e33d0d80f13558f131fa6fb4ec3488ae1c23537"
+
+[[files]]
 file = "kubejs/client_scripts/no_generators.js"
 hash = "d2beb2d3d1c7124034cbb814e16c47579f20591c58a3ec329eb9c37bbf52fd70"
 
@@ -37,6 +41,10 @@ file = "kubejs/server_scripts/dump_missing_emc.js"
 hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
+file = "kubejs/server_scripts/no_duplicates.js"
+hash = "c3d493f7982d51778e99d7b3960ef4ca4ddd29ffafc41a9ab7cbfd8d803cd41a"
+
+[[files]]
 file = "kubejs/server_scripts/no_generators.js"
 hash = "f462acdf713c95c7fa935670e57fb7f327ed128626b2e78953654dea8039b140"
 
@@ -51,6 +59,10 @@ hash = "79aa294eea7cafa5ffa5e971516751d547c2a5d5d89f5b02704b8ded4e751c79"
 [[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
+
+[[files]]
+file = "kubejs/startup_scripts/no_duplicates.js"
+hash = "bd963c14b216d243a39dba5c036de275730e855c5ab8cee0a4564988d0ced5cb"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
