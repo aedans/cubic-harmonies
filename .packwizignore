@@ -2,3 +2,5 @@ flake.nix
 flake.lock
 .envrc
 .direnv/
+# Notes for the pack, not files players download
+*.md
