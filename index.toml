@@ -54,7 +54,7 @@ hash = "97f344f376f488515a7370a051e9f9a8e3cf2513f2025e3fb8bd101a063e34f3"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
-hash = "79aa294eea7cafa5ffa5e971516751d547c2a5d5d89f5b02704b8ded4e751c79"
+hash = "993365fb1db6710219cbf81bc673fa94534cb6c7f17673fc887b483dfe68b57b"
 
 [[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
@@ -78,7 +78,7 @@ hash = "669852a1ab0fb4ec1461afa88bd46776734ee4744df350abc9e9df43867b66a8"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
-hash = "61d9b326c619eebfb9352b0e08e8c3b91a941b1aa2a7c71a3fd14847c79d03f2"
+hash = "37c335344fe8f3760a993a0f53db872121fb30a2cda93e657b55b1378605d3ac"
 
 [[files]]
 file = "mods/advanced-finders.pw.toml"
