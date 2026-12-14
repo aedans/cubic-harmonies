@@ -1,0 +1,8 @@
+# Ultracube: only generationPerTick is set; Tiered Furnaces fills in the other defaults.
+
+[energy]
+	# Energy generated per tick when a Peltier element is used as the input in a furnace
+	# Set this to 0 to disable Peltier elements being used for energy generation
+	# Ultracube: 0, since The Cube is the only source of FE. A Peltier element still works as
+	# fuel, so furnaces can run on The Cube's FE.
+	generationPerTick = 0.0

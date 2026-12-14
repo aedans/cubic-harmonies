@@ -1,0 +1,13 @@
+name = "Tiered Furnaces"
+filename = "tieredfurnaces-1.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fcjLP3wR/versions/I1ZbYLa0/tieredfurnaces-1.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "5d11e3327cce6dce818f9413a0b92eb77fdde77068706fd2026c4d8d8040c07b7ab3eefeeb97ed60e93a62c5108c362e5991ff8eac8f7bb2c2e17c1aefdb5cf4"
+
+[update]
+[update.modrinth]
+mod-id = "fcjLP3wR"
+version = "I1ZbYLa0"

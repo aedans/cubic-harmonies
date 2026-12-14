@@ -21,6 +21,10 @@ file = "config/justdirethings-server.toml"
 hash = "6b9591cc930de0cfa7423a22071a9681e3ffe74851dcfffe4a51a6b6c447e0ec"
 
 [[files]]
+file = "config/tieredfurnaces-common.toml"
+hash = "a4ce4166b600aac7675433317d1a05c471a2d32dc51dde1718b9a3337e64cefd"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/the_cube.png"
 hash = "4fa6ec15016ab6097783418bd3ce23990a6c17d0e37e7b37fcd33ea90999deb0"
 
@@ -78,7 +82,7 @@ hash = "bd963c14b216d243a39dba5c036de275730e855c5ab8cee0a4564988d0ced5cb"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
-hash = "abfc7042a5c964bfa600ab50086b9633cdd9edd2182d62f4305e0522214b6b8a"
+hash = "e7da95d90f659ae2e318063bd0ae0592b5b6e39d25a1aa9d6b366ed9200b6350"
 
 [[files]]
 file = "kubejs/startup_scripts/no_lightning_batteries.js"
@@ -153,11 +157,6 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
-metafile = true
-
-[[files]]
-file = "mods/iron-furnaces.pw.toml"
-hash = "cd73757a8c093f490d5c7673ad17f4404622a485234b79dc43efa0e67788d66e"
 metafile = true
 
 [[files]]
@@ -240,6 +239,16 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "990744d769379c9aaf93197484cf04e6a6592ee17a4f6d4d6e3a5800aa7dd6ac"
+metafile = true
+
+[[files]]
+file = "mods/structure-pool-api.pw.toml"
+hash = "b43fd8343ee66b129ea22bcd7ba47ad392e7edc33cb24be0ed604b2225ed0229"
+metafile = true
+
+[[files]]
+file = "mods/tiered-furnaces.pw.toml"
+hash = "069f293a263d6b71c851d742bc205f8483ee06e8b25ca4b0c5f42f8fc3f574cb"
 metafile = true
 
 [[files]]
