@@ -54,7 +54,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
-hash = "201919a8fb3bb3ff5bfd9d98d91af4eec822333cd04dd589d231bab1868d71db"
+hash = "abfc7042a5c964bfa600ab50086b9633cdd9edd2182d62f4305e0522214b6b8a"
 
 [[files]]
 file = "kubejs/startup_scripts/no_lightning_batteries.js"
@@ -125,6 +125,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/iron-furnaces.pw.toml"
+hash = "cd73757a8c093f490d5c7673ad17f4404622a485234b79dc43efa0e67788d66e"
 metafile = true
 
 [[files]]
