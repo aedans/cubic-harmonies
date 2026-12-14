@@ -45,6 +45,11 @@ file = "kubejs/startup_scripts/the_cube.js"
 hash = "61d9b326c619eebfb9352b0e08e8c3b91a941b1aa2a7c71a3fd14847c79d03f2"
 
 [[files]]
+file = "mods/advanced-finders.pw.toml"
+hash = "f853439a1d0bef5b2e8c0ca942a7c79026b66464320f37f70989c6c74d6b247a"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
@@ -67,6 +72,11 @@ metafile = true
 [[files]]
 file = "mods/compress-0.1.0.jar"
 hash = "823fc5b780c6d6bafd43ca761d26644b73d9a43364c2859521a4c53fa7e2a147"
+
+[[files]]
+file = "mods/forgeendertech.pw.toml"
+hash = "baed51f84f9bb105946b1902178a5d42df871daa28f03300b922bcc8ea3f2a46"
+metafile = true
 
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
@@ -101,6 +111,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/large-ore-deposits.pw.toml"
+hash = "8603d1535791c912dafccf7d165e21d0a50fc942dd02795848252c0ab12e97a9"
 metafile = true
 
 [[files]]
