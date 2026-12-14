@@ -1,12 +1,26 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/startup_scripts/max_stack_size.js"
+hash = "f9a3eef032717deea0f79ee4e18d5d50fc80101544c46e960bf29ee859daa2ac"
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
 file = "mods/compress-0.1.0.jar"
 hash = "823fc5b780c6d6bafd43ca761d26644b73d9a43364c2859521a4c53fa7e2a147"
 
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
@@ -30,3 +44,8 @@ hash = "c82f30cb979956373a207b14316bd8cd50bd8f4318a80f9934f010ca5f101595"
 [[files]]
 file = "mods/projectnova-0.1.0.jar"
 hash = "76660fd752a8836519ae83c0cf40cbffe5d6563a2b01af9702de248a2e08a14c"
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
