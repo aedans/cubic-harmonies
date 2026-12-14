@@ -86,7 +86,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "bd963c14b216d243a39dba5c036de275730e855c5ab8cee0a4564988d0ced5cb"
+hash = "bf026026aa6552ccf5229b4515b79883605852847690c95b8df6ef207d9a3e09"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -134,6 +134,11 @@ hash = "d4abafebd17fc47003e1e3b44ffbb2dc3eea6b40c58082b15ac7fb0e319d6b19"
 metafile = true
 
 [[files]]
+file = "mods/cognition.pw.toml"
+hash = "29be56c3cca7e92fd0f90e8accf27391c99c5f8719816887a1124b2fe6776657"
+metafile = true
+
+[[files]]
 file = "mods/compress-0.1.0.jar"
 hash = "823fc5b780c6d6bafd43ca761d26644b73d9a43364c2859521a4c53fa7e2a147"
 
@@ -165,6 +170,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]

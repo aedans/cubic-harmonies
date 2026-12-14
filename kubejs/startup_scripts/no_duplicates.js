@@ -7,6 +7,7 @@ global.duplicates = [
   'justdirethings:itemcollector',
   // Just Dire Things' Time Wand, which speeds up one block at a time for Time Fluid
   'projecte:watch_of_flowing_time',
-  // Just Dire Things' Experience Holder, which also collects orbs and stores XP as fluid
+  // Cognition's Experience Obelisk, which also collects orbs and stores XP as fluid
   'projecte:mind_stone',
+  'justdirethings:experienceholder',
 ]
