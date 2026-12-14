@@ -153,6 +153,11 @@ hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
+file = "mods/emi-autocrafting-neoforge.pw.toml"
+hash = "af806c66ee04b71c8f617893a4fc435254ebe9d00fdab69aabf6cb01ab24fa99"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
