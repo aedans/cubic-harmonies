@@ -89,6 +89,11 @@ hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
+file = "mods/just-dire-things.pw.toml"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+metafile = true
+
+[[files]]
 file = "mods/justabattery.pw.toml"
 hash = "eb1686551e918187e46e0db2f4a40e105da32e555139b6da8fe66fad6bb2ac81"
 metafile = true
