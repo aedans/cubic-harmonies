@@ -25,6 +25,10 @@ file = "kubejs/client_scripts/no_generators.js"
 hash = "d2beb2d3d1c7124034cbb814e16c47579f20591c58a3ec329eb9c37bbf52fd70"
 
 [[files]]
+file = "kubejs/client_scripts/no_storage_controller.js"
+hash = "200b386169e3655a61b1bdfcb328d22c9676b3de9cb8d2730410ee629fefd0b3"
+
+[[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
@@ -35,6 +39,10 @@ hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
 hash = "f462acdf713c95c7fa935670e57fb7f327ed128626b2e78953654dea8039b140"
+
+[[files]]
+file = "kubejs/server_scripts/no_storage_controller.js"
+hash = "97f344f376f488515a7370a051e9f9a8e3cf2513f2025e3fb8bd101a063e34f3"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -51,6 +59,10 @@ hash = "201919a8fb3bb3ff5bfd9d98d91af4eec822333cd04dd589d231bab1868d71db"
 [[files]]
 file = "kubejs/startup_scripts/no_lightning_batteries.js"
 hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
+
+[[files]]
+file = "kubejs/startup_scripts/no_storage_controller.js"
+hash = "669852a1ab0fb4ec1461afa88bd46776734ee4744df350abc9e9df43867b66a8"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
