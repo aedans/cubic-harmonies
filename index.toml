@@ -1,20 +1,17 @@
 hash-format = "sha256"
 
 [[files]]
-file = "kubejs/client_scripts/hide_vanilla_storage.js"
-hash = "52ca4a5824719c60dbb7c501aca75d075e9af9f4116808f5b9b26f61840f01da"
-
-[[files]]
-file = "kubejs/server_scripts/remove_vanilla_storage.js"
-hash = "3b47104e5523addb904a6875369c92aa50fa33c56c80f5ef57faa446eede0e6a"
-
-[[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f9a3eef032717deea0f79ee4e18d5d50fc80101544c46e960bf29ee859daa2ac"
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
+file = "mods/classic-pipes.pw.toml"
+hash = "d4abafebd17fc47003e1e3b44ffbb2dc3eea6b40c58082b15ac7fb0e319d6b19"
 metafile = true
 
 [[files]]
