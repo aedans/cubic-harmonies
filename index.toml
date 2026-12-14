@@ -1,6 +1,26 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/the_cube.snbt"
+hash = "7df31470c28cb96c86337604808dc54ce7518769eb874621f3020a3a932e7617"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "094d294637b84a336de301b11cac5cded0be65dc9993f52a4a42f92abd153e98"
+
+[[files]]
+file = "config/justabattery.json"
+hash = "6aedbc58afc333504968f0799ae1adc06be5cac7f35ba5bec008c12e3adf5bd4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/the_cube.png"
+hash = "4fa6ec15016ab6097783418bd3ce23990a6c17d0e37e7b37fcd33ea90999deb0"
+
+[[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
@@ -9,12 +29,25 @@ file = "kubejs/server_scripts/dump_missing_emc.js"
 hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
+file = "kubejs/server_scripts/the_cube.js"
+hash = "79aa294eea7cafa5ffa5e971516751d547c2a5d5d89f5b02704b8ded4e751c79"
+
+[[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_lightning_batteries.js"
 hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
+
+[[files]]
+file = "kubejs/startup_scripts/the_cube.js"
+hash = "61d9b326c619eebfb9352b0e08e8c3b91a941b1aa2a7c71a3fd14847c79d03f2"
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+metafile = true
 
 [[files]]
 file = "mods/battery-box.pw.toml"
@@ -39,6 +72,21 @@ metafile = true
 [[files]]
 file = "mods/compress-0.1.0.jar"
 hash = "823fc5b780c6d6bafd43ca761d26644b73d9a43364c2859521a4c53fa7e2a147"
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "3917248ee66d098492b2cb91160a28d3ae3c4b52485611e788c76444461721c1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"

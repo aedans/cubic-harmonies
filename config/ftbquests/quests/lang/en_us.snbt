@@ -1,0 +1,10 @@
+{
+	"chapter.AE4FF118BF2EE484.title": "The Cube"
+	"quest.D0D15E8D138F1765.title": "The Cube"
+	"quest.D0D15E8D138F1765.quest_subtitle": "The only source of power"
+	"quest.D0D15E8D138F1765.quest_desc": [
+		"The Cube is the only block that generates FE. It makes 1000 FE/s and pushes it out of every side into anything that accepts FE."
+		""
+		"This quest can be repeated for as many Cubes as you need."
+	]
+}

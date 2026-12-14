@@ -1,0 +1,25 @@
+{
+	filename: "the_cube"
+	group: ""
+	icon: { count: 1, id: "kubejs:the_cube" }
+	id: "AE4FF118BF2EE484"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		can_repeat: true
+		id: "D0D15E8D138F1765"
+		rewards: [{
+			id: "7BB703FCCF4E3818"
+			item: { count: 1, id: "kubejs:the_cube" }
+			type: "item"
+		}]
+		shape: "hexagon"
+		size: 1.5d
+		tasks: [{
+			id: "13A84EFAE487AA4B"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}
