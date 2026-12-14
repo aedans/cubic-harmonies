@@ -1,0 +1,13 @@
+name = "Just A Battery"
+filename = "JustABattery-211.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hzegx5nn/versions/lxFjVEXy/JustABattery-211.1.0.jar"
+hash-format = "sha512"
+hash = "6b26f6484f27067f9d2fa7271ff07356d58817d51451729a3ed2b0209d5c44faa2afe15143514a78093dca88dedc47a9d44be44ad45d817ec3fd815b147fe792"
+
+[update]
+[update.modrinth]
+mod-id = "hzegx5nn"
+version = "lxFjVEXy"

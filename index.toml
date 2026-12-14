@@ -6,11 +6,20 @@ hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"
-hash = "0255425ae2027ac5b17da1e918af7036add1241a5aabfa46ff481ec9bce5fe52"
+hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
+
+[[files]]
+file = "kubejs/startup_scripts/no_lightning_batteries.js"
+hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
+
+[[files]]
+file = "mods/battery-box.pw.toml"
+hash = "3ef136a287ec1945b84238fa9ca3419c6e70c202622a6508943fac2abd1fae1e"
+metafile = true
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
@@ -29,6 +38,11 @@ hash = "823fc5b780c6d6bafd43ca761d26644b73d9a43364c2859521a4c53fa7e2a147"
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/justabattery.pw.toml"
+hash = "eb1686551e918187e46e0db2f4a40e105da32e555139b6da8fe66fad6bb2ac81"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Battery Box"
+filename = "Battery Box-210.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mC1vVReZ/versions/kyqbjo67/Battery%20Box-210.0.0.jar"
+hash-format = "sha512"
+hash = "7fb0abb83ad3f053323b6788263ac8a2b095175c98b52a0d41048cd17877dd3a620b0f1a0d336dfc2d7b4838245ab8e317c73494d59c288ff3cbb4a73400da22"
+
+[update]
+[update.modrinth]
+mod-id = "mC1vVReZ"
+version = "kyqbjo67"
