@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/client_scripts/hide_vanilla_storage.js"
+hash = "52ca4a5824719c60dbb7c501aca75d075e9af9f4116808f5b9b26f61840f01da"
+
+[[files]]
+file = "kubejs/server_scripts/remove_vanilla_storage.js"
+hash = "3b47104e5523addb904a6875369c92aa50fa33c56c80f5ef57faa446eede0e6a"
+
+[[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f9a3eef032717deea0f79ee4e18d5d50fc80101544c46e960bf29ee859daa2ac"
 
@@ -48,4 +56,14 @@ hash = "76660fd752a8836519ae83c0cf40cbffe5d6563a2b01af9702de248a2e08a14c"
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "9f55b85749f88c4bc8ea21405812b015278ab61407226b508af63cfeaa026316"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "990744d769379c9aaf93197484cf04e6a6592ee17a4f6d4d6e3a5800aa7dd6ac"
 metafile = true
