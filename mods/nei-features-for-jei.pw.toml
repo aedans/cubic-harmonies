@@ -1,0 +1,13 @@
+name = "NEI Features for JEI"
+filename = "neiaddon-neoforge-1.21.1-1.4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f910d96bca869a49843781045c92c36bdd0b0ccd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10281491
+project-id = 1759425
