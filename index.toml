@@ -37,6 +37,10 @@ file = "kubejs/client_scripts/no_storage_controller.js"
 hash = "200b386169e3655a61b1bdfcb328d22c9676b3de9cb8d2730410ee629fefd0b3"
 
 [[files]]
+file = "kubejs/client_scripts/no_wireless_energy.js"
+hash = "f9d2e8a7711ee40e85895c4b681df43a7752097766bcfb3d69f9eb215226f6a4"
+
+[[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
@@ -55,6 +59,10 @@ hash = "f462acdf713c95c7fa935670e57fb7f327ed128626b2e78953654dea8039b140"
 [[files]]
 file = "kubejs/server_scripts/no_storage_controller.js"
 hash = "97f344f376f488515a7370a051e9f9a8e3cf2513f2025e3fb8bd101a063e34f3"
+
+[[files]]
+file = "kubejs/server_scripts/no_wireless_energy.js"
+hash = "3b0a72d605bb6fa28fc1147b0d54fe6ddaafca3797be35070f59901b41823f39"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -79,6 +87,10 @@ hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
 [[files]]
 file = "kubejs/startup_scripts/no_storage_controller.js"
 hash = "669852a1ab0fb4ec1461afa88bd46776734ee4744df350abc9e9df43867b66a8"
+
+[[files]]
+file = "kubejs/startup_scripts/no_wireless_energy.js"
+hash = "ed922e92ce0d96f6b3b0efc73f36f9cfc814faeef3bda3add10f332297145401"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
