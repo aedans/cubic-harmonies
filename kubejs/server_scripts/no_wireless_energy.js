@@ -3,6 +3,9 @@
 ServerEvents.recipes(event => {
   global.wirelessEnergy.forEach(id => event.remove({ output: id }))
 
+  // KubeJS can't read the outputs of Oritech's machine recipes, so those go by id
+  event.remove({ id: 'oritech:assembler/superconductor' })
+
   // Oritech's Charger is made with an Energy Pipe. It takes the Electrum Ingot the pipe
   // is made from instead.
   event.replaceInput({ output: 'oritech:charger_block' }, 'oritech:energy_pipe', '#c:ingots/electrum')
