@@ -24,4 +24,28 @@ ServerEvents.recipes(event => {
     'justdirethings:blockbreakert1',
     'minecraft:observer',
   )
+
+  // Oritech's Prometheum Pickaxe and Axe are made from two Destroyers each. They take Tier 2
+  // Block Breakers instead.
+  event.replaceInput(
+    { output: 'oritech:promethium_pickaxe' },
+    'oritech:destroyer_block',
+    'justdirethings:blockbreakert2',
+  )
+  event.replaceInput(
+    { output: 'oritech:promethium_axe' },
+    'oritech:destroyer_block',
+    'justdirethings:blockbreakert2',
+  )
+
+  // Oritech's Small Tank and Fluid Addon are made with its Fluid Pipe. They take Classic
+  // Pipes' Copper Fluid Pipe instead.
+  event.replaceInput({ output: 'oritech:small_tank_block' }, 'oritech:fluid_pipe', 'classicpipes:copper_fluid_pipe')
+  event.replaceInput({ output: 'oritech:machine_fluid_addon' }, 'oritech:fluid_pipe', 'classicpipes:copper_fluid_pipe')
+
+  // The Exo Jetpack and Boosted Exo Elytra are made from an Exo Chestplate. They take the
+  // Advanced Battery the chestplate is built around instead, until the flight TODO decides
+  // whether they stay.
+  event.replaceInput({ output: 'oritech:exo_jetpack' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
+  event.replaceInput({ output: 'oritech:jetpack_exo_elytra' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
 })

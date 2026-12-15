@@ -62,7 +62,7 @@ hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "98a8cc51078094461e09c19c46307333e59817e8be1443181764bbe4a2457637"
+hash = "456c5c686b0fab69e345ce4020ab04c8490c7c57ae094b5bdecddbf391abe0dc"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -74,7 +74,7 @@ hash = "97f344f376f488515a7370a051e9f9a8e3cf2513f2025e3fb8bd101a063e34f3"
 
 [[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
-hash = "3b0a72d605bb6fa28fc1147b0d54fe6ddaafca3797be35070f59901b41823f39"
+hash = "3c1bf6430c0aac2860a0d65544eb0cef615d9ec35195467c79be5ad494c27288"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -86,11 +86,11 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "cf52a389acf4216cd5ecf60ac237736c66a4ccd0afcf8bef9ddde0afdf33f17b"
+hash = "0b44fc32cc7e73abf59b5482c02f380cdbebc58b0e617906a0a73946a695d6f1"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
-hash = "e7da95d90f659ae2e318063bd0ae0592b5b6e39d25a1aa9d6b366ed9200b6350"
+hash = "18cf2b5dd6bece25231012ab59f998dd509061f608485fb76e8415bd7bc8a6f8"
 
 [[files]]
 file = "kubejs/startup_scripts/no_lightning_batteries.js"
@@ -102,7 +102,7 @@ hash = "669852a1ab0fb4ec1461afa88bd46776734ee4744df350abc9e9df43867b66a8"
 
 [[files]]
 file = "kubejs/startup_scripts/no_wireless_energy.js"
-hash = "ed922e92ce0d96f6b3b0efc73f36f9cfc814faeef3bda3add10f332297145401"
+hash = "231ec45d286a176341402974f24bc53002f61c5bb3f2a797e781556c1d9a978a"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
@@ -116,6 +116,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
@@ -222,6 +227,11 @@ file = "mods/nether_cubed-0.1.0.jar"
 hash = "952fb80da8d5e8e3a10fc89e110b31f257da5dc13f2890094b2add0f6c89d46a"
 
 [[files]]
+file = "mods/oritech.pw.toml"
+hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
+metafile = true
+
+[[files]]
 file = "mods/polylib.pw.toml"
 hash = "bb53e2c30a71e477476f8964b9a8c5294207969659c755b5c9993bca94139385"
 metafile = true
@@ -291,7 +301,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "efbe7900567ad145cf251c88ffa2059a4cbdaf049b9b232adfef77f4ff23c36f"
+hash = "87ab6e2c904f2b97120b37f79cdf8f6427d45619b2ec302d90572ba7b9bf2583"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

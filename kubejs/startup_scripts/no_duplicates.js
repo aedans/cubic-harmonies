@@ -14,4 +14,47 @@ global.duplicates = [
   // free Tier 1s would do the same job.
   'justdirethings:blockplacert1',
   'justdirethings:blockbreakert1',
+  // Just Dire Things' Tier 2 Block Breaker and Placer and the Harvest Goddess Band. Oritech's
+  // frame machines break blocks with full drops, Fortune and Silk Touch without a tool.
+  'oritech:machine_frame_block',
+  'oritech:destroyer_block',
+  'oritech:placer_block',
+  'oritech:fertilizer_block',
+  // The same breaking on Oritech's Enderic Laser, which stays for its energy beam.
+  'oritech:machine_yield_addon',
+  'oritech:machine_silk_touch_addon',
+  'oritech:crop_filter_addon',
+  'oritech:quarry_addon',
+  // Soul Shards, and a Just Dire Things Clicker to kill mobs
+  'oritech:machine_hunter_addon',
+  // Just Dire Things' Treefeller upgrade, on an axe in a Tier 2 Block Breaker
+  'oritech:treefeller_block',
+  // Oritech's Pump, which ultracube-tweaks prices at 50 FE a fluid block like the Tier 2
+  // Collector was
+  'justdirethings:fluidcollectort1',
+  'justdirethings:fluidcollectort2',
+  // Soul Shards. Oritech's spawner takes a soul from any death nearby, so cheap deaths could
+  // pay for any mob, bosses included.
+  'oritech:spawner_controller_block',
+  'oritech:spawner_cage_block',
+  // Tiered Furnaces' Peltier furnaces at 1 FE a tick, and ProjectE's matter furnaces
+  'oritech:powered_furnace_block',
+  // Classic Pipes, and Tom's Simple Storage filters
+  'oritech:item_pipe',
+  'oritech:transparent_item_pipe',
+  'oritech:framed_item_pipe',
+  'oritech:item_pipe_duct_block',
+  'oritech:fluid_pipe',
+  'oritech:framed_fluid_pipe',
+  'oritech:fluid_pipe_duct_block',
+  'oritech:item_filter_block',
+  'oritech:pipe_booster_block',
+  // Just Dire Things' powered tools and Eclipse Alloy armor, whose abilities cost FE. The
+  // Exo armor's work for free, and its chestplate carries 5,000,000 FE to charge the rest.
+  'oritech:hand_drill',
+  'oritech:chainsaw',
+  'oritech:exo_helmet',
+  'oritech:exo_chestplate',
+  'oritech:exo_leggings',
+  'oritech:exo_boots',
 ]
