@@ -32,10 +32,8 @@ had no other source, or no other renewable one.
   (e.g. a craftable or summonable one), or drop it.
 - Mending and the other enchantments librarians sold: now only from loot, fishing and trial vaults. Decide whether
   they need another source.
-- Bell: has no recipe; only the ones placed in villages. Decorative now that raids are off.
-- Globe Banner Pattern: only cartographers sold it. Needs a recipe.
-- Trial Explorer Map: only cartographers sold it, so trial chambers are found by exploring. Decide whether that's
-  fine. (Woodland Explorer Maps are moot with no mansions.)
-- Chainmail armour: armorers sold it; otherwise only mobs wearing it drop it, rarely.
+- Trial Explorer Map: only cartographers sold it. Explorer's Compass replaces it, but it finds every structure,
+  including strongholds (skipping Eyes of Ender), ancient cities and end cities, for a cheap vanilla recipe. Balance
+  it: blacklist structures in its config, give it a later-tier recipe, or both.
 - Emeralds: now only from ore and loot, and used only by beacons and as EMC. Give them a real use, or leave them as
   EMC fodder.
