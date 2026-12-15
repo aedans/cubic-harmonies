@@ -22,3 +22,20 @@ Items whose main use went with the generators. Give each a real use, or remove i
 - Steam: nothing makes it without the Steam Boiler, and its only use is the Cooler making snow.
 - Just Dire Things' Coal T1 to T4 and their refined fuels: generator fuels, now only furnace fuel.
 
+## Lost with villagers
+
+Villagers, illagers, raids, pillager outposts and woodland mansions are removed (kubejs no_villagers.js). These
+had no other source, or no other renewable one.
+
+- Totem of Undying: only Evokers dropped it, so there's no source left. Needs a recipe.
+- Allay: only found caged in pillager outposts and woodland mansions, so it's gone. Decide whether it needs a way back
+  (e.g. a craftable or summonable one), or drop it.
+- Mending and the other enchantments librarians sold: now only from loot, fishing and trial vaults. Decide whether
+  they need another source.
+- Bell: has no recipe; only the ones placed in villages. Decorative now that raids are off.
+- Globe Banner Pattern: only cartographers sold it. Needs a recipe.
+- Trial Explorer Map: only cartographers sold it, so trial chambers are found by exploring. Decide whether that's
+  fine. (Woodland Explorer Maps are moot with no mansions.)
+- Chainmail armour: armorers sold it; otherwise only mobs wearing it drop it, rarely.
+- Emeralds: now only from ore and loot, and used only by beacons and as EMC. Give them a real use, or leave them as
+  EMC fodder.

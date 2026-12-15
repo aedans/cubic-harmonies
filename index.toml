@@ -49,8 +49,20 @@ file = "kubejs/client_scripts/no_storage_controller.js"
 hash = "200b386169e3655a61b1bdfcb328d22c9676b3de9cb8d2730410ee629fefd0b3"
 
 [[files]]
+file = "kubejs/client_scripts/no_villagers.js"
+hash = "faf7833a5e04ba0a81791a867e35787e02362a57bf2b23de82f809ef57974730"
+
+[[files]]
 file = "kubejs/client_scripts/no_wireless_energy.js"
 hash = "f9d2e8a7711ee40e85895c4b681df43a7752097766bcfb3d69f9eb215226f6a4"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/pillager_outpost.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/woodland_mansion.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
@@ -66,15 +78,19 @@ hash = "456c5c686b0fab69e345ce4020ab04c8490c7c57ae094b5bdecddbf391abe0dc"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
-hash = "f462acdf713c95c7fa935670e57fb7f327ed128626b2e78953654dea8039b140"
+hash = "0886e6d79e37d752e7fd8a1280af5adaf2796522474ea16af74ba72206f8b8d0"
 
 [[files]]
 file = "kubejs/server_scripts/no_storage_controller.js"
 hash = "97f344f376f488515a7370a051e9f9a8e3cf2513f2025e3fb8bd101a063e34f3"
 
 [[files]]
+file = "kubejs/server_scripts/no_villagers.js"
+hash = "9c794fc564ea94666cea4ff158f6f0cf93d9cb18852cbee754b7e6c56bc3d42a"
+
+[[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
-hash = "3c1bf6430c0aac2860a0d65544eb0cef615d9ec35195467c79be5ad494c27288"
+hash = "d5795dbbe287b6962a17a3648ed27a58dc879a0ffea78156f8d99d00b176df3d"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -99,6 +115,10 @@ hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
 [[files]]
 file = "kubejs/startup_scripts/no_storage_controller.js"
 hash = "669852a1ab0fb4ec1461afa88bd46776734ee4744df350abc9e9df43867b66a8"
+
+[[files]]
+file = "kubejs/startup_scripts/no_villagers.js"
+hash = "956dae7f3d4939004915c2d85f1436664f26d01826e74b964e634ddd7bc5de01"
 
 [[files]]
 file = "kubejs/startup_scripts/no_wireless_energy.js"
