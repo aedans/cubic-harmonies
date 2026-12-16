@@ -67,4 +67,11 @@ global.duplicates = [
   'sophisticatedbackpacks:auto_blasting_upgrade',
   'sophisticatedstorage:auto_smelting_upgrade',
   'sophisticatedstorage:auto_blasting_upgrade',
+  // Extended Crafting's Auto Tables and the Modular Machinery compressors, which pay FE.
+  // These compress for free, up all of Compress's levels.
+  'sophisticatedbackpacks:compacting_upgrade',
+  'sophisticatedbackpacks:advanced_compacting_upgrade',
+  'sophisticatedstorage:compacting_upgrade',
+  'sophisticatedstorage:advanced_compacting_upgrade',
+  'sophisticatedstorage:compression_upgrade',
 ]

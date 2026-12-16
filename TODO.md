@@ -8,6 +8,11 @@
     (FE or turbofuel). The Exo Jetpack and Boosted Exo Elytra also charge the wearer's other FE items, like the removed
     Exo Chestplate; their recipes take an Advanced Battery in its place for now.
   - Gliding (vanilla and JDT Elytra) stays.
+- Gate Compress's levels by crafting tier: level 1 in a crafting table, 2 to 5 in the Basic, Advanced, Elite and
+  Ultimate Tables (both directions), 6 to 8 only in the compressors. Keep the Compressor and Decompressor optional, a
+  big FE and time saving, without letting them skip table tiers: e.g. each machine recipe needs its tier's Extended
+  Crafting catalyst, not consumed (MMR's requireItem takes a chance; check that 0 keeps the item). With nothing
+  automatic past level 1, the Sophisticated compacting and compression upgrades, removed for now, could come back.
 
 ## Make more useful
 

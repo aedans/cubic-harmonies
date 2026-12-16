@@ -110,7 +110,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "8772f4e6be335b56793a1fdb6bd0ea0d31f1fb9688b72fe66435557eb8e440a4"
+hash = "b74918fec2a5c059ecdf9af5cd7103c7d1a68c834dd0ee003936c66d588fe637"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
