@@ -22,7 +22,7 @@ hash = "6aedbc58afc333504968f0799ae1adc06be5cac7f35ba5bec008c12e3adf5bd4"
 
 [[files]]
 file = "config/justdirethings-server.toml"
-hash = "6b9591cc930de0cfa7423a22071a9681e3ffe74851dcfffe4a51a6b6c447e0ec"
+hash = "d70fa1604b20df4008d25bedf8150c9eebe7d1d7e77c4eb8f55b68f66319a56d"
 
 [[files]]
 file = "config/soulshards/soulshards.json"

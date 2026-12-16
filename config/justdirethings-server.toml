@@ -51,7 +51,9 @@
 	#hammer
 	hammer = true
 	#lavarepair
-	lavarepair = true
+	# Ultracube: off. One lava source fully repaired a Blazegold tool, so its Hammer, Ore Miner and
+	# Treefeller (1 durability a block) were free, against 50 FE a block on powered tools.
+	lavarepair = false
 	#cauterizewounds
 	cauterizewounds = true
 	#airburst
