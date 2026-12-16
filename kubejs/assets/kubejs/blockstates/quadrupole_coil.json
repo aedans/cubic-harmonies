@@ -10,22 +10,13 @@
       "model": "kubejs:block/quadrupole_coil_unmatched"
     },
     "state=3": {
-      "model": "kubejs:block/quadrupole_coil_xy_positive"
+      "model": "kubejs:block/quadrupole_coil_xy"
     },
     "state=4": {
-      "model": "kubejs:block/quadrupole_coil_xy_negative"
+      "model": "kubejs:block/quadrupole_coil_yz"
     },
     "state=5": {
-      "model": "kubejs:block/quadrupole_coil_yz_positive"
-    },
-    "state=6": {
-      "model": "kubejs:block/quadrupole_coil_yz_negative"
-    },
-    "state=7": {
-      "model": "kubejs:block/quadrupole_coil_zx_positive"
-    },
-    "state=8": {
-      "model": "kubejs:block/quadrupole_coil_zx_negative"
+      "model": "kubejs:block/quadrupole_coil_zx"
     }
   }
 }

@@ -4,8 +4,9 @@
 //   ℓ = 1, dipoles (the_cube_harmonics_dipoles.js): coils on the axes, three item streams
 //     routed into the right faces of one resonator.
 //   ℓ = 2, quadrupoles (the_cube_harmonics_quadrupoles.js): coils on the plane diagonals
-//     (The Cube's edges) making signed items that have to be sorted, plus two components
-//     crafted from ℓ = 1's monopoles, so ℓ = 1 has to be deliberately unbalanced to feed it.
+//     (The Cube's edges) in squares of four, plus two components crafted from ℓ = 1's
+//     monopoles, so ℓ = 1 has to be deliberately unbalanced to feed it, and a resonator that
+//     needs all five in balance.
 //
 // Every layer works the same way (server_scripts/the_cube_harmonics.js). A layer's coils
 // collect within COIL_RANGE blocks of The Cube on every axis. A layer has groups: axes for
@@ -14,8 +15,8 @@
 // with every sign flipped among those axes; a coil whose images all hold the same kind of coil
 // is matched. Each period of PERIOD Cube ticks, a layer makes perPeriod items per group, split
 // into shares:
-//   - each matched set (a coil and its images) takes a share of matched items, split evenly
-//     between its coils, signed by the product of the coil's signs;
+//   - each matched set (a coil and its images) takes a share of the group's matched item,
+//     split evenly between its coils;
 //   - each unmatched coil in the group takes a share as the group's unmatched item;
 //   - each unaligned coil (in range, in no group) takes a share of every group as Harmonic
 //     Noise.

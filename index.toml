@@ -42,7 +42,7 @@ hash = "0277936d72c0041672bdde72696186d2451b2b42cd8c3ed77725d19bd191aecd"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/quadrupole_coil.json"
-hash = "344ed93c86c958650e0512f3cfe4295f1c92592e2b4f1b317bf439ba76d83bec"
+hash = "166a9d76e3c1aef3cf0ae54a941db9bb528dc22a32d1a9dc8edec0d9eb45a22b"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/dipole_coil_out_of_range.json"
@@ -81,28 +81,16 @@ file = "kubejs/assets/kubejs/models/block/quadrupole_coil_unmatched.json"
 hash = "aec8c446fbffe6f10ba55c95d99c729c87f015a39cfeea4155e02a4d8401a240"
 
 [[files]]
-file = "kubejs/assets/kubejs/models/block/quadrupole_coil_xy_negative.json"
-hash = "52dcea3e9b7d0de54e670f8275cba34d1f6783f0abd8ca564d2a26f6e9117c2c"
+file = "kubejs/assets/kubejs/models/block/quadrupole_coil_xy.json"
+hash = "a0170739a4f6768eff3f5710f00398c25663ff4b988dc03a246695f3ba7b22c5"
 
 [[files]]
-file = "kubejs/assets/kubejs/models/block/quadrupole_coil_xy_positive.json"
-hash = "0611df778142eb3b2a17e32f128de2a0d6fe8dd4407a13b834c04e3f84d6877e"
+file = "kubejs/assets/kubejs/models/block/quadrupole_coil_yz.json"
+hash = "e52e392589c63402c0a36058640f1476c8233a593fc481778dc09a54160039af"
 
 [[files]]
-file = "kubejs/assets/kubejs/models/block/quadrupole_coil_yz_negative.json"
-hash = "e8c5907c3d300513c9b51f46fb6656ccc54370b39b2fc4c29cb0a9949df78ef4"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/block/quadrupole_coil_yz_positive.json"
-hash = "e96403ee4ec2680d8d5c5355c3e3e6ee8499abe5d1328530bf488445c4cd0a95"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/block/quadrupole_coil_zx_negative.json"
-hash = "e0214e250671e005e2872a7ae7f17ecce90c78deb916c0dff43e98cd445da5be"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/block/quadrupole_coil_zx_positive.json"
-hash = "4fcb8b295e3e12f21e19c00e3cc1fb7090593a8f0b703c0e81d6400335171ea3"
+file = "kubejs/assets/kubejs/models/block/quadrupole_coil_zx.json"
+hash = "0270c304304c382a6bf17b61bb5f1713374631240c6ac97fc7853d540af07236"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_out_of_range.png"
@@ -141,27 +129,15 @@ file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_unmatched.png"
 hash = "966ced183329711f8bf4778c354c80c68574006744d7c19409027432a0cfca7e"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_xy_negative.png"
-hash = "e3fa349fdccb5bfd41709fbd74e9bf4dce7e6aa164483473b20d4e02dd3e6160"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_xy_positive.png"
+file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_xy.png"
 hash = "e894ae699f5c28bd932cef8998998ec149be1a434778ad27c4187140b6091518"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_yz_negative.png"
-hash = "81db678570986e6a044354c28824616348abb2fba07fd3c91d0e9e2f4dd20ef7"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_yz_positive.png"
+file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_yz.png"
 hash = "ccc47dd64f71fde73069564cc8841e28b55394c37a3f339bfc5444fca68b63d8"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_zx_negative.png"
-hash = "21f6ef3245e3ad62228dc30a02dc35e7a7ba3aab00867c393b26bd351109fecc"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_zx_positive.png"
+file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_zx.png"
 hash = "0190d54b0c6b59628115056a6cc710daf86c6586bef520d8682e446c2a0369b2"
 
 [[files]]
@@ -171,30 +147,6 @@ hash = "4fa6ec15016ab6097783418bd3ce23990a6c17d0e37e7b37fcd33ea90999deb0"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/harmonic_noise.png"
 hash = "b59e2fd55524d88fdf36b253e03a850198c49e5911f1d2f8fbe1e1bb5f9f4bca"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/negative_xy_quadrupole.png"
-hash = "d399c5f4595b43b9e2ec4b6aece7546fcfd9ea28a0557b1f27e45094ae7d294d"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/negative_yz_quadrupole.png"
-hash = "a8e5d20606a893d3f6c12a5e9a779feb31af6f0fb80a58c843f6523539b2a768"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/negative_zx_quadrupole.png"
-hash = "0ba3ab012ec9f2d731e434cbe0086fdcf9faa975463f4005b816405fd666514f"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/positive_xy_quadrupole.png"
-hash = "1f5ee52b7f0565bfe3a91adec7dd0f92bbf2e92da15ee6254e08b3a6b3769ee2"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/positive_yz_quadrupole.png"
-hash = "e8a3fb5bad36bc06d14a79b9e3865ffea7c84de299d5314cfe413c3f24710898"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/positive_zx_quadrupole.png"
-hash = "b333dff98b62e0baa27a29bcec62458d20d2a144c1a1e974eb52cb9092f16c42"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/x2_y2_quadrupole.png"
@@ -209,12 +161,20 @@ file = "kubejs/assets/kubejs/textures/item/x_monopole.png"
 hash = "956e6d7a913c6ca0eeb2cae97171094d3e8212c3dd1b1f02a0bbd96ee80a5a2a"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/xy_quadrupole.png"
+hash = "8c81e6cc913730555075c85d62d540a1cac9a0c34d4176a94b6db2b9706d0358"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/y_dipole.png"
 hash = "0bb4abae6daa92be55782b4487b7a76b7cfaa2488405d7ef943ec5598030bead"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/y_monopole.png"
 hash = "09f97ddbe814eed9f2010b303a2a109560505b2e4be65b2494792bdb30736f1f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/yz_quadrupole.png"
+hash = "d0a790000d4ecb97eaa0316e001ed42a2bf63b46903badbb38303854d52659a9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/z2_quadrupole.png"
@@ -227,6 +187,10 @@ hash = "e9934c2fc3c5daa70273994d8ec0eff6704b6f152c0173e4e92e0fd49e28aa09"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/z_monopole.png"
 hash = "efe8881457491e1496296655059cd7064808ec0b9fa5c4859eba9a82f36f2c84"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/zx_quadrupole.png"
+hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -250,7 +214,7 @@ hash = "f9d2e8a7711ee40e85895c4b681df43a7752097766bcfb3d69f9eb215226f6a4"
 
 [[files]]
 file = "kubejs/client_scripts/the_cube_harmonics.js"
-hash = "e40f1b29155391a64f600635698d006d3b96e7fb39e8e006060f60b1d1c96da3"
+hash = "c11d35ae68a2adef8e2e3375195e22a97f2311cf7276ab27fa600c874ea7b36c"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/pillager_outpost.json"
@@ -302,7 +266,7 @@ hash = "b48f7bc7efa766584f1fb7ccff0511ad270d8244d10c8e6d27334338e17044a6"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics.js"
-hash = "c281ce00d0049abd6acd141e5c0f5a77236277f4e7390f860610d88b75ea8e4a"
+hash = "bc37865609ba2ab849109605338d9baeafc1690ae962683d9c4257cda5b3aa2f"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_dipoles.js"
@@ -346,15 +310,15 @@ hash = "37c335344fe8f3760a993a0f53db872121fb30a2cda93e657b55b1378605d3ac"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics.js"
-hash = "639b91eed50c45ab45e99bfa031a3950118eb001e7801e3ed58aee6aca1a703f"
+hash = "aa705e6cce1e20d1f110303c5dcc85217770ba1e6a13fbedee9a98c731c95550"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_dipoles.js"
-hash = "133388d6f6e035635e4f7fa8973ab54766796ffa3cb83ae45910f18be2f8035d"
+hash = "888cc0aa2a563df60b3e3cea2f59c418d5ab1a22d1698ea74c8b6ade811f0b2d"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_quadrupoles.js"
-hash = "acc59127a56539de336a6096c3bcd3700f6472fec276b82867e074b6c0200551"
+hash = "f4a1285293a001f2cc85b884ccf798fd39f78e7e59b65b515cbfce34e85756d3"
 
 [[files]]
 file = "mods/advanced-finders.pw.toml"

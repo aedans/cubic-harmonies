@@ -20,8 +20,6 @@ const DIPOLE_AXES = [
   { axis: 'z', sides: ['north', 'south'] },
 ]
 
-const dipoleItem = axis => ({ state: axis.axis, itemId: `kubejs:${axis.axis}_dipole` })
-
 global.cubeHarmonics.dipoles = {
   name: 'Dipoles',
   coilId: 'kubejs:dipole_coil',
@@ -30,8 +28,7 @@ global.cubeHarmonics.dipoles = {
   groups: DIPOLE_AXES.map(axis => ({
     name: axis.axis,
     axes: [axis.axis],
-    positive: dipoleItem(axis),
-    negative: dipoleItem(axis),
+    matched: { state: axis.axis, itemId: `kubejs:${axis.axis}_dipole` },
     unmatched: { state: 'unmatched', itemId: `kubejs:${axis.axis}_monopole` },
   })),
   axes: DIPOLE_AXES,

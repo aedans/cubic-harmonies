@@ -26,13 +26,13 @@ ItemEvents.modifyTooltips(event => {
   event.add(quadrupoles.coilId, [
     Text.gray(`Collects The Cube's quadrupoles within ${harmonics.coilRange} blocks, on the diagonals`),
     Text.gray('between two of its axes. Makes quadrupoles when all four corners of the square'),
-    Text.gray('hold a coil; the sign alternates around the square'),
+    Text.gray('hold a coil'),
     details,
   ])
   event.add(quadrupoles.resonator.id, [
-    Text.gray(`Turns +XY, −XY, +YZ, −YZ, +ZX, −ZX and two each of X²−Y² and Z² into ${fe(quadrupoles.resonator)} FE,`),
-    Text.gray(`at ${quadrupoles.resonator.fePerTick} FE/t. +XY goes in south, −XY north, +YZ east, −YZ west,`),
-    Text.gray('+ZX up and −ZX down; X²−Y² and Z² through any face'),
+    Text.gray(`Turns two each of XY, YZ, ZX, X²−Y² and Z² Quadrupoles into ${fe(quadrupoles.resonator)} FE,`),
+    Text.gray(`at ${quadrupoles.resonator.fePerTick} FE/t. XY goes in north and south, YZ east and west,`),
+    Text.gray('ZX top and bottom; X²−Y² and Z² through any face'),
     Text.gray(`Holds ${quadrupoles.resonator.buffer} of each; any more is lost`),
     details,
   ])

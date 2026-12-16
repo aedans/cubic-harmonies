@@ -57,12 +57,6 @@ const imagesOf = (group, offset) => {
   return images
 }
 
-// Positive when the coil's offsets on the group's axes multiply to a positive number.
-const signOf = (group, offset) => {
-  const negatives = group.axes.filter(axis => offset[axis] < 0).length
-  return negatives % 2 == 0 ? 'positive' : 'negative'
-}
-
 // The layer's live coils within range of The Cube, with their offsets from it.
 const coilsInRange = (cube, layer) => {
   const coils = harmonicCoils[layer.coilId] || {}
@@ -112,7 +106,7 @@ const shareHarmonics = (layer, coils) => {
     const shares = matched.length / setSize + unmatched.length + unaligned.length
     if (shares == 0) return
     const share = layer.perPeriod / shares
-    matched.forEach(coil => give(coil, group[signOf(group, coil.offset)], share / setSize))
+    matched.forEach(coil => give(coil, group.matched, share / setSize))
     unmatched.forEach(coil => give(coil, group.unmatched, share))
     unaligned.forEach(coil => give(coil, { state: 'unaligned', itemId: global.cubeHarmonics.noiseId }, share))
   })
@@ -188,12 +182,11 @@ const describeCube = cube => {
   return lines
 }
 
-// "Matched (XY, positive)" for matched states, which are a group and maybe a sign.
+// "Matched (XY)" for matched states, which are named after their group.
 const stateText = state => {
   if (state == 'unmatched') return 'Unmatched'
   if (state == 'unaligned') return 'Unaligned: in range but in no group, so it takes a share of every group'
-  const parts = state.split('_')
-  return `Matched (${[parts[0].toUpperCase()].concat(parts.slice(1)).join(', ')})`
+  return `Matched (${state.toUpperCase()})`
 }
 
 const describeCoil = (coil, layer) => {
