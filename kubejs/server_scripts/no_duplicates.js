@@ -48,4 +48,9 @@ ServerEvents.recipes(event => {
   // whether they stay.
   event.replaceInput({ output: 'oritech:exo_jetpack' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
   event.replaceInput({ output: 'oritech:jetpack_exo_elytra' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
+
+  // Classic Pipes' Recipe Pipe and Oritech's Assembler are made with a Crafter. They take
+  // Extended Crafting's Basic Auto Crafting Table, which replaces it.
+  event.replaceInput({ output: 'classicpipes:recipe_pipe' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
+  event.replaceInput({ output: 'oritech:assembler_block' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
 })

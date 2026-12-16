@@ -57,4 +57,6 @@ global.duplicates = [
   'oritech:exo_chestplate',
   'oritech:exo_leggings',
   'oritech:exo_boots',
+  // Extended Crafting's Auto Crafting Tables, which hold several recipes and pay FE per craft
+  'minecraft:crafter',
 ]

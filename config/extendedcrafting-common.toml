@@ -1,0 +1,32 @@
+# Ultracube: only the FE rates are set; Extended Crafting fills in the other defaults.
+# The Cube makes 50 FE/t (450 with a Time Wand), so the defaults of hundreds or thousands of
+# FE/t would each need several Cubes. These scale them to the pack's other prices, like a
+# Peltier furnace's 200 FE per item.
+
+["Combination Crafting"]
+	# Ultracube: 50 (default 500). Only for recipes that don't set their own rate.
+	powerRate = 50
+
+["Table Crafting"]
+	# Ultracube: 10 (default 500). A craft takes 20 ticks x the table's tier, so this is 200 FE a
+	# craft on the Basic table up to 800 on the Ultimate.
+	autoTablePowerRate = 10
+	# Ultracube: 5 (default 100), for each item pulled from the container above. At 100 a full
+	# grid cost more to load than to craft.
+	autoTableInsertPowerRate = 5
+
+["Quantum Compression"]
+	# Ultracube: 50 (default 5000), one Cube's output. A Singularity's 5,000,000 FE then takes
+	# about 83 minutes on one Cube, or 9 with a Time Wand on it.
+	powerRate = 50
+
+["Ender Crafting"]
+	# Ultracube: 5 (default 100), for each item pulled from the container above.
+	autoCrafterInsertPowerRate = 5
+
+["Flux Crafting"]
+	# Ultracube: 10 (default 400), drawn from each Flux Alternator, so five alternators use one
+	# Cube's output.
+	defaultPowerRate = 10
+	# Ultracube: 5 (default 100), for each item pulled from the container above.
+	autoCrafterInsertPowerRate = 5
