@@ -59,4 +59,12 @@ global.duplicates = [
   'oritech:exo_boots',
   // Extended Crafting's Auto Crafting Tables, which hold several recipes and pay FE per craft
   'minecraft:crafter',
+  // Classic Pipes, which carry items between storages through pipes. Ender Linkers share
+  // one inventory between storages at any distance.
+  'sophisticatedcore:ender_linker',
+  // Tiered Furnaces
+  'sophisticatedbackpacks:auto_smelting_upgrade',
+  'sophisticatedbackpacks:auto_blasting_upgrade',
+  'sophisticatedstorage:auto_smelting_upgrade',
+  'sophisticatedstorage:auto_blasting_upgrade',
 ]

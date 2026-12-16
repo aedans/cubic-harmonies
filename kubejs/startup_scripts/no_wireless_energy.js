@@ -18,4 +18,6 @@ global.wirelessEnergy = [
   'oritech:superconductor_duct_block',
   // The Enderic Railgun, which carries 5,000,000 FE and beams it into any block
   'oritech:portable_laser',
+  // Sophisticated Backpacks' Battery Upgrade, which turns backpack slots into FE storage
+  'sophisticatedbackpacks:battery_upgrade',
 ]
