@@ -1,0 +1,139 @@
+# Pricing
+
+What things cost in Ultracube, and why. The Cube is the only FE source, so every price is measured against it. When
+a price changes, change it here too.
+
+## Exchange rates
+
+| Unit | Worth | Why |
+|---|---|---|
+| The Cube | 50 FE/t | `startup_scripts/the_cube.js`; up to 450 FE/t with a Time Wand on it (9 ticks per game tick) |
+| 1 EMC | about 2 FE | Spending EMC also costs 1 FE per EMC through ProjectFE (`fePerEmc`), so an EMC price is half the FE price of the job it replaces |
+| Each item made from or turned into EMC | 100 FE | ProjectFE's `flatFePerItem` |
+
+## Base prices
+
+Every derived price is built from these.
+
+| Action | Price | Set by |
+|---|---|---|
+| Place a block | 50 FE (25 EMC) | Block Placer (Tier 2), `ultracube_tweaks-server.toml` |
+| Break a block | 50 FE (25 EMC) | Block Breaker (Tier 2), and Just Dire Things' area abilities on powered tools |
+| Click | 50 FE | Clicker (Tier 2) |
+| Place or pump a fluid block | 50 FE | Fluid Placer (Tier 2), Oritech's Pump |
+| Swap a block | 50 FE | Block Swapper (Tier 2) |
+| Drop an item | 25 FE | Dropper (Tier 2) |
+| Scan | 10 FE | Sensor (Tier 2) |
+| Smelt an item | 200 FE (100 EMC) | Peltier Element at 1 FE/t, `config/tieredfurnaces-common.toml` |
+| A minute of waiting | 400 FE (200 EMC) | What a Time Wand spends to skip it, below. Counted in 3-second units of 10 EMC, since ProjectE rounds fractions down |
+| An XP point | 6 EMC | An infected bookshelf: the shelf (528 EMC), placing it (25) and about 16.7 minutes of spawns (3,333) for 600 points |
+| A point of durability | about 6 FE | Mending repairs 2 for an XP point |
+| A kill | what the mob's common drops are worth | ProjectE's own drop values, like Gunpowder at 192 and Bones at 144, so a common mob's kill is worth roughly 150 to 200 EMC |
+
+### Time
+
+A Time Wand click doubles the speed, up to 256×, and costs the new speed × 100 FE and × 10 mB of Time Fluid
+(`config/justdirethings-server.toml`). Each click lasts 600 ticks, and gives back half the time already spent.
+Reaching speed `s` takes clicks costing 2 + 4 + … + `s`, about 2`s` × 100 FE, for about `s` × 600 extra ticks. So a
+skipped tick costs about ⅓ FE and 1/30 mB of Time Fluid, whatever the speed: 400 FE a minute.
+
+Time Fluid is left out of the price, since Time Crystals deliberately have no EMC (the crystal farm can't be
+skipped).
+
+## Machines and abilities
+
+The amounts players see are in tooltips; these are where they're set.
+
+- Just Dire Things' Tier 2 machines and Oritech's Pump: `ultracube_tweaks-server.toml`, the base prices above.
+- Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
+  at 10 FE/t and Elytra at 100 FE/s, `ultracube_tweaks-abilities-server.toml`.
+- Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
+  durability a block or item (`blockAbilityDurability`), about 13 FE at Mending rates, a quarter of the powered price.
+  A perk of the unpowered tier. Lava Repair is off, since one lava source repaired a whole tool.
+- Extended Crafting: Auto Tables 10 FE/t for 20 ticks × tier (200 to 800 FE a craft) plus 5 FE per item pulled;
+  Combination Crafting 50 FE/t; Quantum Compression 50 FE/t; Flux Alternators 10 FE/t each.
+  `config/extendedcrafting-common.toml`.
+- Compressors and Decompressors (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
+- ProjectE items that do an FE machine's job spend half its FE price in EMC, `ultracube_tweaks-emc-server.toml`:
+  Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
+  block, Dark Matter Furnace 10 EMC/t, Red Matter Furnace 34 EMC/t.
+
+## Derived EMC values
+
+Recipes ProjectE can't read itself are mapped by ultracube-tweaks (its README, "EMC for every recipe"): an output is
+worth its inputs plus its work, FE at 1 EMC per 2 FE and time at the Time Wand rate. Oritech's particle accelerator
+counts the FE to bring two particles to the recipe's speed, about 2.5 × speed² FE. Compress's levels are nine of
+the level below. That covers Oritech, Extended Crafting, Sophisticated and the rest.
+
+The rest have no recipe ProjectE could read at all. Written as ProjectE conversions in
+`kubejs/data/ultracube/pe_custom_conversions/ultracube.json`, with the base prices as fake items, so they follow their
+inputs. A value is its inputs plus the base prices of the work, never rounded. It's one file because fake items are
+shared only within the file that defines them.
+
+### Goo
+
+Goo turns a storage block into an ore that drops 3 to 4, so 7 per two ores. Each ore costs its source block, placing
+it, breaking the ore, and the goo's wait.
+
+| Item | Source | Wait | EMC each |
+|---|---|---|---|
+| Ferricore Ingot | Iron Block | 2 min | ~786 |
+| Blazegold Ingot | Gold Block | 2 min | ~5,394 |
+| Celestigem | Diamond Block | 4 min | ~21,308 |
+| Eclipse Alloy Ingot | Netherite Block | 4 min | ~50,306, since Oritech's Foundry makes Netherite from 1 Gold and 1 Scrap |
+| Coal T1 | Coal Block | 2 min | ~457 |
+| Coal T2 | Coal Block T1 | 2 min | ~1,303 |
+| Coal T3 | Coal Block T2 | 4 min | ~3,593 |
+| Coal T4 | Coal Block T3 | 4 min | ~9,482 |
+
+### Experience
+
+An XP point is priced by an infected bookshelf, above. XP fluids hold 20 mB a point (Cognition's and Just Dire
+Things', both tagged `c:experience`). The Molecular Metamorpher's costs are in points.
+
+| Item | EMC |
+|---|---|
+| An XP point | 6 (6.48, which ProjectE rounds down) |
+| Bottle o' Enchanting | ~76 (glass bottle and 250 mB) |
+| Bucket of Cognitium or Just Dire Things' XP fluid | ~1,068 |
+| Fluorescent Jelly | ~127 |
+| Calcarine Matrix | ~1,330 |
+| Mending Neurogel | ~836 each, repairing at least 320 durability (about 5 FE a point) |
+| Primordial Assembly | ~14,990 |
+| Forgotten Dust | 64, set by hand: it only drops from decaying bookshelves |
+
+Infected bookshelves are worth the shelf they came from, and Nutrient Agar is worth Fluorescent Agar.
+
+### Drops
+
+A rare drop is worth the rest of its mob's drops per kill, over its chance without Looting, so Looting makes a farm
+worth more.
+
+| Item | From | EMC |
+|---|---|---|
+| Wither Skeleton Skull | 120 kills: 120 Bones and 40 Coal for 3 skulls | 7,466 |
+| Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
+| Filtered Nova Catalyst | a Nova Catalyst; the Filters come back | its catalyst |
+
+Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst clusters and buds,
+gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the
+Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
+
+## Deliberately free or unpriced
+
+- ProjectE's matter tools keep their free area abilities: the reward for making them.
+- Nova catalysts are the bulk quarry tool, paid for in what they're made of.
+- Soul Shards cages spawn without FE; each shard is filled by hand.
+- Time Crystals have no EMC, so the crystal farm can't be skipped.
+
+## Removed for doing an FE job for free
+
+Kept in `startup_scripts/no_duplicates.js`, each with its reason: the Tier 1 Block Placer and Breaker, Simple
+Clicker, Simple Fluid Placer and Simple Swapper; Sophisticated's compacting, compression, auto-smelting, auto-blasting,
+auto-smoking, pump and XP pump upgrades; and others replaced by a priced tool. FE sources outside The Cube are in
+`startup_scripts/no_generators.js`, and FE transport in `startup_scripts/no_wireless_energy.js`.
+
+## Decisions
+
+- **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and bookshelves.
+  That's why XP is about 6.5 EMC a point rather than the bookshelf's 0.9.

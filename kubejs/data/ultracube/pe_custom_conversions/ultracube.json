@@ -1,0 +1,655 @@
+{
+  "comment": "Values for items ProjectE can't map, built from the pack's base prices (see PRICING.md in the pack repo) as fake items: placing or breaking a block is 25 EMC (50 FE, like the Block Placer and Breaker), and 3 seconds of waiting are 10 EMC (what a Time Wand spends to skip it, about 1/3 FE a tick; ProjectE rounds fractions down, so time is counted in whole 3-second units). Forgotten Dust only drops from decaying bookshelves, so it's set by hand at 64. They're in one file because fake items are shared only within the file that defines them.",
+  "groups": {
+    "goo": {
+      "comment": "Goo turns a storage block into an ore that drops 3 to 4, so two ores give 7. Each ore costs its source block, placing it and breaking the ore, and the goo's wait of 120 or 240 seconds. The metals' values go on the ingot: ProjectE gives raw ores no EMC, so smelting is free. Blocks follow from crafting.",
+      "conversions": [
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:iron_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 80
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:ferricore_ingot"
+          }
+        },
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 80
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:blazegold_ingot"
+          }
+        },
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 160
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:celestigem"
+          }
+        },
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:netherite_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 160
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:eclipsealloy_ingot"
+          }
+        },
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:coal_block",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 80
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t1"
+          }
+        },
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:coalblock_t1",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 80
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t2"
+          }
+        },
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:coalblock_t2",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 160
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t3"
+          }
+        },
+        {
+          "count": 7,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "justdirethings:coalblock_t3",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 160
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:coal_t4"
+          }
+        }
+      ]
+    },
+    "experience": {
+      "comment": "XP, priced by an Infected Bookshelf: the shelf, placing it, and the 50 spawns 300 to 500 ticks apart (about 16.7 minutes) that release its 600 points. Experience fluids hold 20 mB a point. Counted for 3 shelves, so the wait is whole 3-second units.",
+      "conversions": [
+        {
+          "count": 1800,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bookshelf",
+              "amount": 3
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 3
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 1000
+            }
+          ],
+          "output": {
+            "type": "projecte:fake",
+            "description": "xp_point"
+          }
+        },
+        {
+          "count": 20,
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "xp_point"
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "tag": "c:experience"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glass_bottle"
+            },
+            {
+              "type": "projecte:fluid",
+              "amount": 250,
+              "tag": "c:experience"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:experience_bottle"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket"
+            },
+            {
+              "type": "projecte:fluid",
+              "amount": 1000,
+              "tag": "c:experience"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:cognitium_bucket"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket"
+            },
+            {
+              "type": "projecte:fluid",
+              "amount": 1000,
+              "tag": "c:experience"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:xp_fluid_bucket"
+          }
+        }
+      ]
+    },
+    "infecting": {
+      "comment": "Infection turns a block into its infected form for free",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bookshelf"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:infected_bookshelf"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:archivers_bookshelf"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:infected_archivers_bookshelf"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:enchanted_bookshelf"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:infected_enchanted_bookshelf"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:fluorescent_agar"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:nutrient_agar"
+          }
+        }
+      ]
+    },
+    "metamorphosis": {
+      "comment": "Molecular Metamorpher recipes, with their XP cost in points",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:cognitive_amalgam",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:forgotten_dust",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_shard",
+              "amount": 5
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 55
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:calcarine_matrix"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_ingot"
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:cognitive_flux",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 16
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:cognitive_alloy"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:emerald"
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:cognitive_flux",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 16
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:cognitive_crystal"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:nutrient_agar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:phantom_membrane",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:calcarine_matrix",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 1395
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:extravagant_agar"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "tag": "c:foods/fruit"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:sugar"
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 16
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:fluorescent_jelly"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:nutrient_agar"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 3
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 550
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:insightful_agar"
+          }
+        },
+        {
+          "count": 4,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:fluorescent_jelly"
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:calcarine_matrix"
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 315
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:mending_neurogel"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:astute_assembly"
+            },
+            {
+              "type": "projecte:item",
+              "tag": "minecraft:saplings"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:gold_ingot"
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 315
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:primordial_assembly"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "cognition:cognitive_crystal"
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:redstone",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_shard",
+              "amount": 4
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 55
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cognition:transforming_focus"
+          }
+        }
+      ]
+    },
+    "drops": {
+      "comment": "Mob drops with no recipe. A rare drop is worth the rest of that mob's drops per kill, over its chance without Looting, so Looting makes a farm worth more. A goat drops nothing else, so its horns are worth breeding and growing it.",
+      "conversions": [
+        {
+          "count": 3,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bone",
+              "amount": 120
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:coal",
+              "amount": 40
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:wither_skeleton_skull"
+          },
+          "comment": "A wither skeleton drops 0 to 2 Bones, 1 Coal a third of the time, and its skull 2.5% of the time: 120 kills give 3 skulls"
+        },
+        {
+          "count": 2,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:wheat",
+              "amount": 2
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 400
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:goat_horn"
+          },
+          "comment": "Two goats bred with a Wheat each make a kid that grows up in 20 minutes, and a goat drops 2 horns ramming"
+        }
+      ]
+    },
+    "projectnova": {
+      "comment": "A Filtered Nova Catalyst is a Nova Catalyst crafted with Filters, which come back",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "projecte:nova_catalyst"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "projectnova:filtered_catalyst"
+          }
+        }
+      ]
+    }
+  },
+  "values": {
+    "before": [
+      {
+        "type": "projecte:fake",
+        "description": "block_handled",
+        "emc_value": 25
+      },
+      {
+        "type": "projecte:item",
+        "id": "cognition:forgotten_dust",
+        "emc_value": 64
+      },
+      {
+        "type": "projecte:fake",
+        "description": "time_3_seconds",
+        "emc_value": 10
+      }
+    ]
+  }
+}

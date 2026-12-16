@@ -69,6 +69,10 @@ file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/woodland_mansion
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
+hash = "e9f1c324358465c0eb5d5d23348683fcf13cb599b7b916dd1633812f2e110ead"
+
+[[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
