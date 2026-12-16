@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "state=0": {
+      "model": "kubejs:block/dipole_coil_out_of_range"
+    },
+    "state=1": {
+      "model": "kubejs:block/dipole_coil_unaligned"
+    },
+    "state=2": {
+      "model": "kubejs:block/dipole_coil_unmatched"
+    },
+    "state=3": {
+      "model": "kubejs:block/dipole_coil_x"
+    },
+    "state=4": {
+      "model": "kubejs:block/dipole_coil_y"
+    },
+    "state=5": {
+      "model": "kubejs:block/dipole_coil_z"
+    }
+  }
+}

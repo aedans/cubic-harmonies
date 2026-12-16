@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "state=0": {
+      "model": "kubejs:block/quadrupole_coil_out_of_range"
+    },
+    "state=1": {
+      "model": "kubejs:block/quadrupole_coil_unaligned"
+    },
+    "state=2": {
+      "model": "kubejs:block/quadrupole_coil_unmatched"
+    },
+    "state=3": {
+      "model": "kubejs:block/quadrupole_coil_xy_positive"
+    },
+    "state=4": {
+      "model": "kubejs:block/quadrupole_coil_xy_negative"
+    },
+    "state=5": {
+      "model": "kubejs:block/quadrupole_coil_yz_positive"
+    },
+    "state=6": {
+      "model": "kubejs:block/quadrupole_coil_yz_negative"
+    },
+    "state=7": {
+      "model": "kubejs:block/quadrupole_coil_zx_positive"
+    },
+    "state=8": {
+      "model": "kubejs:block/quadrupole_coil_zx_negative"
+    }
+  }
+}
