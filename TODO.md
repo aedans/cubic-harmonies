@@ -14,6 +14,16 @@
   Crafting catalyst, not consumed (MMR's requireItem takes a chance; check that 0 keeps the item). With nothing
   automatic past level 1, the Sophisticated compacting and compression upgrades, removed for now, could come back.
 
+## Cube harmonics
+
+The dipole and quadrupole layers work (kubejs the_cube_harmonics*.js), but aren't finished.
+
+- Recipes for the Dipole Coil, Quadrupole Coil, Harmonic Resonator and Quadrupole Resonator; for now they only come
+  from /give. Their cost is part of each tier's difficulty.
+- Real textures for the coils, the resonators (amethyst and budding amethyst for now) and the harmonic items, in place
+  of the generated placeholders.
+- Uses for X, Y and Z Monopoles beyond crafting X²−Y² and Z² Quadrupoles, and for Harmonic Noise, which has none.
+
 ## Make more useful
 
 Items whose main use went with the generators. Give each a real use, or remove it.
