@@ -78,7 +78,7 @@ hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "edcc39b939e8ec508e7ae5fdb79cead18d4238cef50d5bf84c62c24e613a8ab8"
+hash = "9e0e5f07db313d00faf55601559fecd52f52c12d873fa2fe866f788b6430628e"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"

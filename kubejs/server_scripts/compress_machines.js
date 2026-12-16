@@ -148,8 +148,9 @@ ServerEvents.recipes(event => {
     const name = machine.id.split(':')[1]
     sources.forEach(source => {
       for (let level = 0; level + machine.levels <= MAX_LEVEL; level++) {
-        const low = `${many}x ${itemAt(source, level)}`
-        const high = `1x ${itemAt(source, level + machine.levels)}`
+        // Rhino keeps a `const` declared in a loop body at its first value, so these use `let`.
+        let low = `${many}x ${itemAt(source, level)}`
+        let high = `1x ${itemAt(source, level + machine.levels)}`
         event.recipes.modular_machinery_reborn.machine_recipe(machine.id, ticksPerRun(machine))
           .requireEnergyPerTick(FE_PER_TICK)
           .requireItem(machine.compress ? low : high)
