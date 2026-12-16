@@ -344,7 +344,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "bdd3b16d032660af263821573c375e5e0a0fe43f7cd8d0e97b45737a6d79b7cd"
+hash = "50445c7e5188e2502651adc6649057dae5de3d38bc40386d366952d70f233870"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
