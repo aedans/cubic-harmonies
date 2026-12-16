@@ -14,6 +14,12 @@ global.duplicates = [
   // free Tier 1s would do the same job.
   'justdirethings:blockplacert1',
   'justdirethings:blockbreakert1',
+  // Just Dire Things' Tier 2 machines, which pay FE per use. The Simple Clicker's fake
+  // player mines with a held pickaxe, places blocks, scoops fluids with buckets and kills
+  // mobs for free, which would rebuild the removed Tier 1 Placer and Breaker.
+  'justdirethings:clickert1',
+  'justdirethings:fluidplacert1',
+  'justdirethings:blockswappert1',
   // Just Dire Things' Tier 2 Block Breaker and Placer and the Harvest Goddess Band. Oritech's
   // frame machines break blocks with full drops, Fortune and Silk Touch without a tool.
   'oritech:machine_frame_block',
@@ -67,6 +73,18 @@ global.duplicates = [
   'sophisticatedbackpacks:auto_blasting_upgrade',
   'sophisticatedstorage:auto_smelting_upgrade',
   'sophisticatedstorage:auto_blasting_upgrade',
+  'sophisticatedbackpacks:auto_smoking_upgrade',
+  'sophisticatedstorage:auto_smoking_upgrade',
+  // Oritech's Pump and Just Dire Things' Advanced Fluid Placer, which pay FE per fluid
+  // block. A placed chest or tank with an Advanced Pump Upgrade drains and places fluid
+  // blocks for free. The basic Pump Upgrade only makes the Advanced one.
+  'sophisticatedbackpacks:pump_upgrade',
+  'sophisticatedbackpacks:advanced_pump_upgrade',
+  'sophisticatedstorage:pump_upgrade',
+  'sophisticatedstorage:advanced_pump_upgrade',
+  // Cognition's Experience Obelisk, which also mends from stored XP
+  'sophisticatedbackpacks:xp_pump_upgrade',
+  'sophisticatedstorage:xp_pump_upgrade',
   // Extended Crafting's Auto Tables and the Modular Machinery compressors, which pay FE.
   // These compress for free, up all of Compress's levels.
   'sophisticatedbackpacks:compacting_upgrade',

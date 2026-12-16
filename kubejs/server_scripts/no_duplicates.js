@@ -1,7 +1,12 @@
 // Removes every recipe that makes one of global.duplicates.
 
 ServerEvents.recipes(event => {
-  global.duplicates.forEach(id => event.remove({ output: id }))
+  // KubeJS can't read the output of some modded recipe types, like Sophisticated's tier
+  // upgrades, so the recipe named after each item goes too
+  global.duplicates.forEach(id => {
+    event.remove({ output: id })
+    event.remove({ id: id })
+  })
 
   // Gem Leggings are made from a Black Hole Band and the Watch of Flowing Time. They take
   // a second Black Hole Band instead, like Gem Boots take two Swiftwolf's Rending Gales.
@@ -24,6 +29,12 @@ ServerEvents.recipes(event => {
     'justdirethings:blockbreakert1',
     'minecraft:observer',
   )
+
+  // The Advanced Clicker, Fluid Placer and Swapper are made from their Simple versions too.
+  // They take the dispenser, dropper and observer those were built around.
+  event.replaceInput({ output: 'justdirethings:clickert2' }, 'justdirethings:clickert1', 'minecraft:dispenser')
+  event.replaceInput({ output: 'justdirethings:fluidplacert2' }, 'justdirethings:fluidplacert1', 'minecraft:dropper')
+  event.replaceInput({ output: 'justdirethings:blockswappert2' }, 'justdirethings:blockswappert1', 'minecraft:observer')
 
   // Oritech's Prometheum Pickaxe and Axe are made from two Destroyers each. They take Tier 2
   // Block Breakers instead.

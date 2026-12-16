@@ -1,7 +1,12 @@
 // Removes every recipe that makes one of global.wirelessEnergy.
 
 ServerEvents.recipes(event => {
-  global.wirelessEnergy.forEach(id => event.remove({ output: id }))
+  // KubeJS can't read the output of some modded recipe types, like Sophisticated's tier
+  // upgrades, so the recipe named after each item goes too
+  global.wirelessEnergy.forEach(id => {
+    event.remove({ output: id })
+    event.remove({ id: id })
+  })
 
   // KubeJS can't read the outputs of Oritech's machine recipes, so those go by id
   event.remove({ id: 'oritech:assembler/superconductor' })

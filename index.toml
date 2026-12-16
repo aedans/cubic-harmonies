@@ -82,15 +82,15 @@ hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "a09a92cf8b05201cafb2896312048092423025d109c7c19b5cefcbf5b079fb07"
+hash = "dff8c65efd2ed1bdcdefc3848453b54f67bb6f66d11cdcac7092c4184edb9a2d"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
-hash = "0886e6d79e37d752e7fd8a1280af5adaf2796522474ea16af74ba72206f8b8d0"
+hash = "b6e9b655a92b8c8fc54cd427beb69fa74218089134155834c6ca7156232e435e"
 
 [[files]]
 file = "kubejs/server_scripts/no_storage_controller.js"
-hash = "97f344f376f488515a7370a051e9f9a8e3cf2513f2025e3fb8bd101a063e34f3"
+hash = "e1dabfe26e488114ff3d44d196d04635a923c4c2041f5391454e51271d646b85"
 
 [[files]]
 file = "kubejs/server_scripts/no_villagers.js"
@@ -98,7 +98,7 @@ hash = "9c794fc564ea94666cea4ff158f6f0cf93d9cb18852cbee754b7e6c56bc3d42a"
 
 [[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
-hash = "d5795dbbe287b6962a17a3648ed27a58dc879a0ffea78156f8d99d00b176df3d"
+hash = "1a3a7d6358f1cc688510fbb34d21532d94d954d92494cc8a3b9ea4e0d3f377f6"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -110,7 +110,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "b74918fec2a5c059ecdf9af5cd7103c7d1a68c834dd0ee003936c66d588fe637"
+hash = "80bec23efcf7b0be238696d5390db35966eef1f3f34f220d45ddb0e1d521d842"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
