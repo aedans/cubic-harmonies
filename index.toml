@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/extendedcrafting-common.toml"
+hash = "1cdec97cae1adc28f9b32c21f0a3d02322f21947b3ab8bac0653197652d04a94"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
 hash = "7df31470c28cb96c86337604808dc54ce7518769eb874621f3020a3a932e7617"
 
@@ -69,12 +73,16 @@ file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
+file = "kubejs/server_scripts/compress_machines.js"
+hash = "edcc39b939e8ec508e7ae5fdb79cead18d4238cef50d5bf84c62c24e613a8ab8"
+
+[[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"
 hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "456c5c686b0fab69e345ce4020ab04c8490c7c57ae094b5bdecddbf391abe0dc"
+hash = "a09a92cf8b05201cafb2896312048092423025d109c7c19b5cefcbf5b079fb07"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -102,7 +110,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "0b44fc32cc7e73abf59b5482c02f380cdbebc58b0e617906a0a73946a695d6f1"
+hash = "dd521c99f7260457aa5f482697172992d2a39186776e8cc143b184805dcd4b6e"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -173,13 +181,28 @@ hash = "9c94ed1c9ca6d3c74076593dc400cc977ce628fd10b6647d21f4502cbf45b8e2"
 metafile = true
 
 [[files]]
+file = "mods/cucumber.pw.toml"
+hash = "b2059d79bf6e41281a26b5b75a8f0cb20804079fe49a22042a26aa5ce28ba7f5"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
+file = "mods/experiencelib.pw.toml"
+hash = "2b7322212c48fbc1a635096a51849dbbcbcb532da8feea9678b26d77e9150e46"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
+metafile = true
+
+[[files]]
+file = "mods/extended-crafting.pw.toml"
+hash = "ba64df29d7c2f4c93f22df576ac4d217eeb695cab602769dc03bbebf1868aa6b"
 metafile = true
 
 [[files]]
@@ -240,6 +263,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn.pw.toml"
+hash = "d1c60449fcc367541e6cc0fe678de595280c6e53b8b30293bfa4b7a2dce4d999"
 metafile = true
 
 [[files]]
@@ -326,7 +354,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "c74e7959985d0bb61bcc00d7d76935bb43c827c95c0405065233c8022f3d36dc"
+hash = "bdd3b16d032660af263821573c375e5e0a0fe43f7cd8d0e97b45737a6d79b7cd"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
