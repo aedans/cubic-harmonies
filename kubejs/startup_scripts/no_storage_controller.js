@@ -1,7 +1,7 @@
 // Sophisticated Storage's controller and the blocks that only work in its
-// multiblock. Tom's Simple Storage covers the same ground. Their recipes are
-// removed in server_scripts/no_storage_controller.js and they're hidden from
-// JEI in client_scripts/no_storage_controller.js.
+// multiblock. Classic Pipes' Storage and Request Pipes cover the same ground.
+// Their recipes are removed in server_scripts/no_storage_controller.js and
+// they're hidden from JEI in client_scripts/no_storage_controller.js.
 
 global.storageControllerParts = [
   'sophisticatedstorage:controller',

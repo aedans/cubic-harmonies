@@ -39,7 +39,7 @@ global.duplicates = [
   'oritech:spawner_cage_block',
   // Tiered Furnaces' Peltier furnaces at 1 FE a tick, and ProjectE's matter furnaces
   'oritech:powered_furnace_block',
-  // Classic Pipes, and Tom's Simple Storage filters
+  // Classic Pipes
   'oritech:item_pipe',
   'oritech:transparent_item_pipe',
   'oritech:framed_item_pipe',

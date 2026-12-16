@@ -313,11 +313,6 @@ hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
-file = "mods/siphon-toms-storage-fluids.pw.toml"
-hash = "d9244fcfef561d2c0226f111f55e8a9ef93c0e7cd5d1408b98f13cda57b3ccf6"
-metafile = true
-
-[[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
@@ -345,11 +340,6 @@ metafile = true
 [[files]]
 file = "mods/tiered-furnaces.pw.toml"
 hash = "069f293a263d6b71c851d742bc205f8483ee06e8b25ca4b0c5f42f8fc3f574cb"
-metafile = true
-
-[[files]]
-file = "mods/toms-storage.pw.toml"
-hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
 metafile = true
 
 [[files]]
