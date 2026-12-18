@@ -33,6 +33,10 @@ file = "config/justdirethings-server.toml"
 hash = "d70fa1604b20df4008d25bedf8150c9eebe7d1d7e77c4eb8f55b68f66319a56d"
 
 [[files]]
+file = "config/naturescompass-common.toml"
+hash = "ffd8b603cfde1f683bb10a4511f30abd905922e676f263646678fe8831f2f99f"
+
+[[files]]
 file = "config/oritech-common.toml"
 hash = "0bab21f041c90020832a941716500e59840361b6b1925e120c9bfb34216f6778"
 
@@ -600,7 +604,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "bfd3b443aeebea10a6bd21269a4197ccb8e79f4659a2e21a906edb50bb5f9112"
+hash = "71e6899f068cd1f9fbe0e9d49e6b58857b3f55dfa5b3298b249c2d1aa19f5ffd"
 
 [[files]]
 file = "mods/yeetus-experimentus.pw.toml"
