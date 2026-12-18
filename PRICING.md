@@ -56,11 +56,13 @@ The amounts players see are in tooltips; these are where they're set.
 - Compressors and Decompressors (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
 - Pretty Pipes and Pretty Pipes: Fluids: each network's Logistics Core (Pretty Pipes' Pressurizer, renamed in
   `kubejs/assets/prettypipes/lang`) pays for the work the network makes the server do,
-  in thousandths of an FE: 10 per item each tick it travels, 5 per slot or tank checked, and 20 per stop in the
-  network (a pipe at an inventory or junction) for each item sent. A stack sent 40 pipes through a network of 30
-  stops is about 1.4 FE; an extractor searching a network of 100 chests for room that isn't there about 13 FE a try.
+  in thousandths of an FE: 10 per item each tick it travels, 20 per inventory or tank tried for room, 5 per slot or
+  tank checked, and 20 per stop in the network (a pipe at an inventory or junction) for each item sent. A stack sent
+  40 pipes through a network of 30 stops is about 1.4 FE; an extractor searching a network of 100 chests for room
+  that isn't there about 15 FE a try.
   Nothing moves without FE.
-  A Core's screen shows its network's FE/t, split by kind of work when hovering its energy bar.
+  A Core's screen shows its network's FE/t over the last minute, split by kind of work over the last second and
+  minute when hovering its energy bar.
   `ultracube_tweaks-logistics-server.toml`.
 - ProjectE items that do an FE machine's job spend half its FE price in EMC, `ultracube_tweaks-emc-server.toml`:
   Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
