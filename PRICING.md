@@ -67,6 +67,9 @@ The amounts players see are in tooltips; these are where they're set.
 - Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
   paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
   `config/buildinggadgets2-common.toml`.
+- The Rangefinder Tuner (ultracube-tweaks): 500 FE/t for 20 minutes, 12M FE a tuning, and it starts over on any tick
+  short of FE. Ten times The Cube's rate, so it takes a buffer of about 10.8M FE, about 3 hours of Cube output.
+  `ultracube_tweaks-rangefinder-server.toml`.
 - ProjectE items that do an FE machine's job spend half its FE price in EMC, `ultracube_tweaks-emc-server.toml`:
   Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
   block, Dark Matter Furnace 10 EMC/t, Red Matter Furnace 34 EMC/t.

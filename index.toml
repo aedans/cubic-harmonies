@@ -5,6 +5,10 @@ file = "config/buildinggadgets2-common.toml"
 hash = "7f00d185109484d7bd7ae72364f4cb50549cd71312d2983a7772cc927154e47f"
 
 [[files]]
+file = "config/explorerscompass-common.toml"
+hash = "69d796aa353251e4c308b2ddccb0510d8ec11432a03a7bd73567cb326046d370"
+
+[[files]]
 file = "config/extendedcrafting-common.toml"
 hash = "1cdec97cae1adc28f9b32c21f0a3d02322f21947b3ab8bac0653197652d04a94"
 
@@ -550,7 +554,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "1c72a3329df0bd3852f7e02fa74e3f42dc8c02949e5016fe700d0c91835b6d9f"
+hash = "bfd3b443aeebea10a6bd21269a4197ccb8e79f4659a2e21a906edb50bb5f9112"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
