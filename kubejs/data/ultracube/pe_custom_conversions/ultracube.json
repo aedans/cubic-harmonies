@@ -615,6 +615,29 @@
         }
       ]
     },
+    "crystals": {
+      "comment": "A Budding Time Crystal grows like Budding Amethyst once it's been through the Overworld, Nether and End: each random tick (about every 68 seconds) has a 1 in 5 chance to grow a bud a step, and a cluster takes 4 steps, so a fully exposed block makes one cluster every 20 random ticks, about 22¾ minutes. A cluster drops one Time Crystal, with no Fortune bonus. The budding block isn't used up, so only the wait and the break count.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 1
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 455
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "justdirethings:time_crystal"
+          }
+        }
+      ]
+    },
     "projectnova": {
       "comment": "A Filtered Nova Catalyst is a Nova Catalyst crafted with Filters, which come back",
       "conversions": [

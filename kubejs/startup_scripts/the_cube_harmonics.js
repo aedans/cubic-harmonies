@@ -21,7 +21,7 @@
 //   - each unaligned coil (in range, in no group) takes a share of every group as Harmonic
 //     Noise.
 // So stray coils eat into the matched output. Shares can be fractions of an item; each coil
-// keeps the remainder until it makes a whole one. A Time Wand on The Cube shortens the period.
+// keeps the remainder until it makes a whole one.
 //
 // A coil's colour shows its state, kept in the block's `state` property, whose values are the
 // layer's states in order; assets/kubejs/blockstates gives each its model. Every layer starts

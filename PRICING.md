@@ -7,7 +7,7 @@ a price changes, change it here too.
 
 | Unit | Worth | Why |
 |---|---|---|
-| The Cube | 50 FE/t | `startup_scripts/the_cube.js`; up to 450 FE/t with a Time Wand on it (9 ticks per game tick) |
+| The Cube | 50 FE/t | `startup_scripts/the_cube.js`; nothing can speed it up, the Time Wand included |
 | 1 EMC | about 2 FE | Spending EMC also costs 1 FE per EMC through ProjectFE (`fePerEmc`), so an EMC price is half the FE price of the job it replaces |
 | Each item made from or turned into EMC | 100 FE | ProjectFE's `flatFePerItem` |
 
@@ -37,8 +37,8 @@ A Time Wand click doubles the speed, up to 256×, and costs the new speed × 100
 Reaching speed `s` takes clicks costing 2 + 4 + … + `s`, about 2`s` × 100 FE, for about `s` × 600 extra ticks. So a
 skipped tick costs about ⅓ FE and 1/30 mB of Time Fluid, whatever the speed: 400 FE a minute.
 
-Time Fluid is left out of the price, since Time Crystals deliberately have no EMC (the crystal farm can't be
-skipped).
+Time Fluid is left out of the price. A Time Crystal (below) turns a Polymorphic Fluid source into 1,000 mB, about
+25 skipped minutes, so the fluid would add roughly as much again; counting it would make the rate depend on itself.
 
 ## Machines and abilities
 
@@ -64,6 +64,9 @@ The amounts players see are in tooltips; these are where they're set.
   A Core's screen shows its network's FE/t over the last minute, split by kind of work over the last second and
   minute when hovering its energy bar.
   `ultracube_tweaks-logistics-server.toml`.
+- Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
+  paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
+  `config/buildinggadgets2-common.toml`.
 - ProjectE items that do an FE machine's job spend half its FE price in EMC, `ultracube_tweaks-emc-server.toml`:
   Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
   block, Dark Matter Furnace 10 EMC/t, Red Matter Furnace 34 EMC/t.
@@ -125,6 +128,14 @@ worth more.
 | Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
 | Filtered Nova Catalyst | a Nova Catalyst; the Filters come back | its catalyst |
 
+### Crystals
+
+| Item | From | EMC |
+|---|---|---|
+| Time Crystal | A Budding Time Crystal's cluster: about 22¾ minutes of growth (1 in 5 random ticks grows a bud a step, 4 steps a cluster) and breaking it, for 1 crystal | 4,575 |
+
+Priced so a player can buy crystals with the Cube's FE instead of running the farm: it's their call what to farm.
+
 Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst clusters and buds,
 gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the
 Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
@@ -134,7 +145,6 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 - ProjectE's matter tools keep their free area abilities: the reward for making them.
 - Nova catalysts are the bulk quarry tool, paid for in what they're made of.
 - Soul Shards cages spawn without FE; each shard is filled by hand.
-- Time Crystals have no EMC, so the crystal farm can't be skipped.
 
 ## Removed for doing an FE job for free
 

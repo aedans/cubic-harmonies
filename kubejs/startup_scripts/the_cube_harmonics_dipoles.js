@@ -7,7 +7,7 @@
 // own axis: X Dipoles through its east and west faces, Y through top and bottom, Z through north
 // and south. Matched pairs on all three axes make 6 dipoles a second, two full sets, which a
 // resonator turns into 2 x 1,000 FE: 100 FE/t, doubling The Cube's 50. One resonator keeps up
-// with one Cube at 1x; a Time Wand needs one per speed level.
+// with one Cube.
 
 const DIPOLES_PER_PERIOD = 2
 const DIPOLE_RESONATOR_FE_PER_TICK = 100

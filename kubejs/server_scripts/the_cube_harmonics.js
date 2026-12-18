@@ -174,7 +174,7 @@ const totalsText = outputs => {
 
 const describeCube = cube => {
   const period = global.cubeHarmonics.period
-  const lines = [Text.gold(`Each period (${period} of The Cube's ticks, 1 second without a Time Wand):`)]
+  const lines = [Text.gold(`Each period (${period} of The Cube's ticks, 1 second):`)]
   global.cubeHarmonics.layers.forEach(layer => {
     const coils = coilsInRange(cube, layer)
     lines.push(Text.gray(`${layer.name}, ${coils.length} coils: ${totalsText(shareHarmonics(layer, coils))}`))

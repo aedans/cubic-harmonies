@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/buildinggadgets2-common.toml"
+hash = "7f00d185109484d7bd7ae72364f4cb50549cd71312d2983a7772cc927154e47f"
+
+[[files]]
 file = "config/extendedcrafting-common.toml"
 hash = "1cdec97cae1adc28f9b32c21f0a3d02322f21947b3ab8bac0653197652d04a94"
 
@@ -230,7 +234,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "e9f1c324358465c0eb5d5d23348683fcf13cb599b7b916dd1633812f2e110ead"
+hash = "4d9f4462842acad77af2d68388c01cbfc5194c20c2bd4968303274129ad9cba8"
 
 [[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
@@ -270,11 +274,11 @@ hash = "216a40678a921bd89416419d67e42183ff311c20cf4f5643a9f98766a2ad7ed3"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
-hash = "b48f7bc7efa766584f1fb7ccff0511ad270d8244d10c8e6d27334338e17044a6"
+hash = "5a647372366c0d920d9508d14619a2539e71dc05ed7d6bcf1268c0cc76dcd439"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics.js"
-hash = "bc37865609ba2ab849109605338d9baeafc1690ae962683d9c4257cda5b3aa2f"
+hash = "fd3f2c3b864f2be3adbd1c01bd92dc233ec49e62aec384786b32ae8912771c70"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_dipoles.js"
@@ -314,15 +318,15 @@ hash = "b700aea638d6ec9a92c4909962081a4b8017352f33ba69f07db428694c6f93de"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
-hash = "37c335344fe8f3760a993a0f53db872121fb30a2cda93e657b55b1378605d3ac"
+hash = "6e6b253eed47b97ea749ee1ad7b7711dfc0c26769cdac1678f911371492b4624"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics.js"
-hash = "aa705e6cce1e20d1f110303c5dcc85217770ba1e6a13fbedee9a98c731c95550"
+hash = "27eb165d753200153f8ab9a7fbbf516e5188799162f3ed25ab8bfc2170a9cd0a"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_dipoles.js"
-hash = "888cc0aa2a563df60b3e3cea2f59c418d5ab1a22d1698ea74c8b6ade811f0b2d"
+hash = "fed0fca38058c780dcb315a2daec337929aa0034c1881155c2d9e51a8e618cef"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_quadrupoles.js"
@@ -351,6 +355,11 @@ metafile = true
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
+file = "mods/building-gadgets.pw.toml"
+hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
 metafile = true
 
 [[files]]
@@ -541,7 +550,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "a080463b0c0d0e334e546acd251230aa05946919a98f41073d6cfe454f6b3071"
+hash = "1c72a3329df0bd3852f7e02fa74e3f42dc8c02949e5016fe700d0c91835b6d9f"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

@@ -1,0 +1,57 @@
+#Power settings
+[power]
+
+	#Building Gadget
+	[power.building_gadget]
+		#Maximum power for the Building Gadget
+		# Default: 500000
+		# Range: 0 ~ 2147483647
+		maxPower = 500000
+		#Base cost per block placed
+		# Default: 50
+		# Range: 0 ~ 2147483647
+		baseCost = 50
+
+	#Exchanging Gadget
+	[power.exchanging_gadget]
+		#Maximum power for the Exchanging Gadget
+		# Default: 500000
+		# Range: 0 ~ 2147483647
+		maxPower = 500000
+		#Base cost per block exchanged. Ultracube: 50, like Just Dire Things' Block Swapper (Building Gadgets' default is 100)
+		# Default: 100
+		# Range: 0 ~ 2147483647
+		baseCost = 50
+
+	#Cut Paste Gadget
+	[power.cutpaste_gadget]
+		#Maximum power for the Cut and Paste Gadget
+		# Default: 5000000
+		# Range: 0 ~ 2147483647
+		maxPower = 5000000
+		#Base cost per block - Checked during CUT, Charged during PASTE
+		# Default: 50
+		# Range: 0 ~ 2147483647
+		baseCost = 50
+
+	#Copy Paste Gadget
+	[power.copypaste_gadget]
+		#Maximum power for the Copy and Paste Gadget
+		# Default: 1000000
+		# Range: 0 ~ 2147483647
+		maxPower = 1000000
+		#Base cost per block Paste (Copy is Free)
+		# Default: 50
+		# Range: 0 ~ 2147483647
+		baseCost = 50
+
+	#Destruction Gadget
+	[power.destruction_gadget]
+		#Maximum power for the Destruction Gadget
+		# Default: 2000000
+		# Range: 0 ~ 2147483647
+		maxPower = 2000000
+		#Base cost per block Destroyed
+		# Default: 50
+		# Range: 0 ~ 2147483647
+		baseCost = 50

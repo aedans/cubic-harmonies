@@ -14,6 +14,23 @@
   Crafting catalyst, not consumed (MMR's requireItem takes a chance; check that 0 keeps the item). With nothing
   automatic past level 1, the Sophisticated compacting and compression upgrades, removed for now, could come back.
 
+## Time Fluid for The Cube
+
+An idea for later. The Cube is tagged off the Time Wand for now (`justdirethings:tick_speed_deny`).
+
+- The Cube could burn Time Fluid from its own tank to run extra ticks, up to 8 per game tick, at a fixed rate in mB per
+  extra tick, shown on its tooltip and readout. That would remove the wand's tricks: restarting at 2× every 600 ticks
+  gets about 3M FE out of a crystal, and anything past 8× is wasted. Harmonics would stack, since they run on the
+  Cube's FE ticks.
+- The burn rate and the Time Crystal's EMC have to be chosen together. The rate sets how many budding blocks keep the
+  Cube at full speed. The EMC, divided by the FE a crystal yields, sets how much of the gain buying crystals costs
+  instead of farming them.
+  - Example: 16 fully exposed budding blocks for full speed is about 0.07 mB per extra tick, so a crystal yields about
+    13,700 extra ticks (685k FE). For buying crystals to cost half the gain, a crystal would be about 171,000 EMC.
+- The Time Crystal's cost-based EMC (4,575, `PRICING.md`) is far below any of these. A crystal skips about as much time
+  as it took to grow, so pricing growth at the Time Wand rate gives a sensible number only while crystals don't
+  fuel The Cube. If they do again, price the crystal by what it yields and note the exception in `PRICING.md`.
+
 ## Cube harmonics
 
 The dipole and quadrupole layers work (kubejs the_cube_harmonics*.js), but aren't finished.
