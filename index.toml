@@ -38,7 +38,7 @@ hash = "d70fa1604b20df4008d25bedf8150c9eebe7d1d7e77c4eb8f55b68f66319a56d"
 
 [[files]]
 file = "config/naturescompass-common.toml"
-hash = "ffd8b603cfde1f683bb10a4511f30abd905922e676f263646678fe8831f2f99f"
+hash = "f558d76a70b80e558f5442894ae357af7b8f7d552b8f2e81264ac47c1a5a1e3c"
 
 [[files]]
 file = "config/oritech-common.toml"
@@ -608,7 +608,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "4f2fcf66f5b21d95533190ce13f66d458bb607722a8ded52700130614afdd623"
+hash = "663510cff2ad2c7f228535a885081175a03ce5d945263a132e69fc96b9aedfb9"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
