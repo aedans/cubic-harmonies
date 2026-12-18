@@ -49,10 +49,10 @@ ServerEvents.recipes(event => {
     'justdirethings:blockbreakert2',
   )
 
-  // Oritech's Small Tank and Fluid Addon are made with its Fluid Pipe. They take Classic
-  // Pipes' Copper Fluid Pipe instead.
-  event.replaceInput({ output: 'oritech:small_tank_block' }, 'oritech:fluid_pipe', 'classicpipes:copper_fluid_pipe')
-  event.replaceInput({ output: 'oritech:machine_fluid_addon' }, 'oritech:fluid_pipe', 'classicpipes:copper_fluid_pipe')
+  // Oritech's Small Tank and Fluid Addon are made with its Fluid Pipe. They take Pretty
+  // Pipes: Fluids' Fluid Pipe instead.
+  event.replaceInput({ output: 'oritech:small_tank_block' }, 'oritech:fluid_pipe', 'ppfluids:fluid_pipe')
+  event.replaceInput({ output: 'oritech:machine_fluid_addon' }, 'oritech:fluid_pipe', 'ppfluids:fluid_pipe')
 
   // The Exo Jetpack and Boosted Exo Elytra are made from an Exo Chestplate. They take the
   // Advanced Battery the chestplate is built around instead, until the flight TODO decides
@@ -60,8 +60,7 @@ ServerEvents.recipes(event => {
   event.replaceInput({ output: 'oritech:exo_jetpack' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
   event.replaceInput({ output: 'oritech:jetpack_exo_elytra' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
 
-  // Classic Pipes' Recipe Pipe and Oritech's Assembler are made with a Crafter. They take
-  // Extended Crafting's Basic Auto Crafting Table, which replaces it.
-  event.replaceInput({ output: 'classicpipes:recipe_pipe' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
+  // Oritech's Assembler is made with a Crafter. It takes Extended Crafting's Basic Auto
+  // Crafting Table, which replaces it.
   event.replaceInput({ output: 'oritech:assembler_block' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
 })

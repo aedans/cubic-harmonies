@@ -45,7 +45,7 @@ global.duplicates = [
   'oritech:spawner_cage_block',
   // Tiered Furnaces' Peltier furnaces at 1 FE a tick, and ProjectE's matter furnaces
   'oritech:powered_furnace_block',
-  // Classic Pipes
+  // Pretty Pipes and Pretty Pipes: Fluids
   'oritech:item_pipe',
   'oritech:transparent_item_pipe',
   'oritech:framed_item_pipe',
@@ -65,7 +65,7 @@ global.duplicates = [
   'oritech:exo_boots',
   // Extended Crafting's Auto Crafting Tables, which hold several recipes and pay FE per craft
   'minecraft:crafter',
-  // Classic Pipes, which carry items between storages through pipes. Ender Linkers share
+  // Pretty Pipes, which carry items between storages through pipes. Ender Linkers share
   // one inventory between storages at any distance.
   'sophisticatedcore:ender_linker',
   // Tiered Furnaces

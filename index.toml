@@ -193,6 +193,10 @@ file = "kubejs/assets/kubejs/textures/item/zx_quadrupole.png"
 hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
 
 [[files]]
+file = "kubejs/assets/prettypipes/lang/en_us.json"
+hash = "3e73ca6d9423b97d022f03769fd09107b57e916e05ce30a42ed768f0c20429b5"
+
+[[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
 hash = "98bd92c592182c1e2cf2181c4e33d0d80f13558f131fa6fb4ec3488ae1c23537"
 
@@ -242,7 +246,7 @@ hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "dff8c65efd2ed1bdcdefc3848453b54f67bb6f66d11cdcac7092c4184edb9a2d"
+hash = "90e2b5857d469829658351d8a8a4f46ec22d73a10286632d6e7c89e1e226f62b"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -259,6 +263,10 @@ hash = "9c794fc564ea94666cea4ff158f6f0cf93d9cb18852cbee754b7e6c56bc3d42a"
 [[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
 hash = "1a3a7d6358f1cc688510fbb34d21532d94d954d92494cc8a3b9ea4e0d3f377f6"
+
+[[files]]
+file = "kubejs/server_scripts/pretty_pipes.js"
+hash = "216a40678a921bd89416419d67e42183ff311c20cf4f5643a9f98766a2ad7ed3"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -282,7 +290,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "80bec23efcf7b0be238696d5390db35966eef1f3f34f220d45ddb0e1d521d842"
+hash = "85a8da64498d1c299f67414b103880eb37abe5ac9f20ba0033732fffe3ea817c"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -294,7 +302,7 @@ hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
 
 [[files]]
 file = "kubejs/startup_scripts/no_storage_controller.js"
-hash = "893a889c7a3ac740521af96fbdfac21d2b245b3e580d05de2eae7ae17df2b1e0"
+hash = "a8dc1a55cb074392501f6203fdc426b40571ce1b42224648a6ba1597d5046934"
 
 [[files]]
 file = "kubejs/startup_scripts/no_villagers.js"
@@ -343,11 +351,6 @@ metafile = true
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
-metafile = true
-
-[[files]]
-file = "mods/classic-pipes.pw.toml"
-hash = "d4abafebd17fc47003e1e3b44ffbb2dc3eea6b40c58082b15ac7fb0e319d6b19"
 metafile = true
 
 [[files]]
@@ -474,6 +477,16 @@ hash = "bb53e2c30a71e477476f8964b9a8c5294207969659c755b5c9993bca94139385"
 metafile = true
 
 [[files]]
+file = "mods/pretty-pipes-fluids.pw.toml"
+hash = "806fa2fe5a874741ca41f4f69c2824760166024ec1c535b6ed69151176ec031f"
+metafile = true
+
+[[files]]
+file = "mods/pretty-pipes.pw.toml"
+hash = "f969597932d45d17d74d8d7e7e4c6836332c6bb66bee19ad1ab8430efbb6f593"
+metafile = true
+
+[[files]]
 file = "mods/projecte.pw.toml"
 hash = "2da434d8b3bd3dd3a4a918018f95e1f87959ac734ba3d25096813f24721fee8f"
 metafile = true
@@ -528,7 +541,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "50445c7e5188e2502651adc6649057dae5de3d38bc40386d366952d70f233870"
+hash = "bbb7110d2e26c0435c97b64cc5e6daf333bf6e584bb8b52f93d59e02cfcf5b3b"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
