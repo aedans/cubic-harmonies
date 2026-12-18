@@ -13,6 +13,10 @@ file = "config/extendedcrafting-common.toml"
 hash = "1cdec97cae1adc28f9b32c21f0a3d02322f21947b3ab8bac0653197652d04a94"
 
 [[files]]
+file = "config/ftbchunks-client.snbt"
+hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
 hash = "7df31470c28cb96c86337604808dc54ce7518769eb874621f3020a3a932e7617"
 
@@ -605,6 +609,16 @@ metafile = true
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
 hash = "4f2fcf66f5b21d95533190ce13f66d458bb607722a8ded52700130614afdd623"
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
+metafile = true
 
 [[files]]
 file = "mods/yeetus-experimentus.pw.toml"
