@@ -258,7 +258,11 @@ hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "9e0e5f07db313d00faf55601559fecd52f52c12d873fa2fe866f788b6430628e"
+hash = "0eaaccde44d469bf7ef6e934e2141fcaead510c17313f4df4b85ef7e21a08b39"
+
+[[files]]
+file = "kubejs/server_scripts/compress_tiers.js"
+hash = "a4a01f2a31920f5ac73009619a9df69aca280040dafc65968327674022d6cde9"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"
@@ -310,7 +314,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "85a8da64498d1c299f67414b103880eb37abe5ac9f20ba0033732fffe3ea817c"
+hash = "4f5486014bf0a41a1fb7c3b17ebaaedab672a9c0530f5c1cbea401193d67ed27"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"

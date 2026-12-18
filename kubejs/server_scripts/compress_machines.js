@@ -1,28 +1,24 @@
-// Modular Machinery Reborn machines that compress and decompress Compress's blocks several
-// levels at once, since stacks of 9 keep a crafting grid to one level.
+// Modular Machinery Reborn machines that compress and decompress Compress's blocks four levels at
+// once. The Large Compressor is the only way to levels 7 and 8, and the Large Decompressor the
+// only way down from 6 to 8, since a table can't hand out more than a stack of 9. Both are made
+// in the Ultimate Table, after every table tier (compress_tiers.js).
 //
-// The Compressor and Decompressor move two levels: 81 blocks and one block two levels up. A
-// Reinforced bus holds 9 stacks, exactly 81 items.
+// The Large Compressor turns 6,561 blocks into one four levels up. The Large Decompressor turns
+// one block into 6,561 four levels down, or, below level 4, into its source blocks: 9, 81 or 729.
+// 6,561 items are 729 stacks; 23 Ludicrous buses of 32 slots hold 736. They fill a 3x3x3 cube
+// around the controller, its input or output bus and its energy hatch.
 //
-// The Large Compressor and Large Decompressor move four levels: 6,561 blocks and one block four levels
-// up, so octuple compressed to quadruple to the block takes two runs. 6,561 items are 729
-// stacks; 23 Ludicrous buses of 32 slots hold 736. They fill a 3x3x3 cube around the
-// controller, its input or output bus and its energy hatch.
+// Both run at 40 FE/t. A four-level run replaces 820 3x3 crafts (1 + 9 + 81 + 729). A Basic Auto
+// Crafting Table spends 245 FE on each compressing craft (200 crafting, 5 per item pulled) and
+// 205 FE on each decompressing one; the higher tables cost more, up to 845 FE a craft on the
+// Ultimate. The machines spend (40 / that)² of it, about 37 and 26 times less:
 //
-// Every machine runs at 40 FE/t. A run replaces 3x3 crafts: 10 for two levels (9 of the
-// lower level, then 1), 820 for four. A Basic Auto Crafting Table spends 245 FE on each
-// compressing craft (200 crafting, 5 per item pulled) and 205 FE on each decompressing one.
-// The Compressor and Decompressor spend 40 FE a craft, 6.1 and 5.1 times less, and the large
-// machines are that much cheaper again:
+//                      FE a craft   Four levels
+//   Basic Auto Table   245 / 205    200,900 / 168,100 FE
+//   Large Compressor   6.5          5,360 FE, 134 ticks
+//   Large Decompressor 7.8          6,400 FE, 160 ticks
 //
-//                      FE a craft   Two levels         Four levels
-//   Basic Auto Table   245 / 205    2,450 / 2,050 FE   200,900 / 168,100 FE
-//   (De)Compressor     40           400 FE, 10 ticks   32,800 FE, 820 ticks
-//   Large Compressor   6.5                             5,360 FE, 134 ticks
-//   Large Decompressor 7.8                             6,400 FE, 160 ticks
-//
-// A table takes about 29 ticks a craft, so even the small machines are about 29 times as fast
-// as one table.
+// A table takes about 29 ticks a craft, so a machine is about 180 times as fast as one table.
 //
 // Compress names its items compress:<namespace>/<path>/<level>, levels 1 to 8; level 0 is
 // the source block itself. ultracube-tweaks fixes two MMR bugs these need: MmrMergedBusesMixin
@@ -32,59 +28,38 @@
 const BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
 const MAX_LEVEL = 8
+const LEVELS_PER_RUN = 4
 const FE_PER_TICK = 40
 
 const MMR = 'modular_machinery_reborn'
 const ENERGY_HATCHES = ['tiny', 'small', 'normal', 'reinforced', 'big', 'huge', 'ludicrous', 'ultimate']
   .map(size => `${MMR}:energyinputhatch_${size}`)
-const SIZES_FROM_REINFORCED = ['reinforced', 'big', 'huge', 'ludicrous']
-const ALL_SIZES = ['tiny', 'small', 'normal'].concat(SIZES_FROM_REINFORCED)
+const ALL_SIZES = ['tiny', 'small', 'normal', 'reinforced', 'big', 'huge', 'ludicrous']
 const buses = (kind, sizes) => sizes.map(size => `${MMR}:${kind}bus_${size}`)
 
 // FE a Basic Auto Crafting Table spends on a 3x3 craft, from config/extendedcrafting-common.toml:
 // 10 FE/t for 20 ticks, plus 5 FE per item pulled
 const tableFePerCraft = compress => 10 * 20 + 5 * (compress ? 9 : 1)
-const SMALL_FE_PER_CRAFT = 40
+const fePerCraft = compress => FE_PER_TICK * FE_PER_TICK / tableFePerCraft(compress)
 
-// levels: how many levels one run moves. compress: whether many blocks go in, or come out.
-// color: the tint MMR gives the formed structure, as #AARRGGBB (6 digits fall back to its
-// orange). Compressors are blue and decompressors amber; the large ones are deeper.
+// compress: whether many blocks go in, or come out. color: the tint MMR gives the formed
+// structure, as #AARRGGBB (6 digits fall back to its orange). The compressor is blue and the
+// decompressor amber.
 const MACHINES = [
-  { id: 'ultracube:compressor', name: 'Compressor', levels: 2, compress: true, color: '#FF5B8FD9' },
-  { id: 'ultracube:decompressor', name: 'Decompressor', levels: 2, compress: false, color: '#FFE0A040' },
-  { id: 'ultracube:large_compressor', name: 'Large Compressor', levels: 4, compress: true, color: '#FF2A4BA8' },
-  { id: 'ultracube:large_decompressor', name: 'Large Decompressor', levels: 4, compress: false, color: '#FFA8601C' },
+  { id: 'ultracube:large_compressor', name: 'Large Compressor', compress: true, color: '#FF2A4BA8' },
+  { id: 'ultracube:large_decompressor', name: 'Large Decompressor', compress: false, color: '#FFA8601C' },
 ]
 
-const itemsPerRun = machine => Math.pow(9, machine.levels)
-// 3x3 crafts a run replaces, one per level: 1 + 9 + 81 + ...
-const craftsPerRun = machine => (itemsPerRun(machine) - 1) / 8
-// The large machines beat the small ones by the same factor the small ones beat a table
-const fePerCraft = machine => machine.levels === 2
-  ? SMALL_FE_PER_CRAFT
-  : SMALL_FE_PER_CRAFT * SMALL_FE_PER_CRAFT / tableFePerCraft(machine.compress)
-const ticksPerRun = machine => Math.round(craftsPerRun(machine) * fePerCraft(machine) / FE_PER_TICK)
+// 3x3 crafts a run over `levels` levels replaces, one per level: 1 + 9 + 81 + ...
+const craftsFor = levels => (Math.pow(9, levels) - 1) / 8
+const ticksFor = (machine, levels) =>
+  Math.max(1, Math.round(craftsFor(levels) * fePerCraft(machine.compress) / FE_PER_TICK))
 
 const formatFe = amount => String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
 
-// A wall of casing around the controller. The many-blocks side takes a Reinforced bus or
-// bigger, enough for 81 items.
-const twoLevelStructure = machine => MMRStructureBuilder.create()
-  .pattern([
-    ['ccc'],
-    ['imo'],
-    ['cec'],
-  ])
-  .keys({
-    c: [`${MMR}:casing_plain`, `${MMR}:casing_reinforced`],
-    i: buses('input', machine.compress ? SIZES_FROM_REINFORCED : ALL_SIZES),
-    o: buses('output', machine.compress ? ALL_SIZES : SIZES_FROM_REINFORCED),
-    e: ENERGY_HATCHES,
-  })
-
 // A 3x3x3 cube, bottom layer first: 23 Ludicrous buses on the many-blocks side, any bus on the
 // other, and the controller and energy hatch. The middle can be any block.
-const fourLevelStructure = machine => MMRStructureBuilder.create()
+const structure = machine => MMRStructureBuilder.create()
   .pattern([
     ['LLL', 'LLL', 'LLL'],
     ['LmL', 'L L', 'LbL'],
@@ -101,25 +76,21 @@ MMREvents.machines(event => {
     event.create(machine.id)
       .name(machine.name)
       .color(machine.color)
-      .structure(machine.levels === 2 ? twoLevelStructure(machine) : fourLevelStructure(machine))
+      .structure(structure(machine))
   })
 })
 
 // MMR keeps these in a map that refuses two machines with the same lines, so each starts with
 // what one run does.
-const runText = machine => {
-  const many = formatFe(itemsPerRun(machine))
-  const levels = machine.levels === 2 ? 'two' : 'four'
-  return machine.compress
-    ? `Compresses ${many} blocks into one, ${levels} levels up`
-    : `Decompresses one block into ${many}, ${levels} levels down`
-}
+const runText = machine => machine.compress
+  ? 'Compresses 6,561 blocks into one, four levels up'
+  : 'Decompresses one block into 6,561, four levels down, or into its source blocks'
 
 MMREvents.extraTooltips(event => {
   MACHINES.forEach(machine => {
     event.create(machine.id, 'item')
       .add(Text.gray(runText(machine)))
-      .add(Text.gray(`Uses ${FE_PER_TICK} FE/t while running, ${formatFe(ticksPerRun(machine) * FE_PER_TICK)} FE per run`))
+      .add(Text.gray(`Uses ${FE_PER_TICK} FE/t while running, ${formatFe(ticksFor(machine, LEVELS_PER_RUN) * FE_PER_TICK)} FE per four-level run`))
   })
 })
 
@@ -134,35 +105,53 @@ const compressedSources = () => {
   return Object.keys(sources).sort()
 }
 
+// The data component that makes an MMR controller one machine
+const controllerComponents = machine => {
+  const components = {}
+  components[`${MMR}:machine`] = machine.id
+  return components
+}
+
 const itemAt = (source, level) => {
   if (level === 0) return source
   return `compress:${source.replace(':', '/')}/${level}`
 }
 
-const controller = machine => `${MMR}:controller[${MMR}:machine="${machine.id}"]`
+// The runs a machine does, as the level of the many blocks and how many levels it moves: four up
+// from every level that has room, and four down, or down to the source below level 4
+const runsFor = machine => {
+  const runs = []
+  if (machine.compress) {
+    for (let low = 0; low + LEVELS_PER_RUN <= MAX_LEVEL; low++) runs.push({ low: low, levels: LEVELS_PER_RUN })
+  } else {
+    for (let high = 1; high <= MAX_LEVEL; high++) {
+      runs.push({ low: Math.max(0, high - LEVELS_PER_RUN), levels: Math.min(high, LEVELS_PER_RUN) })
+    }
+  }
+  return runs
+}
 
 ServerEvents.recipes(event => {
   const sources = compressedSources()
   MACHINES.forEach(machine => {
-    const many = itemsPerRun(machine)
     const name = machine.id.split(':')[1]
+    const runs = runsFor(machine)
     sources.forEach(source => {
-      for (let level = 0; level + machine.levels <= MAX_LEVEL; level++) {
-        // Rhino keeps a `const` declared in a loop body at its first value, so these use `let`.
-        let low = `${many}x ${itemAt(source, level)}`
-        let high = `1x ${itemAt(source, level + machine.levels)}`
-        event.recipes.modular_machinery_reborn.machine_recipe(machine.id, ticksPerRun(machine))
+      runs.forEach(run => {
+        const low = `${Math.pow(9, run.levels)}x ${itemAt(source, run.low)}`
+        const high = `1x ${itemAt(source, run.low + run.levels)}`
+        event.recipes.modular_machinery_reborn.machine_recipe(machine.id, ticksFor(machine, run.levels))
           .requireEnergyPerTick(FE_PER_TICK)
           .requireItem(machine.compress ? low : high)
           .produceItem(machine.compress ? high : low)
-          .id(`kubejs:${name}/${source.replace(':', '/')}/${level}`)
-      }
+          .id(`kubejs:${name}/${source.replace(':', '/')}/${run.low + (machine.compress ? 0 : run.levels)}`)
+      })
     })
   })
   console.info(`[compress machines] ${sources.length} sources`)
 
-  // Buses: MMR only gives recipes up to Small. The two-level machines need a Reinforced bus,
-  // the four-level ones 23 Ludicrous buses.
+  // Buses: MMR only gives recipes up to Small. The machines need 23 Ludicrous buses, made from
+  // Reinforced ones.
   const KINDS = ['input', 'output']
   KINDS.forEach(kind => {
     event.shaped(`${MMR}:${kind}bus_reinforced`, [' h ', 'mbm', 'cmc'], {
@@ -178,26 +167,22 @@ ServerEvents.recipes(event => {
     }).id(`kubejs:mmr/${kind}bus_ludicrous`)
   })
 
-  // Controllers: pistons push blocks together, sticky pistons pull them apart. The
-  // four-level machines take the Ultimate Auto Crafting Table that compressed two levels
-  // before them.
+  // Controllers, made in the Ultimate Table around an Ultimate Auto Crafting Table, which they
+  // replace. Pistons push blocks together, sticky pistons pull them apart.
   MACHINES.forEach(machine => {
-    const piston = machine.compress ? 'minecraft:piston' : 'minecraft:sticky_piston'
     const name = machine.id.split(':')[1]
-    if (machine.levels === 2) {
-      event.shaped(controller(machine), ['mpm', 'cac', 'mpm'], {
-        m: `${MMR}:modularium`,
-        p: piston,
-        c: `${MMR}:casing_plain`,
-        a: 'extendedcrafting:basic_auto_table',
-      }).id(`kubejs:mmr/${name}`)
-    } else {
-      event.shaped(controller(machine), ['rur', 'pmp', 'rrr'], {
-        r: `${MMR}:casing_reinforced`,
-        u: 'extendedcrafting:ultimate_auto_table',
-        p: piston,
-        m: `${MMR}:modularium`,
-      }).id(`kubejs:mmr/${name}`)
-    }
+    event.custom({
+      type: 'extendedcrafting:shaped_table',
+      tier: 4,
+      pattern: ['cpppc', 'pumup', 'pmamp', 'pumup', 'cpppc'],
+      key: {
+        c: { item: `${MMR}:casing_reinforced` },
+        p: { item: machine.compress ? 'minecraft:piston' : 'minecraft:sticky_piston' },
+        m: { item: `${MMR}:modularium` },
+        u: { item: 'extendedcrafting:ultimate_component' },
+        a: { item: 'extendedcrafting:ultimate_auto_table' },
+      },
+      result: { id: `${MMR}:controller`, components: controllerComponents(machine) },
+    }).id(`kubejs:mmr/${name}`)
   })
 })

@@ -85,11 +85,4 @@ global.duplicates = [
   // Cognition's Experience Obelisk, which also mends from stored XP
   'sophisticatedbackpacks:xp_pump_upgrade',
   'sophisticatedstorage:xp_pump_upgrade',
-  // Extended Crafting's Auto Tables and the Modular Machinery compressors, which pay FE.
-  // These compress for free, up all of Compress's levels.
-  'sophisticatedbackpacks:compacting_upgrade',
-  'sophisticatedbackpacks:advanced_compacting_upgrade',
-  'sophisticatedstorage:compacting_upgrade',
-  'sophisticatedstorage:advanced_compacting_upgrade',
-  'sophisticatedstorage:compression_upgrade',
 ]

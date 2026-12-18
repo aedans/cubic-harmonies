@@ -58,7 +58,7 @@ The amounts players see are in tooltips; these are where they're set.
 - Extended Crafting: Auto Tables 10 FE/t for 20 ticks × tier (200 to 800 FE a craft) plus 5 FE per item pulled;
   Combination Crafting 50 FE/t; Quantum Compression 50 FE/t; Flux Alternators 10 FE/t each.
   `config/extendedcrafting-common.toml`.
-- Compressors and Decompressors (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
+- Large Compressor and Large Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
 - Pretty Pipes and Pretty Pipes: Fluids: each network's Logistics Core (Pretty Pipes' Pressurizer, renamed in
   `kubejs/assets/prettypipes/lang`) pays for the work the network makes the server do,
   in thousandths of an FE: 10 per item each tick it travels, 20 per inventory or tank tried for room, 5 per slot or
@@ -162,9 +162,10 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 ## Removed for doing an FE job for free
 
 Kept in `startup_scripts/no_duplicates.js`, each with its reason: the Tier 1 Block Placer and Breaker, Simple
-Clicker, Simple Fluid Placer and Simple Swapper; Sophisticated's compacting, compression, auto-smelting, auto-blasting,
-auto-smoking, pump and XP pump upgrades; and others replaced by a priced tool. FE sources outside The Cube are in
-`startup_scripts/no_generators.js`, and FE transport in `startup_scripts/no_wireless_energy.js`.
+Clicker, Simple Fluid Placer and Simple Swapper; Sophisticated's auto-smelting, auto-blasting, auto-smoking, pump and
+XP pump upgrades; and others replaced by a priced tool. FE sources outside The Cube are in
+`startup_scripts/no_generators.js`, and FE transport in `startup_scripts/no_wireless_energy.js`. Sophisticated's
+compacting and compression upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`).
 
 ## Decisions
 
