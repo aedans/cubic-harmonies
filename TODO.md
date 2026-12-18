@@ -82,5 +82,6 @@ had no other source, or no other renewable one.
 
 ## Misc
 
+- More uses for Oritech's Industrial Chiller (cooler).
 - Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
 - Biome/Structure farmer multiblocks (w/ higher tier catalysts)

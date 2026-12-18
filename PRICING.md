@@ -148,6 +148,11 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 - ProjectE's matter tools keep their free area abilities: the reward for making them.
 - Nova catalysts are the bulk quarry tool, paid for in what they're made of.
 - Soul Shards cages spawn without FE; each shard is filled by hand.
+- Obsidian crafts from a lava bucket and a water bucket (`data/ultracube/recipe/obsidian_from_buckets.json`), so the
+  first condenser doesn't need a diamond pickaxe. Lava limits it, and obsidian keeps ProjectE's 64 EMC. Oritech's
+  Industrial Chiller is the FE-priced upgrade, at 2 obsidian per lava.
+- A water bucket crafts from a bucket and ice (`data/ultracube/recipe/water_bucket_from_ice.json`), as ice melts. It
+  stays a bucket plus water in EMC.
 
 ## Removed for doing an FE job for free
 

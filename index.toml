@@ -241,6 +241,14 @@ file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
 hash = "4d9f4462842acad77af2d68388c01cbfc5194c20c2bd4968303274129ad9cba8"
 
 [[files]]
+file = "kubejs/data/ultracube/recipe/obsidian_from_buckets.json"
+hash = "8ae2b6d384df8b966b60048bd26d4d832ea689687e6c73607924e759aa8db047"
+
+[[files]]
+file = "kubejs/data/ultracube/recipe/water_bucket_from_ice.json"
+hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
+
+[[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
@@ -461,6 +469,11 @@ hash = "eb1686551e918187e46e0db2f4a40e105da32e555139b6da8fe66fad6bb2ac81"
 metafile = true
 
 [[files]]
+file = "mods/kiwi.pw.toml"
+hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
@@ -538,6 +551,16 @@ hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
+file = "mods/snow-real-magic.pw.toml"
+hash = "b8a666b6d43c23967f91f0cb500419570608fb8f4cf17093fbb2be472ee78783"
+metafile = true
+
+[[files]]
+file = "mods/snow-under-trees.pw.toml"
+hash = "dcb7e97ce31857dd53a4e97688a26f71b9605f5e42fa32ee6b4dbfba9a8b3cc7"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
@@ -570,6 +593,11 @@ metafile = true
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
 hash = "bfd3b443aeebea10a6bd21269a4197ccb8e79f4659a2e21a906edb50bb5f9112"
+
+[[files]]
+file = "mods/yeetus-experimentus.pw.toml"
+hash = "5e25dccab496945a5f19bb82383e0ebf98452ffc14cd25c7e0259cc44312281a"
+metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
