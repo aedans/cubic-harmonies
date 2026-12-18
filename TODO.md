@@ -80,9 +80,12 @@ had no other source, or no other renewable one.
 - More uses for Oritech's Industrial Chiller (cooler).
 - Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
   - The Orest (ultracube-tweaks) is in, as rare as a Distant Shrine, with its own Orest Rangefinder. So is the
-    Nether Orest, of huge ore fungi in every nether; its netherite-block stems may want balancing.
-  - Make the Orest worth the trip. A rejuvenated Orest chunk gives about 280 ores' worth, the low end of a Large Ore
-    Deposit, while nether k compresses its debris k−1 levels:
-    1. Its own regrowth mechanic in place of Rejuvenation Catalysts.
-    2. Regrowth as a function of compression level, so an Orest can be regrown at each higher level as it's unlocked.
+    Nether Orest, of huge ore fungi in every nether.
+  - Orest regrowth is Ore Saplings: Ore Leaves drop them, and one planted on any ore, compressed included, grows a
+    tree of it (Nether Ore Saplings grow huge fungi). Still to decide:
+    - Real textures for Ore Leaves, Nether Ore Leaves and both saplings (spruce leaves, warped wart, dead bush and
+      warped fungus for now).
+    - The Ore Miner takes the root ore with the trunk, since it's the same block, so vein mining loses the seed ore.
+    - Growth rate and pricing: a sapling grows in about 16 minutes like a vanilla one and has no EMC; a compressed
+      root makes each tree 9^level richer.
 - Biome/Structure farmer multiblocks (w/ higher tier catalysts)
