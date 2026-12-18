@@ -471,6 +471,11 @@ hash = "d1c60449fcc367541e6cc0fe678de595280c6e53b8b30293bfa4b7a2dce4d999"
 metafile = true
 
 [[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
+metafile = true
+
+[[files]]
 file = "mods/nei-features-for-jei.pw.toml"
 hash = "4db867ac7f8897de68a2c7d301d78263b0d434c0e936664de7a7faa83047b3ac"
 metafile = true

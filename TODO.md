@@ -82,5 +82,5 @@ had no other source, or no other renewable one.
 
 ## Misc
 
-- Rare Biomes (i.e. emerald cliffs, lapis caves) w/ biome locator
+- Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
 - Biome/Structure farmer multiblocks (w/ higher tier catalysts)
