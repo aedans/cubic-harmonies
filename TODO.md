@@ -81,11 +81,10 @@ had no other source, or no other renewable one.
 - Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
   - The Orest (ultracube-tweaks) is in, as rare as a Distant Shrine, with its own Orest Rangefinder. So is the
     Nether Orest, of huge ore fungi in every nether.
-  - Orest regrowth is Ore Saplings: Ore Leaves drop them, and one planted on any ore, compressed included, grows a
-    tree of it (Nether Ore Saplings grow huge fungi). Still to decide:
+  - Orest regrowth is Ore Saplings: Ore Leaves drop them, and one grows a tree of the first ore below it, compressed
+    included (Nether Ore Saplings grow huge fungi). Still to decide:
     - Real textures for Ore Leaves, Nether Ore Leaves and both saplings (spruce leaves, warped wart, dead bush and
       warped fungus for now).
-    - The Ore Miner takes the root ore with the trunk, since it's the same block, so vein mining loses the seed ore.
     - Growth rate and pricing: a sapling grows in about 16 minutes like a vanilla one and has no EMC; a compressed
-      root makes each tree 9^level richer.
+      ore below makes each tree 9^level richer.
 - Biome/Structure farmer multiblocks (w/ higher tier catalysts)
