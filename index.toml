@@ -194,7 +194,7 @@ hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
 
 [[files]]
 file = "kubejs/assets/prettypipes/lang/en_us.json"
-hash = "3e73ca6d9423b97d022f03769fd09107b57e916e05ce30a42ed768f0c20429b5"
+hash = "d40c40006d88c2cbe6e6f4e8b3c519849c682dd5ac616797bb3650d9d2649470"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -541,7 +541,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "65fcf08233583ca7282d4a0dd1d3ac79d29e2838c49a9f9552797413ab042c95"
+hash = "a080463b0c0d0e334e546acd251230aa05946919a98f41073d6cfe454f6b3071"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

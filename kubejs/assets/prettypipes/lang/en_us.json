@@ -1,5 +1,5 @@
 {
   "block.prettypipes.pressurizer": "Logistics Core",
   "container.prettypipes.pressurizer": "Logistics Core",
-  "info.prettypipes.pressurizer": "Runs and speeds up its whole pipe network, paid for with FE"
+  "info.prettypipes.pressurizer": "Runs its pipe network and speeds up its items\nNothing moves without FE"
 }
