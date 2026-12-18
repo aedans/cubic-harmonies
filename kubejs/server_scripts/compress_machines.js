@@ -167,20 +167,29 @@ ServerEvents.recipes(event => {
     }).id(`kubejs:mmr/${kind}bus_ludicrous`)
   })
 
-  // Controllers, made in the Ultimate Table around an Ultimate Auto Crafting Table, which they
-  // replace. Pistons push blocks together, sticky pistons pull them apart.
+  // Controllers: the crafting table recipe they had before the table tiers, three times as big
+  // in the Ultimate Table, each cell nine of its item. They're built around Ultimate Auto
+  // Crafting Tables, which they replace. Pistons push blocks together, sticky pistons pull them
+  // apart.
+  const scaleThreeTimes = rows => {
+    const scaled = []
+    rows.forEach(row => {
+      const wide = row.split('').map(cell => cell + cell + cell).join('')
+      scaled.push(wide, wide, wide)
+    })
+    return scaled
+  }
   MACHINES.forEach(machine => {
     const name = machine.id.split(':')[1]
     event.custom({
       type: 'extendedcrafting:shaped_table',
       tier: 4,
-      pattern: ['cpppc', 'pumup', 'pmamp', 'pumup', 'cpppc'],
+      pattern: scaleThreeTimes(['rur', 'pmp', 'rrr']),
       key: {
-        c: { item: `${MMR}:casing_reinforced` },
+        r: { item: `${MMR}:casing_reinforced` },
+        u: { item: 'extendedcrafting:ultimate_auto_table' },
         p: { item: machine.compress ? 'minecraft:piston' : 'minecraft:sticky_piston' },
         m: { item: `${MMR}:modularium` },
-        u: { item: 'extendedcrafting:ultimate_component' },
-        a: { item: 'extendedcrafting:ultimate_auto_table' },
       },
       result: { id: `${MMR}:controller`, components: controllerComponents(machine) },
     }).id(`kubejs:mmr/${name}`)

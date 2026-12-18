@@ -258,7 +258,7 @@ hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "e0b519579dd483eb1e1759bbe9a2b70a9e23398d9adc1bfb5cd9ebbc8302a4ad"
+hash = "692df6c8e144b64905b776f7d86c1f21c3852680ee79bea8977ae60be8b97518"
 
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
