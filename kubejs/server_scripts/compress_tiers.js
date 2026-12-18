@@ -3,12 +3,12 @@
 // their Auto Tables, both ways, since a table recipe only matches in a table of its own tier.
 // The Ultimate Table also fills its 9x9 grid with 81 level-4 blocks to make one at level 6.
 // Nothing turns that back into 81 in a table, past a stack of 9, so levels 6 to 8 only
-// decompress in the Large Decompressor, and 7 and 8 only come from the Large Compressor
+// decompress in the Decompressor, and 7 and 8 only come from the Compressor
 // (compress_machines.js). Both are made in the Ultimate Table, so they never skip a tier.
 //
 // Nether Cubed frames the portal from nether k to nether k + 1 with level-k compressed obsidian,
 // so nether 2 opens with a crafting table, nethers 3 to 6 with each table in turn, nether 7 with
-// the Ultimate Table's 81, and nethers 8 and 9 with the Large Compressor.
+// the Ultimate Table's 81, and nethers 8 and 9 with the Compressor.
 //
 // Sophisticated's compacting and compression upgrades only follow crafting table recipes, so
 // they stop at level 1.

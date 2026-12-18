@@ -258,11 +258,11 @@ hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "0eaaccde44d469bf7ef6e934e2141fcaead510c17313f4df4b85ef7e21a08b39"
+hash = "e0b519579dd483eb1e1759bbe9a2b70a9e23398d9adc1bfb5cd9ebbc8302a4ad"
 
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
-hash = "a4a01f2a31920f5ac73009619a9df69aca280040dafc65968327674022d6cde9"
+hash = "2569e264f846afb2b934212201cdd1e8ea9b82d87f50de3997f757e63f9b2ae7"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"

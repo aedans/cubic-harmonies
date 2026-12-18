@@ -58,7 +58,7 @@ The amounts players see are in tooltips; these are where they're set.
 - Extended Crafting: Auto Tables 10 FE/t for 20 ticks × tier (200 to 800 FE a craft) plus 5 FE per item pulled;
   Combination Crafting 50 FE/t; Quantum Compression 50 FE/t; Flux Alternators 10 FE/t each.
   `config/extendedcrafting-common.toml`.
-- Large Compressor and Large Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
+- Compressor and Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
 - Pretty Pipes and Pretty Pipes: Fluids: each network's Logistics Core (Pretty Pipes' Pressurizer, renamed in
   `kubejs/assets/prettypipes/lang`) pays for the work the network makes the server do,
   in thousandths of an FE: 10 per item each tick it travels, 20 per inventory or tank tried for room, 5 per slot or

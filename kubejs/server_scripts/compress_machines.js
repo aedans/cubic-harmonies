@@ -1,10 +1,10 @@
 // Modular Machinery Reborn machines that compress and decompress Compress's blocks four levels at
-// once. The Large Compressor is the only way to levels 7 and 8, and the Large Decompressor the
-// only way down from 6 to 8, since a table can't hand out more than a stack of 9. Both are made
-// in the Ultimate Table, after every table tier (compress_tiers.js).
+// once. The Compressor is the only way to levels 7 and 8, and the Decompressor the only way down
+// from 6 to 8, since a table can't hand out more than a stack of 9. Both are made in the Ultimate
+// Table, after every table tier (compress_tiers.js).
 //
-// The Large Compressor turns 6,561 blocks into one four levels up. The Large Decompressor turns
-// one block into 6,561 four levels down, or, below level 4, into its source blocks: 9, 81 or 729.
+// The Compressor turns 6,561 blocks into one four levels up. The Decompressor turns one block
+// into 6,561 four levels down, or, below level 4, into its source blocks: 9, 81 or 729.
 // 6,561 items are 729 stacks; 23 Ludicrous buses of 32 slots hold 736. They fill a 3x3x3 cube
 // around the controller, its input or output bus and its energy hatch.
 //
@@ -15,8 +15,8 @@
 //
 //                      FE a craft   Four levels
 //   Basic Auto Table   245 / 205    200,900 / 168,100 FE
-//   Large Compressor   6.5          5,360 FE, 134 ticks
-//   Large Decompressor 7.8          6,400 FE, 160 ticks
+//   Compressor         6.5          5,360 FE, 134 ticks
+//   Decompressor       7.8          6,400 FE, 160 ticks
 //
 // A table takes about 29 ticks a craft, so a machine is about 180 times as fast as one table.
 //
@@ -46,8 +46,8 @@ const fePerCraft = compress => FE_PER_TICK * FE_PER_TICK / tableFePerCraft(compr
 // structure, as #AARRGGBB (6 digits fall back to its orange). The compressor is blue and the
 // decompressor amber.
 const MACHINES = [
-  { id: 'ultracube:large_compressor', name: 'Large Compressor', compress: true, color: '#FF2A4BA8' },
-  { id: 'ultracube:large_decompressor', name: 'Large Decompressor', compress: false, color: '#FFA8601C' },
+  { id: 'ultracube:compressor', name: 'Compressor', compress: true, color: '#FF2A4BA8' },
+  { id: 'ultracube:decompressor', name: 'Decompressor', compress: false, color: '#FFA8601C' },
 ]
 
 // 3x3 crafts a run over `levels` levels replaces, one per level: 1 + 9 + 81 + ...
