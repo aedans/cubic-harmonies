@@ -45,6 +45,11 @@ Time Fluid is left out of the price. A Time Crystal (below) turns a Polymorphic 
 The amounts players see are in tooltips; these are where they're set.
 
 - Just Dire Things' Tier 2 machines and Oritech's Pump: `ultracube_tweaks-server.toml`, the base prices above.
+- Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
+  is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 14,000 FE, gets roughly 60 iron or 5 diamonds
+  from ordinary terrain, but 300 to 1,400 ores from a Large Ore Deposit. So a node sits between the two for common
+  ores, and about level with a deposit for diamonds, since rare nodes are about as rare. A drill makes at most one ore
+  a tick, which one Cube through an Enderic Laser just feeds. `config/oritech-common.toml`.
 - Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
   at 10 FE/t and Elytra at 100 FE/s, `ultracube_tweaks-abilities-server.toml`.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2

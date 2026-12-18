@@ -33,6 +33,10 @@ file = "config/justdirethings-server.toml"
 hash = "d70fa1604b20df4008d25bedf8150c9eebe7d1d7e77c4eb8f55b68f66319a56d"
 
 [[files]]
+file = "config/oritech-common.toml"
+hash = "0bab21f041c90020832a941716500e59840361b6b1925e120c9bfb34216f6778"
+
+[[files]]
 file = "config/soulshards/soulshards.json"
 hash = "8b5f019561a1ab4d44f0e52a8fe1dc0400a6001b8682bb14b5fbb5b0651fa5ec"
 
