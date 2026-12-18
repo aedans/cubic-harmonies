@@ -451,6 +451,11 @@ hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-resources-jer.pw.toml"
+hash = "17823abb92b0fa339dcfaeb73b188eec80fb968ba9f64f47abf8637073c234c6"
+metafile = true
+
+[[files]]
 file = "mods/justabattery.pw.toml"
 hash = "eb1686551e918187e46e0db2f4a40e105da32e555139b6da8fe66fad6bb2ac81"
 metafile = true
