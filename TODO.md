@@ -81,4 +81,8 @@ had no other source, or no other renewable one.
 - Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
   - The Orest (ultracube-tweaks) is in, as rare as a Distant Shrine, with its own Orest Rangefinder. So is the
     Nether Orest, of huge ore fungi in every nether; its netherite-block stems may want balancing.
+  - Make the Orest worth the trip. A rejuvenated Orest chunk gives about 280 ores' worth, the low end of a Large Ore
+    Deposit, while nether k compresses its debris k−1 levels:
+    1. Its own regrowth mechanic in place of Rejuvenation Catalysts.
+    2. Regrowth as a function of compression level, so an Orest can be regrown at each higher level as it's unlocked.
 - Biome/Structure farmer multiblocks (w/ higher tier catalysts)
