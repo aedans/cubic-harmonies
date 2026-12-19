@@ -4,7 +4,8 @@
 // woodland mansions they live in, which data/minecraft/tags/worldgen/biome/has_structure
 // gives no biomes. The mobs are stopped and raids and patrols turned off in
 // server_scripts/no_villagers.js, and their spawn eggs are hidden from JEI in
-// client_scripts/no_villagers.js.
+// client_scripts/no_villagers.js. Every mob below has an empty loot table in
+// data/minecraft/loot_table/entities, so none show as a mob drop.
 
 global.villagers = {
   mobs: [

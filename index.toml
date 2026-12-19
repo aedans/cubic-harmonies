@@ -29,6 +29,10 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "094d294637b84a336de301b11cac5cded0be65dc9993f52a4a42f92abd153e98"
 
 [[files]]
+file = "config/jeresources-common.toml"
+hash = "064ced4e355bb34ae08c7fe38d30b62a8458aefb351316740675d7c97550b771"
+
+[[files]]
 file = "config/justabattery.json"
 hash = "fd510f7611ae4e1c048c6a8ab82c438dffaf3dd02fd94ba6ff3aca6c4daab9d0"
 
@@ -241,6 +245,42 @@ file = "kubejs/client_scripts/the_cube_harmonics.js"
 hash = "c11d35ae68a2adef8e2e3375195e22a97f2311cf7276ab27fa600c874ea7b36c"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/entities/evoker.json"
+hash = "79ce30844ed9e4aa4bd8b34a669a2c5e66d40c808a0f5094a9980ce8602f634a"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/illusioner.json"
+hash = "f2bf7723c039f6f445c6eda3bb6def8481185ffd461615f9eb5611badf27aca5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/pillager.json"
+hash = "5d38669523e283a19e636ea89f339a7e71ebf116323294020484f2675b5fd105"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/ravager.json"
+hash = "0e65fd773a3ec865b7cc02a62cb84f99fb2a258e3af9810e9ecf12e19f14bd73"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/vex.json"
+hash = "ec923f0de60b1f4657a6a59a151e3770e02ff68c65a4b07c5de0a764d759703b"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/villager.json"
+hash = "ef243d63ada7d29e7053f38ac61df43706f998837c1eea33478fac66a4c4c5b4"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/vindicator.json"
+hash = "b485591fdc9f281a645ff14696085845b6aa523dc948998d27409d3a62c75218"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/wandering_trader.json"
+hash = "b76b05bdec30d509b201dc763611fea882dd016c95ffd8406e3338080d27c004"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/entities/zombie_villager.json"
+hash = "7c46685dafd93f0f08d572e273001dc9f34aea92dd5f32284cafe57d00d26d40"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/pillager_outpost.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -250,7 +290,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "85eb56775e4688b34494e0f4d3a93ee445c6db7c8011ce377aff79d147fd7f8d"
+hash = "366088576ec89e4d74229885aa517204cf6dfa7b361431b8b6bf48be71a3b672"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
@@ -346,7 +386,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "4f5486014bf0a41a1fb7c3b17ebaaedab672a9c0530f5c1cbea401193d67ed27"
+hash = "64ece1d1e5983b78a0d60a8b7cc58bbc21c4895a6ded0a429fa4785ea39f97f3"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -362,7 +402,7 @@ hash = "a8dc1a55cb074392501f6203fdc426b40571ce1b42224648a6ba1597d5046934"
 
 [[files]]
 file = "kubejs/startup_scripts/no_villagers.js"
-hash = "956dae7f3d4939004915c2d85f1436664f26d01826e74b964e634ddd7bc5de01"
+hash = "51005757709897d04d6fd3779565d3829cf6af464f24d5de1f00be91581cea9d"
 
 [[files]]
 file = "kubejs/startup_scripts/no_wireless_energy.js"

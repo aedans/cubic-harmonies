@@ -85,8 +85,8 @@ had no other source, or no other renewable one.
 - Trial Explorer Map: only cartographers sold it. Explorer's Compass replaces it, but it finds every structure,
   including strongholds (skipping Eyes of Ender), ancient cities and end cities, for a cheap vanilla recipe. Balance
   it: blacklist structures in its config, give it a later-tier recipe, or both.
-- Emeralds: now only from ore and loot, and used only by beacons and as EMC. Give them a real use, or leave them as
-  EMC fodder.
+- Emeralds: now only from ore and loot (every village chest holds 1 to 4), and used only by beacons and as EMC.
+  Give them a real use, or leave them as EMC fodder.
 
 ## Misc
 
