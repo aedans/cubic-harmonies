@@ -685,6 +685,44 @@
         }
       ]
     },
+    "soulshards": {
+      "comment": "A Soul Shard is built in the world: 4 Obsidian, 4 Blocks of Quartz and a Glowstone block placed in a 3x3, then right-clicked with a Diamond, which is used up. So it costs its blocks and Diamond, 9 placements and the click, 10 in all.",
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:obsidian",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:quartz_block",
+              "amount": 4
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:glowstone",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:diamond",
+              "amount": 1
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 10
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "soulshards:soul_shard"
+          }
+        }
+      ]
+    },
     "projectnova": {
       "comment": "A Filtered Nova Catalyst is a Nova Catalyst crafted with Filters, which come back",
       "conversions": [

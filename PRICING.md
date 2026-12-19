@@ -181,6 +181,12 @@ worth more.
 
 Priced so a player can buy crystals with the Cube's FE instead of running the farm: it's their call what to farm.
 
+### Soul Shard
+
+| Item | From | EMC |
+|---|---|---|
+| Soul Shard | 4 Obsidian (256), 4 Blocks of Quartz (4,096), a Glowstone block (1,536) and a Diamond (8,192), placed in a 3×3 (9 × 25) and right-clicked with the Diamond (25) | 14,330 |
+
 Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst buds,
 gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the
 Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
