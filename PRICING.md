@@ -50,6 +50,12 @@ The amounts players see are in tooltips; these are where they're set.
   from ordinary terrain, but 300 to 1,400 ores from a Large Ore Deposit. So a node sits between the two for common
   ores, and about level with a deposit for diamonds, since rare nodes are about as rare. A drill makes at most one ore
   a tick, which one Cube through an Enderic Laser just feeds. `config/oritech-common.toml`.
+- Oritech's particle accelerator: 1 FE per point of speed each time a particle passes a motor (`accelerationRFCost`,
+  default 10), and each recipe's speed is 9 × the square root of Oritech's, rounded to 10
+  (`server_scripts/accelerator_speeds.js`). A craft then costs about 20 × Oritech's speed in FE: 10,000 for a diamond
+  (speed 500, now 200) up to 300,000 for a Nether Star (15,000, now 1,100), in line with Oritech's other machines
+  (3,000 to 250,000 a craft). Oritech's own speeds cost 625,000 to 562,000,000 FE. The portal and black hole speeds
+  are unchanged.
 - Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
   at 10 FE/t and Elytra at 100 FE/s, `ultracube_tweaks-abilities-server.toml`.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
@@ -92,7 +98,7 @@ can't stand in for a battery.
 
 - Extended Crafting: every buffer 1,000 FE (the Auto Tables double each tier, to 8,000), for at most 50 FE/t of
   work. Defaults were 80,000 to 10,000,000. `config/extendedcrafting-common.toml`.
-- Oritech's Accelerator Motor: 200,000 FE (default 5,000,000), one pass up to speed 20,000, and other blocks can't
+- Oritech's Accelerator Motor: 20,000 FE (default 5,000,000), one pass up to speed 20,000, and other blocks can't
   drain it. `config/oritech-common.toml`; ultracube-tweaks `MachineOnlyEnergy`.
 - Oritech's Augment Station keeps its 500,000,000 FE, since research takes its whole cost at once, but other blocks
   can't drain it (ultracube-tweaks `MachineOnlyEnergy`).
@@ -105,7 +111,7 @@ can't stand in for a battery.
 
 Recipes ProjectE can't read itself are mapped by ultracube-tweaks (its README, "EMC for every recipe"): an output is
 worth its inputs plus its work, FE at 1 EMC per 2 FE and time at the Time Wand rate. Oritech's particle accelerator
-counts the FE to bring two particles to the recipe's speed, about 2.5 × speed² FE. Compress's levels are nine of
+counts the FE to bring two particles to the recipe's speed, about speed² / 4 FE. Compress's levels are nine of
 the level below. That covers Oritech, Extended Crafting, Sophisticated and the rest.
 
 The rest have no recipe ProjectE could read at all. Written as ProjectE conversions in

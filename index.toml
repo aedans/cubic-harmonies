@@ -42,7 +42,7 @@ hash = "f558d76a70b80e558f5442894ae357af7b8f7d552b8f2e81264ac47c1a5a1e3c"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "ac4fc184236b22e6ad38400bf9fa8c6b14259782243f16b0b981c1f230cf702b"
+hash = "ff0568d68b424f17dc86120d8c7e54db36776608c5cf79416e00ca9fe9227469"
 
 [[files]]
 file = "config/soulshards/soulshards.json"
@@ -279,6 +279,10 @@ hash = "8ae2b6d384df8b966b60048bd26d4d832ea689687e6c73607924e759aa8db047"
 [[files]]
 file = "kubejs/data/ultracube/recipe/water_bucket_from_ice.json"
 hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
+
+[[files]]
+file = "kubejs/server_scripts/accelerator_speeds.js"
+hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
