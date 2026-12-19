@@ -36,13 +36,15 @@ The dipole and quadrupole layers work (kubejs the_cube_harmonics*.js), but aren'
   of the generated placeholders.
 - Uses for X, Y and Z Monopoles beyond crafting X²−Y² and Z² Quadrupoles, and for Harmonic Noise, which has none.
 
-## Distant Shrine
+## Rangefinders
 
-The Rangefinder, Rangefinder Tuner and Distant Shrine work (ultracube-tweaks `rangefinder/`), but aren't finished.
+The Rangefinders and Rangefinder Tuner work (ultracube-tweaks `rangefinder/`), but aren't finished. The Distant Shrine
+is off for now, since the Orest already gives a rare structure to find: its structure and placeholder template are
+kept, without a structure set or Rangefinder.
 
-- Recipes for each Rangefinder (Distant Shrine, Orest, Nether Orest) and the Rangefinder Tuner; for now they only come from /give
+- Recipes for each Rangefinder (Orest, Nether Orest) and the Rangefinder Tuner; for now they only come from /give
   or creative. Nether Cubed's compressed obsidian would fit.
-- The real shrine build in place of the placeholder `distant_shrine.nbt` (a 5×5 crying obsidian floor, a lodestone
+- If the Distant Shrine comes back: the real shrine build in place of the placeholder `distant_shrine.nbt` (a 5×5 crying obsidian floor, a lodestone
   and end rods), and something worth the trip inside it.
 - Real textures for the Rangefinder (the recovery compass for now) and the Tuner (deepslate with a lodestone top).
 
@@ -79,7 +81,7 @@ had no other source, or no other renewable one.
 
 - More uses for Oritech's Industrial Chiller (cooler).
 - Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
-  - The Orest (ultracube-tweaks) is in, as rare as a Distant Shrine, with its own Orest Rangefinder. So is the
+  - The Orest (ultracube-tweaks) is in, placed at most once per 4,096-chunk cell, with its own Orest Rangefinder. So is the
     Nether Orest, of huge ore fungi in every nether.
   - Orest regrowth is Ore Saplings: Ore Leaves drop them, and one grows a tree of the first ore below it, compressed
     included (Nether Ore Saplings grow huge fungi). Still to decide:

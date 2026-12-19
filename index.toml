@@ -608,7 +608,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "c5e2f86323adc8163a7db50b43d0a9c3da34c669d9b4a3168795a52750021008"
+hash = "06665ca9516a4492e328d470ff878770a50ef8fd4cd701687e40b35eac2a8a49"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
