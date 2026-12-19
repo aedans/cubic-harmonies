@@ -7,9 +7,11 @@ global.duplicates = [
   'justdirethings:itemcollector',
   // Just Dire Things' Time Wand, which speeds up one block at a time for Time Fluid
   'projecte:watch_of_flowing_time',
-  // Cognition's Experience Obelisk, which also collects orbs and stores XP as fluid
+  // Cognition's Experience Obelisk, which also collects orbs and stores XP as fluid, and its
+  // Cognitium bucket in place of Just Dire Things' XP fluid bucket
   'projecte:mind_stone',
   'justdirethings:experienceholder',
+  'justdirethings:xp_fluid_bucket',
   // Just Dire Things' Tier 2 Block Placer and Breaker, which pay FE per block. A row of
   // free Tier 1s would do the same job.
   'justdirethings:blockplacert1',

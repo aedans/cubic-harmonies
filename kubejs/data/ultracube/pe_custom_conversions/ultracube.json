@@ -271,23 +271,6 @@
             "type": "projecte:item",
             "id": "cognition:cognitium_bucket"
           }
-        },
-        {
-          "ingredients": [
-            {
-              "type": "projecte:item",
-              "id": "minecraft:bucket"
-            },
-            {
-              "type": "projecte:fluid",
-              "amount": 1000,
-              "tag": "c:experience"
-            }
-          ],
-          "output": {
-            "type": "projecte:item",
-            "id": "justdirethings:xp_fluid_bucket"
-          }
         }
       ]
     },

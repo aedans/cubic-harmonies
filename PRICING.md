@@ -142,14 +142,13 @@ it, breaking the ore, and the goo's wait.
 
 ### Experience
 
-An XP point is priced by an infected bookshelf, above. XP fluids hold 20 mB a point (Cognition's and Just Dire
-Things', both tagged `c:experience`). The Molecular Metamorpher's costs are in points.
+An XP point is priced by an infected bookshelf, above. Cognitium holds 20 mB a point (tagged `c:experience`). The Molecular Metamorpher's costs are in points.
 
 | Item | EMC |
 |---|---|
 | An XP point | 6 (6.48, which ProjectE rounds down) |
 | Bottle o' Enchanting | ~76 (glass bottle and 250 mB) |
-| Bucket of Cognitium or Just Dire Things' XP fluid | ~1,068 |
+| Bucket of Cognitium | ~1,068 |
 | Fluorescent Jelly | ~127 |
 | Calcarine Matrix | ~1,330 |
 | Mending Neurogel | ~836 each, repairing at least 320 durability (about 5 FE a point) |
