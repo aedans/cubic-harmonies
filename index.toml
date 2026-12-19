@@ -245,6 +245,70 @@ file = "kubejs/client_scripts/the_cube_harmonics.js"
 hash = "c11d35ae68a2adef8e2e3375195e22a97f2311cf7276ab27fa600c874ea7b36c"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_armorer.json"
+hash = "ea86ae1b68c278e36c3ad34022fdfc2df2731450494925350832e13606aed808"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_butcher.json"
+hash = "0ebce258c27f275b6a2827c5a66064d819d018f3da15723b008c5d16dac7de60"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_cartographer.json"
+hash = "c5bbd90cf465e0e77602d3b2308ca10cdee5c637a6ef6edab95275fdb6db2e79"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_desert_house.json"
+hash = "927d23fcc73c37d9b7849c9d944bea3450da2e1b8674e3bb2ed5e38a28b6eb2a"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_fisher.json"
+hash = "dbf01a3748815b6458177ba353ed707b874cf28460ec6a7c81173b1da11d1a1b"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_fletcher.json"
+hash = "f6febd489ed6ca1af14b33647614b836c4c654d2d2b5de66d1320bd15341f2e6"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_mason.json"
+hash = "c43e7b1ed1ed90f80de03d611f4336655aed3993c54da7af7c7c34de913861eb"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_plains_house.json"
+hash = "e6175109c9c2d3b760bb2c8829aef1cc703548bba659cc53fc462bd3b96b3a35"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_savanna_house.json"
+hash = "f600cd0745f0d4ed0dd175d676bc37b24ac142230e3fc25c1422e45623664551"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_shepherd.json"
+hash = "c9f516f616a586954baf9fd0d127167ca0309e66d2e2d270a27068d6c22cb0f3"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_snowy_house.json"
+hash = "5c534527c13d1da4ae4d673e70ed2c3e6482cab35fdc639bb2e5e0f7630d3709"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_taiga_house.json"
+hash = "14e406f1a413ccad7a849986f5c546b0021847c550ff7e0244136380a1cae1e0"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_tannery.json"
+hash = "16dc788ff2bc6d77e03a364631b4dc722156029bcb554f8517bfe9ec8f6cd915"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_temple.json"
+hash = "0f4822e2c39bf7a18197205aec3b995be2ec970dc1e3a95ff0d214856a2262e2"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_toolsmith.json"
+hash = "14f14e14642ba7c62091e631579f6298d32bc5c59dc5df5da792908f0ae1f5eb"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/village/village_weaponsmith.json"
+hash = "5a448661f3963d4d1070c111c56f3019ef4e2132e7636db4971c07a07c485154"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/entities/evoker.json"
 hash = "79ce30844ed9e4aa4bd8b34a669a2c5e66d40c808a0f5094a9980ce8602f634a"
 
@@ -330,7 +394,7 @@ hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "692df6c8e144b64905b776f7d86c1f21c3852680ee79bea8977ae60be8b97518"
+hash = "a1a978f1d074b073bc2588f4b830fac37d6d508ea533980604362267e2810653"
 
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
@@ -341,8 +405,12 @@ file = "kubejs/server_scripts/dump_missing_emc.js"
 hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
+file = "kubejs/server_scripts/explorers_compass_string.js"
+hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
+
+[[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "90e2b5857d469829658351d8a8a4f46ec22d73a10286632d6e7c89e1e226f62b"
+hash = "dd401ae2e66fef36000933d8d0cb6b59eb50e4f766fae417b385221bc5445165"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -381,12 +449,16 @@ file = "kubejs/server_scripts/the_cube_harmonics_quadrupoles.js"
 hash = "76d49aa12fc01bab1600c6b11362af5b527f0d1fa41601f48734e76d64dc6e82"
 
 [[files]]
+file = "kubejs/server_scripts/wool_to_string.js"
+hash = "765916cf26d074365d9230dd53eb09536befe0e1b18b8a861968b908eff7aee2"
+
+[[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "64ece1d1e5983b78a0d60a8b7cc58bbc21c4895a6ded0a429fa4785ea39f97f3"
+hash = "3098a689792db13a2d912a137b0c0e19a786cc1f1be496a6249b79582421879c"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -623,7 +695,7 @@ hash = "3fb40401c9a2536f20cb2c277c630e85620b524289b7e43c1f27352dd23ddc1c"
 
 [[files]]
 file = "mods/projectnova-0.1.0.jar"
-hash = "76660fd752a8836519ae83c0cf40cbffe5d6563a2b01af9702de248a2e08a14c"
+hash = "13b6f99b6560544a94be4a623d1168e7222bae6ab608c62f361d9d5d6e266464"
 
 [[files]]
 file = "mods/rhino.pw.toml"

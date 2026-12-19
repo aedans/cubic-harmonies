@@ -155,7 +155,7 @@ ServerEvents.recipes(event => {
   const KINDS = ['input', 'output']
   KINDS.forEach(kind => {
     event.shaped(`${MMR}:${kind}bus_reinforced`, [' h ', 'mbm', 'cmc'], {
-      h: 'minecraft:hopper',
+      h: 'prettypipes:pipe',
       m: `${MMR}:casing_reinforced`,
       b: `${MMR}:${kind}bus_small`,
       c: 'minecraft:chest',

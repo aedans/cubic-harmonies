@@ -31,9 +31,10 @@ ServerEvents.recipes(event => {
   )
 
   // The Advanced Clicker, Fluid Placer and Swapper are made from their Simple versions too.
-  // They take the dispenser, dropper and observer those were built around.
+  // They take the dispenser, dropper and observer those were built around, a dispenser in
+  // place of the removed dropper.
   event.replaceInput({ output: 'justdirethings:clickert2' }, 'justdirethings:clickert1', 'minecraft:dispenser')
-  event.replaceInput({ output: 'justdirethings:fluidplacert2' }, 'justdirethings:fluidplacert1', 'minecraft:dropper')
+  event.replaceInput({ output: 'justdirethings:fluidplacert2' }, 'justdirethings:fluidplacert1', 'minecraft:dispenser')
   event.replaceInput({ output: 'justdirethings:blockswappert2' }, 'justdirethings:blockswappert1', 'minecraft:observer')
 
   // Oritech's Prometheum Pickaxe and Axe are made from two Destroyers each. They take Tier 2
@@ -63,4 +64,13 @@ ServerEvents.recipes(event => {
   // Oritech's Assembler is made with a Crafter. It takes Extended Crafting's Basic Auto
   // Crafting Table, which replaces it.
   event.replaceInput({ output: 'oritech:assembler_block' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
+
+  // Recipes made with a hopper take a Pretty Pipe instead, or a Fluid Pipe for Modular
+  // Machinery's fluid hatches. Recipes made with a dropper take a dispenser.
+  const FLUID_HATCHES = ['fluidinputhatch_tiny', 'fluidinputhatch_small', 'fluidoutputhatch_tiny', 'fluidoutputhatch_small']
+  FLUID_HATCHES.forEach(hatch => {
+    event.replaceInput({ output: `modular_machinery_reborn:${hatch}` }, 'minecraft:hopper', 'ppfluids:fluid_pipe')
+  })
+  event.replaceInput({}, 'minecraft:hopper', 'prettypipes:pipe')
+  event.replaceInput({}, 'minecraft:dropper', 'minecraft:dispenser')
 })

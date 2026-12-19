@@ -70,6 +70,14 @@ global.duplicates = [
   // Pretty Pipes, which carry items between storages through pipes. Ender Linkers share
   // one inventory between storages at any distance.
   'sophisticatedcore:ender_linker',
+  // Pretty Pipes, whose Logistics Core pays FE for every item moved. Hoppers, hopper
+  // minecarts, droppers and Sophisticated Storage's Hopper Upgrades move items between
+  // inventories for free. Just Dire Things' Droppers only drop items into the world.
+  'minecraft:hopper',
+  'minecraft:hopper_minecart',
+  'minecraft:dropper',
+  'sophisticatedstorage:hopper_upgrade',
+  'sophisticatedstorage:advanced_hopper_upgrade',
   // Tiered Furnaces
   'sophisticatedbackpacks:auto_smelting_upgrade',
   'sophisticatedbackpacks:auto_blasting_upgrade',

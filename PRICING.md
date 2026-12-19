@@ -166,7 +166,7 @@ worth more.
 |---|---|---|
 | Wither Skeleton Skull | 120 kills: 120 Bones and 40 Coal for 3 skulls | 7,466 |
 | Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
-| Filtered Nova Catalyst | a Nova Catalyst; the Filters come back | its catalyst |
+| Filtered Nova Catalyst | a Nova Catalyst; the sample blocks come back | its catalyst |
 
 ### Crystals
 
