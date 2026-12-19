@@ -30,7 +30,7 @@ hash = "094d294637b84a336de301b11cac5cded0be65dc9993f52a4a42f92abd153e98"
 
 [[files]]
 file = "config/justabattery.json"
-hash = "6aedbc58afc333504968f0799ae1adc06be5cac7f35ba5bec008c12e3adf5bd4"
+hash = "fd510f7611ae4e1c048c6a8ab82c438dffaf3dd02fd94ba6ff3aca6c4daab9d0"
 
 [[files]]
 file = "config/justdirethings-server.toml"
@@ -555,7 +555,7 @@ metafile = true
 
 [[files]]
 file = "mods/projectfe-0.1.0.jar"
-hash = "c8551a09ff06d16f216b6e924c3ad5ae57f757d0fb2d60d2a3bc2207cc5e4228"
+hash = "3fb40401c9a2536f20cb2c277c630e85620b524289b7e43c1f27352dd23ddc1c"
 
 [[files]]
 file = "mods/projectnova-0.1.0.jar"
