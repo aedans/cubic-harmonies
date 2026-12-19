@@ -54,9 +54,10 @@ Basic batteries stop at 1,000 FE/t (`PRICING.md`), and one Large Energy Storage 
 or 152k with Acceptors, on tier-7 cores. Stored harmonics hold energy better than any battery, but a resonator only
 releases 100 to 400 FE/t, so the battery's job is delivering power fast, not holding it.
 
-- A pulse consumer like the Rangefinder Tuner, with one energy face, that needs far more FE/t than a basic battery
-  or a bare Large Storage gives, e.g. 30M FE at 80k FE/t. It could make the second Cube, or replace the Flight
-  augment's 500M FE.
+- The particle accelerator's portals and black holes now need it (`PRICING.md`): particles lose speed each tick,
+  so their speeds take 5,600 to 100,000 FE/t.
+- Maybe a pulse consumer like the Rangefinder Tuner, with one energy face, that needs far more FE/t than a basic
+  battery or a bare Large Storage gives. It could make the second Cube.
 
 ## Make more useful
 

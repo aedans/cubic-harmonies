@@ -54,8 +54,13 @@ The amounts players see are in tooltips; these are where they're set.
   default 10), and each recipe's speed is 9 × the square root of Oritech's, rounded to 10
   (`server_scripts/accelerator_speeds.js`). A craft then costs about 20 × Oritech's speed in FE: 10,000 for a diamond
   (speed 500, now 200) up to 300,000 for a Nether Star (15,000, now 1,100), in line with Oritech's other machines
-  (3,000 to 250,000 a craft). Oritech's own speeds cost 625,000 to 562,000,000 FE. The portal and black hole speeds
-  are unchanged.
+  (3,000 to 250,000 a craft). Oritech's own speeds cost 625,000 to 562,000,000 FE.
+  Each tick a particle loses 1/2,250 of its speed (ultracube-tweaks `particleSpeedLossDivisor`), so holding speed v
+  takes about v² / 2,250 FE/t, and less than that never gets there. Recipes need at most about 270 FE/t (two
+  particles at 550). The portal and black hole speeds are Oritech's, so they're what needs a big battery: a nether
+  portal (two particles at 2,500) about 5,600 FE/t, past a basic battery; an end portal (two at 5,000) about 22,000,
+  past a bare Large Energy Storage; a black hole (one at 15,000) about 100,000, a Large Storage with most of its
+  addons. Motors are each fed on their own, so many basic batteries spread around a ring could add up to as much.
 - Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
   at 10 FE/t and Elytra at 100 FE/s, `ultracube_tweaks-abilities-server.toml`.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
