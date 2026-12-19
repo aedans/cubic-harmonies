@@ -55,6 +55,18 @@ const craftsFor = levels => (Math.pow(9, levels) - 1) / 8
 const ticksFor = (machine, levels) =>
   Math.max(1, Math.round(craftsFor(levels) * fePerCraft(machine.compress) / FE_PER_TICK))
 
+// Where JEI draws each part of a recipe. MMR puts everything at (0, 0) on a 256x256 page unless
+// told otherwise, so the items cover the energy bar. The bar is 16x52, item slots 16x16 and the
+// arrow 22x16; each gets a pixel of border.
+const JEI = {
+  width: 96,
+  height: 54,
+  energy: { x: 0, y: 0 },
+  input: { x: 24, y: 18 },
+  progress: { x: 48, y: 18 },
+  output: { x: 76, y: 18 },
+}
+
 const formatFe = amount => String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
 
 // A 3x3x3 cube, bottom layer first: 23 Ludicrous buses on the many-blocks side, any bus on the
@@ -141,9 +153,12 @@ ServerEvents.recipes(event => {
         const low = `${Math.pow(9, run.levels)}x ${itemAt(source, run.low)}`
         const high = `1x ${itemAt(source, run.low + run.levels)}`
         event.recipes.modular_machinery_reborn.machine_recipe(machine.id, ticksFor(machine, run.levels))
-          .requireEnergyPerTick(FE_PER_TICK)
-          .requireItem(machine.compress ? low : high)
-          .produceItem(machine.compress ? high : low)
+          .width(JEI.width)
+          .height(JEI.height)
+          .progressData(ProgressData.create().x(JEI.progress.x).y(JEI.progress.y))
+          .requireEnergyPerTick(FE_PER_TICK, JEI.energy.x, JEI.energy.y)
+          .requireItem(machine.compress ? low : high, JEI.input.x, JEI.input.y)
+          .produceItem(machine.compress ? high : low, JEI.output.x, JEI.output.y)
           .id(`kubejs:${name}/${source.replace(':', '/')}/${run.low + (machine.compress ? 0 : run.levels)}`)
       })
     })
