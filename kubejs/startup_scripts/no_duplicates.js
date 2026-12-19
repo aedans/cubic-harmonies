@@ -87,6 +87,8 @@ global.duplicates = [
   // Cognition's Experience Obelisk, which also mends from stored XP
   'sophisticatedbackpacks:xp_pump_upgrade',
   'sophisticatedstorage:xp_pump_upgrade',
+  // Sophisticated Backpacks' Mob Catcher upgrade, in place of Just Dire Things' Creature Catcher
+  'justdirethings:creaturecatcher',
   // Sophisticated Backpacks, which store more once upgraded
   'projecte:white_alchemical_bag',
   'projecte:orange_alchemical_bag',
