@@ -89,21 +89,10 @@ global.duplicates = [
   'sophisticatedstorage:xp_pump_upgrade',
   // Sophisticated Backpacks' Mob Catcher upgrade, in place of Just Dire Things' Creature Catcher
   'justdirethings:creaturecatcher',
-  // Sophisticated Backpacks, which store more once upgraded
-  'projecte:white_alchemical_bag',
-  'projecte:orange_alchemical_bag',
-  'projecte:magenta_alchemical_bag',
-  'projecte:light_blue_alchemical_bag',
-  'projecte:yellow_alchemical_bag',
-  'projecte:lime_alchemical_bag',
-  'projecte:pink_alchemical_bag',
-  'projecte:gray_alchemical_bag',
-  'projecte:light_gray_alchemical_bag',
-  'projecte:cyan_alchemical_bag',
-  'projecte:purple_alchemical_bag',
-  'projecte:blue_alchemical_bag',
-  'projecte:brown_alchemical_bag',
-  'projecte:green_alchemical_bag',
-  'projecte:red_alchemical_bag',
-  'projecte:black_alchemical_bag',
+  // Sophisticated Backpacks' and Storage's Magnet upgrades, in place of the Alchemical Bags'
+  // item collection
+  'sophisticatedbackpacks:magnet_upgrade',
+  'sophisticatedbackpacks:advanced_magnet_upgrade',
+  'sophisticatedstorage:magnet_upgrade',
+  'sophisticatedstorage:advanced_magnet_upgrade',
 ]
