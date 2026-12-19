@@ -141,10 +141,12 @@ worth more.
 | Item | From | EMC |
 |---|---|---|
 | Time Crystal | A Budding Time Crystal's cluster: about 22¾ minutes of growth (1 in 5 random ticks grows a bud a step, 4 steps a cluster) and breaking it, for 1 crystal | 4,575 |
+| Amethyst Cluster | Budding Amethyst, grown and broken the same way. Priced as grown, not by its shards: Fortune III gets at most 16 (512 EMC), so condensing clusters to break makes no EMC | 4,575 |
+| Fluxite | An Amethyst Cluster through Oritech's Enderic Laser, which spends 1,024 FE × hardness^0.5 to break a block: 1,254 FE for a cluster, 629 EMC with its 10 ticks | ~5,200 |
 
 Priced so a player can buy crystals with the Cube's FE instead of running the farm: it's their call what to farm.
 
-Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst clusters and buds,
+Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst buds,
 gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the
 Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 

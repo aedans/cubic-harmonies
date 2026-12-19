@@ -250,7 +250,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "4d9f4462842acad77af2d68388c01cbfc5194c20c2bd4968303274129ad9cba8"
+hash = "f85a5bd23ac8ea06aee1008751067952d21e5e5b1743a8d350fe7c7fecfb5230"
 
 [[files]]
 file = "kubejs/data/ultracube/recipe/obsidian_from_buckets.json"
@@ -608,7 +608,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "06665ca9516a4492e328d470ff878770a50ef8fd4cd701687e40b35eac2a8a49"
+hash = "04e3d9d86b69bf4399c14951e210e7c00f7906b7eb87166b7d3e4bccd25b8514"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
