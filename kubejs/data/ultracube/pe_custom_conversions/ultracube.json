@@ -328,7 +328,7 @@
       ]
     },
     "metamorphosis": {
-      "comment": "Molecular Metamorpher recipes, with their XP cost in points",
+      "comment": "Molecular Metamorpher recipes, with their XP cost in points. Transforming recipes take a Transforming Focus, which breaks after 512 uses, so they're priced per 512. Only the ones making an item ProjectE doesn't price are here: the rest cost more XP than their item is worth.",
       "conversions": [
         {
           "ingredients": [
@@ -549,6 +549,52 @@
           "output": {
             "type": "projecte:item",
             "id": "cognition:transforming_focus"
+          }
+        },
+        {
+          "count": 512,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:amethyst_block",
+              "amount": 512
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:transforming_focus"
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 714240
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:budding_amethyst"
+          }
+        },
+        {
+          "count": 512,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:grass_block",
+              "amount": 512
+            },
+            {
+              "type": "projecte:item",
+              "id": "cognition:transforming_focus"
+            },
+            {
+              "type": "projecte:fake",
+              "description": "xp_point",
+              "amount": 81920
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:farmland"
           }
         }
       ]

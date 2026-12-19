@@ -154,8 +154,11 @@ An XP point is priced by an infected bookshelf, above. Cognitium holds 20 mB a p
 | Mending Neurogel | ~836 each, repairing at least 320 durability (about 5 FE a point) |
 | Primordial Assembly | ~14,990 |
 | Forgotten Dust | 64, set by hand: it only drops from decaying bookshelves |
+| Budding Amethyst | ~9,170: an amethyst block and 1,395 points through a Transforming Focus (512 uses) |
+| Farmland | ~1,040: a grass block and 160 points the same way |
 
-Infected bookshelves are worth the shelf they came from, and Nutrient Agar is worth Fluorescent Agar.
+Infected bookshelves are worth the shelf they came from, and Nutrient Agar is worth Fluorescent Agar. The
+Metamorpher's other transforming recipes make items ProjectE already prices, for more XP than they're worth.
 
 ### Drops
 
