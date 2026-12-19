@@ -1,0 +1,165 @@
+{
+  "comment": "Colored blocks ProjectE's colors file leaves out.",
+  "transmutations": [
+    {
+      "origin": "minecraft:white_glazed_terracotta",
+      "result": "minecraft:orange_glazed_terracotta",
+      "alt_result": "minecraft:black_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:orange_glazed_terracotta",
+      "result": "minecraft:magenta_glazed_terracotta",
+      "alt_result": "minecraft:white_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:magenta_glazed_terracotta",
+      "result": "minecraft:light_blue_glazed_terracotta",
+      "alt_result": "minecraft:orange_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:light_blue_glazed_terracotta",
+      "result": "minecraft:yellow_glazed_terracotta",
+      "alt_result": "minecraft:magenta_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:yellow_glazed_terracotta",
+      "result": "minecraft:lime_glazed_terracotta",
+      "alt_result": "minecraft:light_blue_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:lime_glazed_terracotta",
+      "result": "minecraft:pink_glazed_terracotta",
+      "alt_result": "minecraft:yellow_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:pink_glazed_terracotta",
+      "result": "minecraft:gray_glazed_terracotta",
+      "alt_result": "minecraft:lime_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:gray_glazed_terracotta",
+      "result": "minecraft:light_gray_glazed_terracotta",
+      "alt_result": "minecraft:pink_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:light_gray_glazed_terracotta",
+      "result": "minecraft:cyan_glazed_terracotta",
+      "alt_result": "minecraft:gray_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:cyan_glazed_terracotta",
+      "result": "minecraft:purple_glazed_terracotta",
+      "alt_result": "minecraft:light_gray_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:purple_glazed_terracotta",
+      "result": "minecraft:blue_glazed_terracotta",
+      "alt_result": "minecraft:cyan_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:blue_glazed_terracotta",
+      "result": "minecraft:brown_glazed_terracotta",
+      "alt_result": "minecraft:purple_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:brown_glazed_terracotta",
+      "result": "minecraft:green_glazed_terracotta",
+      "alt_result": "minecraft:blue_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:green_glazed_terracotta",
+      "result": "minecraft:red_glazed_terracotta",
+      "alt_result": "minecraft:brown_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:red_glazed_terracotta",
+      "result": "minecraft:black_glazed_terracotta",
+      "alt_result": "minecraft:green_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:black_glazed_terracotta",
+      "result": "minecraft:white_glazed_terracotta",
+      "alt_result": "minecraft:red_glazed_terracotta"
+    },
+    {
+      "origin": "minecraft:white_candle",
+      "result": "minecraft:orange_candle",
+      "alt_result": "minecraft:black_candle"
+    },
+    {
+      "origin": "minecraft:orange_candle",
+      "result": "minecraft:magenta_candle",
+      "alt_result": "minecraft:white_candle"
+    },
+    {
+      "origin": "minecraft:magenta_candle",
+      "result": "minecraft:light_blue_candle",
+      "alt_result": "minecraft:orange_candle"
+    },
+    {
+      "origin": "minecraft:light_blue_candle",
+      "result": "minecraft:yellow_candle",
+      "alt_result": "minecraft:magenta_candle"
+    },
+    {
+      "origin": "minecraft:yellow_candle",
+      "result": "minecraft:lime_candle",
+      "alt_result": "minecraft:light_blue_candle"
+    },
+    {
+      "origin": "minecraft:lime_candle",
+      "result": "minecraft:pink_candle",
+      "alt_result": "minecraft:yellow_candle"
+    },
+    {
+      "origin": "minecraft:pink_candle",
+      "result": "minecraft:gray_candle",
+      "alt_result": "minecraft:lime_candle"
+    },
+    {
+      "origin": "minecraft:gray_candle",
+      "result": "minecraft:light_gray_candle",
+      "alt_result": "minecraft:pink_candle"
+    },
+    {
+      "origin": "minecraft:light_gray_candle",
+      "result": "minecraft:cyan_candle",
+      "alt_result": "minecraft:gray_candle"
+    },
+    {
+      "origin": "minecraft:cyan_candle",
+      "result": "minecraft:purple_candle",
+      "alt_result": "minecraft:light_gray_candle"
+    },
+    {
+      "origin": "minecraft:purple_candle",
+      "result": "minecraft:blue_candle",
+      "alt_result": "minecraft:cyan_candle"
+    },
+    {
+      "origin": "minecraft:blue_candle",
+      "result": "minecraft:brown_candle",
+      "alt_result": "minecraft:purple_candle"
+    },
+    {
+      "origin": "minecraft:brown_candle",
+      "result": "minecraft:green_candle",
+      "alt_result": "minecraft:blue_candle"
+    },
+    {
+      "origin": "minecraft:green_candle",
+      "result": "minecraft:red_candle",
+      "alt_result": "minecraft:brown_candle"
+    },
+    {
+      "origin": "minecraft:red_candle",
+      "result": "minecraft:black_candle",
+      "alt_result": "minecraft:green_candle"
+    },
+    {
+      "origin": "minecraft:black_candle",
+      "result": "minecraft:white_candle",
+      "alt_result": "minecraft:red_candle"
+    }
+  ]
+}

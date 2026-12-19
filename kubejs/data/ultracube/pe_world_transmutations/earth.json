@@ -1,0 +1,118 @@
+{
+  "comment": "Soils, ice and ores. Ores only swap the stone around them, never which ore they are.",
+  "transmutations": [
+    {
+      "origin": "minecraft:coarse_dirt",
+      "result": "minecraft:rooted_dirt",
+      "alt_result": "minecraft:moss_block"
+    },
+    {
+      "origin": "minecraft:rooted_dirt",
+      "result": "minecraft:podzol",
+      "alt_result": "minecraft:coarse_dirt"
+    },
+    {
+      "origin": "minecraft:podzol",
+      "result": "minecraft:mycelium",
+      "alt_result": "minecraft:rooted_dirt"
+    },
+    {
+      "origin": "minecraft:mycelium",
+      "result": "minecraft:moss_block",
+      "alt_result": "minecraft:podzol"
+    },
+    {
+      "origin": "minecraft:moss_block",
+      "result": "minecraft:coarse_dirt",
+      "alt_result": "minecraft:mycelium"
+    },
+    {
+      "origin": "minecraft:packed_ice",
+      "result": "minecraft:blue_ice"
+    },
+    {
+      "origin": "minecraft:blue_ice",
+      "result": "minecraft:packed_ice"
+    },
+    {
+      "origin": "minecraft:coal_ore",
+      "result": "minecraft:deepslate_coal_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_coal_ore",
+      "result": "minecraft:coal_ore"
+    },
+    {
+      "origin": "minecraft:copper_ore",
+      "result": "minecraft:deepslate_copper_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_copper_ore",
+      "result": "minecraft:copper_ore"
+    },
+    {
+      "origin": "minecraft:iron_ore",
+      "result": "minecraft:deepslate_iron_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_iron_ore",
+      "result": "minecraft:iron_ore"
+    },
+    {
+      "origin": "minecraft:gold_ore",
+      "result": "minecraft:deepslate_gold_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_gold_ore",
+      "result": "minecraft:gold_ore"
+    },
+    {
+      "origin": "minecraft:redstone_ore",
+      "result": "minecraft:deepslate_redstone_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_redstone_ore",
+      "result": "minecraft:redstone_ore"
+    },
+    {
+      "origin": "minecraft:lapis_ore",
+      "result": "minecraft:deepslate_lapis_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_lapis_ore",
+      "result": "minecraft:lapis_ore"
+    },
+    {
+      "origin": "minecraft:diamond_ore",
+      "result": "minecraft:deepslate_diamond_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_diamond_ore",
+      "result": "minecraft:diamond_ore"
+    },
+    {
+      "origin": "minecraft:emerald_ore",
+      "result": "minecraft:deepslate_emerald_ore"
+    },
+    {
+      "origin": "minecraft:deepslate_emerald_ore",
+      "result": "minecraft:emerald_ore"
+    },
+    {
+      "origin": "oritech:nickel_ore",
+      "result": "oritech:deepslate_nickel_ore"
+    },
+    {
+      "origin": "oritech:deepslate_nickel_ore",
+      "result": "oritech:nickel_ore"
+    },
+    {
+      "origin": "oritech:deepslate_platinum_ore",
+      "result": "oritech:endstone_platinum_ore"
+    },
+    {
+      "origin": "oritech:endstone_platinum_ore",
+      "result": "oritech:deepslate_platinum_ore"
+    }
+  ]
+}

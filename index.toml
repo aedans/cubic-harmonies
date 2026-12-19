@@ -253,6 +253,26 @@ file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
 hash = "85eb56775e4688b34494e0f4d3a93ee445c6db7c8011ce377aff79d147fd7f8d"
 
 [[files]]
+file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
+hash = "5eabb014f50ca75ffeeb024303b2c4fc1fcedb97101b59bc8669a7cb10023eda"
+
+[[files]]
+file = "kubejs/data/ultracube/pe_world_transmutations/earth.json"
+hash = "ca79dfff16ec37db8444b56a7c26ecfaa042b2f227f08d6a47152466a092cf5f"
+
+[[files]]
+file = "kubejs/data/ultracube/pe_world_transmutations/oritech.json"
+hash = "0a1e71650a0864bf097291a9cb5d672b7c6a7d11b116b956bc653f3639481f57"
+
+[[files]]
+file = "kubejs/data/ultracube/pe_world_transmutations/plants.json"
+hash = "74079b44cb7f0deeac03bc00da126277d97c41dc3ab8d9cb53086722adf143ff"
+
+[[files]]
+file = "kubejs/data/ultracube/pe_world_transmutations/stone.json"
+hash = "13ab3811138b89ad09a623b211681df239236b5a6be15bbebb2317f1a0336827"
+
+[[files]]
 file = "kubejs/data/ultracube/recipe/obsidian_from_buckets.json"
 hash = "8ae2b6d384df8b966b60048bd26d4d832ea689687e6c73607924e759aa8db047"
 

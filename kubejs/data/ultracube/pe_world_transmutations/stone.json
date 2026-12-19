@@ -1,0 +1,283 @@
+{
+  "comment": "Stone the default transmutations leave out: deepslate, the cave stones, basalt and the bricks' worn and carved forms.",
+  "transmutations": [
+    {
+      "origin": "minecraft:deepslate",
+      "result": "minecraft:cobbled_deepslate"
+    },
+    {
+      "origin": "minecraft:cobbled_deepslate",
+      "result": "minecraft:deepslate"
+    },
+    {
+      "origin": "minecraft:tuff",
+      "result": "minecraft:calcite",
+      "alt_result": "minecraft:dripstone_block"
+    },
+    {
+      "origin": "minecraft:calcite",
+      "result": "minecraft:dripstone_block",
+      "alt_result": "minecraft:tuff"
+    },
+    {
+      "origin": "minecraft:dripstone_block",
+      "result": "minecraft:tuff",
+      "alt_result": "minecraft:calcite"
+    },
+    {
+      "origin": "minecraft:blackstone",
+      "result": "minecraft:basalt",
+      "alt_result": "minecraft:smooth_basalt"
+    },
+    {
+      "origin": "minecraft:basalt",
+      "result": "minecraft:smooth_basalt",
+      "alt_result": "minecraft:blackstone"
+    },
+    {
+      "origin": "minecraft:smooth_basalt",
+      "result": "minecraft:blackstone",
+      "alt_result": "minecraft:basalt"
+    },
+    {
+      "origin": "minecraft:polished_granite",
+      "result": "minecraft:polished_diorite",
+      "alt_result": "minecraft:polished_andesite"
+    },
+    {
+      "origin": "minecraft:polished_diorite",
+      "result": "minecraft:polished_andesite",
+      "alt_result": "minecraft:polished_granite"
+    },
+    {
+      "origin": "minecraft:polished_andesite",
+      "result": "minecraft:polished_granite",
+      "alt_result": "minecraft:polished_diorite"
+    },
+    {
+      "origin": "minecraft:stone_bricks",
+      "result": "minecraft:mossy_stone_bricks",
+      "alt_result": "minecraft:chiseled_stone_bricks"
+    },
+    {
+      "origin": "minecraft:mossy_stone_bricks",
+      "result": "minecraft:cracked_stone_bricks",
+      "alt_result": "minecraft:stone_bricks"
+    },
+    {
+      "origin": "minecraft:cracked_stone_bricks",
+      "result": "minecraft:chiseled_stone_bricks",
+      "alt_result": "minecraft:mossy_stone_bricks"
+    },
+    {
+      "origin": "minecraft:chiseled_stone_bricks",
+      "result": "minecraft:stone_bricks",
+      "alt_result": "minecraft:cracked_stone_bricks"
+    },
+    {
+      "origin": "minecraft:mossy_cobblestone",
+      "result": "minecraft:cobblestone"
+    },
+    {
+      "origin": "minecraft:deepslate_bricks",
+      "result": "minecraft:cracked_deepslate_bricks",
+      "alt_result": "minecraft:polished_deepslate"
+    },
+    {
+      "origin": "minecraft:cracked_deepslate_bricks",
+      "result": "minecraft:deepslate_tiles",
+      "alt_result": "minecraft:deepslate_bricks"
+    },
+    {
+      "origin": "minecraft:deepslate_tiles",
+      "result": "minecraft:cracked_deepslate_tiles",
+      "alt_result": "minecraft:cracked_deepslate_bricks"
+    },
+    {
+      "origin": "minecraft:cracked_deepslate_tiles",
+      "result": "minecraft:chiseled_deepslate",
+      "alt_result": "minecraft:deepslate_tiles"
+    },
+    {
+      "origin": "minecraft:chiseled_deepslate",
+      "result": "minecraft:polished_deepslate",
+      "alt_result": "minecraft:cracked_deepslate_tiles"
+    },
+    {
+      "origin": "minecraft:polished_deepslate",
+      "result": "minecraft:deepslate_bricks",
+      "alt_result": "minecraft:chiseled_deepslate"
+    },
+    {
+      "origin": "minecraft:tuff_bricks",
+      "result": "minecraft:chiseled_tuff_bricks",
+      "alt_result": "minecraft:chiseled_tuff"
+    },
+    {
+      "origin": "minecraft:chiseled_tuff_bricks",
+      "result": "minecraft:polished_tuff",
+      "alt_result": "minecraft:tuff_bricks"
+    },
+    {
+      "origin": "minecraft:polished_tuff",
+      "result": "minecraft:chiseled_tuff",
+      "alt_result": "minecraft:chiseled_tuff_bricks"
+    },
+    {
+      "origin": "minecraft:chiseled_tuff",
+      "result": "minecraft:tuff_bricks",
+      "alt_result": "minecraft:polished_tuff"
+    },
+    {
+      "origin": "minecraft:nether_bricks",
+      "result": "minecraft:cracked_nether_bricks",
+      "alt_result": "minecraft:red_nether_bricks"
+    },
+    {
+      "origin": "minecraft:cracked_nether_bricks",
+      "result": "minecraft:chiseled_nether_bricks",
+      "alt_result": "minecraft:nether_bricks"
+    },
+    {
+      "origin": "minecraft:chiseled_nether_bricks",
+      "result": "minecraft:red_nether_bricks",
+      "alt_result": "minecraft:cracked_nether_bricks"
+    },
+    {
+      "origin": "minecraft:red_nether_bricks",
+      "result": "minecraft:nether_bricks",
+      "alt_result": "minecraft:chiseled_nether_bricks"
+    },
+    {
+      "origin": "minecraft:polished_blackstone",
+      "result": "minecraft:polished_blackstone_bricks",
+      "alt_result": "minecraft:chiseled_polished_blackstone"
+    },
+    {
+      "origin": "minecraft:polished_blackstone_bricks",
+      "result": "minecraft:cracked_polished_blackstone_bricks",
+      "alt_result": "minecraft:polished_blackstone"
+    },
+    {
+      "origin": "minecraft:cracked_polished_blackstone_bricks",
+      "result": "minecraft:chiseled_polished_blackstone",
+      "alt_result": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "origin": "minecraft:chiseled_polished_blackstone",
+      "result": "minecraft:polished_blackstone",
+      "alt_result": "minecraft:cracked_polished_blackstone_bricks"
+    },
+    {
+      "origin": "minecraft:smooth_sandstone",
+      "result": "minecraft:cut_sandstone",
+      "alt_result": "minecraft:chiseled_sandstone"
+    },
+    {
+      "origin": "minecraft:cut_sandstone",
+      "result": "minecraft:chiseled_sandstone",
+      "alt_result": "minecraft:smooth_sandstone"
+    },
+    {
+      "origin": "minecraft:chiseled_sandstone",
+      "result": "minecraft:smooth_sandstone",
+      "alt_result": "minecraft:cut_sandstone"
+    },
+    {
+      "origin": "minecraft:red_sandstone",
+      "result": "minecraft:smooth_red_sandstone",
+      "alt_result": "minecraft:chiseled_red_sandstone"
+    },
+    {
+      "origin": "minecraft:smooth_red_sandstone",
+      "result": "minecraft:cut_red_sandstone",
+      "alt_result": "minecraft:red_sandstone"
+    },
+    {
+      "origin": "minecraft:cut_red_sandstone",
+      "result": "minecraft:chiseled_red_sandstone",
+      "alt_result": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "origin": "minecraft:chiseled_red_sandstone",
+      "result": "minecraft:red_sandstone",
+      "alt_result": "minecraft:cut_red_sandstone"
+    },
+    {
+      "origin": "minecraft:red_sand",
+      "result": "minecraft:sand"
+    },
+    {
+      "origin": "minecraft:quartz_block",
+      "result": "minecraft:quartz_bricks",
+      "alt_result": "minecraft:smooth_quartz"
+    },
+    {
+      "origin": "minecraft:quartz_bricks",
+      "result": "minecraft:chiseled_quartz_block",
+      "alt_result": "minecraft:quartz_block"
+    },
+    {
+      "origin": "minecraft:chiseled_quartz_block",
+      "result": "minecraft:quartz_pillar",
+      "alt_result": "minecraft:quartz_bricks"
+    },
+    {
+      "origin": "minecraft:quartz_pillar",
+      "result": "minecraft:smooth_quartz",
+      "alt_result": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "origin": "minecraft:smooth_quartz",
+      "result": "minecraft:quartz_block",
+      "alt_result": "minecraft:quartz_pillar"
+    },
+    {
+      "origin": "minecraft:prismarine",
+      "result": "minecraft:prismarine_bricks",
+      "alt_result": "minecraft:dark_prismarine"
+    },
+    {
+      "origin": "minecraft:prismarine_bricks",
+      "result": "minecraft:dark_prismarine",
+      "alt_result": "minecraft:prismarine"
+    },
+    {
+      "origin": "minecraft:dark_prismarine",
+      "result": "minecraft:prismarine",
+      "alt_result": "minecraft:prismarine_bricks"
+    },
+    {
+      "origin": "minecraft:purpur_block",
+      "result": "minecraft:purpur_pillar"
+    },
+    {
+      "origin": "minecraft:purpur_pillar",
+      "result": "minecraft:purpur_block"
+    },
+    {
+      "origin": "minecraft:end_stone",
+      "result": "minecraft:end_stone_bricks"
+    },
+    {
+      "origin": "minecraft:end_stone_bricks",
+      "result": "minecraft:end_stone"
+    },
+    {
+      "origin": "minecraft:mud",
+      "result": "minecraft:clay"
+    },
+    {
+      "origin": "minecraft:clay",
+      "result": "minecraft:mud"
+    },
+    {
+      "origin": "minecraft:packed_mud",
+      "result": "minecraft:mud_bricks"
+    },
+    {
+      "origin": "minecraft:mud_bricks",
+      "result": "minecraft:packed_mud"
+    }
+  ]
+}

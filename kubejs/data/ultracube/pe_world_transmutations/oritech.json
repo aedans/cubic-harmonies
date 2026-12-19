@@ -1,0 +1,65 @@
+{
+  "comment": "Oritech's platings. Carbon plating is left out: it has no EMC, so turning into it would cost only the flat fee.",
+  "transmutations": [
+    {
+      "origin": "oritech:iron_plating_block",
+      "result": "oritech:nickel_plating_block",
+      "alt_result": "oritech:machine_plating_block"
+    },
+    {
+      "origin": "oritech:nickel_plating_block",
+      "result": "oritech:machine_plating_block",
+      "alt_result": "oritech:iron_plating_block"
+    },
+    {
+      "origin": "oritech:machine_plating_block",
+      "result": "oritech:iron_plating_block",
+      "alt_result": "oritech:nickel_plating_block"
+    },
+    {
+      "origin": "oritech:iron_plating_slab",
+      "result": "oritech:nickel_plating_slab",
+      "alt_result": "oritech:machine_plating_slab"
+    },
+    {
+      "origin": "oritech:nickel_plating_slab",
+      "result": "oritech:machine_plating_slab",
+      "alt_result": "oritech:iron_plating_slab"
+    },
+    {
+      "origin": "oritech:machine_plating_slab",
+      "result": "oritech:iron_plating_slab",
+      "alt_result": "oritech:nickel_plating_slab"
+    },
+    {
+      "origin": "oritech:iron_plating_stairs",
+      "result": "oritech:nickel_plating_stairs",
+      "alt_result": "oritech:machine_plating_stairs"
+    },
+    {
+      "origin": "oritech:nickel_plating_stairs",
+      "result": "oritech:machine_plating_stairs",
+      "alt_result": "oritech:iron_plating_stairs"
+    },
+    {
+      "origin": "oritech:machine_plating_stairs",
+      "result": "oritech:iron_plating_stairs",
+      "alt_result": "oritech:nickel_plating_stairs"
+    },
+    {
+      "origin": "oritech:iron_plating_pressure_plate",
+      "result": "oritech:nickel_plating_pressure_plate",
+      "alt_result": "oritech:machine_plating_pressure_plate"
+    },
+    {
+      "origin": "oritech:nickel_plating_pressure_plate",
+      "result": "oritech:machine_plating_pressure_plate",
+      "alt_result": "oritech:iron_plating_pressure_plate"
+    },
+    {
+      "origin": "oritech:machine_plating_pressure_plate",
+      "result": "oritech:iron_plating_pressure_plate",
+      "alt_result": "oritech:nickel_plating_pressure_plate"
+    }
+  ]
+}

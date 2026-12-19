@@ -1,0 +1,332 @@
+{
+  "comment": "Flowers, mushrooms, crops and coral. Crops restart at their first stage.",
+  "transmutations": [
+    {
+      "origin": "minecraft:dandelion",
+      "result": "minecraft:poppy",
+      "alt_result": "minecraft:lily_of_the_valley"
+    },
+    {
+      "origin": "minecraft:poppy",
+      "result": "minecraft:blue_orchid",
+      "alt_result": "minecraft:dandelion"
+    },
+    {
+      "origin": "minecraft:blue_orchid",
+      "result": "minecraft:allium",
+      "alt_result": "minecraft:poppy"
+    },
+    {
+      "origin": "minecraft:allium",
+      "result": "minecraft:azure_bluet",
+      "alt_result": "minecraft:blue_orchid"
+    },
+    {
+      "origin": "minecraft:azure_bluet",
+      "result": "minecraft:red_tulip",
+      "alt_result": "minecraft:allium"
+    },
+    {
+      "origin": "minecraft:red_tulip",
+      "result": "minecraft:orange_tulip",
+      "alt_result": "minecraft:azure_bluet"
+    },
+    {
+      "origin": "minecraft:orange_tulip",
+      "result": "minecraft:white_tulip",
+      "alt_result": "minecraft:red_tulip"
+    },
+    {
+      "origin": "minecraft:white_tulip",
+      "result": "minecraft:pink_tulip",
+      "alt_result": "minecraft:orange_tulip"
+    },
+    {
+      "origin": "minecraft:pink_tulip",
+      "result": "minecraft:oxeye_daisy",
+      "alt_result": "minecraft:white_tulip"
+    },
+    {
+      "origin": "minecraft:oxeye_daisy",
+      "result": "minecraft:cornflower",
+      "alt_result": "minecraft:pink_tulip"
+    },
+    {
+      "origin": "minecraft:cornflower",
+      "result": "minecraft:lily_of_the_valley",
+      "alt_result": "minecraft:oxeye_daisy"
+    },
+    {
+      "origin": "minecraft:lily_of_the_valley",
+      "result": "minecraft:dandelion",
+      "alt_result": "minecraft:cornflower"
+    },
+    {
+      "origin": "minecraft:short_grass",
+      "result": "minecraft:fern"
+    },
+    {
+      "origin": "minecraft:fern",
+      "result": "minecraft:short_grass"
+    },
+    {
+      "origin": "minecraft:red_mushroom",
+      "result": "minecraft:brown_mushroom"
+    },
+    {
+      "origin": "minecraft:brown_mushroom",
+      "result": "minecraft:red_mushroom"
+    },
+    {
+      "origin": "minecraft:red_mushroom_block",
+      "result": "minecraft:brown_mushroom_block",
+      "alt_result": "minecraft:mushroom_stem"
+    },
+    {
+      "origin": "minecraft:brown_mushroom_block",
+      "result": "minecraft:mushroom_stem",
+      "alt_result": "minecraft:red_mushroom_block"
+    },
+    {
+      "origin": "minecraft:mushroom_stem",
+      "result": "minecraft:red_mushroom_block",
+      "alt_result": "minecraft:brown_mushroom_block"
+    },
+    {
+      "origin": "minecraft:azalea",
+      "result": "minecraft:flowering_azalea"
+    },
+    {
+      "origin": "minecraft:flowering_azalea",
+      "result": "minecraft:azalea"
+    },
+    {
+      "origin": "minecraft:azalea_leaves",
+      "result": "minecraft:flowering_azalea_leaves"
+    },
+    {
+      "origin": "minecraft:flowering_azalea_leaves",
+      "result": "minecraft:azalea_leaves"
+    },
+    {
+      "origin": "minecraft:wheat",
+      "result": "minecraft:carrots",
+      "alt_result": "minecraft:beetroots"
+    },
+    {
+      "origin": "minecraft:carrots",
+      "result": "minecraft:potatoes",
+      "alt_result": "minecraft:wheat"
+    },
+    {
+      "origin": "minecraft:potatoes",
+      "result": "minecraft:beetroots",
+      "alt_result": "minecraft:carrots"
+    },
+    {
+      "origin": "minecraft:beetroots",
+      "result": "minecraft:wheat",
+      "alt_result": "minecraft:potatoes"
+    },
+    {
+      "origin": "minecraft:tube_coral_block",
+      "result": "minecraft:brain_coral_block",
+      "alt_result": "minecraft:horn_coral_block"
+    },
+    {
+      "origin": "minecraft:brain_coral_block",
+      "result": "minecraft:bubble_coral_block",
+      "alt_result": "minecraft:tube_coral_block"
+    },
+    {
+      "origin": "minecraft:bubble_coral_block",
+      "result": "minecraft:fire_coral_block",
+      "alt_result": "minecraft:brain_coral_block"
+    },
+    {
+      "origin": "minecraft:fire_coral_block",
+      "result": "minecraft:horn_coral_block",
+      "alt_result": "minecraft:bubble_coral_block"
+    },
+    {
+      "origin": "minecraft:horn_coral_block",
+      "result": "minecraft:tube_coral_block",
+      "alt_result": "minecraft:fire_coral_block"
+    },
+    {
+      "origin": "minecraft:dead_tube_coral_block",
+      "result": "minecraft:dead_brain_coral_block",
+      "alt_result": "minecraft:dead_horn_coral_block"
+    },
+    {
+      "origin": "minecraft:dead_brain_coral_block",
+      "result": "minecraft:dead_bubble_coral_block",
+      "alt_result": "minecraft:dead_tube_coral_block"
+    },
+    {
+      "origin": "minecraft:dead_bubble_coral_block",
+      "result": "minecraft:dead_fire_coral_block",
+      "alt_result": "minecraft:dead_brain_coral_block"
+    },
+    {
+      "origin": "minecraft:dead_fire_coral_block",
+      "result": "minecraft:dead_horn_coral_block",
+      "alt_result": "minecraft:dead_bubble_coral_block"
+    },
+    {
+      "origin": "minecraft:dead_horn_coral_block",
+      "result": "minecraft:dead_tube_coral_block",
+      "alt_result": "minecraft:dead_fire_coral_block"
+    },
+    {
+      "origin": "minecraft:tube_coral",
+      "result": "minecraft:brain_coral",
+      "alt_result": "minecraft:horn_coral"
+    },
+    {
+      "origin": "minecraft:brain_coral",
+      "result": "minecraft:bubble_coral",
+      "alt_result": "minecraft:tube_coral"
+    },
+    {
+      "origin": "minecraft:bubble_coral",
+      "result": "minecraft:fire_coral",
+      "alt_result": "minecraft:brain_coral"
+    },
+    {
+      "origin": "minecraft:fire_coral",
+      "result": "minecraft:horn_coral",
+      "alt_result": "minecraft:bubble_coral"
+    },
+    {
+      "origin": "minecraft:horn_coral",
+      "result": "minecraft:tube_coral",
+      "alt_result": "minecraft:fire_coral"
+    },
+    {
+      "origin": "minecraft:dead_tube_coral",
+      "result": "minecraft:dead_brain_coral",
+      "alt_result": "minecraft:dead_horn_coral"
+    },
+    {
+      "origin": "minecraft:dead_brain_coral",
+      "result": "minecraft:dead_bubble_coral",
+      "alt_result": "minecraft:dead_tube_coral"
+    },
+    {
+      "origin": "minecraft:dead_bubble_coral",
+      "result": "minecraft:dead_fire_coral",
+      "alt_result": "minecraft:dead_brain_coral"
+    },
+    {
+      "origin": "minecraft:dead_fire_coral",
+      "result": "minecraft:dead_horn_coral",
+      "alt_result": "minecraft:dead_bubble_coral"
+    },
+    {
+      "origin": "minecraft:dead_horn_coral",
+      "result": "minecraft:dead_tube_coral",
+      "alt_result": "minecraft:dead_fire_coral"
+    },
+    {
+      "origin": "minecraft:tube_coral_fan",
+      "result": "minecraft:brain_coral_fan",
+      "alt_result": "minecraft:horn_coral_fan"
+    },
+    {
+      "origin": "minecraft:brain_coral_fan",
+      "result": "minecraft:bubble_coral_fan",
+      "alt_result": "minecraft:tube_coral_fan"
+    },
+    {
+      "origin": "minecraft:bubble_coral_fan",
+      "result": "minecraft:fire_coral_fan",
+      "alt_result": "minecraft:brain_coral_fan"
+    },
+    {
+      "origin": "minecraft:fire_coral_fan",
+      "result": "minecraft:horn_coral_fan",
+      "alt_result": "minecraft:bubble_coral_fan"
+    },
+    {
+      "origin": "minecraft:horn_coral_fan",
+      "result": "minecraft:tube_coral_fan",
+      "alt_result": "minecraft:fire_coral_fan"
+    },
+    {
+      "origin": "minecraft:dead_tube_coral_fan",
+      "result": "minecraft:dead_brain_coral_fan",
+      "alt_result": "minecraft:dead_horn_coral_fan"
+    },
+    {
+      "origin": "minecraft:dead_brain_coral_fan",
+      "result": "minecraft:dead_bubble_coral_fan",
+      "alt_result": "minecraft:dead_tube_coral_fan"
+    },
+    {
+      "origin": "minecraft:dead_bubble_coral_fan",
+      "result": "minecraft:dead_fire_coral_fan",
+      "alt_result": "minecraft:dead_brain_coral_fan"
+    },
+    {
+      "origin": "minecraft:dead_fire_coral_fan",
+      "result": "minecraft:dead_horn_coral_fan",
+      "alt_result": "minecraft:dead_bubble_coral_fan"
+    },
+    {
+      "origin": "minecraft:dead_horn_coral_fan",
+      "result": "minecraft:dead_tube_coral_fan",
+      "alt_result": "minecraft:dead_fire_coral_fan"
+    },
+    {
+      "origin": "minecraft:tube_coral_wall_fan",
+      "result": "minecraft:brain_coral_wall_fan",
+      "alt_result": "minecraft:horn_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:brain_coral_wall_fan",
+      "result": "minecraft:bubble_coral_wall_fan",
+      "alt_result": "minecraft:tube_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:bubble_coral_wall_fan",
+      "result": "minecraft:fire_coral_wall_fan",
+      "alt_result": "minecraft:brain_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:fire_coral_wall_fan",
+      "result": "minecraft:horn_coral_wall_fan",
+      "alt_result": "minecraft:bubble_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:horn_coral_wall_fan",
+      "result": "minecraft:tube_coral_wall_fan",
+      "alt_result": "minecraft:fire_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:dead_tube_coral_wall_fan",
+      "result": "minecraft:dead_brain_coral_wall_fan",
+      "alt_result": "minecraft:dead_horn_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:dead_brain_coral_wall_fan",
+      "result": "minecraft:dead_bubble_coral_wall_fan",
+      "alt_result": "minecraft:dead_tube_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:dead_bubble_coral_wall_fan",
+      "result": "minecraft:dead_fire_coral_wall_fan",
+      "alt_result": "minecraft:dead_brain_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:dead_fire_coral_wall_fan",
+      "result": "minecraft:dead_horn_coral_wall_fan",
+      "alt_result": "minecraft:dead_bubble_coral_wall_fan"
+    },
+    {
+      "origin": "minecraft:dead_horn_coral_wall_fan",
+      "result": "minecraft:dead_tube_coral_wall_fan",
+      "alt_result": "minecraft:dead_fire_coral_wall_fan"
+    }
+  ]
+}
