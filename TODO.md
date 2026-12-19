@@ -85,6 +85,6 @@ had no other source, or no other renewable one.
     included (Nether Ore Saplings grow huge fungi). Still to decide:
     - Real textures for Ore Leaves, Nether Ore Leaves and both saplings (spruce leaves, warped wart, dead bush and
       warped fungus for now).
-    - Growth rate and pricing: a sapling grows in about 16 minutes like a vanilla one and has no EMC; a compressed
+    - Growth rate and pricing: a sapling grows in about 16 minutes like a vanilla one (bone meal speeds it) and has no EMC; a compressed
       ore below makes each tree 9^level richer.
 - Biome/Structure farmer multiblocks (w/ higher tier catalysts)
