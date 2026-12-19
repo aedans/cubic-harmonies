@@ -10,7 +10,7 @@ hash = "69d796aa353251e4c308b2ddccb0510d8ec11432a03a7bd73567cb326046d370"
 
 [[files]]
 file = "config/extendedcrafting-common.toml"
-hash = "1cdec97cae1adc28f9b32c21f0a3d02322f21947b3ab8bac0653197652d04a94"
+hash = "2a8fd9112e0a196bbd09e3a8a1c3cc2196b35f19c18f5f5a2bf7f2a9f6d1fe9a"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
@@ -42,7 +42,7 @@ hash = "f558d76a70b80e558f5442894ae357af7b8f7d552b8f2e81264ac47c1a5a1e3c"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "0bab21f041c90020832a941716500e59840361b6b1925e120c9bfb34216f6778"
+hash = "ac4fc184236b22e6ad38400bf9fa8c6b14259782243f16b0b981c1f230cf702b"
 
 [[files]]
 file = "config/soulshards/soulshards.json"
@@ -628,7 +628,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "04e3d9d86b69bf4399c14951e210e7c00f7906b7eb87166b7d3e4bccd25b8514"
+hash = "43ef79213cf4503b9b0ec188c31356bb8955fec256a856534427ba05133c9c0b"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"

@@ -84,6 +84,23 @@ The amounts players see are in tooltips; these are where they're set.
   Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
   block, Dark Matter Furnace 10 EMC/t, Red Matter Furnace 34 EMC/t.
 
+## Buffers
+
+Only battery blocks hold FE for other blocks to take: Just A Battery in a Battery Box, and Oritech's Large Energy
+Storage with its addons. A machine's buffer holds a few seconds of its work, or other blocks can't drain it, so it
+can't stand in for a battery.
+
+- Extended Crafting: every buffer 1,000 FE (the Auto Tables double each tier, to 8,000), for at most 50 FE/t of
+  work. Defaults were 80,000 to 10,000,000. `config/extendedcrafting-common.toml`.
+- Oritech's Accelerator Motor: 200,000 FE (default 5,000,000), one pass up to speed 20,000, and other blocks can't
+  drain it. `config/oritech-common.toml`; ultracube-tweaks `MachineOnlyEnergy`.
+- Oritech's Augment Station keeps its 500,000,000 FE, since research takes its whole cost at once, but other blocks
+  can't drain it (ultracube-tweaks `MachineOnlyEnergy`).
+- Oritech's Charger only charges items: it gives no FE out (default 5,000 FE/t).
+- Left as they are: Just Dire Things' machines (100,000 FE, hard-coded; drained no faster than a battery), Oritech's
+  processing machines (nothing can drain them), Modular Machinery's energy hatches, Tiered Furnaces, Pretty Pipes'
+  Logistics Core, ProjectFE's blocks (they hold only the pending job's price) and The Cube and resonators.
+
 ## Derived EMC values
 
 Recipes ProjectE can't read itself are mapped by ultracube-tweaks (its README, "EMC for every recipe"): an output is

@@ -435,7 +435,7 @@
 		maxEnergyInsertion = 10000
 		# Default: 5000
 		# Range: 0 ~ 9223372036854775807
-		maxEnergyExtraction = 5000
+		maxEnergyExtraction = 0
 		# Default: 0
 		# Range: > 0
 		energyPerTick = 0
@@ -536,7 +536,7 @@
 	#Accelerator motor RF storage capacity
 	# Default: 5000000
 	# Range: 0 ~ 9223372036854775807
-	acceleratorMotorRFCapacity = 5000000
+	acceleratorMotorRFCapacity = 200000
 	#Minimum collision energy to activate an end portal
 	# Default: 10000
 	# Range: > 0
