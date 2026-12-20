@@ -218,7 +218,7 @@ hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
 
 [[files]]
 file = "kubejs/assets/prettypipes/lang/en_us.json"
-hash = "d40c40006d88c2cbe6e6f4e8b3c519849c682dd5ac616797bb3650d9d2649470"
+hash = "94633e00cb3caecb833f6fb294479b9d7abb8e7bafec8913a578246b22f99957"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -243,6 +243,10 @@ hash = "faf7833a5e04ba0a81791a867e35787e02362a57bf2b23de82f809ef57974730"
 [[files]]
 file = "kubejs/client_scripts/no_wireless_energy.js"
 hash = "f9d2e8a7711ee40e85895c4b681df43a7752097766bcfb3d69f9eb215226f6a4"
+
+[[files]]
+file = "kubejs/client_scripts/pretty_pipes.js"
+hash = "07b934889804925e9dd5aaf6297b8bfa8dfcf56dd7ab215d0dfcae904597fd93"
 
 [[files]]
 file = "kubejs/client_scripts/the_cube_harmonics.js"
@@ -438,7 +442,7 @@ hash = "1a3a7d6358f1cc688510fbb34d21532d94d954d92494cc8a3b9ea4e0d3f377f6"
 
 [[files]]
 file = "kubejs/server_scripts/pretty_pipes.js"
-hash = "216a40678a921bd89416419d67e42183ff311c20cf4f5643a9f98766a2ad7ed3"
+hash = "83d1915c69c38c87e811d3c58ca5e8f41d78e8f98c6a0d1dcd9503a56c44080b"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -491,6 +495,10 @@ hash = "51005757709897d04d6fd3779565d3829cf6af464f24d5de1f00be91581cea9d"
 [[files]]
 file = "kubejs/startup_scripts/no_wireless_energy.js"
 hash = "b700aea638d6ec9a92c4909962081a4b8017352f33ba69f07db428694c6f93de"
+
+[[files]]
+file = "kubejs/startup_scripts/pretty_pipes.js"
+hash = "e3776cbc7e0ef08de2839295ba6f1e5b3ce5f093db22735a542c3894e52956eb"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
@@ -761,7 +769,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "fade34dce4ff4bb61d65bbda85fe32f9b986e35c625143b8cfee79bf05c14adb"
+hash = "626b497d8abca57a23f657cb455e9faa8b2242a3b315d739fe65874ba1bc2b7e"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"

@@ -72,9 +72,10 @@ The amounts players see are in tooltips; these are where they're set.
 - Pretty Pipes and Pretty Pipes: Fluids: each network's Logistics Core (Pretty Pipes' Pressurizer, renamed in
   `kubejs/assets/prettypipes/lang`) pays for the work the network makes the server do,
   in thousandths of an FE: 10 per item each tick it travels, 20 per inventory or tank tried for room, 5 per slot or
-  tank checked, and 20 per stop in the network (a pipe at an inventory or junction) for each item sent. A stack sent
-  40 pipes through a network of 30 stops is about 1.4 FE; an extractor searching a network of 100 chests for room
-  that isn't there about 15 FE a try.
+  tank checked, and 20 per stop in the network (a pipe at an inventory or junction) for each item sent. Every item
+  moves 1 block a second (Pretty Pipes' base speed; Speed Modules are removed and the Core speeds nothing up), so
+  travel is 0.2 FE a pipe per stack. A stack sent 40 pipes through a network of 30 stops is about 8.6 FE; an
+  extractor searching a network of 100 chests for room that isn't there about 15 FE a try.
   Nothing moves without FE.
   A Core's screen shows its network's FE/t over the last minute, split by kind of work over the last second and
   minute when hovering its energy bar.
