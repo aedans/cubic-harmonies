@@ -1,6 +1,7 @@
 // The Battery takes materials from Just Dire Things, Oritech and Railcraft: Ferricore from goo,
-// Electrum from a Foundry next to The Cube, and zinc, which only comes from Oritech's iron
-// processing.
+// Electrum, and zinc, which only comes from Oritech's iron processing. Oritech's Assembler
+// makes one from a Ferricore, an Electrum, a zinc and a redstone dust, saving an Electrum,
+// the copper and most of the redstone.
 
 ServerEvents.recipes(event => {
   event.remove({ id: 'justabattery:battery' })
@@ -11,4 +12,16 @@ ServerEvents.recipes(event => {
     c: '#c:ingots/copper',
     z: '#c:ingots/zinc',
   }).id('justabattery:battery')
+
+  event.custom({
+    type: 'oritech:assembler',
+    ingredients: [
+      { item: 'justdirethings:ferricore_ingot' },
+      { tag: 'c:ingots/electrum' },
+      { tag: 'c:ingots/zinc' },
+      { tag: 'c:dusts/redstone' },
+    ],
+    results: [{ id: 'justabattery:battery', count: 1 }],
+    time: 96,
+  }).id('ultracube:assembler/battery')
 })
