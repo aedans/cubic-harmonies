@@ -1,0 +1,134 @@
+# Ingredients
+
+What each mod has to offer other mods' recipes: the crafting materials it makes, and what it takes to make them. The
+point is to build key items (pipes, batteries, cages, loaders) from several mods at once, so the mods depend on
+each other.
+
+## Just Dire Things
+
+Goo turns a block into raw ore over time (`goospread`), and the raw ore smelts into the material. Tier 1 Goo is
+crafted from dirt, clay, sugar and rotten flesh.
+
+| Item | Made from |
+| --- | --- |
+| Ferricore Ingot | Iron block on Tier 1 Goo |
+| Upgrade Blank | 4 Ferricore |
+| Blazegold Ingot | Gold block on Tier 2 Goo |
+| Polymorphic Catalyst | Blazegold and nether wart |
+| Celestigem | Diamond block on Tier 3 Goo |
+| Eclipse Alloy Ingot | Netherite block on Tier 4 Goo |
+| Time Crystal | Budding amethyst on goo, then grown |
+| Coal T1 to T4 | Coal or charcoal block on goo, then each tier on the next goo |
+
+## Oritech
+
+Railcraft's Blast Furnace makes Oritech's steel too, without FE.
+
+| Item | Made from |
+| --- | --- |
+| Nickel Ingot | Nickel ore, smelted |
+| Silicon | Raw Silicon (quartz dust and sand), smelted |
+| Steel Ingot | Foundry: iron and coal dust; Railcraft's Blast Furnace: iron, with fuel |
+| Electrum Ingot | Foundry: gold and redstone |
+| Carbon Fibre Strands | Centrifuge: coal dust |
+| Magnetic Coil | Assembler: steel, 2 nickel, copper |
+| Motor | Assembler: steel, nickel, 2 Magnetic Coils |
+| Plastic Sheet | Centrifuge: Polymer Resin or Raw Biopolymer, with water |
+| Machine Plating | Assembler: 2 steel, copper, plastic |
+| Processing Unit | Assembler: plastic, carbon fibre, electrum, redstone |
+| Fluxite | Enderic Laser on an amethyst cluster |
+| Enderic Compound | Centrifuge: sculk; Pulverizer: ender pearls |
+| Adamant Ingot | Foundry: diamond and nickel |
+| Energite Ingot | Foundry: nickel and fluxite |
+| Flux Gate | Assembler: Processing Unit, 2 fluxite, platinum |
+| Duratium Ingot | Foundry: platinum and netherite |
+
+Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a Flux Gate instead.
+
+## ProjectE and ProjectNova
+
+| Item | Made from |
+| --- | --- |
+| Low Covalence Dust | 8 cobblestone and charcoal |
+| Medium Covalence Dust | Iron and redstone |
+| High Covalence Dust | Diamond and coal |
+| Alchemical Coal, Mobius and Aeternalis Fuel | 4 of the fuel below, with the Philosopher's Stone |
+| Iron Band | 8 iron and a lava bucket |
+| Nova Catalyst | TNT and Mobius Fuel |
+| Rejuvenation Catalyst (ProjectNova) | Nova Catalyst and 8 Repair Talismans |
+| Dark Matter | Aeternalis Fuel and a diamond block |
+| Red Matter | Dark Matter and Aeternalis Fuel |
+
+## Extended Crafting
+
+| Item | Made from |
+| --- | --- |
+| Black Iron Ingot | Iron and black dye |
+| Black Iron Slate | 2 Black Iron |
+| Redstone Ingot | Iron and redstone |
+| Ender Ingot | Iron and an ender pearl |
+| Luminessence | 2 glowstone, redstone, gunpowder |
+| Basic to Elite Components | Slate, Luminessence, iron and so on |
+| Crystaltine, Enhanced Ender | Higher tables |
+
+## Compress and Nether Cubed
+
+Compressed blocks of almost anything. Level 1 is a crafting table, levels 2 to 5 take Extended Crafting's Basic to
+Ultimate Tables, and 6 to 8 the Ultimate Table and the Compressor (`compress_tiers.js`). A compressed block is a
+good ingredient for anything that should scale with tier, like "a level-k block of whatever the key item is made
+of".
+
+Nether Cubed's portals use compressed obsidian, so the deeper nethers are another way to show progress.
+
+## Railcraft
+
+Its ores don't generate. Tin and zinc only come from Oritech's copper and iron processing, and Oritech's nickel and
+steel replace Railcraft's.
+
+| Item | Made from |
+| --- | --- |
+| Coal Coke | Coke Oven: coal (makes creosote too) |
+| Iron and Steel Plate | Rolling Machine: 4 ingots |
+| Steel Nugget | 1 steel ingot for 9 |
+| Invar Ingot | 2 iron and nickel |
+| Bronze Ingot | 3 copper and tin |
+| Brass Ingot | 3 copper and zinc |
+| Bushing Gear | 4 brass |
+| Iron and Steel Gear | 4 ingots around a Bushing Gear |
+| Rebar, Track Parts | Rolling Machine: bronze, iron or steel |
+| Signal, Receiver and Controller Circuits | Gold, lapis, redstone, slime, repeater, wool |
+
+## Soul Shards
+
+| Item | Made from |
+| --- | --- |
+| Vile Dust | Soul sand or soul soil, smelted |
+| Corrupted Essence | Lapis, redstone, 2 obsidian |
+| Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence |
+
+## Pretty Pipes
+
+| Item | Made from |
+| --- | --- |
+| Pipe | Redstone, 2 iron bars, glass, copper |
+| Blank Module | A pipe, 2 redstone, 2 stone slabs, 4 quartz |
+
+## Sophisticated
+
+| Item | Made from |
+| --- | --- |
+| Backpack Upgrade Base | 4 string, 4 iron, leather |
+| Storage Upgrade Base | 4 iron, 5 planks |
+
+## Modular Machinery Reborn
+
+| Item | Made from |
+| --- | --- |
+| Modularium | Gold, iron, redstone, glowstone |
+| Plain Casing | 4 Modularium and a redstone block |
+
+## Consumers only
+
+These export nothing useful, and they're the items to build from the tables above: Just A Battery, Battery Box,
+Pretty Pipes' Logistics Core, Soul Shards' Soul Cage and Railcraft's loaders. ultracube-tweaks has no materials yet;
+the Rangefinders, Rangefinder Tuner, coils and resonators still need recipes (`TODO.md`).
