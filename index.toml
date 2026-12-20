@@ -646,7 +646,7 @@ hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 
 [[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
-hash = "7d8ad49e70d2a1440a483de43d1dbe8ce901f3697064223c4471e56cec368cee"
+hash = "e29e123e86cdc68160b42a3c7ab6d7d345c847212968db27bb4c4f226593d0af"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
