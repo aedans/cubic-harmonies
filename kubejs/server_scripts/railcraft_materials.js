@@ -1,18 +1,18 @@
 // Removes every recipe that makes one of global.railcraftUnused, and its tags, so nothing
-// asking for an ore or ingot tag finds it.
+// asking for an ore or ingot tag finds it. Recipes that smelt one of its ores go too, since
+// tin and zinc ingots stay. KubeJS can't edit a recipe with an empty tag in it, so the
+// strengthened glass and void dust recipes that took saltpeter and ender dust are replaced
+// in data/railcraft/recipe, with quartz and Enderic Compound.
 
 ServerEvents.recipes(event => {
   global.railcraftUnused.forEach(id => {
     event.remove({ output: id })
     event.remove({ id: id })
   })
+  global.railcraftUnused.filter(id => /_ore$/.test(id)).forEach(id => event.remove({ input: id }))
 
-  // Strengthened glass is made with saltpeter dust. It takes quartz instead.
-  event.replaceInput({ output: /^railcraft:.*strengthened_glass$/ }, '#c:dusts/saltpeter', 'minecraft:quartz')
-
-  // Void dust is made with ender dust. It takes Oritech's Enderic Compound instead, which
-  // Oritech grinds from ender pearls.
-  event.replaceInput({ output: 'railcraft:void_dust' }, '#c:dusts/ender_pearl', 'oritech:enderic_compound')
+  // Railcraft's gunpowder is made from saltpeter, sulfur and charcoal dust
+  event.remove({ id: 'minecraft:gunpowder' })
 })
 
 ServerEvents.tags('item', event => {

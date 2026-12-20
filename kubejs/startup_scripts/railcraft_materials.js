@@ -51,8 +51,8 @@ global.railcraftUnused = [
   'railcraft:steel_ingot',
   'railcraft:steel_block',
   // The Crusher's. Oritech makes coal dust and, for the Void Chest, Enderic Compound from
-  // ender pearls; its Pulverizer and Fragmentor make Railcraft's obsidian dust
-  // (data/ultracube/recipe/oritech).
+  // ender pearls, which void dust takes in place of ender dust (data/railcraft/recipe); its
+  // Pulverizer and Fragmentor make Railcraft's obsidian dust (data/ultracube/recipe/oritech).
   'railcraft:coal_dust',
   'railcraft:charcoal_dust',
   'railcraft:ender_dust',
