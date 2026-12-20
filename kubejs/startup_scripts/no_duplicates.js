@@ -7,11 +7,6 @@ global.duplicates = [
   'justdirethings:itemcollector',
   // Just Dire Things' Time Wand, which speeds up one block at a time for Time Fluid
   'projecte:watch_of_flowing_time',
-  // Cognition's Experience Obelisk, which also collects orbs and stores XP as fluid, and its
-  // Cognitium bucket in place of Just Dire Things' XP fluid bucket
-  'projecte:mind_stone',
-  'justdirethings:experienceholder',
-  'justdirethings:xp_fluid_bucket',
   // Just Dire Things' Tier 2 Block Placer and Breaker, which pay FE per block. A row of
   // free Tier 1s would do the same job.
   'justdirethings:blockplacert1',
@@ -92,9 +87,6 @@ global.duplicates = [
   'sophisticatedbackpacks:advanced_pump_upgrade',
   'sophisticatedstorage:pump_upgrade',
   'sophisticatedstorage:advanced_pump_upgrade',
-  // Cognition's Experience Obelisk, which also mends from stored XP
-  'sophisticatedbackpacks:xp_pump_upgrade',
-  'sophisticatedstorage:xp_pump_upgrade',
   // Sophisticated Backpacks' Mob Catcher upgrade, in place of Just Dire Things' Creature Catcher
   'justdirethings:creaturecatcher',
   // Sophisticated Backpacks' and Storage's Magnet upgrades, in place of the Alchemical Bags'

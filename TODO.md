@@ -80,13 +80,23 @@ had no other source, or no other renewable one.
 - Totem of Undying: only Evokers dropped it, so there's no source left. Needs a recipe.
 - Allay: only found caged in pillager outposts and woodland mansions, so it's gone. Decide whether it needs a way back
   (e.g. a craftable or summonable one), or drop it.
-- Mending and the other enchantments librarians sold: now only from loot, fishing and trial vaults. Decide whether
-  they need another source.
 - Trial Explorer Map: only cartographers sold it. Explorer's Compass replaces it, but it finds every structure,
   including strongholds (skipping Eyes of Ender), ancient cities and end cities, for a cheap vanilla recipe. Balance
   it: blacklist structures in its config, give it a later-tier recipe, or both.
 - Emeralds: now only from ore and loot (every village chest holds 1 to 4), and used only by beacons and as EMC.
   Give them a real use, or leave them as EMC fodder.
+
+## Enchanting without XP
+
+There's no XP (No Experience), so Mending does nothing and the enchanting table and anvils are removed. Oritech's
+Enchanter, which spends souls, is the only way to enchant, and it comes late.
+
+- Craftable enchanted books for the enchantments that matter early, like Fortune, Silk Touch and Efficiency, maybe
+  in an Extended Crafting table, priced in EMC. Anvils need levels, so books go on through Oritech's Arcane Catalyst,
+  which applies books for souls. If that's too late too, make applying a book free some other way.
+- Budding Amethyst lost its EMC with Cognition's Molecular Metamorpher. Oritech's Assembler still makes it (two
+  amethyst, an Enderic Compound and an Overcharged Crystal), but ProjectE may not map that; check
+  `dump_missing_emc.js` and price it there if not.
 
 ## Misc
 

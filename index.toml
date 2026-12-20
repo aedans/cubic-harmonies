@@ -225,6 +225,10 @@ file = "kubejs/client_scripts/no_duplicates.js"
 hash = "98bd92c592182c1e2cf2181c4e33d0d80f13558f131fa6fb4ec3488ae1c23537"
 
 [[files]]
+file = "kubejs/client_scripts/no_experience.js"
+hash = "8f572427084f2d6698414c2121b51d7c6edd80dc1427474c4f5d6f88461dae2d"
+
+[[files]]
 file = "kubejs/client_scripts/no_generators.js"
 hash = "d2beb2d3d1c7124034cbb814e16c47579f20591c58a3ec329eb9c37bbf52fd70"
 
@@ -354,7 +358,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "366088576ec89e4d74229885aa517204cf6dfa7b361431b8b6bf48be71a3b672"
+hash = "a7a3147ce00dc3e81e1c0930e3ed944fb64a668db0f7fd9d31a9d083bfd61c0c"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
@@ -394,7 +398,7 @@ hash = "e176a748f3ad35c9a6d92544a5154580ad5ed2bfc058967ad02d01afa74460b7"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "a1a978f1d074b073bc2588f4b830fac37d6d508ea533980604362267e2810653"
+hash = "95e7eb481224f72881af38e663764dd28aea5256884ed6d4c19a7194ba4a8b46"
 
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
@@ -411,6 +415,10 @@ hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
 hash = "dd401ae2e66fef36000933d8d0cb6b59eb50e4f766fae417b385221bc5445165"
+
+[[files]]
+file = "kubejs/server_scripts/no_experience.js"
+hash = "cdf660d0d62557c861903e205255b5f24e54537c60594d39ba55da6fe248feaf"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -458,7 +466,11 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "3098a689792db13a2d912a137b0c0e19a786cc1f1be496a6249b79582421879c"
+hash = "22170423be73f6a8edd562c6f6c4f6538b8e341005d3d3a88d2fc459e4d1bbc0"
+
+[[files]]
+file = "kubejs/startup_scripts/no_experience.js"
+hash = "e1eeafcde7a511909cb6ec103c33226da83b2f3878f1e41b5f9f6a0c4cc31b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -524,11 +536,6 @@ metafile = true
 [[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
-metafile = true
-
-[[files]]
-file = "mods/cognition.pw.toml"
-hash = "29be56c3cca7e92fd0f90e8accf27391c99c5f8719816887a1124b2fe6776657"
 metafile = true
 
 [[files]]
@@ -636,6 +643,11 @@ hash = "8603d1535791c912dafccf7d165e21d0a50fc942dd02795848252c0ab12e97a9"
 metafile = true
 
 [[files]]
+file = "mods/lootjs.pw.toml"
+hash = "e42581d8eb65aa947dcbe6edb71b2082e84f31936b01f131758395d88dabc919"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
 metafile = true
@@ -658,6 +670,11 @@ metafile = true
 [[files]]
 file = "mods/nether_cubed-0.1.0.jar"
 hash = "952fb80da8d5e8e3a10fc89e110b31f257da5dc13f2890094b2add0f6c89d46a"
+
+[[files]]
+file = "mods/no-experience.pw.toml"
+hash = "66dd8760856c0b8d5b1ca51f246fe06967dd2798cecaf167b355b49200c4c140"
+metafile = true
 
 [[files]]
 file = "mods/oritech.pw.toml"

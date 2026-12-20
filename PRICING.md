@@ -26,8 +26,7 @@ Every derived price is built from these.
 | Scan | 10 FE | Sensor (Tier 2) |
 | Smelt an item | 200 FE (100 EMC) | Peltier Element at 1 FE/t, `config/tieredfurnaces-common.toml` |
 | A minute of waiting | 400 FE (200 EMC) | What a Time Wand spends to skip it, below. Counted in 3-second units of 10 EMC, since ProjectE rounds fractions down |
-| An XP point | 6 EMC | An infected bookshelf: the shelf (528 EMC), placing it (25) and about 16.7 minutes of spawns (3,333) for 600 points |
-| A point of durability | about 6 FE | Mending repairs 2 for an XP point |
+| A point of durability | about 7 FE | ProjectE's Repair Talisman mends 1 a second on each item, at the waiting rate. There's no XP (No Experience), so no Mending |
 | A kill | what the mob's common drops are worth | ProjectE's own drop values, like Gunpowder at 192 and Bones at 144, so a common mob's kill is worth roughly 150 to 200 EMC |
 
 ### Time
@@ -64,8 +63,8 @@ The amounts players see are in tooltips; these are where they're set.
 - Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
   at 10 FE/t and Elytra at 100 FE/s, `ultracube_tweaks-abilities-server.toml`.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
-  durability a block or item (`blockAbilityDurability`), about 13 FE at Mending rates, a quarter of the powered price.
-  A perk of the unpowered tier. Lava Repair is off, since one lava source repaired a whole tool.
+  durability a block or item (`blockAbilityDurability`), about 13 FE at the Repair Talisman's rate, a quarter of the
+  powered price. A perk of the unpowered tier. Lava Repair is off, since one lava source repaired a whole tool.
 - Extended Crafting: Auto Tables 10 FE/t for 20 ticks × tier (200 to 800 FE a craft) plus 5 FE per item pulled;
   Combination Crafting 50 FE/t; Quantum Compression 50 FE/t; Flux Alternators 10 FE/t each.
   `config/extendedcrafting-common.toml`.
@@ -140,26 +139,6 @@ it, breaking the ore, and the goo's wait.
 | Coal T3 | Coal Block T2 | 4 min | ~3,593 |
 | Coal T4 | Coal Block T3 | 4 min | ~9,482 |
 
-### Experience
-
-An XP point is priced by an infected bookshelf, above. Cognitium holds 20 mB a point (tagged `c:experience`). The Molecular Metamorpher's costs are in points.
-
-| Item | EMC |
-|---|---|
-| An XP point | 6 (6.48, which ProjectE rounds down) |
-| Bottle o' Enchanting | ~76 (glass bottle and 250 mB) |
-| Bucket of Cognitium | ~1,068 |
-| Fluorescent Jelly | ~127 |
-| Calcarine Matrix | ~1,330 |
-| Mending Neurogel | ~836 each, repairing at least 320 durability (about 5 FE a point) |
-| Primordial Assembly | ~14,990 |
-| Forgotten Dust | 64, set by hand: it only drops from decaying bookshelves |
-| Budding Amethyst | ~9,170: an amethyst block and 1,395 points through a Transforming Focus (512 uses) |
-| Farmland | ~1,040: a grass block and 160 points the same way |
-
-Infected bookshelves are worth the shelf they came from, and Nutrient Agar is worth Fluorescent Agar. The
-Metamorpher's other transforming recipes make items ProjectE already prices, for more XP than they're worth.
-
 ### Drops
 
 A rare drop is worth the rest of its mob's drops per kill, over its chance without Looting, so Looting makes a farm
@@ -205,12 +184,12 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 ## Removed for doing an FE job for free
 
 Kept in `startup_scripts/no_duplicates.js`, each with its reason: the Tier 1 Block Placer and Breaker, Simple
-Clicker, Simple Fluid Placer and Simple Swapper; Sophisticated's auto-smelting, auto-blasting, auto-smoking, pump and
-XP pump upgrades; and others replaced by a priced tool. FE sources outside The Cube are in
+Clicker, Simple Fluid Placer and Simple Swapper; Sophisticated's auto-smelting, auto-blasting, auto-smoking and pump
+upgrades; and others replaced by a priced tool. FE sources outside The Cube are in
 `startup_scripts/no_generators.js`, and FE transport in `startup_scripts/no_wireless_energy.js`. Sophisticated's
 compacting and compression upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`).
 
 ## Decisions
 
-- **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and bookshelves.
-  That's why XP is about 6.5 EMC a point rather than the bookshelf's 0.9.
+- **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding
+  crystals.
