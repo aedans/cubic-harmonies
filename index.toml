@@ -613,6 +613,10 @@ file = "kubejs/data/ultracube/recipe/oritech/pulverizer_obsidian_dust.json"
 hash = "c589b32eb9597a0fe14b9778d9fee00d5ec64ba2342f0f0ce8d5acadf1c1274d"
 
 [[files]]
+file = "kubejs/data/ultracube/recipe/rolling/iron_bars.json"
+hash = "7e14e5af7b39f00d85cd275f23b65536f9144b376609f48e1cf723228c78a690"
+
+[[files]]
 file = "kubejs/data/ultracube/recipe/water_bucket_from_ice.json"
 hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
 
@@ -622,11 +626,11 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "57ce1a95b7881da35badd3b6e4890bef767e8eb57124f9b8c35f6c57ab39d139"
+hash = "22d8435411d17c786501b3680fb8060b692307e53b9f741bde6a0c7c18c2238f"
 
 [[files]]
 file = "kubejs/server_scripts/battery_box.js"
-hash = "f7ea3abbaf725d234853ebc660cc886471edcd4e1f068074d086600540e66b83"
+hash = "88bd2443a49db27e8b5c6f344dae2052748769ca6431bd9953a7af25c2d6054f"
 
 [[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
@@ -650,7 +654,7 @@ hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 
 [[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
-hash = "41391a50ca1355a3f19cbf68e5a6fb102a1a9b2d47aac768b33951a7fe03f26e"
+hash = "bdc957eef5525eba31b3331c8d250ceca3db576e04b0b1de990b7c2c01c02588"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
@@ -683,6 +687,10 @@ hash = "83d1915c69c38c87e811d3c58ca5e8f41d78e8f98c6a0d1dcd9503a56c44080b"
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"
 hash = "0c724e308d2a18d9f05a92c2cd9968b5c06e9fa571d77bca9916a2ba6ab60e1c"
+
+[[files]]
+file = "kubejs/server_scripts/soul_shards.js"
+hash = "7848c05e5792791fa0a118854376b7ad2c47230d78950cecd8aaa37a489dfb32"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
