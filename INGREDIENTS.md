@@ -4,8 +4,9 @@ What each mod has to offer other mods' recipes: the crafting materials it makes,
 point is to build key items (pipes, batteries, cages, loaders) from several mods at once, so the mods depend on
 each other.
 
-Alloys, from any mod, are made from one of each metal in Oritech's Foundry, or from two of each in a crafting grid
-(`server_scripts/alloys.js`). Their rows name the two metals.
+Alloys are made from one of each metal in Oritech's Foundry, or from two of each in a crafting grid
+(`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name
+the two metals.
 
 ## Just Dire Things
 
