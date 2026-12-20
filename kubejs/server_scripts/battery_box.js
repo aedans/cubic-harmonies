@@ -1,0 +1,11 @@
+// The Battery Box takes materials from Railcraft and Extended Crafting: bronze plates, whose
+// tin pairs with the Battery's zinc, and Redstone Ingots around a repeater.
+
+ServerEvents.recipes(event => {
+  event.remove({ id: 'batterybox:battery_box' })
+  event.shaped('batterybox:battery_box', ['brb', 'rcr', 'brb'], {
+    b: '#c:plates/bronze',
+    r: 'extendedcrafting:redstone_ingot',
+    c: 'minecraft:repeater',
+  }).id('batterybox:battery_box')
+})
