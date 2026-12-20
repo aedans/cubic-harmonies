@@ -4,6 +4,9 @@ What each mod has to offer other mods' recipes: the crafting materials it makes,
 point is to build key items (pipes, batteries, cages, loaders) from several mods at once, so the mods depend on
 each other.
 
+Alloys, from any mod, are made from one of each metal in Oritech's Foundry, or from two of each in a crafting grid
+(`server_scripts/alloys.js`). Their rows name the two metals.
+
 ## Just Dire Things
 
 Goo turns a block into raw ore over time (`goospread`), and the raw ore smelts into the material. Tier 1 Goo is
@@ -28,8 +31,8 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | --- | --- |
 | Nickel Ingot | Nickel ore, smelted |
 | Silicon | Raw Silicon (quartz dust and sand), smelted |
-| Steel Ingot | Foundry: iron and coal dust; Railcraft's Blast Furnace: iron, with fuel |
-| Electrum Ingot | Foundry: gold and redstone |
+| Steel Ingot | Iron and coal; Railcraft's Blast Furnace: iron, with fuel |
+| Electrum Ingot | Gold and redstone |
 | Carbon Fibre Strands | Centrifuge: coal dust |
 | Magnetic Coil | Assembler: steel, 2 nickel, copper |
 | Motor | Assembler: steel, nickel, 2 Magnetic Coils |
@@ -38,10 +41,10 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Processing Unit | Assembler: plastic, carbon fibre, electrum, redstone |
 | Fluxite | Enderic Laser on an amethyst cluster |
 | Enderic Compound | Centrifuge: sculk; Pulverizer: ender pearls |
-| Adamant Ingot | Foundry: diamond and nickel |
-| Energite Ingot | Foundry: nickel and fluxite |
+| Adamant Ingot | Diamond and nickel |
+| Energite Ingot | Nickel and fluxite |
 | Flux Gate | Assembler: Processing Unit, 2 fluxite, platinum |
-| Duratium Ingot | Foundry: platinum and netherite |
+| Duratium Ingot | Platinum and netherite |
 
 Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a Flux Gate instead.
 
@@ -90,9 +93,9 @@ steel replace Railcraft's.
 | Coal Coke | Coke Oven: coal (makes creosote too) |
 | Iron and Steel Plate | Rolling Machine: 4 ingots |
 | Steel Nugget | 1 steel ingot for 9 |
-| Invar Ingot | 2 iron and nickel |
-| Bronze Ingot | 3 copper and tin |
-| Brass Ingot | 3 copper and zinc |
+| Invar Ingot | Iron and nickel |
+| Bronze Ingot | Copper and tin |
+| Brass Ingot | Copper and zinc |
 | Bushing Gear | 4 brass |
 | Iron and Steel Gear | 4 ingots around a Bushing Gear |
 | Rebar, Track Parts | Rolling Machine: bronze, iron or steel |

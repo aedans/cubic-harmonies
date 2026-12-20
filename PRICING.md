@@ -177,7 +177,7 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 |---|---|---|
 | Tin Ingot | A byproduct of Oritech's copper processing; ProjectE's own value is one Iron Ingot (256) | 252 |
 | Zinc Ingot | A byproduct of Oritech's iron processing, priced like tin | 252 |
-| Bronze and Brass Ingots | 1 Tin or Zinc and 3 Copper for 4, about 159 | 153 |
+| Bronze and Brass Ingots | 1 Tin or Zinc and 1 Copper in Oritech's Foundry, 380 (`server_scripts/alloys.js`) | 378 |
 
 Fixed on the `c:ingots` tags, rounded down to a multiple of 9 so nine nuggets cost exactly an ingot.
 
