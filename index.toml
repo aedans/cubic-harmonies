@@ -613,11 +613,6 @@ file = "kubejs/startup_scripts/the_cube_harmonics_quadrupoles.js"
 hash = "f4a1285293a001f2cc85b884ccf798fd39f78e7e59b65b515cbfce34e85756d3"
 
 [[files]]
-file = "mods/advanced-finders.pw.toml"
-hash = "f853439a1d0bef5b2e8c0ca942a7c79026b66464320f37f70989c6c74d6b247a"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
@@ -739,11 +734,6 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
-metafile = true
-
-[[files]]
-file = "mods/large-ore-deposits.pw.toml"
-hash = "8603d1535791c912dafccf7d165e21d0a50fc942dd02795848252c0ab12e97a9"
 metafile = true
 
 [[files]]

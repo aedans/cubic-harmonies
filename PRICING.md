@@ -46,9 +46,8 @@ The amounts players see are in tooltips; these are where they're set.
 - Just Dire Things' Tier 2 machines and Oritech's Pump: `ultracube_tweaks-server.toml`, the base prices above.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
   is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 14,000 FE, gets roughly 60 iron or 5 diamonds
-  from ordinary terrain, but 300 to 1,400 ores from a Large Ore Deposit. So a node sits between the two for common
-  ores, and about level with a deposit for diamonds, since rare nodes are about as rare. A drill makes at most one ore
-  a tick, which one Cube through an Enderic Laser just feeds. `config/oritech-common.toml`.
+  from ordinary terrain, where a drill gets 280 ores for the same FE. A drill makes at most one ore a tick, which one
+  Cube through an Enderic Laser just feeds. `config/oritech-common.toml`.
 - Oritech's particle accelerator: 1 FE per point of speed each time a particle passes a motor (`accelerationRFCost`,
   default 10), and each recipe's speed is 9 × the square root of Oritech's, rounded to 10
   (`server_scripts/accelerator_speeds.js`). A craft then costs about 20 × Oritech's speed in FE: 10,000 for a diamond

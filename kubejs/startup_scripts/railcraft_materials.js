@@ -3,8 +3,8 @@
 // sulfur, saltpeter and firestone have no source, and neither do the dusts only the Crusher
 // made. Oritech's nickel stands in for Railcraft's. Tin and zinc come only as byproducts of
 // Oritech's copper and iron processing (data/oritech/recipe), so their ores go too. Their
-// recipes and tags are removed in server_scripts/railcraft_materials.js, so Large Ore
-// Deposits and the Orest leave them out too, and they're hidden from JEI in
+// recipes and tags are removed in server_scripts/railcraft_materials.js, so the Orest
+// leaves them out too, and they're hidden from JEI in
 // client_scripts/railcraft_materials.js.
 
 global.railcraftUnused = [
