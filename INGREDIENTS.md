@@ -4,9 +4,9 @@ What each mod has to offer other mods' recipes: the crafting materials it makes,
 point is to build key items (pipes, batteries, cages, loaders) from several mods at once, so the mods depend on
 each other.
 
-Alloys are made from one of each metal in Oritech's Foundry, or from two of each in a crafting grid
-(`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name
-the two metals.
+Alloys are made from one of each metal in Oritech's Foundry, or from four of each in a crafting grid
+(`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name the two
+ingredients.
 
 ## Just Dire Things
 
@@ -32,8 +32,8 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | --- | --- |
 | Nickel Ingot | Nickel ore, smelted |
 | Silicon | Raw Silicon (quartz dust and sand), smelted |
-| Steel Ingot | Iron and coal; Railcraft's Blast Furnace: iron, with fuel |
-| Electrum Ingot | Gold and redstone |
+| Steel Ingot | Iron and Coal Coke; Railcraft's Blast Furnace: iron, with fuel |
+| Electrum Ingot | Blazegold and Redstone Ingots |
 | Carbon Fibre Strands | Centrifuge: coal dust |
 | Magnetic Coil | Assembler: steel, 2 nickel, copper |
 | Motor | Assembler: steel, nickel, 2 Magnetic Coils |
@@ -42,10 +42,10 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Processing Unit | Assembler: plastic, carbon fibre, electrum, redstone |
 | Fluxite | Enderic Laser on an amethyst cluster |
 | Enderic Compound | Centrifuge: sculk; Pulverizer: ender pearls |
-| Adamant Ingot | Diamond and nickel |
+| Adamant Ingot | Celestigem and Energite |
 | Energite Ingot | Nickel and fluxite |
 | Flux Gate | Assembler: Processing Unit, 2 fluxite, platinum |
-| Duratium Ingot | Platinum and netherite |
+| Duratium Ingot | Eclipse Alloy and Dark Matter; Atomic Forge: platinum and 2 Reinforced Carbon Sheets |
 
 Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a Flux Gate instead.
 
@@ -69,7 +69,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | --- | --- |
 | Black Iron Ingot | Iron and black dye |
 | Black Iron Slate | 2 Black Iron |
-| Redstone Ingot | Iron and redstone |
+| Redstone Ingot | Ferricore and redstone |
 | Ender Ingot | Iron and an ender pearl |
 | Luminessence | 2 glowstone, redstone, gunpowder |
 | Basic to Elite Components | Slate, Luminessence, iron and so on |
@@ -86,7 +86,7 @@ Nether Cubed's portals use compressed obsidian, so the deeper nethers are anothe
 
 ## Railcraft
 
-Its ores don't generate. Tin and zinc only come from Oritech's copper and iron processing, and Oritech's nickel and
+Its ores don't generate. Tin and zinc only come from Oritech's raw gold and raw copper processing, and Oritech's nickel and
 steel replace Railcraft's.
 
 | Item | Made from |
@@ -106,9 +106,9 @@ steel replace Railcraft's.
 
 | Item | Made from |
 | --- | --- |
-| Vile Dust | Soul sand or soul soil, smelted |
-| Corrupted Essence | Lapis, redstone, 2 obsidian |
-| Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence |
+| Vile Dust | Pulverizer or Fragmentor: double compressed soul sand or soul soil (Compress), or more compressed for more dust |
+| Corrupted Essence | Centrifuge: Luminessence in 250 mB of Polymorphic Fluid |
+| Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence; Assembler: one of each |
 
 ## Pretty Pipes
 

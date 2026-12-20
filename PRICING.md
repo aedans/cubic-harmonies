@@ -171,15 +171,18 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 |---|---|---|
 | Soul Shard | 4 Obsidian (256), 4 Blocks of Quartz (4,096), a Glowstone block (1,536) and a Diamond (8,192), placed in a 3×3 (9 × 25) and right-clicked with the Diamond (25) | 14,330 |
 
-### Railcraft's metals
+### Railcraft's metals and coke
 
 | Item | From | EMC |
 |---|---|---|
-| Tin Ingot | A byproduct of Oritech's copper processing; ProjectE's own value is one Iron Ingot (256) | 252 |
-| Zinc Ingot | A byproduct of Oritech's iron processing, priced like tin | 252 |
+| Tin Ingot | A byproduct of Oritech's raw gold processing; ProjectE's own value is one Iron Ingot (256) | 252 |
+| Zinc Ingot | A byproduct of Oritech's raw copper processing, priced like tin | 252 |
 | Bronze and Brass Ingots | 1 Tin or Zinc and 1 Copper in Oritech's Foundry, 380 (`server_scripts/alloys.js`) | 378 |
+| Coal Coke | A Coal (128) and 20 seconds in a Coke Oven (66); the creosote it makes is left out | 194 |
+| Block of Coal Coke | Nine Coal Coke, near a Block of Coal's 180 seconds in the oven (1,752) | 1,746 |
 
-Fixed on the `c:ingots` tags, rounded down to a multiple of 9 so nine nuggets cost exactly an ingot.
+The metals are fixed on the `c:ingots` tags, rounded down to a multiple of 9 so nine nuggets cost exactly an ingot,
+and the coke on `c:coal_coke` and `c:storage_blocks/coal_coke`.
 
 Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst buds,
 gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the
@@ -198,16 +201,16 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 
 ## Removed for doing an FE job for free
 
-Kept in `startup_scripts/no_duplicates.js`, each with its reason: the Tier 1 Block Placer and Breaker, Simple
-Clicker, Simple Fluid Placer and Simple Swapper; Sophisticated's auto-smelting, auto-blasting, auto-smoking and pump
-upgrades; Railcraft's Tunnel Bore, Feed Station and Crusher; and others replaced by a priced tool. FE sources
-outside The Cube, Railcraft's steam engines and turbine among them, are in `startup_scripts/no_generators.js`, and
-FE transport, Railcraft's charge network among it, in `startup_scripts/no_wireless_energy.js`. Railcraft's ores
-don't generate; its tin and zinc come only as byproducts of Oritech's copper and iron processing
-(`data/oritech/recipe`), Oritech's nickel stands in for its own, and the materials left with no source or use are in
-`startup_scripts/railcraft_materials.js`. Its Coke Oven and Blast Furnace burn fuel like a vanilla furnace, and its
-Rolling Machine is a crafting grid. Sophisticated's compacting and compression upgrades stay, since they only reach
-Compress's level 1 (`server_scripts/compress_tiers.js`).
+Kept in `startup_scripts/no_duplicates.js`, each with its reason: the Tier 1 Block Placer and Breaker, Simple Clicker,
+Simple Fluid Placer and Simple Swapper; Sophisticated's auto-smelting, auto-blasting, auto-smoking and pump upgrades;
+Railcraft's Tunnel Bore, Feed Station and Crusher; and others replaced by a priced tool. FE sources outside The Cube,
+Railcraft's steam engines and turbine among them, are in `startup_scripts/no_generators.js`, and FE transport,
+Railcraft's charge network among it, in `startup_scripts/no_wireless_energy.js`. Railcraft's ores don't generate; its
+tin and zinc come only as byproducts of Oritech's raw gold and copper processing (`data/oritech/recipe`), Oritech's
+nickel stands in for its own, and the materials left with no source or use are in
+`startup_scripts/railcraft_materials.js`. Its Coke Oven bakes coal by itself and its Blast Furnace burns only Coal
+Coke (ultracube-tweaks), and its Rolling Machine is a crafting grid. Sophisticated's compacting and compression
+upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`).
 
 ## Decisions
 
