@@ -2,10 +2,11 @@
 // (data/railcraft/neoforge/biome_modifier), and its Crusher is gone, so silver, lead,
 // sulfur, saltpeter and firestone have no source, and neither do the dusts only the Crusher
 // made. Oritech's nickel stands in for Railcraft's. Tin and zinc come only as byproducts of
-// Oritech's copper and iron processing (data/oritech/recipe), so their ores go too. Their
-// recipes and tags are removed in server_scripts/railcraft_materials.js, so the Orest
-// leaves them out too, and they're hidden from JEI in
-// client_scripts/railcraft_materials.js.
+// Oritech's copper and iron processing (data/oritech/recipe), so their ores go too. Oritech's
+// steel ingot and block stand in for Railcraft's, and Railcraft's Blast Furnace and steel
+// nugget recipes make Oritech's (data/railcraft/recipe). These items' recipes and tags are
+// removed in server_scripts/railcraft_materials.js, so the Orest leaves them out too, and
+// they're hidden from JEI in client_scripts/railcraft_materials.js.
 
 global.railcraftUnused = [
   'railcraft:silver_ore',
@@ -46,6 +47,9 @@ global.railcraftUnused = [
   'railcraft:nickel_ingot',
   'railcraft:nickel_nugget',
   'railcraft:nickel_block',
+  // Oritech's steel
+  'railcraft:steel_ingot',
+  'railcraft:steel_block',
   // The Crusher's. Oritech makes coal dust and, for the Void Chest, Enderic Compound from
   // ender pearls; its Pulverizer and Fragmentor make Railcraft's obsidian dust
   // (data/ultracube/recipe/oritech).
