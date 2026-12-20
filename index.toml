@@ -441,8 +441,144 @@ file = "kubejs/data/railcraft/neoforge/biome_modifier/add_zinc_ore.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_bucket.json"
+hash = "76464d4e2eac21f7df435994f12f8ceb951587ba52b093f17d5ea93de776a4a2"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_axe.json"
+hash = "14a05589734579d43abedfc0bb9ae61d2ad5bb4dfef76483b3b804ac005f2cb5"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_boots.json"
+hash = "a2192c37be75d252394a75b4275cbe04a57f1e232dfef8dd7452dbf8013b8ad0"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_chestplate.json"
+hash = "842ac7fa468f1a32377d5ae25e9a59b93ddb07cfc97e8cf67f7ad3abcf1bcb59"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_crowbar.json"
+hash = "be73aa4c160b675abc94076fcf87c16e5c4cd5d02004acadab6a4cec968a7fa4"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_door.json"
+hash = "c4961c953c4d16733952f20f9f1c9979519ecbecd3c21a035b76d50f5208d5c5"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_helmet.json"
+hash = "c68dd8feb4677bbb0b11839b705e410a0347e92a7a2401bd41895e95f004c6ee"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_hoe.json"
+hash = "2cbd3c668d7ba3b582805546b64606a4421e0578f760d2a20506716590d25f4e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_horse_armor.json"
+hash = "573f5ac05d761fa8f7a5deaa26cbd5cc3691e599dfc281993add66a5287dddc8"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_ingot.json"
+hash = "44b3a77cbc6898e571e84b8e70315f66e37117cd18fbe7f80a897a6f9f763235"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_leggings.json"
+hash = "aa186b1819a31a178d8ca42aa9ac2cb85b9b36fee5887eceaf838682f3b68fb2"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_pickaxe.json"
+hash = "0a66960689fe708416cdebe89058d3eb5ab7be02db2ad89c560a2b9db5c0ea42"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_shovel.json"
+hash = "09f3126bc1986510eaa0cf12b53f0df279c650e9e639ef156d83f0b9ccd7b683"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_sword.json"
+hash = "b75f8ba40b6a3368fbbe61130eec83b10a8402ebaf8c89fcb8fa76c4d79467ca"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_iron_trapdoor.json"
+hash = "2d4ee6459271b376d2ddddfbb7a94ae4f05bc5b801ced3ec3321313dcab393cc"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_shears.json"
+hash = "edf7e1677fd90b940c2b20bc96abd239c9ec9869f896a213b27a54e0e49d522b"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_axe.json"
+hash = "1c09bbe76d89bc3bf4c3d9c38d7ef79c4a70adb865418d03b208f43d35fb08b9"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_block.json"
+hash = "fddda8e6c638df197a2ad02c698e09af90d22d0d99d630c12a97f91c2cba2b3f"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_boots.json"
+hash = "0dbac57fb48367b3efd8c4f2b426345e202712eb4663b8765bf9d3446987c879"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_chestplate.json"
+hash = "d20707735ab9a4c1b7f584f8b32adda0bd39c36f1f8abfd30eba47b2d1d1065e"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_helmet.json"
+hash = "83119750f6db8cd76edfc4f7aa4f2b5203572abc445629ae80fc2bcf88b11493"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_hoe.json"
+hash = "cbefd672510ee5c69cbf0ae176a6e71e0e418348a4af3ea62e3bec323f0bbafc"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_leggings.json"
+hash = "4f74cbae1caf98b78674643607dc32d1090ff6c0501d6c38bcd953593a61c157"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_pickaxe.json"
+hash = "979c6400a919eeafca4bf2805aee2a8832b6ab559ff9ac1b3c8f9519a21217d9"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_shears.json"
+hash = "7ba8c4c44ab767faaea95d23e892e8c024e8067d78d82af5dd1b11dbd18933e1"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/blast_furnace/blasting_steel_sword.json"
+hash = "409ada70b3735748fc72ecf1ac38e1d8e477200f309fd5dea140be86670ead53"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/steel_ingot_from_steel_nugget.json"
+hash = "a611ea143dfeca001e6974366be0ec1e6c4264de8874de902def5b4aeea7e120"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/steel_nugget.json"
+hash = "b6138489ab6f8beaa379f7744a261c1c5abe1ec2d084074faa7f8706d7b2d8c3"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/strengthened_glass_brass.json"
+hash = "63b3dfbb59eb67cca78433d0346270f4b99280deef9990bc911d6a7158ccafc9"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/strengthened_glass_invar.json"
+hash = "bf1d6eaaf3d43ebc367a87eb958d2e923cba8c304ba59f16974fd12f5853d403"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/strengthened_glass_iron.json"
+hash = "d1a7ab5a8ccd8625e034dc052c6dca656bf5af16db9bc541e607364d94c2adc6"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/strengthened_glass_nickel.json"
+hash = "4acd8cf7b71875c75b457802629c850de9740d3c2afb394a37b9359e99b7b9e0"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/strengthened_glass_tin.json"
+hash = "a0c80071adb04d31ffdea1d8f9f488062b7f990765a4ea110729ec2b103cf810"
+
+[[files]]
+file = "kubejs/data/railcraft/recipe/void_dust.json"
+hash = "2069a147f20509ae295417b22736014e38c6535c76429f2c2f1cfb48b678b232"
+
+[[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "f11e375226ccc9b15e83720b5ea848c86898ef87a29504e78fee1d88edb4b3d7"
+hash = "d023fa21e282c6cea1dff8ad1b09b650ab085c6c6b53b21332fee794040d411b"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
@@ -485,6 +621,14 @@ file = "kubejs/server_scripts/accelerator_speeds.js"
 hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
+file = "kubejs/server_scripts/alloys.js"
+hash = "57ce1a95b7881da35badd3b6e4890bef767e8eb57124f9b8c35f6c57ab39d139"
+
+[[files]]
+file = "kubejs/server_scripts/battery_box.js"
+hash = "f7ea3abbaf725d234853ebc660cc886471edcd4e1f068074d086600540e66b83"
+
+[[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "076746bef1a91e0c924ee671e99075034d10bb3fb93ee61b6042fe8750ae824b"
 
@@ -503,6 +647,10 @@ hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 [[files]]
 file = "kubejs/server_scripts/explorers_compass_string.js"
 hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
+
+[[files]]
+file = "kubejs/server_scripts/just_a_battery.js"
+hash = "41391a50ca1355a3f19cbf68e5a6fb102a1a9b2d47aac768b33951a7fe03f26e"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
@@ -534,7 +682,7 @@ hash = "83d1915c69c38c87e811d3c58ca5e8f41d78e8f98c6a0d1dcd9503a56c44080b"
 
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"
-hash = "26ed078c2aa809d89b7494dcae9adfc7d6155b54f04edba5a87fab2b78f43d6a"
+hash = "0c724e308d2a18d9f05a92c2cd9968b5c06e9fa571d77bca9916a2ba6ab60e1c"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -594,7 +742,7 @@ hash = "e3776cbc7e0ef08de2839295ba6f1e5b3ce5f093db22735a542c3894e52956eb"
 
 [[files]]
 file = "kubejs/startup_scripts/railcraft_materials.js"
-hash = "ed5982f44cbabf13bdf255ccd9568785eb3905da325213c991eb9ebaf1a1b9a2"
+hash = "a3eae1853e2b89871fe622ea3f16236566d850a39fd82d945ea8d36a40ef05ad"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
