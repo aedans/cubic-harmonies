@@ -33,4 +33,13 @@ global.generators = [
   'oritech:reactor_absorber_port',
   'oritech:reactor_energy_port',
   'oritech:reactor_redstone_port',
+  // Railcraft's steam engines and turbine, which turn steam from its boilers into FE. The
+  // boilers stay for its steam locomotives.
+  'railcraft:hobbyist_steam_engine',
+  'railcraft:commercial_steam_engine',
+  'railcraft:industrial_steam_engine',
+  'railcraft:steam_turbine',
+  'railcraft:turbine_blade',
+  'railcraft:turbine_disk',
+  'railcraft:turbine_rotor',
 ]

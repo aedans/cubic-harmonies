@@ -1,0 +1,19 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "minecraft:copper_ores"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "minecraft:raw_copper"
+    },
+    {
+      "count": 1,
+      "id": "railcraft:tin_raw"
+    }
+  ],
+  "time": 100
+}

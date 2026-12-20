@@ -1,5 +1,7 @@
-// Clamps recipe output counts to the item's max stack size, since recipes
-// with a larger result fail to load. Changes are logged to logs/kubejs/server.log.
+// Fits recipe outputs to the item's max stack size, since recipes with a larger result
+// fail to load. Every recipe for an item that has one too large is divided by the same
+// factor, so a recipe that made 16 where another made 8 still makes twice as many: rails
+// from steel make 8 and from iron 4. Changes are logged to logs/kubejs/server.log.
 
 const resultOf = json => {
   const result = json.get('result')
@@ -14,18 +16,32 @@ const resultOf = json => {
 }
 
 ServerEvents.recipes(event => {
-  const clamped = []
-
+  // The largest count any recipe makes of each item
+  const largest = {}
   event.forEachRecipe({}, recipe => {
     const result = resultOf(recipe.json)
     if (result == null) return
-    const max = Item.of(result.id).maxStackSize
-    if (result.count <= max) return
-    result.json.addProperty('count', max)
-    recipe.save()
-    clamped.push(`${recipe.getId()}: ${result.id} x${result.count} -> x${max}`)
+    largest[result.id] = Math.max(largest[result.id] || 0, result.count)
   })
 
-  console.info(`[clamp recipes] ${clamped.length} clamped`)
-  clamped.sort().forEach(line => console.info(`[clamp recipes] ${line}`))
+  // What each item's recipes are divided by, for items with a count over their max stack
+  const factors = {}
+  Object.keys(largest).forEach(id => {
+    const max = Item.of(id).maxStackSize
+    if (largest[id] > max) factors[id] = Math.ceil(largest[id] / max)
+  })
+
+  const scaled = []
+  event.forEachRecipe({}, recipe => {
+    const result = resultOf(recipe.json)
+    if (result == null || !(result.id in factors)) return
+    const count = Math.max(1, Math.round(result.count / factors[result.id]))
+    if (count === result.count) return
+    result.json.addProperty('count', count)
+    recipe.save()
+    scaled.push(`${recipe.getId()}: ${result.id} x${result.count} -> x${count}`)
+  })
+
+  console.info(`[clamp recipes] ${scaled.length} scaled`)
+  scaled.sort().forEach(line => console.info(`[clamp recipes] ${line}`))
 })

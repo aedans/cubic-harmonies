@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:obsidians"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "id": "railcraft:obsidian_dust"
+    }
+  ],
+  "time": 140
+}

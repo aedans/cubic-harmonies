@@ -80,6 +80,9 @@ The amounts players see are in tooltips; these are where they're set.
   A Core's screen shows its network's FE/t over the last minute, split by kind of work over the last second and
   minute when hovering its energy bar.
   `ultracube_tweaks-logistics-server.toml`.
+- Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
+  buffer or tank, never the inventories beside them (ultracube-tweaks), so pipes fill and empty them at the prices
+  above. A cart travels free once loaded.
 - Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
   paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
   `config/buildinggadgets2-common.toml`.
@@ -167,6 +170,16 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 |---|---|---|
 | Soul Shard | 4 Obsidian (256), 4 Blocks of Quartz (4,096), a Glowstone block (1,536) and a Diamond (8,192), placed in a 3×3 (9 × 25) and right-clicked with the Diamond (25) | 14,330 |
 
+### Railcraft's metals
+
+| Item | From | EMC |
+|---|---|---|
+| Tin Ingot | A byproduct of Oritech's copper processing; ProjectE's own value is one Iron Ingot (256) | 252 |
+| Zinc Ingot | A byproduct of Oritech's iron processing, priced like tin | 252 |
+| Bronze and Brass Ingots | 1 Tin or Zinc and 3 Copper for 4, about 159 | 153 |
+
+Fixed on the `c:ingots` tags, rounded down to a multiple of 9 so nine nuggets cost exactly an ingot.
+
 Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst buds,
 gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the
 Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
@@ -186,9 +199,14 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 
 Kept in `startup_scripts/no_duplicates.js`, each with its reason: the Tier 1 Block Placer and Breaker, Simple
 Clicker, Simple Fluid Placer and Simple Swapper; Sophisticated's auto-smelting, auto-blasting, auto-smoking and pump
-upgrades; and others replaced by a priced tool. FE sources outside The Cube are in
-`startup_scripts/no_generators.js`, and FE transport in `startup_scripts/no_wireless_energy.js`. Sophisticated's
-compacting and compression upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`).
+upgrades; Railcraft's Tunnel Bore, Feed Station and Crusher; and others replaced by a priced tool. FE sources
+outside The Cube, Railcraft's steam engines and turbine among them, are in `startup_scripts/no_generators.js`, and
+FE transport, Railcraft's charge network among it, in `startup_scripts/no_wireless_energy.js`. Railcraft's ores
+don't generate; its tin and zinc come only as byproducts of Oritech's copper and iron processing
+(`data/oritech/recipe`), Oritech's nickel stands in for its own, and the materials left with no source or use are in
+`startup_scripts/railcraft_materials.js`. Its Coke Oven and Blast Furnace burn fuel like a vanilla furnace, and its
+Rolling Machine is a crafting grid. Sophisticated's compacting and compression upgrades stay, since they only reach
+Compress's level 1 (`server_scripts/compress_tiers.js`).
 
 ## Decisions
 

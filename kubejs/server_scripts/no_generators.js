@@ -10,4 +10,7 @@ ServerEvents.recipes(event => {
 
   // KubeJS can't read the outputs of Oritech's machine recipes, so those go by id
   event.remove({ id: 'oritech:assembler/reactorplatingalt' })
+  // Nor those of Railcraft's Rolling Machine
+  event.remove({ id: 'railcraft:rolling/nickel_turbine_blade' })
+  event.remove({ id: 'railcraft:rolling/steel_turbine_blade' })
 })

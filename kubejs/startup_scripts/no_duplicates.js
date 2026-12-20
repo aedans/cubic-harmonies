@@ -90,9 +90,25 @@ global.duplicates = [
   // Sophisticated Backpacks' Mob Catcher upgrade, in place of Just Dire Things' Creature Catcher
   'justdirethings:creaturecatcher',
   // Sophisticated Backpacks' and Storage's Magnet upgrades, in place of the Alchemical Bags'
-  // item collection
+  // item collection. Storage's Pickup upgrades too, which would sweep up items in a storage
+  // minecart's path. The Backpacks' Pickup upgrades only fill a worn backpack, so they stay.
   'sophisticatedbackpacks:magnet_upgrade',
   'sophisticatedbackpacks:advanced_magnet_upgrade',
   'sophisticatedstorage:magnet_upgrade',
   'sophisticatedstorage:advanced_magnet_upgrade',
+  'sophisticatedstorage:pickup_upgrade',
+  'sophisticatedstorage:advanced_pickup_upgrade',
+  // ProjectE's Destruction Catalyst, in place of Railcraft's Tunnel Bore, which mines a 3×3
+  // tunnel and lays track as it goes
+  'railcraft:tunnel_bore',
+  'railcraft:bronze_tunnel_bore_head',
+  'railcraft:iron_tunnel_bore_head',
+  'railcraft:steel_tunnel_bore_head',
+  'railcraft:diamond_tunnel_bore_head',
+  'railcraft:netherite_tunnel_bore_head',
+  // Just Dire Things' Advanced Clicker, which feeds and breeds animals for FE a click, in
+  // place of Railcraft's Feed Station
+  'railcraft:feed_station',
+  // Oritech's Pulverizer and Fragmentor, in place of Railcraft's Crusher, which doubles ores
+  'railcraft:crusher',
 ]

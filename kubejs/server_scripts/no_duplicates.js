@@ -8,6 +8,10 @@ ServerEvents.recipes(event => {
     event.remove({ id: id })
   })
 
+  // Sophisticated Storage converts its Pickup upgrades into the Backpacks' ones, which stay
+  event.remove({ id: 'sophisticatedstorage:backpack_pickup_upgrade_from_storage_pickup_upgrade' })
+  event.remove({ id: 'sophisticatedstorage:backpack_advanced_pickup_upgrade_from_storage_advanced_pickup_upgrade' })
+
   // Gem Leggings are made from a Black Hole Band and the Watch of Flowing Time. They take
   // a second Black Hole Band instead, like Gem Boots take two Swiftwolf's Rending Gales.
   // The Watch adds no powers to them.
