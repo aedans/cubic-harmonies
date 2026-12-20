@@ -54,10 +54,10 @@ ServerEvents.recipes(event => {
     'justdirethings:blockbreakert2',
   )
 
-  // Oritech's Small Tank and Fluid Addon are made with its Fluid Pipe. They take Pretty
-  // Pipes: Fluids' Fluid Pipe instead.
-  event.replaceInput({ output: 'oritech:small_tank_block' }, 'oritech:fluid_pipe', 'ppfluids:fluid_pipe')
-  event.replaceInput({ output: 'oritech:machine_fluid_addon' }, 'oritech:fluid_pipe', 'ppfluids:fluid_pipe')
+  // Oritech's Small Tank and Fluid Addon are made with its Fluid Pipe. They take any of
+  // Classic Pipes' fluid pipes instead.
+  event.replaceInput({ output: 'oritech:small_tank_block' }, 'oritech:fluid_pipe', '#classicpipes:pipes/fluid')
+  event.replaceInput({ output: 'oritech:machine_fluid_addon' }, 'oritech:fluid_pipe', '#classicpipes:pipes/fluid')
 
   // The Exo Jetpack and Boosted Exo Elytra are made from an Exo Chestplate. They take the
   // Advanced Battery the chestplate is built around instead, until the flight TODO decides
@@ -65,16 +65,18 @@ ServerEvents.recipes(event => {
   event.replaceInput({ output: 'oritech:exo_jetpack' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
   event.replaceInput({ output: 'oritech:jetpack_exo_elytra' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
 
-  // Oritech's Assembler is made with a Crafter. It takes Extended Crafting's Basic Auto
-  // Crafting Table, which replaces it.
+  // Oritech's Assembler and Classic Pipes' Recipe Pipe are made with a Crafter. They take
+  // Extended Crafting's Basic Auto Crafting Table, which replaces it.
   event.replaceInput({ output: 'oritech:assembler_block' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
+  event.replaceInput({ output: 'classicpipes:recipe_pipe' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
 
-  // Recipes made with a hopper take a Pretty Pipe instead, or a Fluid Pipe for Modular
-  // Machinery's fluid hatches. Recipes made with a dropper take a dispenser.
+  // Recipes made with a hopper take any of Classic Pipes' item pipes instead, or a fluid
+  // pipe for Modular Machinery's fluid hatches. Recipes made with a dropper take a
+  // dispenser.
   const FLUID_HATCHES = ['fluidinputhatch_tiny', 'fluidinputhatch_small', 'fluidoutputhatch_tiny', 'fluidoutputhatch_small']
   FLUID_HATCHES.forEach(hatch => {
-    event.replaceInput({ output: `modular_machinery_reborn:${hatch}` }, 'minecraft:hopper', 'ppfluids:fluid_pipe')
+    event.replaceInput({ output: `modular_machinery_reborn:${hatch}` }, 'minecraft:hopper', '#classicpipes:pipes/fluid')
   })
-  event.replaceInput({}, 'minecraft:hopper', 'prettypipes:pipe')
+  event.replaceInput({}, 'minecraft:hopper', '#classicpipes:pipes/item')
   event.replaceInput({}, 'minecraft:dropper', 'minecraft:dispenser')
 })

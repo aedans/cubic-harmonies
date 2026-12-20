@@ -68,18 +68,13 @@ The amounts players see are in tooltips; these are where they're set.
   Combination Crafting 50 FE/t; Quantum Compression 50 FE/t; Flux Alternators 10 FE/t each.
   `config/extendedcrafting-common.toml`.
 - Compressor and Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
-- Pretty Pipes and Pretty Pipes: Fluids: each network's Logistics Core (Pretty Pipes' Pressurizer, renamed in
-  `kubejs/assets/prettypipes/lang`) pays for the work the network makes the server do,
-  in thousandths of an FE: 10 per item each tick it travels, 20 per inventory or tank tried for room, 5 per slot or
-  tank checked, and 20 per stop in the network (a pipe at an inventory or junction) for each item sent. Every item
-  moves 1 block a second (Pretty Pipes' base speed; Speed Modules are removed and the Core speeds nothing up), so
-  travel is 0.2 FE a pipe per stack. A stack sent 40 pipes through a network of 30 stops is about 8.6 FE; an
-  extractor searching a network of 100 chests for room that isn't there about 15 FE a try.
-  Extraction modules pull once a second, Low 1 item, Medium 9 and High 81 (nine stacks), so a stuck one tries once a
-  second.
-  Nothing moves without FE.
-  A Core's screen shows its network's FE/t over the last minute, split by kind of work over the last second and
-  minute when hovering its energy bar.
+- Classic Pipes: each group of joined pipes is powered by any Power Pipe (ultracube-tweaks) joined to it, a solid,
+  redstone-lined pipe that carries power, never items, and joins other Power Pipes. The group pays for the work its
+  pipes make the server do, in thousandths of an FE: 200 for each item, of any stack size, or bucket of fluid, each
+  pipe passes on; 5 per slot or tank checked; and 20 per networked pipe in the network each time one decides where an
+  item goes or a request is worked out. Classic Pipes keeps its own speeds, since the price is per pipe. A stack sent
+  40 pipes is 8 FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
+  Nothing moves without FE. Using a Power Pipe shows its FE and its group's FE/t over the last minute.
   `ultracube_tweaks-logistics-server.toml`.
 - Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
   buffer or tank, never the inventories beside them (ultracube-tweaks), so pipes fill and empty them at the prices
@@ -113,8 +108,8 @@ can't stand in for a battery.
   can't drain it (ultracube-tweaks `MachineOnlyEnergy`).
 - Oritech's Charger only charges items: it gives no FE out (default 5,000 FE/t).
 - Left as they are: Just Dire Things' machines (100,000 FE, hard-coded; drained no faster than a battery), Oritech's
-  processing machines (nothing can drain them), Modular Machinery's energy hatches, Tiered Furnaces, Pretty Pipes'
-  Logistics Core, ProjectFE's blocks (they hold only the pending job's price) and The Cube and resonators.
+  processing machines (nothing can drain them), Modular Machinery's energy hatches, Tiered Furnaces, Power Pipes
+  (256,000 FE each, nothing can drain them), ProjectFE's blocks (they hold only the pending job's price) and The Cube and resonators.
 
 ## Derived EMC values
 

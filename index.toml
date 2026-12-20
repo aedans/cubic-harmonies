@@ -217,10 +217,6 @@ file = "kubejs/assets/kubejs/textures/item/zx_quadrupole.png"
 hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
 
 [[files]]
-file = "kubejs/assets/prettypipes/lang/en_us.json"
-hash = "94633e00cb3caecb833f6fb294479b9d7abb8e7bafec8913a578246b22f99957"
-
-[[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
 hash = "98bd92c592182c1e2cf2181c4e33d0d80f13558f131fa6fb4ec3488ae1c23537"
 
@@ -243,10 +239,6 @@ hash = "faf7833a5e04ba0a81791a867e35787e02362a57bf2b23de82f809ef57974730"
 [[files]]
 file = "kubejs/client_scripts/no_wireless_energy.js"
 hash = "f9d2e8a7711ee40e85895c4b681df43a7752097766bcfb3d69f9eb215226f6a4"
-
-[[files]]
-file = "kubejs/client_scripts/pretty_pipes.js"
-hash = "07b934889804925e9dd5aaf6297b8bfa8dfcf56dd7ab215d0dfcae904597fd93"
 
 [[files]]
 file = "kubejs/client_scripts/railcraft_materials.js"
@@ -630,7 +622,7 @@ hash = "076746bef1a91e0c924ee671e99075034d10bb3fb93ee61b6042fe8750ae824b"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "95e7eb481224f72881af38e663764dd28aea5256884ed6d4c19a7194ba4a8b46"
+hash = "dcab64fdf372afb46e260be23d9a754007c0eecda6079f8414ec95dd3db25fe6"
 
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
@@ -650,11 +642,11 @@ hash = "e29e123e86cdc68160b42a3c7ab6d7d345c847212968db27bb4c4f226593d0af"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "0913a3e96ec2e6ec6430961337ba9f8626a7730b4795aceda8aa4268e3f30ed3"
+hash = "5c9c8bd99805653ffa84a822e90a59ce8f617718847228065cf361e71e518bb5"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
-hash = "cdf660d0d62557c861903e205255b5f24e54537c60594d39ba55da6fe248feaf"
+hash = "80560bbcc33f9c054d2f9b5ee322c85a1c60fafb38a4db6e4d20b97bc3321052"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -671,10 +663,6 @@ hash = "9c794fc564ea94666cea4ff158f6f0cf93d9cb18852cbee754b7e6c56bc3d42a"
 [[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
 hash = "53b8a5d4e1eeccd206545d38ed4f60956c45de4703c81425ad29bbe3b7a6ca8a"
-
-[[files]]
-file = "kubejs/server_scripts/pretty_pipes.js"
-hash = "83d1915c69c38c87e811d3c58ca5e8f41d78e8f98c6a0d1dcd9503a56c44080b"
 
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"
@@ -718,7 +706,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "0c3f2484bbdd37c839a562c1436cae65e4680b0b3808bd6d672da9584b6901c9"
+hash = "54a72e48742f17fe6eb1805b47e26153f84735db288f8cdf490203bd0b957d65"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
@@ -734,7 +722,7 @@ hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
 
 [[files]]
 file = "kubejs/startup_scripts/no_storage_controller.js"
-hash = "a8dc1a55cb074392501f6203fdc426b40571ce1b42224648a6ba1597d5046934"
+hash = "4308edf6e4f864585c1fb0a162cd5f6ed39b07206c9361d45a0c3ef95e5bdda9"
 
 [[files]]
 file = "kubejs/startup_scripts/no_villagers.js"
@@ -743,10 +731,6 @@ hash = "51005757709897d04d6fd3779565d3829cf6af464f24d5de1f00be91581cea9d"
 [[files]]
 file = "kubejs/startup_scripts/no_wireless_energy.js"
 hash = "6c9b53fbdde4d771e06835bcb7da8bf4776f06c6c466cd3ea952a3df8d84a725"
-
-[[files]]
-file = "kubejs/startup_scripts/pretty_pipes.js"
-hash = "e3776cbc7e0ef08de2839295ba6f1e5b3ce5f093db22735a542c3894e52956eb"
 
 [[files]]
 file = "kubejs/startup_scripts/railcraft_materials.js"
@@ -791,6 +775,11 @@ metafile = true
 [[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
+metafile = true
+
+[[files]]
+file = "mods/classic-pipes.pw.toml"
+hash = "d4abafebd17fc47003e1e3b44ffbb2dc3eea6b40c58082b15ac7fb0e319d6b19"
 metafile = true
 
 [[files]]
@@ -937,16 +926,6 @@ hash = "bb53e2c30a71e477476f8964b9a8c5294207969659c755b5c9993bca94139385"
 metafile = true
 
 [[files]]
-file = "mods/pretty-pipes-fluids.pw.toml"
-hash = "806fa2fe5a874741ca41f4f69c2824760166024ec1c535b6ed69151176ec031f"
-metafile = true
-
-[[files]]
-file = "mods/pretty-pipes.pw.toml"
-hash = "f969597932d45d17d74d8d7e7e4c6836332c6bb66bee19ad1ab8430efbb6f593"
-metafile = true
-
-[[files]]
 file = "mods/projecte.pw.toml"
 hash = "2da434d8b3bd3dd3a4a918018f95e1f87959ac734ba3d25096813f24721fee8f"
 metafile = true
@@ -1021,7 +1000,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "fdbb33d310ac678014f8c5ccd391875a68028d52a04409743068c27aba1f2356"
+hash = "413da48353351b3fe595c9035e5da17daa719028446959c5af45d6d95fab245b"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"

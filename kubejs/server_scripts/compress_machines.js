@@ -170,7 +170,7 @@ ServerEvents.recipes(event => {
   const KINDS = ['input', 'output']
   KINDS.forEach(kind => {
     event.shaped(`${MMR}:${kind}bus_reinforced`, [' h ', 'mbm', 'cmc'], {
-      h: 'prettypipes:pipe',
+      h: '#classicpipes:pipes/item',
       m: `${MMR}:casing_reinforced`,
       b: `${MMR}:${kind}bus_small`,
       c: 'minecraft:chest',

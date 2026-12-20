@@ -110,12 +110,18 @@ steel replace Railcraft's.
 | Corrupted Essence | Centrifuge: Luminessence in 250 mB of Polymorphic Fluid |
 | Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence; Assembler: one of each |
 
-## Pretty Pipes
+## Classic Pipes
+
+Classic Pipes' own recipes, except the Recipe Pipe, which takes a Basic Auto Crafting Table in place of the removed
+Crafter. Each pipe recipe makes 8.
 
 | Item | Made from |
 | --- | --- |
-| Pipe | Redstone, 2 iron bars, glass, copper |
-| Blank Module | A pipe, 2 redstone, 2 stone slabs, 4 quartz |
+| Wooden Pipe | 2 planks of one wood, glass |
+| Copper Pipe | 2 copper ingots, glass |
+| Networked Pipes | 2 quartz blocks, tinted glass (and a part for some, like the Recipe Pipe's Auto Crafting Table) |
+| Power Pipe (ultracube-tweaks) | 2 copper ingots, a block of redstone |
+| Charge Label (ultracube-tweaks) | A Tag Label, redstone, a copper ingot |
 
 ## Sophisticated
 
@@ -134,5 +140,5 @@ steel replace Railcraft's.
 ## Consumers only
 
 These export nothing useful, and they're the items to build from the tables above: Just A Battery, Battery Box,
-Pretty Pipes' Logistics Core, Soul Shards' Soul Cage and Railcraft's loaders. ultracube-tweaks has no materials yet;
+the Power Pipe, Soul Shards' Soul Cage and Railcraft's loaders. ultracube-tweaks has no materials yet;
 the Rangefinders, Rangefinder Tuner, coils and resonators still need recipes (`TODO.md`).

@@ -1,5 +1,5 @@
 // Sophisticated Storage's controller and the blocks that only work in its
-// multiblock. Pretty Pipes' Item Terminal covers the same ground.
+// multiblock. Classic Pipes' Request Pipe covers the same ground.
 // Their recipes are removed in server_scripts/no_storage_controller.js and
 // they're hidden from JEI in client_scripts/no_storage_controller.js.
 
