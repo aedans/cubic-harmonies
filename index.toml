@@ -365,28 +365,20 @@ file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/woodland_mansion
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
-file = "kubejs/data/oritech/recipe/centrifuge/fluid/clump/copper.json"
-hash = "b04161f3cacc4c5cd2695acad617799b0f410e4e21ecb906586efe74fe062f12"
+file = "kubejs/data/oritech/recipe/grinder/raw/copper.json"
+hash = "8300e504543e8097cc64a6f081a572252df63ff286be7ba17bb3f94beaa731cf"
 
 [[files]]
-file = "kubejs/data/oritech/recipe/centrifuge/fluid/clump/iron.json"
-hash = "de7e60f000dad7a6514f1373005470276403268e6ff1367d390394ba346f9b18"
+file = "kubejs/data/oritech/recipe/grinder/raw/gold.json"
+hash = "1a9980b5c444f59acac48d40345407bc3cea91d88c92461b0540408bf9a818b3"
 
 [[files]]
-file = "kubejs/data/oritech/recipe/grinder/ore/copper.json"
-hash = "7147b6096c9b40372806bf37c43e3f14939422640fb288d8bdbca5764892815d"
+file = "kubejs/data/oritech/recipe/pulverizer/raw/copper.json"
+hash = "4cf8d1a50171155bd3ffbfdebc190bbda84794f407f9c23346a9d0b0f4548c40"
 
 [[files]]
-file = "kubejs/data/oritech/recipe/grinder/ore/iron.json"
-hash = "406ab02b4993409d9ef2bcfc6154f321fc64ccebfec8f0ac527b5beea40a8649"
-
-[[files]]
-file = "kubejs/data/oritech/recipe/pulverizer/ore/copper.json"
-hash = "c3dc663fb3b1505e107e42d876cb62176c430844d9113e067a21d6b57d21de4d"
-
-[[files]]
-file = "kubejs/data/oritech/recipe/pulverizer/ore/iron.json"
-hash = "d8074963db17f7bae576206b7126fe9e237ab840c769c79df64f86351351acbf"
+file = "kubejs/data/oritech/recipe/pulverizer/raw/gold.json"
+hash = "3b9c62c278d1a5e9d72fa7c40cbaba64c1ce6105536041d130c01045ff5d9523"
 
 [[files]]
 file = "kubejs/data/railcraft/neoforge/biome_modifier/add_firestone.json"
@@ -578,7 +570,7 @@ hash = "2069a147f20509ae295417b22736014e38c6535c76429f2c2f1cfb48b678b232"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "d023fa21e282c6cea1dff8ad1b09b650ab085c6c6b53b21332fee794040d411b"
+hash = "94d0963ce63e332ed1b2a734a248e37a69e2cdbed13a71246b79bc3bf9fab1ec"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
@@ -626,7 +618,7 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "22d8435411d17c786501b3680fb8060b692307e53b9f741bde6a0c7c18c2238f"
+hash = "43209c67ec81e49d921775b1649ad563d9b22aeb6cba6ded0b0d6f072c273713"
 
 [[files]]
 file = "kubejs/server_scripts/battery_box.js"
@@ -654,7 +646,7 @@ hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 
 [[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
-hash = "bdc957eef5525eba31b3331c8d250ceca3db576e04b0b1de990b7c2c01c02588"
+hash = "7d8ad49e70d2a1440a483de43d1dbe8ce901f3697064223c4471e56cec368cee"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
@@ -686,7 +678,11 @@ hash = "83d1915c69c38c87e811d3c58ca5e8f41d78e8f98c6a0d1dcd9503a56c44080b"
 
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"
-hash = "0c724e308d2a18d9f05a92c2cd9968b5c06e9fa571d77bca9916a2ba6ab60e1c"
+hash = "6219886327fbb43a9b5d420a048d10f95527ec76fb2eda10408e46a836d422d9"
+
+[[files]]
+file = "kubejs/server_scripts/sophisticated_tiers.js"
+hash = "ea5ce781dc278e8695e75c6ada42ca540bef36242604ac6978537b607f83b296"
 
 [[files]]
 file = "kubejs/server_scripts/soul_shards.js"
@@ -707,6 +703,10 @@ hash = "799d3efe47593db6949330c760d858ee0f1a626566bd0a4b2287dfe4a1667f0c"
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_quadrupoles.js"
 hash = "76d49aa12fc01bab1600c6b11362af5b527f0d1fa41601f48734e76d64dc6e82"
+
+[[files]]
+file = "kubejs/server_scripts/tiered_furnaces.js"
+hash = "590e164bc565a1e50e502552e03295562bcba062e4b22461f86f582437aaff9b"
 
 [[files]]
 file = "kubejs/server_scripts/wool_to_string.js"
@@ -750,7 +750,7 @@ hash = "e3776cbc7e0ef08de2839295ba6f1e5b3ce5f093db22735a542c3894e52956eb"
 
 [[files]]
 file = "kubejs/startup_scripts/railcraft_materials.js"
-hash = "a3eae1853e2b89871fe622ea3f16236566d850a39fd82d945ea8d36a40ef05ad"
+hash = "5b294b9b0f0f68aedc0c8504f1566bc674d19b13cb87a1b7f7a751c7b095c73e"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
@@ -1021,7 +1021,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "47b7da6ba0c22cf48f90f60ee62d3fe367b941c60385233f931a4420179855b7"
+hash = "560af2f9ece807410a8af64e1d5dee97d34f68f4773c32c4025cdd0f481e6e27"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
