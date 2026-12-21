@@ -37,6 +37,29 @@ Item: Repair Talisman
 XP has been removed.
 This means repairing items must be done with a repair talisman, while enchanting must be done with an arcane catalyst or stabilized enchanter.
 
+### Enchanting
+
+Requirements: Where is my XP
+Items: Arcane Catalyst, Stabilized Enchanter
+
+Arcane catalysts collect souls from mobs that die near them.
+The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, and higher levels need more catalysts.
+A catalyst can also apply an enchanted book to an item, raising that enchantment by one level.
+
+### Super Fortune
+
+Requirements: Enchanting
+Items: Fortune V Pickaxe, (Optional) Fortune X Pickaxe
+
+The arcane catalyst can raise an enchantment past its max level, using up the book and many more souls.
+An unstable catalyst can explode, so stabilize it with an enderic laser first.
+Average raw iron from one iron ore:
+
+- No enchantment: 1
+- Fortune III: 2.2
+- Fortune V: 3.14
+- Fortune X: 5.58
+
 ### Nether 2
 
 Requirements: Easy Obsidian
