@@ -37,33 +37,15 @@ Item: Repair Talisman
 XP has been removed.
 This means repairing items must be done with a repair talisman, while enchanting must be done with an arcane catalyst or stabilized enchanter.
 
-### ProjectFE
-
-Requirements: Obsidian
-Item: Philosopher's Stone, Energy Condenser
-
-ProjectE has been modified to use FE for most things that consume or produce EMC.
-Blocks like the Energy Condenser take FE from blocks next to it.
-Items like the philosopher's stone take FE from items in your inventory.
-Crafting with the philosophers stone doesn't take any FE.
-
 ### Nether 2
 
-Requirements: Obsidian
+Requirements: Easy Obsidian
 Item: Compressed Obsidian, Visit Nether 2
 
 If the Nether is so great, why isn't there a Nether 2?
 Now there is.
 Make a nether portal with compressed obsidian.
 Every block is compressed, and travel is 64x faster.
-
-### Item magnet
-
-Requirements: ProjectFE
-Items: Black Hole Band, (Optional) Alchemical Chest, (Optional) Dark Matter Pedestal
-
-The black hole band is the only item magnet.
-Put it in an alchemical chest and the chest pulls in items around it, or on a dark matter pedestal to collect items into a chest next to it.
 
 ### Pulverizer
 
