@@ -62,6 +62,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Rejuvenation Catalyst (ProjectNova) | Nova Catalyst and 8 Repair Talismans |
 | Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
 | Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
+| Swiftwolf's Rending Gale | Red Matter in place of Dark Matter |
 | Philosopher's Stone, Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
 | Energy Collector Mk1 | Luminessence Blocks in place of glowstone |
 | Energy Collector and Relay Mk2, Mk3 | Level-1 and level-2 compressed Luminessence Blocks or obsidian (Compress), the tier below, Dark or Red Matter |

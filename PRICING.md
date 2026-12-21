@@ -202,7 +202,8 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
 
 ## Deliberately free or unpriced
 
-- ProjectE's matter tools keep their free area abilities: the reward for making them.
+- ProjectE's matter tools keep their free area abilities: the reward for making them. Likewise the Ring of Arcana's
+  flight.
 - Nova catalysts are the bulk quarry tool, paid for in what they're made of.
 - Soul Shards cages spawn without FE; each shard is filled by hand.
 - Obsidian crafts from a lava bucket and a water bucket (`data/ultracube/recipe/obsidian_from_buckets.json`), so the
@@ -222,7 +223,8 @@ tin and zinc come only as byproducts of Oritech's raw gold and copper processing
 nickel stands in for its own, and the materials left with no source or use are in
 `startup_scripts/railcraft_materials.js`. Its Coke Oven bakes coal by itself and its Blast Furnace burns only Coal
 Coke (ultracube-tweaks), and its Rolling Machine is a crafting grid. Sophisticated's compacting and compression
-upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`).
+upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`). Oritech's Flight
+augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 
 ## Decisions
 

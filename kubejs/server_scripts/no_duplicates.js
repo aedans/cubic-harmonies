@@ -60,8 +60,7 @@ ServerEvents.recipes(event => {
   event.replaceInput({ output: 'oritech:machine_fluid_addon' }, 'oritech:fluid_pipe', '#classicpipes:pipes/fluid')
 
   // The Exo Jetpack and Boosted Exo Elytra are made from an Exo Chestplate. They take the
-  // Advanced Battery the chestplate is built around instead, until the flight TODO decides
-  // whether they stay.
+  // Advanced Battery the chestplate is built around instead.
   event.replaceInput({ output: 'oritech:exo_jetpack' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
   event.replaceInput({ output: 'oritech:jetpack_exo_elytra' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
 

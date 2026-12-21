@@ -649,6 +649,10 @@ file = "kubejs/server_scripts/explorers_compass_string.js"
 hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 
 [[files]]
+file = "kubejs/server_scripts/flight.js"
+hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
+
+[[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
 hash = "e29e123e86cdc68160b42a3c7ab6d7d345c847212968db27bb4c4f226593d0af"
 
@@ -662,7 +666,7 @@ hash = "f8a13799c907bb5c2e9049d5c5b1c905b4144ba5f27c73df1781d74617e0a14f"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "5c9c8bd99805653ffa84a822e90a59ce8f617718847228065cf361e71e518bb5"
+hash = "20549bfc6e8d753d58169d27709e325d565488e516beef27e11ea7265159604c"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
