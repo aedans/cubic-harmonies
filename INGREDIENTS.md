@@ -62,6 +62,9 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Rejuvenation Catalyst (ProjectNova) | Nova Catalyst and 8 Repair Talismans |
 | Dark Matter | Aeternalis Fuel and a diamond block |
 | Red Matter | Dark Matter and Aeternalis Fuel |
+| Philosopher's Stone, Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
+| Energy Collector Mk1 | Luminessence Blocks in place of glowstone |
+| Energy Collector and Relay Mk2, Mk3 | Level-1 and level-2 compressed Luminessence Blocks or obsidian (Compress), the tier below, Dark or Red Matter |
 
 ## Extended Crafting
 
@@ -70,10 +73,12 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Black Iron Ingot | Iron and black dye |
 | Black Iron Slate | 2 Black Iron |
 | Redstone Ingot | Ferricore and redstone |
-| Ender Ingot | Iron and an ender pearl |
-| Luminessence | 2 glowstone, redstone, gunpowder |
+| Ender Ingot | Ferricore and an ender pearl |
+| Luminessence | 2 from 6 glowstone and a Low, Medium and High Covalence Dust; Industrial Chiller: 100 mB Liquid Glowstone |
+| Liquid Glowstone (KubeJS) | Centrifuge with a Fluid Addon, in as much water: 100 mB per glowstone dust, 400 mB per block, and (n + 1) x 400 mB per level-n compressed block |
 | Basic to Elite Components | Slate, Luminessence, iron and so on |
 | Crystaltine, Enhanced Ender | Higher tables |
+| Auto Tables and Auto Crafters | Their table or crafter, 4 Black Iron, 2 Redstone and 2 Ender Components (in place of Crystaltine); Assembler: one of each |
 
 ## Compress and Nether Cubed
 
@@ -112,16 +117,20 @@ steel replace Railcraft's.
 
 ## Classic Pipes
 
-Classic Pipes' own recipes, except the Recipe Pipe, which takes a Basic Auto Crafting Table in place of the removed
-Crafter. Each pipe recipe makes 8.
+Each base pipe is 2 blocks of its material around a Strengthened Glass (Railcraft), and makes 2; Oritech's
+Assembler makes 8 from the same. Classic Pipes' upgrade recipes stay, making 8 pipes of another kind from 8 pipes and a
+part: fluid pipes take a honeycomb, and the other networked pipes their own part, like the Recipe Pipe's Basic Auto
+Crafting Table in place of the removed Crafter.
 
 | Item | Made from |
 | --- | --- |
-| Wooden Pipe | 2 planks of one wood, glass |
-| Copper Pipe | 2 copper ingots, glass |
-| Networked Pipes | 2 quartz blocks, tinted glass (and a part for some, like the Recipe Pipe's Auto Crafting Table) |
-| Power Pipe (ultracube-tweaks) | 2 copper ingots, a block of redstone |
-| Charge Label (ultracube-tweaks) | A Tag Label, redstone, a copper ingot |
+| Wooden Pipe | 2 planks of one wood, Strengthened Glass |
+| Metal and gem pipes | 2 blocks of copper, iron, gold, lapis or diamond, Strengthened Glass |
+| Flint Pipe | 2 gravel, Strengthened Glass |
+| Routing Pipe | 2 silicon blocks, Strengthened Glass, a Processing Unit |
+| Power Pipe (ultracube-tweaks) | 2 blocks of redstone, Strengthened Glass |
+| Full Charge Label (ultracube-tweaks) | A Tag Label, redstone, a copper ingot |
+| Partial, Empty Charge Labels (ultracube-tweaks) | The label before it: Full, Partial, Empty, and round again |
 
 ## Sophisticated
 

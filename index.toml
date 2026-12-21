@@ -46,7 +46,7 @@ hash = "f558d76a70b80e558f5442894ae357af7b8f7d552b8f2e81264ac47c1a5a1e3c"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "ff0568d68b424f17dc86120d8c7e54db36776608c5cf79416e00ca9fe9227469"
+hash = "5ce78b57a85520c05a993e08ded49231926545ccbaec2ac576658aadc2fabac4"
 
 [[files]]
 file = "config/soulshards/soulshards.json"
@@ -215,6 +215,10 @@ hash = "efe8881457491e1496296655059cd7064808ec0b9fa5c4859eba9a82f36f2c84"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/zx_quadrupole.png"
 hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
+
+[[files]]
+file = "kubejs/assets/oritech/lang/en_us.json"
+hash = "d28ea12b9781c9ffa1f54b5d1b39dd739d97ca9ce47e5bc8083d3239d3fa612c"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -562,7 +566,7 @@ hash = "2069a147f20509ae295417b22736014e38c6535c76429f2c2f1cfb48b678b232"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "94d0963ce63e332ed1b2a734a248e37a69e2cdbed13a71246b79bc3bf9fab1ec"
+hash = "4c2e4490a0f4f80ebb8594ff099eee75c7ed09a73f83a1d3314ec24b1c3cace4"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
@@ -610,7 +614,11 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "43209c67ec81e49d921775b1649ad563d9b22aeb6cba6ded0b0d6f072c273713"
+hash = "9f2d45ed131ab10061e2142dbdd58c3678a8d35e212947bf5891ae1c93f383da"
+
+[[files]]
+file = "kubejs/server_scripts/auto_tables.js"
+hash = "6bc1fe66912b66239a4502a01f70ec1fff8f7759dea47f8c3af5d40f766952a1"
 
 [[files]]
 file = "kubejs/server_scripts/battery_box.js"
@@ -641,6 +649,10 @@ file = "kubejs/server_scripts/just_a_battery.js"
 hash = "e29e123e86cdc68160b42a3c7ab6d7d345c847212968db27bb4c4f226593d0af"
 
 [[files]]
+file = "kubejs/server_scripts/luminessence.js"
+hash = "4eb3abb7581ff4ed42dbb30b99c1172027cb574a60ecba684d863acaa9e209c3"
+
+[[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
 hash = "5c9c8bd99805653ffa84a822e90a59ce8f617718847228065cf361e71e518bb5"
 
@@ -663,6 +675,14 @@ hash = "9c794fc564ea94666cea4ff158f6f0cf93d9cb18852cbee754b7e6c56bc3d42a"
 [[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
 hash = "53b8a5d4e1eeccd206545d38ed4f60956c45de4703c81425ad29bbe3b7a6ca8a"
+
+[[files]]
+file = "kubejs/server_scripts/pipes.js"
+hash = "b41e02014c3f73a8969abef9258843599d18ac1492ae6fd8465aa301a81b154b"
+
+[[files]]
+file = "kubejs/server_scripts/projecte_tiers.js"
+hash = "448d651042ea91c539325746ccbb830af92a8c047af5932c2814cf7056872f32"
 
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"
@@ -699,6 +719,10 @@ hash = "590e164bc565a1e50e502552e03295562bcba062e4b22461f86f582437aaff9b"
 [[files]]
 file = "kubejs/server_scripts/wool_to_string.js"
 hash = "765916cf26d074365d9230dd53eb09536befe0e1b18b8a861968b908eff7aee2"
+
+[[files]]
+file = "kubejs/startup_scripts/liquid_glowstone.js"
+hash = "2a049b18a6e28f755b2ee626d76d443448c037bd483dc4238e802754d6ae6abb"
 
 [[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
@@ -1000,7 +1024,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "413da48353351b3fe595c9035e5da17daa719028446959c5af45d6d95fab245b"
+hash = "82e86f8e853820a2ef6504702639b4dd01355ae6c7b19f656b09a910b53dc3a2"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"

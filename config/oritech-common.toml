@@ -77,13 +77,13 @@
 			energyCapacity = 50000
 			# Default: 256
 			# Range: 0 ~ 9223372036854775807
-			maxEnergyInsertion = 256
+			maxEnergyInsertion = 512
 			# Default: 0
 			# Range: 0 ~ 9223372036854775807
 			maxEnergyExtraction = 0
 			# Default: 32
 			# Range: > 0
-			energyPerTick = 32
+			energyPerTick = 256
 
 		[machineSettings.processingMachines.fragmentForgeData]
 			# Default: 50000

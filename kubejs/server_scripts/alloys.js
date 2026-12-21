@@ -1,7 +1,8 @@
 // Alloys take four of each metal for one in a crafting grid, like a netherite ingot, and
 // one of each in Oritech's Foundry, so the Foundry stays worth building even when EMC makes
 // the metals cheap. The Foundry takes one item per slot, so every alloy is made 1:1,
-// including bronze, brass and invar. Oritech's alloys take more of the pack than its
+// including bronze, brass and invar. Extended Crafting's Redstone and Ender Ingots take Just
+// Dire Things' Ferricore in place of iron. Oritech's alloys take more of the pack than its
 // defaults, each tier more than the last, and each past steel takes Just Dire Things' goo
 // material of its tier: Coal Coke in steel, Blazegold and Redstone Ingots (from Ferricore)
 // in electrum, Celestigem and Energite in Adamant, and Eclipse Alloy and Dark Matter in
@@ -16,7 +17,7 @@ const ALLOYS = [
   { id: 'railcraft:invar_ingot', replaces: ['railcraft:invar_ingot_crafted_with_ingots'], a: '#c:ingots/iron', b: '#c:ingots/nickel' },
   { id: 'extendedcrafting:black_iron_ingot', replaces: ['extendedcrafting:black_iron_ingot'], a: '#c:ingots/iron', b: '#c:dyes/black' },
   { id: 'extendedcrafting:redstone_ingot', replaces: ['extendedcrafting:redstone_ingot'], a: 'justdirethings:ferricore_ingot', b: '#c:dusts/redstone' },
-  { id: 'extendedcrafting:ender_ingot', replaces: ['extendedcrafting:ender_ingot'], a: '#c:ingots/iron', b: '#c:ender_pearls' },
+  { id: 'extendedcrafting:ender_ingot', replaces: ['extendedcrafting:ender_ingot'], a: 'justdirethings:ferricore_ingot', b: '#c:ender_pearls' },
   {
     id: 'oritech:steel_ingot',
     replaces: ['oritech:crafting/alloy/steel', 'oritech:foundry/alloy/steel'],

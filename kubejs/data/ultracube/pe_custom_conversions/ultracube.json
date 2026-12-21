@@ -338,6 +338,75 @@
           }
         }
       ]
+    },
+    "fluids": {
+      "comment": "Fluids no recipe makes. Crude oil is pumped from Oritech's oil springs, which refill, so a bucket is one block pumped, the Pump's 50 FE. Railcraft's Coke Oven makes creosote beside its coke or charcoal: 500 mB with a coal over 20 seconds, 250 mB with a log over 15. Railcraft's steam is worth Oritech's, which its Refinery makes from lava.",
+      "conversions": [
+        {
+          "count": 1000,
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "oritech:still_oil"
+          }
+        },
+        {
+          "count": 500,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:coal"
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 7
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "railcraft:creosote"
+          }
+        },
+        {
+          "count": 250,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "tag": "minecraft:logs"
+            },
+            {
+              "type": "projecte:fake",
+              "description": "time_3_seconds",
+              "amount": 5
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "railcraft:creosote"
+          }
+        },
+        {
+          "count": 1000,
+          "ingredients": [
+            {
+              "type": "projecte:fluid",
+              "id": "oritech:still_steam",
+              "amount": 1000
+            }
+          ],
+          "output": {
+            "type": "projecte:fluid",
+            "id": "railcraft:steam"
+          }
+        }
+      ]
     }
   },
   "values": {

@@ -1,0 +1,58 @@
+// Every base pipe is a block of what it's made of on either side of a Strengthened Glass,
+// making 2, and Oritech's Assembler makes 8 from the same. Networked pipes are made of
+// silicon blocks and also take a Processing Unit. The Flint Pipe takes gravel, since there
+// is no flint block. Classic Pipes' upgrade recipes stay: 8 pipes around a part make 8 fluid,
+// advanced, inverted or networked pipes of another kind, so the Recipe Pipe takes 8
+// networked pipes and the Basic Auto Crafting Table (no_duplicates.js). Its other recipes,
+// which made those pipes straight from materials, are removed.
+
+const PIPE_GLASS = '#railcraft:strengthened_glass'
+const PROCESSING_UNIT = 'oritech:processing_unit'
+const WOODS = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo', 'crimson', 'warped']
+
+// Each base pipe, by the recipe that makes it, and its block
+const BASE_PIPES = WOODS.map(wood => ({ id: `classicpipes:${wood}_pipe`, block: `minecraft:${wood}_planks` })).concat([
+  { id: 'classicpipes:bone_pipe', block: 'minecraft:bone_block' },
+  { id: 'classicpipes:brick_pipe', block: 'minecraft:bricks' },
+  { id: 'classicpipes:nether_brick_pipe', block: 'minecraft:nether_bricks' },
+  { id: 'classicpipes:flint_pipe', block: 'minecraft:gravel' },
+  { id: 'classicpipes:obsidian_pipe', block: 'minecraft:obsidian' },
+  { id: 'classicpipes:copper_pipe', block: '#c:storage_blocks/copper' },
+  { id: 'classicpipes:iron_pipe', block: '#c:storage_blocks/iron' },
+  { id: 'classicpipes:golden_pipe', block: '#c:storage_blocks/gold' },
+  { id: 'classicpipes:lapis_pipe', block: '#c:storage_blocks/lapis' },
+  { id: 'classicpipes:diamond_pipe', block: '#c:storage_blocks/diamond' },
+  { id: 'ultracube_tweaks:power_pipe', block: '#c:storage_blocks/redstone' },
+  { id: 'classicpipes:routing_pipe', block: '#c:storage_blocks/silicon', part: PROCESSING_UNIT },
+])
+
+// Recipes that made a pipe from materials, not from other pipes
+const MATERIAL_RECIPES = WOODS.concat(['copper', 'iron', 'lapis', 'diamond', 'brick', 'nether_brick', 'obsidian'])
+  .map(pipe => `${pipe}_fluid_pipe_a`)
+  .concat(['advanced_copper_pipe_a', 'inverted_copper_pipe_a'])
+  .concat(['provider', 'request', 'stocking', 'storage', 'matching', 'recipe'].map(pipe => `${pipe}_pipe_a`))
+  .map(path => `classicpipes:${path}`)
+
+const assemblerIngredient = ingredient =>
+  ingredient.startsWith('#') ? { tag: ingredient.substring(1) } : { item: ingredient }
+
+ServerEvents.recipes(event => {
+  MATERIAL_RECIPES.forEach(id => event.remove({ id: id }))
+
+  BASE_PIPES.forEach(pipe => {
+    const name = pipe.id.split(':')[1]
+    event.remove({ id: pipe.id })
+
+    const pattern = pipe.part == null ? ['ABA'] : ['ABA', ' P ']
+    const key = pipe.part == null ? { A: pipe.block, B: PIPE_GLASS } : { A: pipe.block, B: PIPE_GLASS, P: pipe.part }
+    event.shaped(Item.of(pipe.id, 2), pattern, key).id(`ultracube:pipes/${name}`)
+
+    const ingredients = [pipe.block, pipe.block, PIPE_GLASS].concat(pipe.part == null ? [] : [pipe.part])
+    event.custom({
+      type: 'oritech:assembler',
+      ingredients: ingredients.map(assemblerIngredient),
+      results: [{ id: pipe.id, count: 8 }],
+      time: 48,
+    }).id(`ultracube:assembler/${name}`)
+  })
+})

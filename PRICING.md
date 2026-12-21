@@ -67,9 +67,13 @@ The amounts players see are in tooltips; these are where they're set.
 - Extended Crafting: Auto Tables 10 FE/t for 20 ticks × tier (200 to 800 FE a craft) plus 5 FE per item pulled;
   Combination Crafting 50 FE/t; Quantum Compression 50 FE/t; Flux Alternators 10 FE/t each.
   `config/extendedcrafting-common.toml`.
+- Oritech's Industrial Chiller: 256 FE/t (default 32), taking up to 512 FE/t. In a cold biome it runs twice as fast
+  on an eighth of the FE a recipe (ultracube-tweaks; Oritech's is half), so 64 FE/t: about one Cube, and Oritech's
+  default price. A Luminessence from Liquid Glowstone costs 25,600 FE in a warm biome and 3,200 in a cold one.
+  `config/oritech-common.toml`.
 - Compressor and Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
 - Classic Pipes: each group of joined pipes is powered by any Power Pipe (ultracube-tweaks) joined to it, a solid,
-  redstone-lined pipe that carries power, never items, and joins other Power Pipes. The group pays for the work its
+  redstone-lined pipe that carries power, never items, and doesn't join other Power Pipes. The group pays for the work its
   pipes make the server do, in thousandths of an FE: 200 for each item, of any stack size, or bucket of fluid, each
   pipe passes on; 5 per slot or tank checked; and 20 per networked pipe in the network each time one decides where an
   item goes or a request is worked out. Classic Pipes keeps its own speeds, since the price is per pipe. A stack sent
@@ -178,6 +182,19 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 
 The metals are fixed on the `c:ingots` tags, rounded down to a multiple of 9 so nine nuggets cost exactly an ingot,
 and the coke on `c:coal_coke` and `c:storage_blocks/coal_coke`.
+
+### Fluids
+
+Every bucket is an empty bucket and 1,000 mB of its fluid, and fluids made by a recipe follow from it
+(ultracube-tweaks). The rest are in the same file:
+
+| Fluid | From | EMC per 1,000 mB |
+|---|---|---|
+| Crude Oil | Pumped from an oil spring, which refills: one Pump's 50 FE | 25 |
+| Creosote | Beside charcoal in a Coke Oven: 250 mB with a log over 15 seconds | ~328 |
+| Railcraft's Steam | Oritech's steam, from its Refinery | Oritech's |
+
+Just Dire Things' XP fluid stays without EMC, since the pack removes XP.
 
 Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst buds,
 gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the

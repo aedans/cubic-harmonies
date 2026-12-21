@@ -72,7 +72,7 @@ Items: Pipe, Power Pipe
 
 Like most things, pipes require FE.
 FE is provided by connecting a power pipe to each group of pipes.
-Power pipes only carry power, never items.
+Power pipes only carry power, never items, and don't connect to each other.
 
 ### Long-distance Pipes
 
@@ -101,6 +101,7 @@ Items: Soul Shard, Soul Cage, (optional) Vile Sword, (optional) Enchanted Book -
 ### Charge Label
 
 Requirements: Pipes, Batteries
-Items: Charge Label
+Items: Full Charge Label, Partial Charge Label, Empty Charge Label
 
 Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries.
+Craft one charge label to turn it into the next.
