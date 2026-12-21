@@ -47,16 +47,9 @@ Now there is.
 Make a nether portal with compressed obsidian.
 Every block is compressed, and travel is 64x faster.
 
-### Pulverizer
-
-Requirements: The Cube
-Items: Pulverizer
-
-Machines only accept power when they're next to The Cube, or next to a battery box with a battery in it.
-
 ### Tin and Zinc
 
-Requirements: Pulverizer
+Requirements: The Cube
 Items: Tin, Zinc
 
 Tin and zinc are byproducts of pulverizing raw gold and raw copper respectively.
@@ -145,6 +138,14 @@ Items: Black Hole Band, (Optional) Alchemical Chest, (Optional) Dark Matter Pede
 
 The black hole band is the only item magnet.
 Put it in an alchemical chest and the chest pulls in items around it, or on a dark matter pedestal to collect items into a chest next to it.
+
+### Matter Furnaces
+
+Requirements: ProjectFE
+Items: Dark Matter Furnace, (Optional) Red Matter Furnace
+
+Matter furnaces multiply ore: the dark matter furnace doubles ore blocks and raw ore, and the red matter furnace triples them.
+They burn ordinary fuel for free, or EMC for FE.
 
 ### Infinite Ore
 
