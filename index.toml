@@ -218,7 +218,7 @@ hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
 
 [[files]]
 file = "kubejs/assets/oritech/lang/en_us.json"
-hash = "d28ea12b9781c9ffa1f54b5d1b39dd739d97ca9ce47e5bc8083d3239d3fa612c"
+hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -618,7 +618,7 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "9f2d45ed131ab10061e2142dbdd58c3678a8d35e212947bf5891ae1c93f383da"
+hash = "c987e762bdf4d383972e9e95adf6b37103d477fe0076e536f64e656068a9e260"
 
 [[files]]
 file = "kubejs/server_scripts/auto_tables.js"
@@ -655,6 +655,10 @@ hash = "e29e123e86cdc68160b42a3c7ab6d7d345c847212968db27bb4c4f226593d0af"
 [[files]]
 file = "kubejs/server_scripts/luminessence.js"
 hash = "4eb3abb7581ff4ed42dbb30b99c1172027cb574a60ecba684d863acaa9e209c3"
+
+[[files]]
+file = "kubejs/server_scripts/matter.js"
+hash = "f8a13799c907bb5c2e9049d5c5b1c905b4144ba5f27c73df1781d74617e0a14f"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"

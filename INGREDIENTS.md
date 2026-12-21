@@ -45,7 +45,7 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Adamant Ingot | Celestigem and Energite |
 | Energite Ingot | Nickel and fluxite |
 | Flux Gate | Assembler: Processing Unit, 2 fluxite, platinum |
-| Duratium Ingot | Eclipse Alloy and Dark Matter; Atomic Forge: platinum and 2 Reinforced Carbon Sheets |
+| Duratium Ingot | Eclipse Alloy and Red Matter; Atomic Forge: platinum and 2 Reinforced Carbon Sheets |
 
 Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a Flux Gate instead.
 
@@ -60,8 +60,8 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Iron Band | 8 iron and a lava bucket |
 | Nova Catalyst | TNT and Mobius Fuel |
 | Rejuvenation Catalyst (ProjectNova) | Nova Catalyst and 8 Repair Talismans |
-| Dark Matter | Aeternalis Fuel and a diamond block |
-| Red Matter | Dark Matter and Aeternalis Fuel |
+| Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
+| Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
 | Philosopher's Stone, Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
 | Energy Collector Mk1 | Luminessence Blocks in place of glowstone |
 | Energy Collector and Relay Mk2, Mk3 | Level-1 and level-2 compressed Luminessence Blocks or obsidian (Compress), the tier below, Dark or Red Matter |

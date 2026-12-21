@@ -5,7 +5,7 @@
 // Dire Things' Ferricore in place of iron. Oritech's alloys take more of the pack than its
 // defaults, each tier more than the last, and each past steel takes Just Dire Things' goo
 // material of its tier: Coal Coke in steel, Blazegold and Redstone Ingots (from Ferricore)
-// in electrum, Celestigem and Energite in Adamant, and Eclipse Alloy and Dark Matter in
+// in electrum, Celestigem and Energite in Adamant, and Eclipse Alloy and Red Matter in
 // Duratium. Duratium stays out of the crafting grid, as in Oritech, and keeps Oritech's
 // Atomic Forge recipe from platinum and Reinforced Carbon Sheets. Energite and Biosteel
 // keep Oritech's Foundry-only recipes.
@@ -40,7 +40,7 @@ const ALLOYS = [
     id: 'oritech:duratium_ingot',
     replaces: ['oritech:foundry/alloy/duratium'],
     a: 'justdirethings:eclipsealloy_ingot',
-    b: 'projecte:dark_matter',
+    b: 'projecte:red_matter',
     foundryOnly: true,
   },
 ]
