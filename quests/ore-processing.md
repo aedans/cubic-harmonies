@@ -1,19 +1,5 @@
 # Ore Processing
 
-### Pulverizer
-
-Requirements: The Cube
-Items: Pulverizer
-
-Machines only run when they're next to The Cube, or next to a battery box with a battery in it.
-
-### Tin and Zinc
-
-Requirements: Pulverizer
-Items: Tin, Zinc
-
-Tin and zinc are byproducts of pulverizing raw gold and raw copper respectively.
-
 ### Oritech's Pipeline
 
 Requirements: Pulverizer
