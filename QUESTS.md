@@ -29,6 +29,24 @@ Item: Backpack
 The stack size has been reduced to 9 for most items, so get a backpack early.
 Backpacks can be placed in world with shift+click for automation. 
 
+### Stack Upgrades
+
+Requirements: I need more inventory space!
+Items: Stack Upgrade Tier 1, (Optional) Copper Chest
+
+Stack upgrades multiply how many items each slot of a backpack, chest, barrel or shulker box holds.
+Chests, barrels and shulker boxes take two stack upgrades, and backpacks take three.
+Past copper, each tier takes an alloy in place of its metal: steel for iron, electrum for gold, adamant for diamond, and duratium for netherite.
+
+### Backpack Upgrades
+
+Requirements: I need more inventory space!
+Items: (Optional) Feeding Upgrade, (Optional) Tool Swapper Upgrade, (Optional) Refill Upgrade, (Optional) Pickup Upgrade, (Optional) Compacting Upgrade
+
+Backpack upgrades work while you wear it.
+The feeding upgrade feeds you, the tool swapper picks the right tool for the block you're mining, the refill upgrade keeps your hotbar stocked, and the pickup upgrade puts what you pick up straight into the backpack.
+The compacting upgrade packs nine items into a block, but only up to compression level 1.
+
 ### Where is my XP
 
 Requirements: The Cube
@@ -79,6 +97,14 @@ Nine blocks of almost anything compress into one, and compressed blocks compress
 Level 1 takes a crafting table, and levels 2 to 5 take extended crafting's basic, advanced, elite and ultimate tables.
 Levels 6 to 8 need the ultimate table and the compressor.
 
+### Crafting Tables
+
+Requirements: Compression
+Items: Basic Table, (Optional) Advanced Table, (Optional) Elite Table, (Optional) Ultimate Table
+
+Extended crafting's tables are crafting tables with bigger grids: 3x3 for the basic table, then 5x5, 7x7 and 9x9 for the ultimate table.
+A table's recipes only work in a table of that tier, not a bigger one.
+
 ### Goo
 
 Requirements: The Cube
@@ -86,6 +112,25 @@ Items: Ferricore Ingot, (Optional) Blazegold Ingot, (Optional) Celestigem, (Opti
 
 Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw ore.
 Iron blocks on tier 1 goo make ferricore, gold blocks on tier 2 make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy.
+
+### Just Dire Things Machines
+
+Requirements: Goo
+Items: Advanced Block Breaker, Advanced Block Placer, Advanced Clicker, (Optional) Advanced Sensor, (Optional) Advanced Dropper, (Optional) Advanced Swapper, (Optional) Advanced Fluid Placer
+
+Just dire things' advanced machines do a player's work for FE: breaking, placing or swapping a block costs 50 FE, a click 50 FE, dropping an item 25 FE, and a scan 10 FE.
+The clicker can use items, attack mobs, and feed and breed animals.
+The sensor sends a redstone signal when it sees a block or entity it's set to, which can trigger the others.
+
+### Tool Abilities
+
+Requirements: Goo
+Items: Ferricore Pickaxe
+
+Just dire things' tools have abilities like hammer, ore miner and treefeller, which you turn on from the tool's settings.
+Tool abilities can be used in JDT machines, and are charged from them.
+On tools that don't hold FE, each block or item costs 2 durability.
+Tools that hold FE pay FE instead, 50 FE a block for area mining.
 
 ### Tin and Zinc
 
@@ -161,6 +206,15 @@ Items: Enderic Laser
 An enderic laser beams FE into the one block it's aimed at, so a machine can run far from The Cube.
 Aimed at anything else, it breaks the block, which costs more FE the harder the block is.
 An amethyst cluster costs 1,254 FE, and turns into fluxite.
+
+### Building Gadgets
+
+Requirements: Batteries
+Items: Building Gadget, (Optional) Exchanging Gadget, (Optional) Copy Paste Gadget, (Optional) Destruction Gadget
+
+Gadgets build, swap, paste or destroy many blocks at once, for 50 FE a block.
+Copying is free, and cutting is charged when you paste.
+Charge them in oritech's charger.
 
 ### Soul Shards
 
