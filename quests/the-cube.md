@@ -128,6 +128,24 @@ Items: Soul Shard, Soul Cage, (Optional) Vile Sword, (Optional) Enchanted Book -
 Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls.
 A filled shard in a soul cage spawns that mob without any FE.
 
+### ProjectFE
+
+Requirements: Easy Obsidian
+Item: Philosopher's Stone, Energy Condenser
+
+ProjectE has been modified to use FE for most things that consume or produce EMC.
+Blocks like the Energy Condenser take FE from blocks next to it.
+Items like the philosopher's stone take FE from items in your inventory.
+Crafting with the philosophers stone doesn't take any FE.
+
+### Item magnet
+
+Requirements: ProjectFE
+Items: Black Hole Band, (Optional) Alchemical Chest, (Optional) Dark Matter Pedestal
+
+The black hole band is the only item magnet.
+Put it in an alchemical chest and the chest pulls in items around it, or on a dark matter pedestal to collect items into a chest next to it.
+
 ### Infinite Ore
 
 Requirements: Soul Shards, ProjectFE
