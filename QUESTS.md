@@ -70,6 +70,23 @@ Now there is.
 Make a nether portal with compressed obsidian.
 Every block is compressed, and travel is 64x faster.
 
+### Compression
+
+Requirements: The Cube
+Items: Compressed Coal Block
+
+Nine blocks of almost anything compress into one, and compressed blocks compress again, up to level 8.
+Level 1 takes a crafting table, and levels 2 to 5 take extended crafting's basic, advanced, elite and ultimate tables.
+Levels 6 to 8 need the ultimate table and the compressor.
+
+### Goo
+
+Requirements: The Cube
+Items: Ferricore Ingot, (Optional) Blazegold Ingot, (Optional) Celestigem, (Optional) Eclipse Alloy Ingot
+
+Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw ore.
+Iron blocks on tier 1 goo make ferricore, gold blocks on tier 2 make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy.
+
 ### Tin and Zinc
 
 Requirements: The Cube
@@ -126,7 +143,7 @@ You can put sophisticated storage containers in a minecart.
 Requirements: Tin and Zinc
 Items: Battery, Battery Box
 
-The only way to move around FE is with batteries.
+The only way to carry FE around is with batteries.
 Use a battery box next to The Cube to charge it, or a battery box next to a machine to power it.
 
 ### Charge Labels
@@ -135,6 +152,15 @@ Requirements: Pipes, Batteries
 Items: Full Charge Label, Partial Charge Label, Empty Charge Label
 
 Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries.
+
+### Enderic Laser
+
+Requirements: Batteries
+Items: Enderic Laser
+
+An enderic laser beams FE into the one block it's aimed at, so a machine can run far from The Cube.
+Aimed at anything else, it breaks the block, which costs more FE the harder the block is.
+An amethyst cluster costs 1,254 FE, and turns into fluxite.
 
 ### Soul Shards
 
@@ -154,6 +180,15 @@ Blocks like the Energy Condenser take FE from blocks next to it.
 Items like the philosopher's stone take FE from items in your inventory.
 Crafting with the philosophers stone doesn't take any FE.
 
+### Dark and Red Matter
+
+Requirements: ProjectFE, Compression
+Items: Dark Matter, (Optional) Red Matter
+
+Dark matter is made from diamonds and compressed coal blocks.
+Red matter is made from dark matter and level 2 compressed alchemical coal blocks, which take extended crafting's basic table.
+Oritech's foundry makes either from one of each ingredient instead of two, and the particle accelerator makes two from one of each, for a lot of FE.
+
 ### Item magnet
 
 Requirements: ProjectFE
@@ -164,19 +199,48 @@ Put it in an alchemical chest and the chest pulls in items around it, or on a da
 
 ### Matter Furnaces
 
-Requirements: ProjectFE
+Requirements: Dark and Red Matter
 Items: Dark Matter Furnace, (Optional) Red Matter Furnace
 
 Matter furnaces multiply ore: the dark matter furnace doubles ore blocks and raw ore, and the red matter furnace triples them.
 They burn ordinary fuel for free, or EMC for FE.
 
-### Infinite Ore
+### Nova Catalyst
 
-Requirements: Soul Shards, ProjectFE
+Requirements: ProjectFE
+Items: Nova Catalyst
+
+A nova catalyst blows up everything around it and drops it all in one pile.
+Craft one with sample blocks to filter to only those blocks.
+
+### Rejuvenation Catalyst
+
+Requirements: Soul Shards, Nova Catalyst
 Items: Rejuvenation Catalyst
 
 A rejuvenation catalyst regrows the world around it, including ores.
+Craft it with sample blocks to filter to only those blocks.
 Structures are not regenerated.
+
+### The Orest
+
+Requirements: Nether 2, Batteries
+Items: Orest Rangefinder, Ore Sapling
+
+Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore.
+A rangefinder tuner finds the nearest one for 500 FE/t over 20 minutes, and starts over on any tick it runs short, so it needs a big battery.
+A tuned rangefinder tells you how far, never which way, and its tooltip keeps the last three readings, so take readings from three places to work out where it is.
+In a nether it reads in that nether's blocks, so the deeper nethers make the trip short.
+Ore leaves drop ore saplings, which grow a tree of the first ore below them, compressed ore included.
+
+### The Nether Orest
+
+Requirements: The Orest
+Items: Nether Orest Rangefinder, Nether Ore Sapling
+
+The Nether has Nether Orests: huge fungi of nether gold, quartz and ancient debris.
+A nether orest rangefinder tuned in a nether finds the nearest one in that nether.
+Nether ore saplings grow the same huge fungus of the first ore below them.
 
 ### Flight
 
@@ -185,3 +249,29 @@ Items: Eclipse Alloy Chestplate OR Swiftwolf's Rending Gale
 
 There are two ways to fly.
 The eclipse alloy chestplate costs FE, while swiftwolf's rending gale costs EMC.
+
+### Dipoles
+
+Requirements: The Cube, Pipes
+Items: Dipole Coil, Harmonic Resonator
+
+The Cube gives off more than FE.
+Dipole coils within 8 blocks of The Cube, on one of its axes, collect its harmonics.
+Two coils at the same distance on opposite sides make that axis's dipole, and a coil without its pair makes a monopole.
+Coils off the axes make harmonic noise, taking a share from the rest.
+A harmonic resonator burns an X, Y and Z dipole together into 1,000 FE.
+A pair on every axis makes 100 FE/t.
+Right-click The Cube or a coil with an empty hand to see what it's doing.
+
+### Quadrupoles
+
+Requirements: Dipoles
+Items: Quadrupole Coil, Quadrupole Resonator
+
+Quadrupole coils sit on the diagonals towards The Cube's edges, in squares of four on one plane, like (±d, ±d, 0) for XY.
+A full square makes that plane's quadrupole, and a coil missing part of its square makes harmonic noise.
+The quadrupole resonator burns two each of XY, YZ, ZX, X²−Y² and Z² quadrupoles into 4,000 FE.
+XY goes in through its north or south face, YZ through east or west, ZX through top or bottom, and the other two through any face.
+X²−Y² and Z² are crafted from monopoles, so each axis needs one unpaired dipole coil besides its pair, which halves the dipoles.
+The resonator holds 16 of each and destroys the rest, so the inputs need to be balanced.
+Everything running makes 500 FE/te.
