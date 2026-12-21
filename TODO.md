@@ -79,7 +79,8 @@ had no other source, or no other renewable one.
 
 - Totem of Undying: only Evokers dropped it, so there's no source left. Needs a recipe.
 - Allay: only found caged in pillager outposts and woodland mansions, so it's gone. Decide whether it needs a way back
-  (e.g. a craftable or summonable one), or drop it.
+  (e.g. a craftable or summonable one), or drop it. Oritech's Dubious Container doesn't need it: it also takes
+  Phantoms, and its tooltip now says so.
 - Trial Explorer Map: only cartographers sold it. Explorer's Compass replaces it, but it finds every structure,
   including strongholds (skipping Eyes of Ender), ancient cities and end cities, for a cheap vanilla recipe. Balance
   it: blacklist structures in its config, give it a later-tier recipe, or both.

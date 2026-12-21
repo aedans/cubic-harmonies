@@ -1,3 +1,6 @@
 {
-  "tooltip.oritech.cooler_block": "Works twice as fast, on an eighth of the energy, in cold biomes."
+  "tooltip.oritech.cooler_block": "Works twice as fast, on an eighth of the energy, in cold biomes.",
+  "tooltip.oritech.capture_item_desc_1": "Can capture the brain of a small, magical intelligent flying creature. A",
+  "tooltip.oritech.capture_item_desc_2": "Phantom might fit that description. They only come for those who go",
+  "tooltip.oritech.capture_item_desc_3": "without sleep for a few nights."
 }
