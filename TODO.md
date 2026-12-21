@@ -89,6 +89,7 @@ Enchanter, which spends souls, is the only way to enchant, and it comes late.
 - Budding Amethyst lost its EMC with Cognition's Molecular Metamorpher. Oritech's Assembler still makes it (two
   amethyst, an Enderic Compound and an Overcharged Crystal), but ProjectE may not map that; check
   `dump_missing_emc.js` and price it there if not.
+- Crafting recipes for Fortune V and X, for the Super Fortune quest (`quests/ore-processing.md`).
 
 ## Misc
 

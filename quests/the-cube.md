@@ -1,4 +1,4 @@
-# The Questbook
+# The Cube
 
 ### The Cube
 
@@ -65,19 +65,13 @@ Items: Black Hole Band, (Optional) Alchemical Chest, (Optional) Dark Matter Pede
 The black hole band is the only item magnet.
 Put it in an alchemical chest and the chest pulls in items around it, or on a dark matter pedestal to collect items into a chest next to it.
 
-### Ore Processing
+### Smelting with FE
 
 Requirements: The Cube
-Items: Pulverizer
+Items: Peltier Element, (Optional) Copper Furnace
 
-Machines only run when they're next to The Cube, or next to a battery box with a battery in it.
-
-### Tin and Zinc
-
-Requirements: Ore Processing
-Items: Tin, Zinc
-
-Tin and zinc are byproducts of pulverizing raw gold and raw copper respectively.
+Put a peltier element in a furnace's fuel slot to run it on FE.
+Every item costs 200 FE, whatever the furnace's tier, so higher tiers only smelt faster.
 
 ### Pipes
 
