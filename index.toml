@@ -229,6 +229,10 @@ file = "kubejs/client_scripts/no_experience.js"
 hash = "8f572427084f2d6698414c2121b51d7c6edd80dc1427474c4f5d6f88461dae2d"
 
 [[files]]
+file = "kubejs/client_scripts/no_experience_bar.js"
+hash = "8f66eaaedddf82fcd949697f381689348fc469a70937fc96a3c05e37d128eb93"
+
+[[files]]
 file = "kubejs/client_scripts/no_generators.js"
 hash = "d2beb2d3d1c7124034cbb814e16c47579f20591c58a3ec329eb9c37bbf52fd70"
 
