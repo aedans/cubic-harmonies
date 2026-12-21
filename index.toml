@@ -10,7 +10,7 @@ hash = "69d796aa353251e4c308b2ddccb0510d8ec11432a03a7bd73567cb326046d370"
 
 [[files]]
 file = "config/extendedcrafting-common.toml"
-hash = "2a8fd9112e0a196bbd09e3a8a1c3cc2196b35f19c18f5f5a2bf7f2a9f6d1fe9a"
+hash = "4cb4418b85cef01bd5646c44e3298a25e5afe7951883d4fcdf17ae4333fe6932"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
@@ -219,6 +219,10 @@ hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
 [[files]]
 file = "kubejs/assets/oritech/lang/en_us.json"
 hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
+
+[[files]]
+file = "kubejs/client_scripts/extended_crafting.js"
+hash = "f51c910d76ed36049fe3b7ced91b9b1afc2781a1a9428690a13c64470a782980"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -649,6 +653,10 @@ file = "kubejs/server_scripts/explorers_compass_string.js"
 hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 
 [[files]]
+file = "kubejs/server_scripts/extended_crafting.js"
+hash = "c383e15d09c4724b6b0c03a3d1fa54339dd07d83b10ed9598c8d7dd96682aa3c"
+
+[[files]]
 file = "kubejs/server_scripts/flight.js"
 hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
 
@@ -731,6 +739,10 @@ hash = "590e164bc565a1e50e502552e03295562bcba062e4b22461f86f582437aaff9b"
 [[files]]
 file = "kubejs/server_scripts/wool_to_string.js"
 hash = "765916cf26d074365d9230dd53eb09536befe0e1b18b8a861968b908eff7aee2"
+
+[[files]]
+file = "kubejs/startup_scripts/extended_crafting.js"
+hash = "c6445125e7dded21044e7b9c1fdfeb5a47702e1d9c4793beb744422bd89dae8c"
 
 [[files]]
 file = "kubejs/startup_scripts/liquid_glowstone.js"

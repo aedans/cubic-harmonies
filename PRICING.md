@@ -64,8 +64,8 @@ The amounts players see are in tooltips; these are where they're set.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
   durability a block or item (`blockAbilityDurability`), about 13 FE at the Repair Talisman's rate, a quarter of the
   powered price. A perk of the unpowered tier. Lava Repair is off, since one lava source repaired a whole tool.
-- Extended Crafting: Auto Tables 10 FE/t for 20 ticks × tier (200 to 800 FE a craft) plus 5 FE per item pulled;
-  Combination Crafting 50 FE/t; Quantum Compression 50 FE/t; Flux Alternators 10 FE/t each.
+- Extended Crafting: Auto Tables 10 FE/t for 20 ticks × tier (200 to 800 FE a craft) plus 5 FE per item pulled.
+  The rest of Extended Crafting is off.
   `config/extendedcrafting-common.toml`.
 - Oritech's Industrial Chiller: 256 FE/t (default 32), taking up to 512 FE/t. In a cold biome it runs twice as fast
   on an eighth of the FE a recipe (ultracube-tweaks; Oritech's is half), so 64 FE/t: about one Cube, and Oritech's
