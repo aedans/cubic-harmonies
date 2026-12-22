@@ -45,6 +45,14 @@ file = "config/naturescompass-common.toml"
 hash = "f558d76a70b80e558f5442894ae357af7b8f7d552b8f2e81264ac47c1a5a1e3c"
 
 [[files]]
+file = "config/neiaddon-client.toml"
+hash = "3d4ae947166c6e9fff2f2a3e23e955559b8c2733cb3fbf33cee3bfdcaa8b1a3a"
+
+[[files]]
+file = "config/neiaddon/collapsibleitems.cfg"
+hash = "e27ff86c8721c7d2e55172804a578b3f8078b07351964837f47986515e5275c9"
+
+[[files]]
 file = "config/oritech-common.toml"
 hash = "5ce78b57a85520c05a993e08ded49231926545ccbaec2ac576658aadc2fabac4"
 
@@ -690,7 +698,7 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "81d8ebe1c4dedc791039d19e6cf27d65da96fe19974784806cd235ed47969c55"
+hash = "bff7d24e7f30e8b1ddb5f3dcccb18063934e86478c6a79407ced0f531c5978d2"
 
 [[files]]
 file = "kubejs/server_scripts/auto_tables.js"
