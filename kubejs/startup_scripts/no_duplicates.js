@@ -17,6 +17,10 @@ global.duplicates = [
   'justdirethings:clickert1',
   'justdirethings:fluidplacert1',
   'justdirethings:blockswappert1',
+  // Just Dire Things' Tier 2 Sensor and Dropper, which pay FE per scan and drop, where the
+  // Tier 1s are free.
+  'justdirethings:sensort1',
+  'justdirethings:droppert1',
   // Just Dire Things' Tier 2 Block Breaker and Placer and the Harvest Goddess Band. Oritech's
   // frame machines break blocks with full drops, Fortune and Silk Touch without a tool.
   'oritech:machine_frame_block',

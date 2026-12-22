@@ -78,7 +78,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Luminessence | 2 from 6 glowstone and a Low, Medium and High Covalence Dust; Industrial Chiller: 100 mB Liquid Glowstone |
 | Liquid Glowstone (KubeJS) | Centrifuge with a Fluid Addon, in as much water: 100 mB per glowstone dust, 400 mB per block, and (n + 1) x 400 mB per level-n compressed block |
 | Basic to Elite Components | Slate, Luminessence, iron and so on |
-| Crystaltine, Enhanced Ender | Higher tables |
+| Advanced, Elite and Ultimate Tables | The table below, in its grid: Fluxite Blocks, Motors and Processing Units; Dark Matter, Flux Gates and Advanced Computing Engines; Red Matter, Nether Stars, Super AI Chips and Heisenberg Compensators (`table_tiers.js`) |
 | Auto Tables and Auto Crafters | Their table or crafter, 4 Black Iron, 2 Redstone and 2 Ender Components (in place of Crystaltine); Assembler: one of each |
 
 ## Compress and Nether Cubed

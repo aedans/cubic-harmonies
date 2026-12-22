@@ -1,11 +1,64 @@
-// Runs the Quadrupole Resonator and adds the recipes for the two components crafted from
-// monopoles (startup_scripts/the_cube_harmonics_quadrupoles.js).
+// Runs the Quadrupole Resonator and adds the recipes for the coil, the resonator and the two
+// components crafted from monopoles (startup_scripts/the_cube_harmonics_quadrupoles.js).
 //
 // The resonator empties every face into its buffer each tick, so no face ever blocks; what
 // arrives past the buffer's limit is lost. It burns each input's count over ticksPerSet ticks,
 // making fePerTick each tick, and waits while its FE buffer has no room. Buffer counts and the
 // burn left are kept in its persistent data. Right-clicking it with an empty hand shows its FE
 // and buffer in chat.
+
+// The Quadrupole Coil and Resonator are crafted in the Elite Table, which takes Dark Matter
+// (table_tiers.js), each around its dipole counterpart. The coil takes level-1 compressed steel
+// blocks and the resonator level-2 Luminessence blocks, for automating both at scale. Twelve coils make the three squares,
+// two a craft.
+const quadrupoleTableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
+const quadrupoleTableKey = key => {
+  const ingredients = {}
+  Object.keys(key).forEach(symbol => { ingredients[symbol] = quadrupoleTableIngredient(key[symbol]) })
+  return ingredients
+}
+
+ServerEvents.recipes(event => {
+  const quadrupoles = global.cubeHarmonics.quadrupoles
+  // Energite and Celestigem on the diagonals, like the coils around The Cube
+  event.custom({
+    type: 'extendedcrafting:shaped_table',
+    tier: 3,
+    pattern: ['DSSWSSD', 'SEGMGES', 'SLEFELS', 'PMFCFMP', 'SLEFELS', 'SEGMGES', 'DSSWSSD'],
+    key: quadrupoleTableKey({
+      D: 'projecte:dark_matter',
+      S: 'railcraft:steel_plate',
+      P: 'oritech:motor',
+      W: 'compress:oritech/steel_block/1',
+      E: 'oritech:energite_ingot',
+      G: 'justdirethings:celestigem',
+      L: 'oritech:enderic_lens',
+      M: 'oritech:magnetic_coil',
+      F: 'oritech:flux_gate',
+      C: global.cubeHarmonics.dipoles.coilId,
+    }),
+    result: { id: quadrupoles.coilId, count: 2 },
+  }).id(quadrupoles.coilId)
+
+  event.custom({
+    type: 'extendedcrafting:shaped_table',
+    tier: 3,
+    pattern: ['AGAQAGA', 'GFDHDFG', 'ADEXEDA', 'KHXRXHK', 'ADEXEDA', 'GFDHDFG', 'AGAQAGA'],
+    key: quadrupoleTableKey({
+      A: 'minecraft:amethyst_block',
+      G: 'justdirethings:celestigem',
+      K: 'extendedcrafting:elite_catalyst',
+      F: 'oritech:flux_gate',
+      D: 'projecte:dark_matter',
+      H: 'oritech:advanced_battery',
+      Q: 'compress:extendedcrafting/luminessence_block/2',
+      E: 'oritech:energite_block',
+      X: 'projecte:red_matter',
+      R: global.cubeHarmonics.dipoles.resonator.id,
+    }),
+    result: { id: quadrupoles.resonator.id },
+  }).id(quadrupoles.resonator.id)
+})
 
 // x²-y² is X against Y; 3z²-r² = 2z²-x²-y² is two Z against X and Y. At eight per craft, one
 // monopole per axis a second feeds two burns a second.

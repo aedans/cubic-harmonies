@@ -9,7 +9,13 @@
 //
 // Right-clicking The Cube or a coil with an empty hand describes it in chat: The Cube lists
 // what each layer makes a period, a coil its state, its share and, if unmatched, where the
-// missing coils go. Rhino keeps a `const` declared in a loop body at its first value, so loops
+// missing coils go.
+//
+// Also runs every buffered resonator (one with `buffered` set). It empties every face into its
+// buffer each tick, so no face ever blocks; what arrives past the buffer's limit is lost. It
+// burns each input's count over ticksPerSet ticks, making fePerTick each tick, and waits while
+// its FE buffer has no room. Buffer counts and the burn left are kept in its persistent data,
+// and right-clicking it with an empty hand shows its FE and buffer in chat. Rhino keeps a `const` declared in a loop body at its first value, so loops
 // here use forEach.
 
 // KubeJS hides the level's game time, so game ticks are counted here instead.
@@ -175,7 +181,8 @@ const totalsText = outputs => {
 const describeCube = cube => {
   const period = global.cubeHarmonics.period
   const lines = [Text.gold(`Each period (${period} of The Cube's ticks, 1 second):`)]
-  global.cubeHarmonics.layers.forEach(layer => {
+  const layers = global.cubeHarmonics.layers.slice().sort((a, b) => a.degree - b.degree)
+  layers.forEach(layer => {
     const coils = coilsInRange(cube, layer)
     lines.push(Text.gray(`${layer.name}, ${coils.length} coils: ${totalsText(shareHarmonics(layer, coils))}`))
   })
@@ -228,3 +235,59 @@ const onReadout = (blockId, describe) => {
 
 onReadout(global.theCube.id, describeCube)
 global.cubeHarmonics.layers.forEach(layer => onReadout(layer.coilId, coil => describeCoil(coil, layer)))
+
+const resonatorBufferKey = itemId => `buffer ${itemId}`
+
+const tickBufferedResonator = (resonator, block) => {
+  const entity = block.entity
+  const data = entity.persistentData
+
+  global.cubeHarmonics.resonatorSides.forEach(side => {
+    const slot = entity.attachments.get(side)
+    const stack = slot.getStackInSlot(0)
+    if (stack.isEmpty()) return
+    const key = resonatorBufferKey(String(stack.id))
+    const count = stack.count
+    data.putInt(key, Math.min(resonator.buffer, data.getInt(key) + count))
+    slot.extractItem(0, count, false)
+  })
+
+  const energy = entity.attachments.get('energy')
+  if (energy.getEnergyStored() + resonator.fePerTick > energy.getMaxEnergyStored()) return
+  let burn = data.getInt('burn')
+  if (burn == 0) {
+    if (resonator.inputs.some(input => data.getInt(resonatorBufferKey(input.itemId)) < input.count)) return
+    resonator.inputs.forEach(input => {
+      const key = resonatorBufferKey(input.itemId)
+      data.putInt(key, data.getInt(key) - input.count)
+    })
+    burn = resonator.ticksPerSet
+  }
+  energy.addEnergy(resonator.fePerTick, false)
+  data.putInt('burn', burn - 1)
+}
+
+const describeBufferedResonator = (resonator, block) => {
+  const entity = block.entity
+  const data = entity.persistentData
+  const energy = entity.attachments.get('energy')
+  const burn = data.getInt('burn')
+  const inputs = resonator.inputs.map(input => ({
+    name: itemName(input.itemId),
+    count: data.getInt(resonatorBufferKey(input.itemId)),
+    needed: input.count,
+  }))
+  const missing = inputs.filter(input => input.count < input.needed).map(input => input.name)
+  const burnText = burn > 0 ? `burning, ${burn} ticks left` : 'not burning'
+  const lines = [
+    Text.gold(`${energy.getEnergyStored()} / ${energy.getMaxEnergyStored()} FE, ${burnText}`),
+    Text.gray(inputs.map(input => `${input.count}/${resonator.buffer} ${input.name}`).join(', ')),
+  ]
+  if (burn == 0 && missing.length > 0) lines.push(Text.gray(`Waiting for ${missing.join(', ')}`))
+  return lines
+}
+
+global.cubeHarmonics.layers.filter(layer => layer.resonator.buffered).forEach(layer => {
+  BlockEvents.blockEntityTick(layer.resonator.id, event => tickBufferedResonator(layer.resonator, event.block))
+  onReadout(layer.resonator.id, block => describeBufferedResonator(layer.resonator, block))
+})

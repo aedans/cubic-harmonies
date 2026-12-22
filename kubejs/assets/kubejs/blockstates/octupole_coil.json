@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "state=0": {
+      "model": "kubejs:block/octupole_coil_out_of_range"
+    },
+    "state=1": {
+      "model": "kubejs:block/octupole_coil_unaligned"
+    },
+    "state=2": {
+      "model": "kubejs:block/octupole_coil_unmatched"
+    },
+    "state=3": {
+      "model": "kubejs:block/octupole_coil_xyz"
+    }
+  }
+}

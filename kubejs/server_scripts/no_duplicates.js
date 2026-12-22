@@ -21,25 +21,30 @@ ServerEvents.recipes(event => {
     'projecte:black_hole_band',
   )
 
-  // The Tier 2 Block Placer and Breaker are made from the Tier 1s. They take the dispenser
-  // and observer the Tier 1s were built around instead.
-  event.replaceInput(
-    { output: 'justdirethings:blockplacert2' },
-    'justdirethings:blockplacert1',
-    'minecraft:dispenser',
-  )
-  event.replaceInput(
-    { output: 'justdirethings:blockbreakert2' },
-    'justdirethings:blockbreakert1',
-    'minecraft:observer',
-  )
-
-  // The Advanced Clicker, Fluid Placer and Swapper are made from their Simple versions too.
-  // They take the dispenser, dropper and observer those were built around, a dispenser in
-  // place of the removed dropper.
-  event.replaceInput({ output: 'justdirethings:clickert2' }, 'justdirethings:clickert1', 'minecraft:dispenser')
-  event.replaceInput({ output: 'justdirethings:fluidplacert2' }, 'justdirethings:fluidplacert1', 'minecraft:dispenser')
-  event.replaceInput({ output: 'justdirethings:blockswappert2' }, 'justdirethings:blockswappert1', 'minecraft:observer')
+  // Just Dire Things' Tier 2 machines were made from their removed Tier 1s, so each takes its
+  // Tier 1's recipe instead: Ferricore (Blazegold for the Swapper) and lapis around the
+  // block it's built on, with a diamond, Eye of Ender or redstone on top. The Dropper and
+  // Fluid Placer take a dispenser in place of the removed dropper.
+  const JDT_MACHINES = [
+    { tier2: 'blockplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:dispenser' },
+    { tier2: 'blockbreakert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:observer' },
+    { tier2: 'clickert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:dispenser' },
+    { tier2: 'fluidplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:bucket', core: 'minecraft:dispenser' },
+    { tier2: 'blockswappert2', metal: 'justdirethings:blazegold_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
+    { tier2: 'sensort2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
+    { tier2: 'droppert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:redstone', core: 'minecraft:dispenser' },
+  ]
+  JDT_MACHINES.forEach(machine => {
+    const id = `justdirethings:${machine.tier2}`
+    event.remove({ id: id })
+    event.shaped(id, ['fdf', 'lol', 'frf'], {
+      f: machine.metal,
+      d: machine.top,
+      l: 'minecraft:lapis_lazuli',
+      o: machine.core,
+      r: 'minecraft:redstone',
+    }).id(id)
+  })
 
   // Oritech's Prometheum Pickaxe and Axe are made from two Destroyers each. They take Tier 2
   // Block Breakers instead.

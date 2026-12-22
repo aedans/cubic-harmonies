@@ -40,6 +40,7 @@ const quadrupoleSideTag = side => `kubejs:quadrupole_resonator_${side}`
 
 global.cubeHarmonics.quadrupoles = {
   name: 'Quadrupoles',
+  degree: 2,
   coilId: 'kubejs:quadrupole_coil',
   states: global.cubeHarmonics.baseStates.concat(QUADRUPOLE_PLANES.map(plane => plane.plane)),
   perPeriod: QUADRUPOLES_PER_PERIOD,

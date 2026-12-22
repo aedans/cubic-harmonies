@@ -8,9 +8,15 @@
 // in electrum, Celestigem and Energite in Adamant, and Eclipse Alloy and Red Matter in
 // Duratium. Duratium stays out of the crafting grid, as in Oritech, and keeps Oritech's
 // Atomic Forge recipe from platinum and Reinforced Carbon Sheets. Energite and Biosteel
-// keep Oritech's Foundry-only recipes.
+// keep Oritech's Foundry-only recipes. Modular Machinery's Modularium, which every casing,
+// bus and controller takes, is Red Matter and netherite, so the Compressor and Decompressor
+// (compress_machines.js) come after Red Matter. It makes MODULARIUM_PER_CRAFT a craft, since
+// each machine takes about 540.
 
-// Each alloy, the recipes it replaces, its two ingredients, and whether it crafts by hand
+const MODULARIUM_PER_CRAFT = 8
+
+// Each alloy, the recipes it replaces, its two ingredients, whether it crafts by hand, and
+// how many a craft makes (default 1)
 const ALLOYS = [
   { id: 'railcraft:bronze_ingot', replaces: ['railcraft:bronze_ingot_crafted_with_ingots'], a: '#c:ingots/copper', b: '#c:ingots/tin' },
   { id: 'railcraft:brass_ingot', replaces: ['railcraft:brass_ingot_crafted_with_ingots'], a: '#c:ingots/copper', b: '#c:ingots/zinc' },
@@ -43,6 +49,13 @@ const ALLOYS = [
     b: 'projecte:red_matter',
     foundryOnly: true,
   },
+  {
+    id: 'modular_machinery_reborn:modularium',
+    replaces: ['modular_machinery_reborn:modularium_ingot'],
+    a: 'projecte:red_matter',
+    b: '#c:ingots/netherite',
+    count: MODULARIUM_PER_CRAFT,
+  },
 ]
 
 // Oritech's Foundry time for its alloys
@@ -53,14 +66,15 @@ const ingredientJson = id => (id.startsWith('#') ? { tag: id.slice(1) } : { item
 ServerEvents.recipes(event => {
   ALLOYS.forEach(alloy => {
     const name = alloy.id.split(':')[1]
+    const count = alloy.count || 1
     alloy.replaces.forEach(id => event.remove({ id: id }))
     if (!alloy.foundryOnly) {
-      event.shapeless(alloy.id, [alloy.a, alloy.a, alloy.a, alloy.a, alloy.b, alloy.b, alloy.b, alloy.b]).id(`ultracube:alloy/${name}`)
+      event.shapeless(Item.of(alloy.id, count), [alloy.a, alloy.a, alloy.a, alloy.a, alloy.b, alloy.b, alloy.b, alloy.b]).id(`ultracube:alloy/${name}`)
     }
     event.custom({
       type: 'oritech:foundry',
       ingredients: [ingredientJson(alloy.a), ingredientJson(alloy.b)],
-      results: [{ id: alloy.id, count: 1 }],
+      results: [{ id: alloy.id, count: count }],
       time: FOUNDRY_TICKS,
     }).id(`ultracube:foundry/${name}`)
   })

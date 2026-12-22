@@ -100,10 +100,18 @@ Levels 6 to 8 need the ultimate table and the compressor.
 ### Crafting Tables
 
 Requirements: Compression
-Items: Basic Table, (Optional) Advanced Table, (Optional) Elite Table, (Optional) Ultimate Table
+Items: Basic Table
 
 Extended crafting's tables are crafting tables with bigger grids: 3x3 for the basic table, then 5x5, 7x7 and 9x9 for the ultimate table.
 A table's recipes only work in a table of that tier, not a bigger one.
+
+### Bigger Tables
+
+Requirements: Crafting Tables, Enderic Laser
+Items: Advanced Table, (Optional) Elite Table, (Optional) Ultimate Table
+
+Each table is crafted in the grid of the one below it.
+Bigger tables enable further compression and craft the coils that collect The Cube's harmonics.
 
 ### Goo
 
@@ -304,28 +312,16 @@ Items: Eclipse Alloy Chestplate OR Swiftwolf's Rending Gale
 There are two ways to fly.
 The eclipse alloy chestplate costs FE, while swiftwolf's rending gale costs EMC.
 
-### Dipoles
+### Harmonics
 
-Requirements: The Cube, Pipes
-Items: Dipole Coil, Harmonic Resonator
+Requirements: Pipes, Bigger Tables
+Items: Dipole Coil, Harmonic Resonator, (Optional) Quadrupole Coil, (Optional) Quadrupole Resonator, (Optional) Octupole Coil, (Optional) Octupole Resonator
 
-The Cube gives off more than FE.
-Dipole coils within 8 blocks of The Cube, on one of its axes, collect its harmonics.
-Two coils at the same distance on opposite sides make that axis's dipole, and a coil without its pair makes a monopole.
-Coils off the axes make harmonic noise, taking a share from the rest.
-A harmonic resonator burns an X, Y and Z dipole together into 1,000 FE.
-A pair on every axis makes 100 FE/t.
-Right-click The Cube or a coil with an empty hand to see what it's doing.
+The Cube gives off more than FE: harmonics, which coils within 8 blocks of it collect.
+Coils only work in full sets at the same distance from The Cube: dipole coils in pairs on opposite sides of an axis, quadrupole coils in squares towards its edges, and octupole coils at all eight corners.
+A coil missing part of its set makes a monopole or harmonic noise instead, and a coil in no set makes noise and takes a share from the rest.
+Right-click The Cube, a coil or a resonator with an empty hand to see what it's doing.
 
-### Quadrupoles
-
-Requirements: Dipoles
-Items: Quadrupole Coil, Quadrupole Resonator
-
-Quadrupole coils sit on the diagonals towards The Cube's edges, in squares of four on one plane, like (±d, ±d, 0) for XY.
-A full square makes that plane's quadrupole, and a coil missing part of its square makes harmonic noise.
-The quadrupole resonator burns two each of XY, YZ, ZX, X²−Y² and Z² quadrupoles into 4,000 FE.
-XY goes in through its north or south face, YZ through east or west, ZX through top or bottom, and the other two through any face.
-X²−Y² and Z² are crafted from monopoles, so each axis needs one unpaired dipole coil besides its pair, which halves the dipoles.
-The resonator holds 16 of each and destroys the rest, so the inputs need to be balanced.
-Everything running makes 500 FE/te.
+Each tier crafts some of its inputs from the tiers below, so feeding the higher ones means leaving dipole coils unpaired on purpose.
+Dipoles alone make 100 FE/t, quadrupoles bring the total to 500 FE/t, and octupoles to about 2,000 FE/t, with five unpaired dipole coils per axis besides the pair.
+The quadrupole and octupole resonators destroy whatever doesn't fit in their buffers, so their inputs need to be balanced.

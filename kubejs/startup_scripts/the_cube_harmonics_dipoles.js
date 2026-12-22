@@ -22,6 +22,7 @@ const DIPOLE_AXES = [
 
 global.cubeHarmonics.dipoles = {
   name: 'Dipoles',
+  degree: 1,
   coilId: 'kubejs:dipole_coil',
   states: global.cubeHarmonics.baseStates.concat(DIPOLE_AXES.map(axis => axis.axis)),
   perPeriod: DIPOLES_PER_PERIOD,

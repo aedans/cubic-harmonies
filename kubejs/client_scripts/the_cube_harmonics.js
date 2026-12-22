@@ -4,6 +4,7 @@ ItemEvents.modifyTooltips(event => {
   const harmonics = global.cubeHarmonics
   const dipoles = harmonics.dipoles
   const quadrupoles = harmonics.quadrupoles
+  const octupoles = harmonics.octupoles
   const fe = resonator => resonator.fePerTick * resonator.ticksPerSet
   const details = Text.darkGray('Right-click with an empty hand for details')
 
@@ -34,6 +35,18 @@ ItemEvents.modifyTooltips(event => {
     Text.gray(`at ${quadrupoles.resonator.fePerTick} FE/t. XY goes in north and south, YZ east and west,`),
     Text.gray('ZX top and bottom; X²−Y² and Z² through any face'),
     Text.gray(`Holds ${quadrupoles.resonator.buffer} of each; any more is lost`),
+    details,
+  ])
+  event.add(octupoles.coilId, [
+    Text.gray(`Collects The Cube's octupoles within ${harmonics.coilRange} blocks, on the diagonals`),
+    Text.gray('towards its corners. Makes XYZ Octupoles when all eight corners hold a coil'),
+    details,
+  ])
+  event.add(octupoles.resonator.id, [
+    Text.gray(`Turns one each of XYZ, X(Y²−Z²), Y(Z²−X²), Z(X²−Y²), X³, Y³ and Z³ Octupoles into`),
+    Text.gray(`${fe(octupoles.resonator)} FE, at ${octupoles.resonator.fePerTick} FE/t. X goes in east and west, Y top and`),
+    Text.gray('bottom, Z north and south; XYZ through any face'),
+    Text.gray(`Holds ${octupoles.resonator.buffer} of each; any more is lost`),
     details,
   ])
 })

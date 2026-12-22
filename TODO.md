@@ -19,13 +19,21 @@ An idea for later. The Cube is tagged off the Time Wand for now (`justdirethings
 
 ## Cube harmonics
 
-The dipole and quadrupole layers work (kubejs the_cube_harmonics*.js), but aren't finished.
+The dipole, quadrupole and octupole layers work (kubejs the_cube_harmonics*.js), but aren't finished.
 
-- Recipes for the Dipole Coil, Quadrupole Coil, Harmonic Resonator and Quadrupole Resonator; for now they only come
-  from /give. Their cost is part of each tier's difficulty.
+- Playtest the octupole rates: at full output ℓ = 1 has to make 1.625 monopoles per axis of its 2, so there's
+  little slack. Whether crafting XYZ instead of building the corners ever pays should be checked too.
+- Move the Quadrupole Resonator onto the shared buffered resonator in the_cube_harmonics.js (`buffered: true`,
+  `createBufferedResonator`) and drop its copy from the_cube_harmonics_quadrupoles.js.
+- Playtest the timing: dipoles (Advanced Table) should arrive once The Cube's FE starts limiting builds, and
+  quadrupoles (Elite Table) before it becomes the fundamental limit, so players build faster sources instead of
+  waiting. Octupoles (Ultimate Table) are the late-game step past that. Recipes are in table_tiers.js and
+  the_cube_harmonics_*.js.
 - Real textures for the coils, the resonators (amethyst and budding amethyst for now) and the harmonic items, in place
   of the generated placeholders.
-- Uses for X, Y and Z Monopoles beyond crafting X²−Y² and Z² Quadrupoles, and for Harmonic Noise, which has none.
+- A use for Harmonic Noise, which has none.
+- The Cube's recipe (the_cube_recipe.js) is a temporary endgame one around a Black Hole, which keeps it
+  unpriceable in EMC. Replace it once the second Cube has a real place in progression.
 
 ## Rangefinders
 
