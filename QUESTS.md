@@ -63,14 +63,9 @@ Items: Arcane Catalyst, Stabilized Enchanter
 Arcane catalysts collect souls from mobs that die near them.
 The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, and higher levels need more catalysts.
 A catalyst can also apply an enchanted book to an item, raising that enchantment by one level.
-
-### Super Fortune
-
-Requirements: Enchanting
-Items: Fortune V Pickaxe, (Optional) Fortune X Pickaxe
-
-The arcane catalyst can raise an enchantment past its max level, using up the book and many more souls.
+Past its max level, that uses up the book and many more souls.
 An unstable catalyst can explode, so stabilize it with an enderic laser first.
+
 Average raw iron from one iron ore:
 
 - No enchantment: 1
@@ -287,7 +282,7 @@ Structures are not regenerated.
 ### The Orest
 
 Requirements: Nether 2, Batteries
-Items: Orest Rangefinder, Ore Sapling
+Items: Orest Rangefinder, Ore Sapling, (Optional) Nether Orest Rangefinder, (Optional) Nether Ore Sapling
 
 Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore.
 A rangefinder tuner finds the nearest one for 500 FE/t over 20 minutes, and starts over on any tick it runs short, so it needs a big battery.
@@ -295,22 +290,8 @@ A tuned rangefinder tells you how far, never which way, and its tooltip keeps th
 In a nether it reads in that nether's blocks, so the deeper nethers make the trip short.
 Ore leaves drop ore saplings, which grow a tree of the first ore below them, compressed ore included.
 
-### The Nether Orest
-
-Requirements: The Orest
-Items: Nether Orest Rangefinder, Nether Ore Sapling
-
 The Nether has Nether Orests: huge fungi of nether gold, quartz and ancient debris.
-A nether orest rangefinder tuned in a nether finds the nearest one in that nether.
-Nether ore saplings grow the same huge fungus of the first ore below them.
-
-### Flight
-
-Requirements: The Cube
-Items: Eclipse Alloy Chestplate OR Swiftwolf's Rending Gale
-
-There are two ways to fly.
-The eclipse alloy chestplate costs FE, while swiftwolf's rending gale costs EMC.
+A nether orest rangefinder tuned in a nether finds the nearest one in that nether, and nether ore saplings grow the same huge fungus of the first ore below them.
 
 ### Harmonics
 

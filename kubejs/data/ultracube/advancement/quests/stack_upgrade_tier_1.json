@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "backpack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "sophisticatedbackpacks:stack_upgrade_tier_1"
+          }
+        ]
+      }
+    },
+    "storage": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "sophisticatedstorage:stack_upgrade_tier_1"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "backpack",
+      "storage"
+    ]
+  ]
+}
