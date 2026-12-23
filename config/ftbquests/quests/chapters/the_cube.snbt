@@ -7,7 +7,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			can_repeat: true
 			id: "1CBE000000000001"
 			rewards: [{ id: "1CBE00000000FF01", item: { count: 1, id: "kubejs:the_cube" }, type: "item" }]
 			shape: "hexagon"
@@ -254,6 +253,17 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["1CBE000000000023"]
+			id: "1CBE000000000038"
+			tasks: [
+				{ id: "1CBE000000003801", item: { count: 1, id: "oritech:jetpack" }, type: "item" }
+				{ id: "1CBE000000003802", item: { count: 1, id: "justdirethings:eclipsealloy_chestplate" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000003803", item: { count: 1, id: "projecte:swiftwolf_rending_gale" }, optional_task: true, type: "item" }
+			]
+			x: 6.0d
+			y: 9.5d
+		}
+		{
 			dependencies: ["1CBE000000000002"]
 			id: "1CBE000000000027"
 			tasks: [
@@ -287,6 +297,15 @@
 			]
 			x: 6.0d
 			y: 1.75d
+		}
+		{
+			dependencies: ["1CBE000000000028"]
+			id: "1CBE000000000039"
+			tasks: [
+				{ id: "1CBE000000003901", item: { count: 1, id: "projecte:collector_mk1" }, type: "item" }
+			]
+			x: 6.0d
+			y: 2.9d
 		}
 		{
 			dependencies: ["1CBE000000000028"]

@@ -69,7 +69,7 @@
 			maxEnergyExtraction = 0
 			# Default: 128
 			# Range: > 0
-			energyPerTick = 128
+			energyPerTick = 16
 
 		[machineSettings.processingMachines.coolerData]
 			# Default: 50000

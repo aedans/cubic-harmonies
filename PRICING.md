@@ -52,15 +52,22 @@ The amounts players see are in tooltips; these are where they're set.
   default 10), and each recipe's speed is 9 × the square root of Oritech's, rounded to 10
   (`server_scripts/accelerator_speeds.js`). A craft then costs about 20 × Oritech's speed in FE: 10,000 for a diamond
   (speed 500, now 200) up to 300,000 for a Nether Star (15,000, now 1,100), in line with Oritech's other machines
-  (3,000 to 250,000 a craft). Oritech's own speeds cost 625,000 to 562,000,000 FE.
+  (up to 250,000 a craft). Oritech's own speeds cost 625,000 to 562,000,000 FE.
   Each tick a particle loses 1/2,250 of its speed (ultracube-tweaks `particleSpeedLossDivisor`), so holding speed v
   takes about v² / 2,250 FE/t, and less than that never gets there. Recipes need at most about 270 FE/t (two
   particles at 550). The portal and black hole speeds are Oritech's, so they're what needs a big battery: a nether
   portal (two particles at 2,500) about 5,600 FE/t, past a basic battery; an end portal (two at 5,000) about 22,000,
   past a bare Large Energy Storage; a black hole (one at 15,000) about 100,000, a Large Storage with most of its
   addons. Motors are each fed on their own, so many basic batteries spread around a ring could add up to as much.
+- Oritech's Foundry: 16 FE/t (default 128), 1,280 FE for its 80-tick alloys, about 650 EMC of work. Its one of each
+  then beats a crafting grid's four of each whenever the two ingredients are worth over about 220 EMC, which every
+  alloy's are, so the Foundry beats the grid even from condensed metals, and condensing an alloy costs the grid's
+  price. Railcraft's Blast Furnace makes steel cheaper still. At Oritech's 10,240 FE
+  a craft, it lost to the grid for anything under about 1,700. `config/oritech-common.toml`.
 - Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
   at 10 FE/t and Elytra at 100 FE/s, `ultracube_tweaks-abilities-server.toml`.
+- Oritech's Jetpack and Boosted Elytra: 5 FE/t thrusting (default 128), holding 10,000 FE (default 100,000), a
+  tenth of The Cube and half of creative flight, as they come before the Nether. `config/oritech-startup.toml`.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
   durability a block or item (`blockAbilityDurability`), about 13 FE at the Repair Talisman's rate, a quarter of the
   powered price. A perk of the unpowered tier. Lava Repair is off, since one lava source repaired a whole tool.
@@ -118,7 +125,8 @@ can't stand in for a battery.
 ## Derived EMC values
 
 Recipes ProjectE can't read itself are mapped by ultracube-tweaks (its README, "EMC for every recipe"): an output is
-worth its inputs plus its work, FE at 1 EMC per 2 FE and time at the Time Wand rate. Oritech's particle accelerator
+worth its inputs plus its work, FE at 1 EMC per 2 FE and time at the Time Wand rate. A machine's recipe only prices
+what no hand recipe makes first, so an item that crafts by hand is worth its hand price (see Decisions). Oritech's particle accelerator
 counts the FE to bring two particles to the recipe's speed, about speed² / 4 FE. Compress's levels are nine of
 the level below. That covers Oritech, Extended Crafting, Sophisticated and the rest.
 
@@ -137,7 +145,7 @@ it, breaking the ore, and the goo's wait.
 | Ferricore Ingot | Iron Block | 2 min | ~786 |
 | Blazegold Ingot | Gold Block | 2 min | ~5,394 |
 | Celestigem | Diamond Block | 4 min | ~21,308 |
-| Eclipse Alloy Ingot | Netherite Block | 4 min | ~50,306, since Oritech's Foundry makes Netherite from 1 Gold and 1 Scrap |
+| Eclipse Alloy Ingot | Netherite Block | 4 min | ~147,698, from Netherite's crafting recipe of 4 Gold and 4 Scrap |
 | Coal T1 | Coal Block | 2 min | ~457 |
 | Coal T2 | Coal Block T1 | 2 min | ~1,303 |
 | Coal T3 | Coal Block T2 | 4 min | ~3,593 |
@@ -176,8 +184,9 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 |---|---|---|
 | Tin Ingot | A byproduct of Oritech's raw gold processing; ProjectE's own value is one Iron Ingot (256) | 252 |
 | Zinc Ingot | A byproduct of Oritech's raw copper processing, priced like tin | 252 |
-| Bronze and Brass Ingots | 1 Tin or Zinc and 1 Copper in Oritech's Foundry, 380 (`server_scripts/alloys.js`) | 378 |
+| Bronze and Brass Ingots | 4 Tin or Zinc and 4 Copper in a crafting grid, 1,520 (`server_scripts/alloys.js`) | 1,512 |
 | Coal Coke | A Coal (128) and 20 seconds in a Coke Oven (66); the creosote it makes is left out | 194 |
+| Steel Ingot | 4 Iron Ingots and 4 Coal Coke in a crafting grid. The Foundry (about 1,100) and Railcraft's Blast Furnace (about 430, 1/16 of a Block of Coal Coke and 400 ticks an ingot) make it cheaper | 1,800 |
 | Block of Coal Coke | Nine Coal Coke, near a Block of Coal's 180 seconds in the oven (1,752) | 1,746 |
 
 The metals are fixed on the `c:ingots` tags, rounded down to a multiple of 9 so nine nuggets cost exactly an ingot,
@@ -227,6 +236,15 @@ upgrades stay, since they only reach Compress's level 1 (`server_scripts/compres
 augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 
 ## Decisions
+
+- **An item is worth what making it by hand costs.** ProjectE keeps the cheapest way to make each item, so a machine
+  that makes it cheaper would set its EMC, and condensing would always beat the crafting grid. ultracube-tweaks leaves
+  a machine's recipe out of the mapping when a hand recipe (crafting, stonecutting, smithing, Extended Crafting's
+  tables, Rolling, Compress) makes the item before any machine does, so the Foundry, the particle accelerator and
+  Railcraft's Blast Furnace are cheaper than condensing: Steel is 1,800 from its 4 + 4 grid recipe, and Dark Matter
+  its 2 + 2. Items only a machine makes, like Energite, Duratium and Processing Units, keep their machine's price. An
+  EMC value above the real cost can't be farmed: burning pays 1 FE per EMC, and spending it another, which is the
+  2 FE per EMC jobs cost anyway.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding
   crystals.

@@ -219,6 +219,15 @@ Gadgets build, swap, paste or destroy many blocks at once, for 50 FE a block.
 Copying is free, and cutting is charged when you paste.
 Charge them in oritech's charger.
 
+### Flight
+
+Requirements: Batteries
+Items: Jetpack, (Optional) Eclipse Alloy Chestplate, (Optional) Swiftwolf's Rending Gale
+
+The jetpack burns 5 FE a tick while thrusting and holds 10,000 FE, about 100 seconds of flight.
+Carry batteries to keep it charged: sneak and right-click with a battery to choose how it charges the FE items in your inventory.
+Creative flight comes later: an eclipse alloy chestplate with the flight upgrade costs 10 FE a tick, and swiftwolf's rending gale costs 5 EMC a tick.
+
 ### Soul Shards
 
 Requirements: Easy Obsidian
@@ -236,6 +245,16 @@ ProjectE has been modified to use FE for most things that consume or produce EMC
 Blocks like the Energy Condenser take FE from blocks next to it.
 Items like the philosopher's stone take FE from items in your inventory.
 Crafting with the philosophers stone doesn't take any FE.
+
+### Energy Mass Constant
+
+Requirements: ProjectFE
+Items: Energy Collector
+
+EMC loops are easy but inefficient: take some items, process them into something worth more, turn that into EMC, and turn the EMC back into the original items.
+You pay FE both ways: 100 FE per item plus 1 FE per EMC, when selling the processed items and again when making the originals.
+Pricier items spread out the 100 FE flat fee, but the per-EMC fee means a loop that doubles value makes at most 1 EMC per 3 FE.
+Energy collectors cost more to set up but generate EMC for free, so you only pay FE when you spend it.
 
 ### Dark and Red Matter
 

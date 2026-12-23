@@ -71,6 +71,22 @@ Items whose main use went with the generators. Give each a real use, or remove i
 - Steam: nothing makes it without the Steam Boiler, and its only use is the Cooler making snow.
 - Just Dire Things' Coal T1 to T4 and their refined fuels: generator fuels, now only furnace fuel.
 
+## A use for the Paradox Machine
+
+Just Dire Things' Paradox Machine is off for now (kubejs startup_scripts/no_duplicates.js). It restores ores and mobs from
+a snapshot for 250,000 FE each, but Rejuvenation Catalysts already regrow ore, and a common mob is worth about 200 EMC.
+Only Eclipse Alloy ore paid, at about 4× its cost. Before it comes back, it needs a use of its own:
+
+- Idea: catalysts restore nature, and the machine restores structures. Swap `#c:ores` in the
+  `justdirethings:paradox_allow` block tag for trial vaults, Dragon Heads and Gilded Blackstone. Vaults are the only one
+  worth much.
+  - Test whether a restored vault opens again for the same player, and whether an ominous one stays ominous. The machine
+    saves only block states, so ominous vaults may need a mixin to keep their data.
+  - Normal vault loot may not be worth 250,000 FE.
+- Paradoxes would almost never appear: one spawns at 100 paradox energy and each restore adds 0.25, so 400 restores, or
+  100M FE. Lower `paradox_energy_max` (`config/justdirethings-server.toml`) to about 5 for one every 20 restores.
+- Add its price to `PRICING.md`, and a quest that says a Time Crystal collapses a paradox.
+
 ## Lost with villagers
 
 Villagers, illagers, raids, pillager outposts and woodland mansions are removed (kubejs no_villagers.js). These

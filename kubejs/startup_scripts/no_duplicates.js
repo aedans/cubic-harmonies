@@ -77,6 +77,10 @@ global.duplicates = [
   'minecraft:dropper',
   'sophisticatedstorage:hopper_upgrade',
   'sophisticatedstorage:advanced_hopper_upgrade',
+  // Just Dire Things' Tier 2 Dropper, Fluid Placer and Clicker, which pay FE per use. A
+  // dispenser drops items, places and scoops fluids with buckets, and bone meals, shears
+  // and bottles for free.
+  'minecraft:dispenser',
   // Tiered Furnaces
   'sophisticatedbackpacks:auto_smelting_upgrade',
   'sophisticatedbackpacks:auto_blasting_upgrade',
@@ -102,6 +106,9 @@ global.duplicates = [
   'sophisticatedstorage:advanced_magnet_upgrade',
   'sophisticatedstorage:pickup_upgrade',
   'sophisticatedstorage:advanced_pickup_upgrade',
+  // Nova catalysts' Rejuvenation Catalyst, which regrows ore. Off until the Paradox Machine has
+  // a use of its own (TODO.md).
+  'justdirethings:paradoxmachine',
   // ProjectE's Destruction Catalyst, in place of Railcraft's Tunnel Bore, which mines a 3×3
   // tunnel and lays track as it goes
   'railcraft:tunnel_bore',

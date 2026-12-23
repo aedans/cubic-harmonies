@@ -12,6 +12,12 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'sophisticatedstorage:backpack_pickup_upgrade_from_storage_pickup_upgrade' })
   event.remove({ id: 'sophisticatedstorage:backpack_advanced_pickup_upgrade_from_storage_advanced_pickup_upgrade' })
 
+  // Oritech's Jetpack has a second recipe with blaze powder and a redstone block, which goes.
+  // The other is built around an Advanced Battery, which takes Electrum (Blazegold), so it
+  // takes Just A Battery's Battery instead, and the Jetpack comes before the Nether.
+  event.remove({ id: 'oritech:crafting/basicjetpackalt' })
+  event.replaceInput({ id: 'oritech:crafting/basicjetpack' }, 'oritech:advanced_battery', 'justabattery:battery')
+
   // Gem Leggings are made from a Black Hole Band and the Watch of Flowing Time. They take
   // a second Black Hole Band instead, like Gem Boots take two Swiftwolf's Rending Gales.
   // The Watch adds no powers to them.
@@ -23,16 +29,17 @@ ServerEvents.recipes(event => {
 
   // Just Dire Things' Tier 2 machines were made from their removed Tier 1s, so each takes its
   // Tier 1's recipe instead: Ferricore (Blazegold for the Swapper) and lapis around the
-  // block it's built on, with a diamond, Eye of Ender or redstone on top. The Dropper and
-  // Fluid Placer take a dispenser in place of the removed dropper.
+  // block it's built on, with a diamond, Eye of Ender or redstone on top. The Placer,
+  // Clicker and Fluid Placer take a piston in place of the removed dispenser, and the
+  // Dropper an observer in place of the removed dropper.
   const JDT_MACHINES = [
-    { tier2: 'blockplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:dispenser' },
+    { tier2: 'blockplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:piston' },
     { tier2: 'blockbreakert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:observer' },
-    { tier2: 'clickert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:dispenser' },
-    { tier2: 'fluidplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:bucket', core: 'minecraft:dispenser' },
+    { tier2: 'clickert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:piston' },
+    { tier2: 'fluidplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:bucket', core: 'minecraft:piston' },
     { tier2: 'blockswappert2', metal: 'justdirethings:blazegold_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
     { tier2: 'sensort2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
-    { tier2: 'droppert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:redstone', core: 'minecraft:dispenser' },
+    { tier2: 'droppert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:redstone', core: 'minecraft:observer' },
   ]
   JDT_MACHINES.forEach(machine => {
     const id = `justdirethings:${machine.tier2}`
@@ -75,12 +82,13 @@ ServerEvents.recipes(event => {
   event.replaceInput({ output: 'classicpipes:recipe_pipe' }, 'minecraft:crafter', 'extendedcrafting:basic_auto_table')
 
   // Recipes made with a hopper take any of Classic Pipes' item pipes instead, or a fluid
-  // pipe for Modular Machinery's fluid hatches. Recipes made with a dropper take a
-  // dispenser.
+  // pipe for Modular Machinery's fluid hatches. Recipes made with a dropper or dispenser
+  // take Just Dire Things' Tier 2 Dropper.
   const FLUID_HATCHES = ['fluidinputhatch_tiny', 'fluidinputhatch_small', 'fluidoutputhatch_tiny', 'fluidoutputhatch_small']
   FLUID_HATCHES.forEach(hatch => {
     event.replaceInput({ output: `modular_machinery_reborn:${hatch}` }, 'minecraft:hopper', '#classicpipes:pipes/fluid')
   })
   event.replaceInput({}, 'minecraft:hopper', '#classicpipes:pipes/item')
-  event.replaceInput({}, 'minecraft:dropper', 'minecraft:dispenser')
+  event.replaceInput({}, 'minecraft:dropper', 'justdirethings:droppert2')
+  event.replaceInput({}, 'minecraft:dispenser', 'justdirethings:droppert2')
 })

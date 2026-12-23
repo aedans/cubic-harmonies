@@ -18,7 +18,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "4de1602bc76c2fb2f75936556e0fd08089171b4bb0d77cceedc0a0e0448b67b6"
+hash = "f85b07174f232d1d288588277eee8d11bcaaea4acf200960629c3335e12c91f1"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -26,7 +26,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a4b4d15620ddcb10903fcbe47d294e28e7dab06d6e30de6591ec2b4e3cc4a60a"
+hash = "d2f48f8cc0bfa92668c22f095548279a117dd5ba47ad72c3943161962b06a94b"
 
 [[files]]
 file = "config/jeresources-common.toml"
@@ -50,11 +50,15 @@ hash = "3d4ae947166c6e9fff2f2a3e23e955559b8c2733cb3fbf33cee3bfdcaa8b1a3a"
 
 [[files]]
 file = "config/neiaddon/collapsibleitems.cfg"
-hash = "e27ff86c8721c7d2e55172804a578b3f8078b07351964837f47986515e5275c9"
+hash = "280ceef91aed58bfd369cc15a4b7910891b8fa7c210c39a0f1af613e609d0e45"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "5ce78b57a85520c05a993e08ded49231926545ccbaec2ac576658aadc2fabac4"
+hash = "c53a22bdb56f926bd41458fcd04ec8724192f074296fca86c004aed5a848d1d0"
+
+[[files]]
+file = "config/oritech-startup.toml"
+hash = "34b8894d4109b71bfb618a54586c716345a19a31c0c2439ac2f877b151cd32cf"
 
 [[files]]
 file = "config/soulshards/soulshards.json"
@@ -658,7 +662,7 @@ hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "4c2e4490a0f4f80ebb8594ff099eee75c7ed09a73f83a1d3314ec24b1c3cace4"
+hash = "99dea763c65a931991a398c2ab35bd5b9ff63d1c54f480886fb28f55a9a4f6a0"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
@@ -745,6 +749,10 @@ file = "kubejs/server_scripts/flight.js"
 hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
 
 [[files]]
+file = "kubejs/server_scripts/glowstone.js"
+hash = "b873ebf74481924e13fc6b0ede9cb4cb2de150b38b116b4040f2b1a62f4e81dc"
+
+[[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
 hash = "e29e123e86cdc68160b42a3c7ab6d7d345c847212968db27bb4c4f226593d0af"
 
@@ -754,11 +762,11 @@ hash = "4eb3abb7581ff4ed42dbb30b99c1172027cb574a60ecba684d863acaa9e209c3"
 
 [[files]]
 file = "kubejs/server_scripts/matter.js"
-hash = "f8a13799c907bb5c2e9049d5c5b1c905b4144ba5f27c73df1781d74617e0a14f"
+hash = "2ba71e11a7ca29a7ae1b6a22a0f47ecfa0f876a779baf41f238bb0915fc7e446"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "9a9dc33cbbf434283e5f1cfb31230c9d66e17b5d0b105ed60f21da08db3821e1"
+hash = "3c260800e261d3494999b427c5d37662358c9eef95e8c2477f72bfb32c34e499"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
@@ -850,7 +858,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "f79fed8c65d8d41daf79e1394b5831ccfd916c5fb109aa926f72997e8c1701ca"
+hash = "275b086f1c1c185a5860f110d90f6d73d3368fc0063c13385450c75b0f4827b8"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
@@ -1148,7 +1156,7 @@ metafile = true
 
 [[files]]
 file = "mods/ultracube_tweaks-0.1.0.jar"
-hash = "82e86f8e853820a2ef6504702639b4dd01355ae6c7b19f656b09a910b53dc3a2"
+hash = "601661d0e6f857d027a71bd58645d39d9447c91961e5cb5234ee996fb4bd0373"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
