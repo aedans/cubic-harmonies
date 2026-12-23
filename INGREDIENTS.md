@@ -8,6 +8,26 @@ Alloys are made from one of each metal in Oritech's Foundry, or from four of eac
 (`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name the two
 ingredients.
 
+## Hand, machine, bulk
+
+Items with a machine recipe follow Oritech's pattern: a wasteful recipe by hand, a machine recipe that takes about a
+quarter as much, and bulk amounts that grow with the tier. Tier 1 Goo, Ferricore, its machines and the Basic Auto Table
+are the tools to automate with, so they stay cheap. Anything past them can take compressed blocks: level 1 is 81 ingots
+and level 2 is 729.
+
+| Gate | Bulk by hand | Assembler |
+| --- | --- | --- |
+| Tier 2 Goo (`goo.js`) | 4 blaze powder, 2 nether wart and 2 redstone blocks, all level 1 | one of each |
+| Tier 3 Goo | 4 level-2 ender pearl and 2 level-2 end stone, 2 dragon's breath | one of each |
+| Tier 4 Goo | 4 level-2 sculk, 2 echo shards, 2 shriekers | one of each |
+| Foundry (`oritech_machines.js`) | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel and an electrum block |
+| Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
+| Assembler | level-2 Redstone Ingot, Adamant, 2 Basic Auto Tables | level-1 Redstone Ingot, Adamant, a Basic Auto Table |
+| Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
+| Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, 2 Fluxite Blocks | |
+
+Blaze powder and ender pearls have storage blocks of their own (`mob_drop_blocks.js`), so they compress too.
+
 ## Just Dire Things
 
 Goo turns a block into raw ore over time (`goospread`), and the raw ore smelts into the material. Tier 1 Goo is
@@ -23,6 +43,9 @@ crafted from dirt, clay, sugar and rotten flesh.
 | Eclipse Alloy Ingot | Netherite block on Tier 4 Goo |
 | Time Crystal | Budding amethyst on goo, then grown |
 | Coal T1 to T4 | Coal or charcoal block on goo, then each tier on the next goo |
+
+Goo dies half the times it makes an ore, and takes one of its own ingredients to revive (sugar, nether wart, chorus
+fruit or sculk at the cheapest), so a goo line needs that farm.
 
 ## Oritech
 
@@ -112,8 +135,8 @@ steel replace Railcraft's.
 
 | Item | Made from |
 | --- | --- |
-| Vile Dust | Pulverizer or Fragmentor: double compressed soul sand or soul soil (Compress), or more compressed for more dust |
-| Corrupted Essence | Centrifuge: Luminessence in 250 mB of Polymorphic Fluid |
+| Vile Dust | 2 double compressed soul sand or soul soil by hand; Pulverizer or Fragmentor: one double compressed soul sand or soul soil (Compress), or more compressed for more dust |
+| Corrupted Essence | 2 Luminessence, 2 obsidian, lapis and redstone; Centrifuge: one Luminessence in 250 mB of Polymorphic Fluid |
 | Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence; Assembler: one of each |
 
 ## Classic Pipes

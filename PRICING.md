@@ -138,18 +138,20 @@ shared only within the file that defines them.
 ### Goo
 
 Goo turns a storage block into an ore that drops 3 to 4, so 7 per two ores. Each ore costs its source block, placing
-it, breaking the ore, and the goo's wait.
+it, breaking the ore, and the goo's wait. Goo dies half the times it makes an ore (`goo_death_chance`, default 0.1,
+`config/justdirethings-server.toml`), so a goo line needs a farm beside it; two ores then also cost one item to revive it
+(sugar, nether wart, chorus fruit or sculk, by tier) and a click.
 
 | Item | Source | Wait | EMC each |
 |---|---|---|---|
-| Ferricore Ingot | Iron Block | 2 min | ~786 |
-| Blazegold Ingot | Gold Block | 2 min | ~5,394 |
-| Celestigem | Diamond Block | 4 min | ~21,308 |
-| Eclipse Alloy Ingot | Netherite Block | 4 min | ~147,698, from Netherite's crafting recipe of 4 Gold and 4 Scrap |
-| Coal T1 | Coal Block | 2 min | ~457 |
-| Coal T2 | Coal Block T1 | 2 min | ~1,303 |
-| Coal T3 | Coal Block T2 | 4 min | ~3,593 |
-| Coal T4 | Coal Block T3 | 4 min | ~9,482 |
+| Ferricore Ingot | Iron Block | 2 min | ~792 |
+| Blazegold Ingot | Gold Block | 2 min | ~5,401 |
+| Celestigem | Diamond Block | 4 min | ~21,339 |
+| Eclipse Alloy Ingot | Netherite Block | 4 min | ~147,704, from Netherite's crafting recipe of 4 Gold and 4 Scrap |
+| Coal T1 | Coal Block | 2 min | ~463 |
+| Coal T2 | Coal Block T1 | 2 min | ~1,326 |
+| Coal T3 | Coal Block T2 | 4 min | ~3,683 |
+| Coal T4 | Coal Block T3 | 4 min | ~9,719 |
 
 ### Drops
 
@@ -245,6 +247,12 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
   its 2 + 2. Items only a machine makes, like Energite, Duratium and Processing Units, keep their machine's price. An
   EMC value above the real cost can't be farmed: burning pays 1 FE per EMC, and spending it another, which is the
   2 FE per EMC jobs cost anyway.
+
+- **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore, its machines and the Basic Auto Table stay cheap, as the
+  tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
+  kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
+  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M and the Advanced Table 6.4M, and The Cube makes
+  3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding
   crystals.

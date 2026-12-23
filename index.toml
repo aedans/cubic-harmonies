@@ -5,6 +5,10 @@ file = "config/buildinggadgets2-common.toml"
 hash = "7f00d185109484d7bd7ae72364f4cb50549cd71312d2983a7772cc927154e47f"
 
 [[files]]
+file = "config/compress-startup.toml"
+hash = "2b1165ad0f943ed8d42db21d5e9122ad92b9c3dbb0ed862dc3a5c805c5f5847c"
+
+[[files]]
 file = "config/explorerscompass-common.toml"
 hash = "69d796aa353251e4c308b2ddccb0510d8ec11432a03a7bd73567cb326046d370"
 
@@ -18,7 +22,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "f85b07174f232d1d288588277eee8d11bcaaea4acf200960629c3335e12c91f1"
+hash = "fd92389f33f05f9ffc26d27171a2b60a588ef44b515ec203d83b561709a10b93"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -26,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d2f48f8cc0bfa92668c22f095548279a117dd5ba47ad72c3943161962b06a94b"
+hash = "f4941f014e19eb01a8e636b6402cf8d5c2187b0cae62e428ed50dc22728b3816"
 
 [[files]]
 file = "config/jeresources-common.toml"
@@ -38,7 +42,7 @@ hash = "fd510f7611ae4e1c048c6a8ab82c438dffaf3dd02fd94ba6ff3aca6c4daab9d0"
 
 [[files]]
 file = "config/justdirethings-server.toml"
-hash = "d70fa1604b20df4008d25bedf8150c9eebe7d1d7e77c4eb8f55b68f66319a56d"
+hash = "7419b78b556ecb629f8ae64cc994371ac464fc9d73ee0fdf6b691c8b4944d6c8"
 
 [[files]]
 file = "config/naturescompass-common.toml"
@@ -149,6 +153,10 @@ file = "kubejs/assets/kubejs/models/block/quadrupole_coil_zx.json"
 hash = "0270c304304c382a6bf17b61bb5f1713374631240c6ac97fc7853d540af07236"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/blaze_powder_block.png"
+hash = "696e3317e9c1a1ba94962ff3d8fca7173ab51e892f0ce13866df9cc5232a9932"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_out_of_range.png"
 hash = "22502e022e9f0648ff2522dd68a52352b090fc77ef5b4710871a2be94cbf695e"
 
@@ -171,6 +179,10 @@ hash = "9d9a33107c1a8eaaa958868b82a262cd39c041e640e7dab434a3541fe3561f56"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_z.png"
 hash = "2d508ef2437cbd5b4b3765c569f9cef7d5d02cced91e7fc326fd8d7dd0789461"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ender_pearl_block.png"
+hash = "84c7894c97b7bda3a81258fc0c32b23c8445a270362a83a7b1bd66d0ca216b74"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/octupole_coil_out_of_range.png"
@@ -662,7 +674,7 @@ hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_custom_conversions/ultracube.json"
-hash = "99dea763c65a931991a398c2ab35bd5b9ff63d1c54f480886fb28f55a9a4f6a0"
+hash = "3ba19e82ac4885ce73de145c6f5010572e20bec83da6361b9e84b263c2127b97"
 
 [[files]]
 file = "kubejs/data/ultracube/pe_world_transmutations/colors.json"
@@ -753,6 +765,10 @@ file = "kubejs/server_scripts/glowstone.js"
 hash = "b873ebf74481924e13fc6b0ede9cb4cb2de150b38b116b4040f2b1a62f4e81dc"
 
 [[files]]
+file = "kubejs/server_scripts/goo.js"
+hash = "b2fa42ce0749ac3dee3bafe5baaa2029d460f300f937285fefabff3e64d0c31f"
+
+[[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
 hash = "e29e123e86cdc68160b42a3c7ab6d7d345c847212968db27bb4c4f226593d0af"
 
@@ -765,8 +781,12 @@ file = "kubejs/server_scripts/matter.js"
 hash = "2ba71e11a7ca29a7ae1b6a22a0f47ecfa0f876a779baf41f238bb0915fc7e446"
 
 [[files]]
+file = "kubejs/server_scripts/mob_drop_blocks.js"
+hash = "259e4b6c494cef0d9a0f9f5fabe7e592bead5df92fd2f2a8efae057a9dc656fb"
+
+[[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "3c260800e261d3494999b427c5d37662358c9eef95e8c2477f72bfb32c34e499"
+hash = "12efbb4334762d9d89188bdf880a04faa630fe16c21bf8412a78be47069d075b"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
@@ -789,6 +809,10 @@ file = "kubejs/server_scripts/no_wireless_energy.js"
 hash = "53b8a5d4e1eeccd206545d38ed4f60956c45de4703c81425ad29bbe3b7a6ca8a"
 
 [[files]]
+file = "kubejs/server_scripts/oritech_machines.js"
+hash = "db9399d1fbac03bb60a50b4ebe95476a130e7789c1b3d46d3d85315d2c66dcd2"
+
+[[files]]
 file = "kubejs/server_scripts/pipes.js"
 hash = "b41e02014c3f73a8969abef9258843599d18ac1492ae6fd8465aa301a81b154b"
 
@@ -806,11 +830,11 @@ hash = "ea5ce781dc278e8695e75c6ada42ca540bef36242604ac6978537b607f83b296"
 
 [[files]]
 file = "kubejs/server_scripts/soul_shards.js"
-hash = "7848c05e5792791fa0a118854376b7ad2c47230d78950cecd8aaa37a489dfb32"
+hash = "a09a51f8fc69f875fd88aa9a61026bcbbe00147bb170593bcf959e7c41a617f5"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
-hash = "17d0238ee52d0e0d7e4f2995762c3fa5f4ed8c41a6c7d887d640bb22a1fea995"
+hash = "3f9975d9d994792c586d2c5c644bcf78223d1612e0508dcfc1eab15f9d390876"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -855,6 +879,10 @@ hash = "2a049b18a6e28f755b2ee626d76d443448c037bd483dc4238e802754d6ae6abb"
 [[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
+
+[[files]]
+file = "kubejs/startup_scripts/mob_drop_blocks.js"
+hash = "2f07a0636d26de26cfb2965e791ed2f075a686a35c6794924366a6f9eaa00d45"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"

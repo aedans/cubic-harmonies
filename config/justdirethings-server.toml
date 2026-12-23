@@ -5,7 +5,7 @@
 	#The random chance that a goo block can 'die' when it finishes crafting. Set to 1.0 to guarantee it dies every time.  Default is 0.1, which is a 10% chance.
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
-	goo_death_chance = 0.1
+	goo_death_chance = 0.5
 
 #General settings
 [general]

@@ -1,10 +1,12 @@
-// Soul Shards' materials come from Oritech's machines. Corrupted Essence, which every other
-// Soul Shards item is made from, is Extended Crafting's Luminessence spun in Just Dire
-// Things' Polymorphic Fluid in the Centrifuge. The Assembler makes a Corrupted Ingot from one
+// Soul Shards' materials are crafted by hand at a poor rate, or made in Oritech's machines at a
+// better one. Nothing here needs Blazegold, so a Soul Cage can come before Tier 2 Goo
+// (goo.js) and help farm its Blaze Powder. Corrupted Essence, which every other Soul Shards item
+// is made from, is crafted from two of Extended Crafting's Luminessence, or spun from one in Just
+// Dire Things' Polymorphic Fluid in the Centrifuge. The Assembler makes a Corrupted Ingot from one
 // iron, one Vile Dust and one Essence, a quarter of the dust and Essence crafting takes.
-// Vile Dust is ground from compressed soul sand or soul soil (Compress) in the Pulverizer,
-// or twice as much in the Fragmentor, in place of smelting them. Each level past double
-// makes one more dust: more soul sand a dust, but fewer machine runs, so less FE.
+// Vile Dust is crafted from two double compressed soul sand or soul soil (Compress), or ground from
+// one in the Pulverizer, or twice as much in the Fragmentor, in place of smelting them. Each level
+// past double makes one more dust: more soul sand a dust, but fewer machine runs, so less FE.
 
 const SOULS = ['minecraft/soul_sand', 'minecraft/soul_soil']
 
@@ -14,6 +16,10 @@ const VILE_DUST_LEVELS = [2, 3, 4, 5]
 
 ServerEvents.recipes(event => {
   event.remove({ id: 'soulshards:corrupted_essence' })
+  event.shapeless('soulshards:corrupted_essence', [
+    'extendedcrafting:luminessence', 'extendedcrafting:luminessence',
+    'minecraft:lapis_lazuli', 'minecraft:redstone', 'minecraft:obsidian', 'minecraft:obsidian',
+  ]).id('ultracube:crafting/corrupted_essence')
   event.custom({
     type: 'oritech:centrifuge_fluid',
     fluidInput: { fluid: 'justdirethings:polymorphic_fluid_source', amount: 250 },
@@ -32,6 +38,10 @@ ServerEvents.recipes(event => {
 
   event.remove({ id: 'soulshards:vile_dust_from_soul_sand' })
   event.remove({ id: 'soulshards:vile_dust_from_soul_soil' })
+  SOULS.forEach(soul => {
+    const block = `compress:${soul}/${VILE_DUST_LEVELS[0]}`
+    event.shapeless('soulshards:vile_dust', [block, block]).id(`ultracube:crafting/vile_dust_from_${soul.split('/')[1]}`)
+  })
   SOULS.forEach(soul => VILE_DUST_LEVELS.forEach(level => {
     const id = `compress:${soul}/${level}`
     const name = `${soul.split('/')[1]}_${level}`

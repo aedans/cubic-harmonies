@@ -1,0 +1,8 @@
+#Which blocks get compressed versions, read at startup. Clients must use the same lists as the server.
+#Only full, opaque blocks without a block entity can be compressed. Entries are "*" (every plain block),
+#a mod id ("@chipped", that mod's plain blocks) or a block id ("minecraft:crafting_table", even if not plain).
+#A plain block has no behaviour beyond falling or giving redstone power: no menus, ticks or reactions to its neighbours.
+#These blocks are compressed.
+whitelist = ["*", "kubejs:blaze_powder_block", "kubejs:ender_pearl_block"]
+#These blocks aren't, even if the whitelist takes them.
+blacklist = []

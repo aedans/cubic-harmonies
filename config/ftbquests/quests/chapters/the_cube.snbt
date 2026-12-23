@@ -153,6 +153,18 @@
 			y: 5.5d
 		}
 		{
+			dependencies: ["1CBE000000000014"]
+			id: "1CBE000000000040"
+			tasks: [
+				{ id: "1CBE000000004001", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }
+				{ id: "1CBE000000004002", item: { count: 1, id: "oritech:centrifuge_block" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004003", item: { count: 1, id: "oritech:assembler_block" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004004", item: { count: 1, id: "oritech:atomic_forge_block" }, optional_task: true, type: "item" }
+			]
+			x: 6.0d
+			y: 4.25d
+		}
+		{
 			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000017"
 			tasks: [

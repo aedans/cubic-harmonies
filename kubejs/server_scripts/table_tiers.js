@@ -10,9 +10,9 @@
 //   - Ultimate (in the Elite Table): Red Matter, Eclipse Alloy, Adamant, Nether Stars, and the
 //     Atomic Forge's Super AI Chips and Heisenberg Compensators. It
 //     crafts the post-game octupole tier (the_cube_harmonics_octupoles.js).
-// Each also takes compressed blocks of something the player should be automating by then (Black
-// Iron, then Blazegold from Tier 2 Goo, then Celestigem from Tier 3), at a higher level each
-// tier, and the table below it, or its Auto Table, as Extended Crafting's did. Besides
+// Each also takes level-2 compressed blocks (729 ingots each) of something the player should be
+// automating by then (Black Iron and Ender Ingots, then Blazegold from Tier 2 Goo, then Celestigem
+// from Tier 3), and the table below it, or its Auto Table, as Extended Crafting's did. Besides
 // these, the tables gate Compress's levels and so the deeper nethers (compress_tiers.js).
 
 const tableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
@@ -22,13 +22,14 @@ const TABLE_RECIPES = [
   {
     id: 'extendedcrafting:advanced_table',
     tier: 1,
-    pattern: ['MAM', 'FTF', 'PLP'],
+    pattern: ['LAE', 'FTF', 'PMP'],
     key: {
       M: 'oritech:motor',
       A: 'extendedcrafting:advanced_catalyst',
       F: 'oritech:fluxite_block',
       P: 'oritech:processing_unit',
-      L: 'compress:extendedcrafting/black_iron_block/1',
+      L: 'compress:extendedcrafting/black_iron_block/2',
+      E: 'compress:extendedcrafting/ender_ingot_block/2',
     },
     below: ['extendedcrafting:basic_table', 'extendedcrafting:basic_auto_table'],
   },

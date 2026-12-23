@@ -115,6 +115,19 @@ Items: Ferricore Ingot, (Optional) Blazegold Ingot, (Optional) Celestigem, (Opti
 
 Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw ore.
 Iron blocks on tier 1 goo make ferricore, gold blocks on tier 2 make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy.
+Tiers past the first are crafted from compressed blocks, so farm their ingredients first.
+
+Goo dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1, nether wart or blaze powder for tier 2, chorus fruit or ender pearls for tier 3, and sculk for tier 4.
+A clicker can revive it.
+
+### Processing Machines
+
+Requirements: Goo
+Items: Foundry, (Optional) Centrifuge, (Optional) Assembler, (Optional) Atomic Forge
+
+These machines take bulk materials, so automate goo, steel and alloys before building them.
+The foundry makes alloys from one of each ingredient instead of four.
+The assembler makes most parts, and more goo and machines, for about a quarter of what crafting takes.
 
 ### Just Dire Things Machines
 
@@ -235,6 +248,7 @@ Items: Soul Shard, Soul Cage, (Optional) Vile Sword, (Optional) Enchanted Book -
 
 Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls.
 A filled shard in a soul cage spawns that mob without any FE.
+Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
 
 ### ProjectFE
 
