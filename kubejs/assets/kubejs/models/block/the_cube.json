@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "kubejs:block/the_cube_up",
+    "north": "kubejs:block/the_cube_north",
+    "south": "kubejs:block/the_cube_south",
+    "east": "kubejs:block/the_cube_east",
+    "west": "kubejs:block/the_cube_west",
+    "up": "kubejs:block/the_cube_up",
+    "down": "kubejs:block/the_cube_down"
+  }
+}

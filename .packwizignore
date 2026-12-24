@@ -4,3 +4,5 @@ flake.lock
 .direnv/
 # Notes for the pack, not files players download
 *.md
+# Scripts that make pack files
+tools/
