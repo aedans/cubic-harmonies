@@ -60,7 +60,7 @@ StartupEvents.registry('item', event => {
 StartupEvents.registry('block', event => {
   global.cubeHarmonics.createCoil(event, global.cubeHarmonics.dipoles, 'dipole_coil', 'Dipole Coil')
 
-  const setFe = DIPOLE_RESONATOR_FE_PER_TICK * DIPOLE_RESONATOR_TICKS_PER_SET
+  const bufferFe = DIPOLE_RESONATOR_FE_PER_TICK * global.theCube.bufferTicks
   event.create('harmonic_resonator')
     .displayName('Harmonic Resonator')
     .soundType('amethyst')
@@ -78,6 +78,6 @@ StartupEvents.registry('block', event => {
         entity.inventory(axis.axis, axis.sides, 1, 1, `#kubejs:${axis.axis}_dipoles`)
       })
       // No sides listed means every side. Capacity, max receive, max extract, auto output.
-      entity.energyStorage('energy', [], setFe, 0, setFe, setFe)
+      entity.energyStorage('energy', [], bufferFe, 0, bufferFe, bufferFe)
     })
 })

@@ -120,9 +120,18 @@ Tiers past the first are crafted from compressed blocks, so farm their ingredien
 Goo dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1, nether wart or blaze powder for tier 2, chorus fruit or ender pearls for tier 3, and sculk for tier 4.
 A clicker can revive it.
 
+### Bedrock Extractor
+
+Requirements: Goo, Tin and Zinc
+Items: Bedrock Extractor
+
+The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out.
+Place it on the node.
+Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to bring it power and carry the ore back.
+
 ### Processing Machines
 
-Requirements: Goo
+Requirements: Bedrock Extractor
 Items: Foundry, (Optional) Centrifuge, (Optional) Assembler, (Optional) Atomic Forge
 
 These machines take bulk materials, so automate goo, steel and alloys before building them.
@@ -166,19 +175,22 @@ Every item costs 200 FE, whatever the furnace's tier, so higher tiers only smelt
 ### Pipes
 
 Requirements: The Cube
-Items: Power Pipe
+Items: Quartz Pipe
 
 Like most things, pipes require FE.
-FE is provided by connecting a power pipe to each group of pipes.
-Power pipes only carry power, never items, and don't connect to each other.
+FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or anything else that stores FE next to it.
+Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes.
 
 ### Logistic Pipes
 
 Requirements: Pipes
-Items: Networked Storage Pipe, Networked Request Pipe
+Items: Networked Provider Pipe, Networked Stocking Pipe, (Optional) Networked Storage Pipe, (Optional) Networked Request Pipe
 
-Networked pipes turn chests into a storage system you can request items from.
-Routing, requests and crafts all cost FE from the group's power pipe.
+Networked pipes move items to where they're needed, instead of pushing them along until something is full.
+Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them.
+Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network.
+Storage pipes turn chests into a storage system, and request pipes let you take items out of it by hand.
+Routing, requests and crafts all cost FE from the group's quartz pipes.
 
 ### Autocrafting
 
@@ -206,11 +218,17 @@ Items: Battery, Battery Box
 
 The only way to carry FE around is with batteries.
 Use a battery box next to The Cube to charge it, or a battery box next to a machine to power it.
+Battery boxes don't share charge with each other, so to move FE, move the batteries.
+Machines hold only a couple of ticks of FE, far less than they used to, so one stops as soon as nothing feeds it. 
+A battery box next to it keeps it running at full speed.
+Put two battery boxes on a machine and one drains while the other waits, as long as one battery's FE/t covers the machine by itself.
+Battery boxes only take batteries.
+To charge anything else that holds FE, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory, or put the item in oritech's charger with a battery box next to it.
 
 ### Charge Labels
 
 Requirements: Pipes, Batteries
-Items: Full Charge Label, Partial Charge Label, Empty Charge Label
+Items: Full Charge Label, Partial Charge Label, Empty Charge Label, Not Empty Charge Label, Not Full Charge Label
 
 Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries.
 
@@ -305,7 +323,7 @@ Craft one with sample blocks to filter to only those blocks.
 
 ### Rejuvenation Catalyst
 
-Requirements: Soul Shards, Nova Catalyst
+Requirements: Soul Shards, Nova Catalyst, Bigger Tables
 Items: Rejuvenation Catalyst
 
 A rejuvenation catalyst regrows the world around it, including ores.

@@ -8,11 +8,14 @@ const FE_PER_TICK = 50
 // Ticks per game tick that make FE, counting the normal one. Ticks past this are spent
 // on nothing, in case some other accelerator gets through.
 const MAX_TICKS_PER_GAME_TICK = 1
+// Ticks of output its FE buffer holds. Only battery blocks store more, so FE nothing takes is lost.
+const BUFFER_TICKS = 2
 
 global.theCube = {
   id: 'kubejs:the_cube',
   fePerTick: FE_PER_TICK,
   maxTicksPerGameTick: MAX_TICKS_PER_GAME_TICK,
+  bufferTicks: BUFFER_TICKS,
 }
 
 StartupEvents.registry('block', event => {
@@ -30,6 +33,6 @@ StartupEvents.registry('block', event => {
     .blockEntity(entity => {
       entity.serverTicking()
       // No sides listed means every side. Capacity, max receive, max extract, auto output.
-      entity.energyStorage('energy', [], FE_PER_TICK, 0, FE_PER_TICK, FE_PER_TICK)
+      entity.energyStorage('energy', [], FE_PER_TICK * BUFFER_TICKS, 0, FE_PER_TICK * BUFFER_TICKS, FE_PER_TICK * BUFFER_TICKS)
     })
 })

@@ -22,6 +22,12 @@
 //        matters, levels 2 to 3.
 //      - Fluxite and what's alloyed from it, level 1 (81): amethyst clusters grow at their own
 //        pace, so it can't scale like the rest.
+//      - What everyday tech is made from (INGREDIENTS.md): silicon, soul sand and obsidian at
+//        59,049, bones at 6,561 blocks, and plastic, Wooden Ties and honeycomb, which take slower
+//        farms, at level 3.
+//      Materials another block here already takes are left out: iron, gold and diamonds, which the
+//      Philosopher's Stone makes from emeralds; coal, in steel and Red Matter; redstone, in
+//      Redstone Ingots; invar, which is iron and nickel; and Dark Matter, in Red Matter.
 
 const cubeTableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
 
@@ -57,7 +63,7 @@ const CUBE_RINGS = [
     'oritech:motor', 'oritech:processing_unit', 'oritech:magnetic_coil', 'oritech:silicon_wafer',
     'oritech:reinforced_carbon_sheet', 'oritech:machine_plating_block', 'oritech:dubios_container',
     'minecraft:nether_star', 'extendedcrafting:ultimate_catalyst', 'extendedcrafting:ultimate_component',
-    'justabattery:battery', 'batterybox:battery_box', 'ultracube_tweaks:power_pipe',
+    'justabattery:battery', 'batterybox:battery_box', 'ultracube_tweaks:quartz_pipe',
     'projecte:red_matter',
   ],
   [
@@ -72,20 +78,13 @@ const CUBE_RINGS = [
     'compress:justdirethings/coalblock_t4/2',
     'compress:oritech/steel_block/4',
     'compress:oritech/electrum_block/3',
-    'compress:railcraft/invar_block/4',
     'compress:oritech/duratium_block/2',
     'compress:oritech/fluxite_block/1',
     'compress:oritech/energite_block/1',
     'compress:oritech/adamant_block/1',
-    'compress:projecte/dark_matter_block/3',
     'compress:projecte/red_matter_block/2',
-    'compress:minecraft/coal_block/4',
-    'compress:minecraft/iron_block/4',
-    'compress:minecraft/gold_block/4',
     'compress:minecraft/lapis_block/4',
-    'compress:minecraft/diamond_block/4',
     'compress:minecraft/emerald_block/4',
-    'compress:minecraft/redstone_block/4',
     'compress:minecraft/quartz_block/4',
     'compress:minecraft/netherite_block/3',
     'compress:oritech/nickel_block/4',
@@ -93,6 +92,13 @@ const CUBE_RINGS = [
     'compress:railcraft/brass_block/4',
     'compress:railcraft/bronze_block/4',
     'compress:extendedcrafting/nether_star_block/1',
+    'compress:oritech/silicon_block/4',
+    'compress:oritech/plastic_block/3',
+    'compress:kubejs/wooden_tie_block/3',
+    'compress:minecraft/honeycomb_block/3',
+    'compress:minecraft/bone_block/4',
+    'compress:minecraft/soul_sand/5',
+    'compress:minecraft/obsidian/5',
   ],
 ]
 

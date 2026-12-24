@@ -3,7 +3,7 @@
 // components, cheap once the deeper nethers and the Foundry give plenty of both. Each now asks
 // for the mods' parts at the point the table should arrive:
 //   - Advanced (crafted in the Basic Table): Fluxite from the Enderic Laser and the Assembler's
-//     Motors and Processing Units, so it comes after batteries, about when The Cube's FE starts limiting builds. It
+//     Processing Units, so it comes after batteries, about when The Cube's FE starts limiting builds. It
 //     crafts the dipole tier (the_cube_harmonics_dipoles.js).
 //   - Elite (in the Advanced Table): Dark Matter, Energite from the Foundry, Flux Gates,
 //     Celestigem and the Atomic Forge's Advanced Computing Engines. It crafts the quadrupole tier (the_cube_harmonics_quadrupoles.js).
@@ -12,7 +12,9 @@
 //     crafts the post-game octupole tier (the_cube_harmonics_octupoles.js).
 // Each also takes level-2 compressed blocks (729 ingots each) of something the player should be
 // automating by then (Black Iron and Ender Ingots, then Blazegold from Tier 2 Goo, then Celestigem
-// from Tier 3), and the table below it, or its Auto Table, as Extended Crafting's did. Besides
+// from Tier 3), and compressed blocks of what everyday tech is made from (INGREDIENTS.md): bronze and
+// Wooden Ties, then brass, plastic, honeycomb and soul sand, then Fluxite, level-3 steel, obsidian
+// and bones. Most take farms Rejuvenation Catalysts can't replace (rejuvenation_catalyst.js). Each also takes the table below it, or its Auto Table, as Extended Crafting's did. Besides
 // these, the tables gate Compress's levels and so the deeper nethers (compress_tiers.js).
 
 const tableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
@@ -22,9 +24,10 @@ const TABLE_RECIPES = [
   {
     id: 'extendedcrafting:advanced_table',
     tier: 1,
-    pattern: ['LAE', 'FTF', 'PMP'],
+    pattern: ['LAE', 'WTF', 'PBP'],
     key: {
-      M: 'oritech:motor',
+      B: 'compress:railcraft/bronze_block/1',
+      W: 'compress:kubejs/wooden_tie_block/1',
       A: 'extendedcrafting:advanced_catalyst',
       F: 'oritech:fluxite_block',
       P: 'oritech:processing_unit',
@@ -36,12 +39,16 @@ const TABLE_RECIPES = [
   {
     id: 'extendedcrafting:elite_table',
     tier: 2,
-    pattern: ['CDKDC', 'DGFGD', 'EFTFE', 'DGFGD', 'CDKDC'],
+    pattern: ['CDKDC', 'HGFGS', 'EFTFE', 'BGFGP', 'CDKDC'],
     key: {
       C: 'oritech:advanced_computing_engine',
       K: 'extendedcrafting:elite_catalyst',
       D: 'projecte:dark_matter',
       E: 'compress:justdirethings/blazegold_block/2',
+      B: 'compress:railcraft/brass_block/2',
+      P: 'compress:oritech/plastic_block/1',
+      H: 'compress:minecraft/honeycomb_block/2',
+      S: 'compress:minecraft/soul_sand/3',
       G: 'justdirethings:celestigem',
       F: 'oritech:flux_gate',
     },
@@ -50,10 +57,14 @@ const TABLE_RECIPES = [
   {
     id: 'extendedcrafting:ultimate_table',
     tier: 3,
-    pattern: ['UEARAEU', 'ESRKRSE', 'ARNHNRA', 'RKSTSKR', 'ARNHNRA', 'ESRKRSE', 'UEARAEU'],
+    pattern: ['UEAOAEU', 'ESRKRSE', 'ARNHNRA', 'XKSTSKY', 'ARNHNRA', 'ESRKRSE', 'UEAZAEU'],
     key: {
       U: 'oritech:super_ai_chip',
       H: 'compress:justdirethings/celestigem_block/2',
+      X: 'compress:oritech/fluxite_block/1',
+      Y: 'compress:oritech/steel_block/3',
+      O: 'compress:minecraft/obsidian/3',
+      Z: 'compress:minecraft/bone_block/3',
       K: 'extendedcrafting:ultimate_catalyst',
       R: 'projecte:red_matter',
       E: 'justdirethings:eclipsealloy_ingot',

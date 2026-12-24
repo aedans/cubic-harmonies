@@ -153,7 +153,17 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["1CBE000000000014"]
+			dependencies: [
+				"1CBE000000000014"
+				"1CBE000000000017"
+			]
+			id: "1CBE000000000041"
+			tasks: [{ id: "1CBE000000004101", item: { count: 1, id: "oritech:deep_drill_block" }, type: "item" }]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1CBE000000000041"]
 			id: "1CBE000000000040"
 			tasks: [
 				{ id: "1CBE000000004001", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }
@@ -187,7 +197,7 @@
 		{
 			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000019"
-			tasks: [{ id: "1CBE000000001901", item: { count: 1, id: "ultracube_tweaks:power_pipe" }, type: "item" }]
+			tasks: [{ id: "1CBE000000001901", item: { count: 1, id: "ultracube_tweaks:quartz_pipe" }, type: "item" }]
 			x: 2.0d
 			y: 10.0d
 		}
@@ -195,8 +205,10 @@
 			dependencies: ["1CBE000000000019"]
 			id: "1CBE000000000020"
 			tasks: [
-				{ id: "1CBE000000002001", item: { count: 1, id: "classicpipes:storage_pipe" }, type: "item" }
-				{ id: "1CBE000000002002", item: { count: 1, id: "classicpipes:request_pipe" }, type: "item" }
+				{ id: "1CBE000000002003", item: { count: 1, id: "classicpipes:provider_pipe" }, type: "item" }
+				{ id: "1CBE000000002004", item: { count: 1, id: "classicpipes:stocking_pipe" }, type: "item" }
+				{ id: "1CBE000000002001", item: { count: 1, id: "classicpipes:storage_pipe" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002002", item: { count: 1, id: "classicpipes:request_pipe" }, optional_task: true, type: "item" }
 			]
 			x: 4.0d
 			y: 11.0d
@@ -241,6 +253,8 @@
 				{ id: "1CBE000000002401", item: { count: 1, id: "ultracube_tweaks:full_charge_label" }, type: "item" }
 				{ id: "1CBE000000002402", item: { count: 1, id: "ultracube_tweaks:partial_charge_label" }, type: "item" }
 				{ id: "1CBE000000002403", item: { count: 1, id: "ultracube_tweaks:empty_charge_label" }, type: "item" }
+				{ id: "1CBE000000002404", item: { count: 1, id: "ultracube_tweaks:not_empty_charge_label" }, type: "item" }
+				{ id: "1CBE000000002405", item: { count: 1, id: "ultracube_tweaks:not_full_charge_label" }, type: "item" }
 			]
 			x: 6.0d
 			y: 8.5d
@@ -351,6 +365,7 @@
 			dependencies: [
 				"1CBE000000000027"
 				"1CBE000000000032"
+				"1CBE000000000013"
 			]
 			id: "1CBE000000000033"
 			tasks: [{ id: "1CBE000000003301", item: { count: 1, id: "projectnova:rejuvenation_catalyst" }, type: "item" }]

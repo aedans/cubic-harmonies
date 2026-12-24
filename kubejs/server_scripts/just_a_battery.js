@@ -1,25 +1,19 @@
-// The Battery takes materials from Just Dire Things, Oritech and Railcraft: Ferricore from
-// goo, and nickel and zinc, a nickel-zinc cell. Nickel is Oritech's ore, mined early, and
-// zinc only comes from Oritech's raw copper processing. Oritech's Assembler makes one from a
-// Ferricore, a nickel, a zinc and a redstone dust, saving a nickel, two zinc and most of the
-// redstone.
+// The Battery is a nickel-zinc cell, so more batteries means more of those two. Nickel is Oritech's
+// ore, and zinc only comes from pulverizing raw copper. Oritech's Assembler makes one from one of
+// each, about a quarter of what crafting takes.
 
 ServerEvents.recipes(event => {
   event.remove({ id: 'justabattery:battery' })
-  event.shaped('justabattery:battery', [' f ', 'ere', 'zzz'], {
-    f: 'justdirethings:ferricore_ingot',
-    e: '#c:ingots/nickel',
-    r: '#c:storage_blocks/redstone',
+  event.shaped('justabattery:battery', [' n ', 'nzn', 'zzz'], {
+    n: '#c:ingots/nickel',
     z: '#c:ingots/zinc',
   }).id('justabattery:battery')
 
   event.custom({
     type: 'oritech:assembler',
     ingredients: [
-      { item: 'justdirethings:ferricore_ingot' },
       { tag: 'c:ingots/nickel' },
       { tag: 'c:ingots/zinc' },
-      { tag: 'c:dusts/redstone' },
     ],
     results: [{ id: 'justabattery:battery', count: 1 }],
     time: 96,

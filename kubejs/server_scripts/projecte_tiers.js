@@ -1,7 +1,9 @@
 // ProjectE's higher Energy Collectors and Relays take compressed blocks (Compress) in place of
 // the Mk1's: the Mk2 is built from level-1 blocks and the Mk3 from level-2, with the Dark or
 // Red Matter and the tier below as before. Collectors take Luminessence Blocks
-// (luminessence.js), Relays obsidian.
+// (luminessence.js), Relays obsidian. The Energy Condenser Mk2 takes level-2 obsidian and one Red
+// Matter around the Mk1, in place of four blocks each of Dark and Red Matter, so its bulk is one
+// material.
 
 // Each tier's recipe, the block it's built from, and the tier and matter it upgrades
 const PROJECTE_TIERS = [
@@ -12,6 +14,13 @@ const PROJECTE_TIERS = [
 ]
 
 ServerEvents.recipes(event => {
+  event.remove({ id: 'projecte:condenser_mk2' })
+  event.shaped('projecte:condenser_mk2', ['OMO', 'OCO', 'OOO'], {
+    O: 'compress:minecraft/obsidian/2',
+    M: 'projecte:red_matter',
+    C: 'projecte:condenser_mk1',
+  }).id('projecte:condenser_mk2')
+
   PROJECTE_TIERS.forEach(tier => {
     event.remove({ id: `projecte:${tier.id}` })
     event.shaped(`projecte:${tier.id}`, ['BMB', 'BPB', 'BBB'], {

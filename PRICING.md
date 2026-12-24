@@ -45,8 +45,8 @@ The amounts players see are in tooltips; these are where they're set.
 
 - Just Dire Things' Tier 2 machines and Oritech's Pump: `ultracube_tweaks-server.toml`, the base prices above.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
-  is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 14,000 FE, gets roughly 60 iron or 5 diamonds
-  from ordinary terrain, where a drill gets 280 ores for the same FE. A drill makes at most one ore a tick, which one
+  is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 92,000 FE, gets roughly 60 iron or 5 diamonds
+  from ordinary terrain, where a drill gets 1,830 ores for the same FE. A drill makes at most one ore a tick, which one
   Cube through an Enderic Laser just feeds. `config/oritech-common.toml`.
 - Oritech's particle accelerator: 1 FE per point of speed each time a particle passes a motor (`accelerationRFCost`,
   default 10), and each recipe's speed is 9 × the square root of Oritech's, rounded to 10
@@ -79,13 +79,15 @@ The amounts players see are in tooltips; these are where they're set.
   default price. A Luminessence from Liquid Glowstone costs 25,600 FE in a warm biome and 3,200 in a cold one.
   `config/oritech-common.toml`.
 - Compressor and Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
-- Classic Pipes: each group of joined pipes is powered by any Power Pipe (ultracube-tweaks) joined to it, a solid,
-  redstone-lined pipe that carries power, never items, and doesn't join other Power Pipes. The group pays for the work its
+- Classic Pipes: each group of joined pipes is powered through any Quartz Pipe (ultracube-tweaks) joined to it, a
+  solid quartz pipe that carries power, never items, and joins other Quartz Pipes, so a line of them powers every group
+  it touches. The group pays from the FE storage beside its Quartz Pipes, such as a Battery Box, for the work its
   pipes make the server do, in thousandths of an FE: 200 for each item, of any stack size, or bucket of fluid, each
   pipe passes on; 5 per slot or tank checked; and 20 per networked pipe in the network each time one decides where an
   item goes or a request is worked out. Classic Pipes keeps its own speeds, since the price is per pipe. A stack sent
   40 pipes is 8 FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
-  Nothing moves without FE. Using a Power Pipe shows its FE and its group's FE/t over the last minute.
+  Nothing moves without FE. Using a Quartz Pipe shows the FE beside its group's Quartz Pipes and the group's FE/t over
+  the last minute.
   `ultracube_tweaks-logistics-server.toml`.
 - Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
   buffer or tank, never the inventories beside them (ultracube-tweaks), so pipes fill and empty them at the prices
@@ -96,7 +98,7 @@ The amounts players see are in tooltips; these are where they're set.
 - The Rangefinder Tuner (ultracube-tweaks): 500 FE/t for 20 minutes, 12M FE a tuning, and it starts over on any tick
   short of FE. Ten times The Cube's rate, so it takes a buffer of about 10.8M FE, about 3 hours of Cube output.
   `ultracube_tweaks-rangefinder-server.toml`.
-- Just A Battery: up to 1M FE (100 a level, 10,000 levels) and 1,000 FE/t (5 a trace width, 200 widths),
+- Just A Battery: up to 1M FE (1,000 a level, 1,000 levels) and 1,000 FE/t (5 a trace width, 200 widths),
   `config/justabattery.json`. That's 20 times The Cube's rate, but a tenth of a bare Large Energy Storage's 10k FE/t,
   so delivering power fast takes Oritech's storage and its addons. Transfer rates don't limit ProjectFE: it draws a
   payment from each battery in as many calls as it takes, so a table on a battery can buy anything the battery holds
@@ -107,20 +109,40 @@ The amounts players see are in tooltips; these are where they're set.
 
 ## Buffers
 
-Only battery blocks hold FE for other blocks to take: Just A Battery in a Battery Box, and Oritech's Large Energy
-Storage with its addons. A machine's buffer holds a few seconds of its work, or other blocks can't drain it, so it
-can't stand in for a battery.
+Only battery blocks store FE: Just A Battery in a Battery Box (which takes no other item that holds FE, ultracube-tweaks),
+Oritech's Large Energy Storage with its addons, and
+Oritech's Schrödinger's Safe. Every other block holds two ticks of the most it can draw in one, so it runs only while
+something feeds it, and a block that spends a whole job in one tick holds two jobs. A block that passes FE on holds two
+ticks of a Cube's peak, 4,300 FE (its own 50 FE/t and every resonator burning, 100 + 400 + 1,600). ultracube-tweaks
+`Buffers` holds the numbers. A Battery Box pushes up to 1,000 FE/t into each block beside it (a full battery's trace
+width), so it keeps any block here running at full speed that draws no more than that.
 
-- Extended Crafting: every buffer 1,000 FE (the Auto Tables double each tier, to 8,000), for at most 50 FE/t of
-  work. Defaults were 80,000 to 10,000,000. `config/extendedcrafting-common.toml`.
-- Oritech's Accelerator Motor: 20,000 FE (default 5,000,000), one pass up to speed 20,000, and other blocks can't
-  drain it. `config/oritech-common.toml`; ultracube-tweaks `MachineOnlyEnergy`.
-- Oritech's Augment Station keeps its 500,000,000 FE, since research takes its whole cost at once, but other blocks
-  can't drain it (ultracube-tweaks `MachineOnlyEnergy`).
-- Oritech's Charger only charges items: it gives no FE out (default 5,000 FE/t).
-- Left as they are: Just Dire Things' machines (100,000 FE, hard-coded; drained no faster than a battery), Oritech's
-  processing machines (nothing can drain them), Modular Machinery's energy hatches, Tiered Furnaces, Power Pipes
-  (256,000 FE each, nothing can drain them), ProjectFE's blocks (they hold only the pending job's price) and The Cube and resonators.
+| Block | Buffer | The most it draws in a tick | Set in |
+|---|---|---|---|
+| Just Dire Things' Tier 2 Placer, Breaker, Clicker, Fluid Placer, Swapper | 100 | a use, 50 FE | ultracube-tweaks, from `MachineCosts` |
+| Just Dire Things' Tier 2 Dropper, Sensor | 50, 20 | a use, 25 or 10 FE | ultracube-tweaks |
+| Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | ultracube-tweaks |
+| Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | ultracube-tweaks |
+| Modular Machinery's energy hatches, every size | 80 | the Compressor's 40 FE/t | `config/modular_machinery_reborn/base/energy_hatch.toml` |
+| Oritech's processing machines | 2 ticks of their FE/t with their addons; before their first recipe 32 (Foundry) to 512 (Chiller, Fragment Forge) | `energyPerTick` × efficiency ÷ speed | ultracube-tweaks; `config/oritech-common.toml` |
+| Oritech's Atomic Forge | its recipe | the whole recipe at once, 1,024 FE a tick of it | Oritech sizes it itself |
+| Oritech's Deep Drill | 50 | a step, 25 FE | `config/oritech-common.toml` |
+| Oritech's Pump | 100 | a fluid block, 50 FE | ultracube-tweaks, from `MachineCosts` |
+| Oritech's Enderic Laser | 256 with no addons | a shot, 128 FE ÷ its speed | ultracube-tweaks, following its addons |
+| Oritech's Stabilized Enchanter | 1,024 | a step, 512 FE every 5 ticks | ultracube-tweaks |
+| Oritech's Drone Port | 2 flights to its target | a flight, 1,024 + 50 × √distance FE | ultracube-tweaks, following its target |
+| Oritech's Accelerator Motor | 30,000 | a pass at the black hole's speed, 15,000 | `config/oritech-common.toml` |
+| Oritech's Cybernetic Augmentation Center | 1,000,000,000 | its dearest research, 500,000,000 FE at once | `config/oritech-common.toml` |
+| Oritech's Addon Splicer | 100,000,000 | a splice, `addonShrinkerRF` at once | ultracube-tweaks |
+| Oritech's Charger | 4,300 | it passes FE on | `config/oritech-common.toml` |
+| The Cube, resonators | 2 ticks of their output | | `startup_scripts/the_cube*.js` |
+| The Rangefinder Tuner | 1,000 | 500 FE a tick of its 20-minute tuning | ultracube-tweaks |
+
+The Accelerator Motor at portal and black hole speeds, the Augmentation Center and the Addon Splicer draw more than a
+Battery Box gives, so they take Oritech's storage or the wait to fill. Other blocks can't drain the Motor or the
+Augmentation Center (ultracube-tweaks `MachineOnlyEnergy`), and the Charger only charges items. ProjectFE's blocks hold
+only the pending job's price, and Oritech's Arcane Catalyst turns all its FE into soul capacity each tick. Oritech's
+Capacitor addons still add to any machine's buffer.
 
 ## Derived EMC values
 
@@ -251,7 +273,7 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore, its machines and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M and the Advanced Table 6.4M, and The Cube makes
+  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 6.4M, the Elite 17M and the Ultimate 71M, and The Cube makes
   3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding

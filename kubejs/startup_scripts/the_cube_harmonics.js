@@ -81,9 +81,10 @@ global.cubeHarmonics.createCoil = (event, layer, name, displayName) => {
 global.cubeHarmonics.resonatorSideTag = (name, side) => `kubejs:${name}_${side}`
 
 // Registers a layer's buffered resonator: `name` under kubejs, with one slot per face that
-// takes the items tagged for that face, and an FE buffer that holds one burn.
+// takes the items tagged for that face, and an FE buffer that holds as many ticks of its output
+// as The Cube's, so a burn's FE waits in its items until something takes it.
 global.cubeHarmonics.createBufferedResonator = (event, layer, name, displayName, mapColor, texture) => {
-  const setFe = layer.resonator.fePerTick * layer.resonator.ticksPerSet
+  const bufferFe = layer.resonator.fePerTick * global.theCube.bufferTicks
   event.create(name)
     .displayName(displayName)
     .soundType('amethyst')
@@ -100,7 +101,7 @@ global.cubeHarmonics.createBufferedResonator = (event, layer, name, displayName,
         entity.inventory(side, [side], 1, 1, `#${global.cubeHarmonics.resonatorSideTag(name, side)}`)
       })
       // No sides listed means every side. Capacity, max receive, max extract, auto output.
-      entity.energyStorage('energy', [], setFe, 0, setFe, setFe)
+      entity.energyStorage('energy', [], bufferFe, 0, bufferFe, bufferFe)
     })
 }
 

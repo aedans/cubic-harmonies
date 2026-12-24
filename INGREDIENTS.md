@@ -4,6 +4,32 @@ What each mod has to offer other mods' recipes: the crafting materials it makes,
 point is to build key items (pipes, batteries, cages, loaders) from several mods at once, so the mods depend on
 each other.
 
+## Two materials each
+
+A player who wants more of something should know what to automate for it. So anything players build many of takes bulk
+of a couple of materials, and different ones from the next thing. Only the Advanced, Elite and Ultimate Tables and the
+harmonics mix everything in their tier. Count the farms behind a recipe, not its ingredients: a Motor is steel and
+nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from each other, so those four are one farm.
+
+| For more | Automate |
+| --- | --- |
+| Batteries | nickel, zinc |
+| Battery Boxes | copper, tin |
+| Networked pipes | silicon, honeycomb |
+| Request Pipes | networked pipes, ender pearls |
+| Basic Auto Tables | wood (Wooden Ties), redstone |
+| Deep Drills | Ferricore, steel |
+| Enderic Lasers | amethyst, ender pearls |
+| Foundries (in the Assembler) | Ferricore, steel |
+| Centrifuges (in the Assembler) | steel, bronze |
+| Assemblers (in the Assembler) | Redstone Ingots, Basic Auto Tables |
+| Soul Cages | soul sand, bones |
+| Energy Condenser Mk2 | obsidian, and one Red Matter |
+
+Rejuvenation Catalysts regrow anything worldgen places, and mob farms cover mob drops. The late gates also take what
+neither gives: tin, zinc, steel, Wooden Ties, plastic and Fluxite. Between them, the tables and The Cube take
+everything in this table.
+
 Alloys are made from one of each metal in Oritech's Foundry, or from four of each in a crafting grid
 (`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name the two
 ingredients.
@@ -20,13 +46,18 @@ and level 2 is 729.
 | Tier 2 Goo (`goo.js`) | 4 blaze powder, 2 nether wart and 2 redstone blocks, all level 1 | one of each |
 | Tier 3 Goo | 4 level-2 ender pearl and 2 level-2 end stone, 2 dragon's breath | one of each |
 | Tier 4 Goo | 4 level-2 sculk, 2 echo shards, 2 shriekers | one of each |
-| Foundry (`oritech_machines.js`) | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel and an electrum block |
+| Deep Drill (`oritech_machines.js`) | level-1 Ferricore, a steel block, a Pulverizer | a Ferricore and a steel block, a Pulverizer |
+| Foundry | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel block |
 | Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
-| Assembler | level-2 Redstone Ingot, Adamant, 2 Basic Auto Tables | level-1 Redstone Ingot, Adamant, a Basic Auto Table |
+| Assembler | level-2 Redstone Ingot, Adamant, 2 Basic Auto Tables | level-1 Redstone Ingot, a Basic Auto Table |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
-| Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, 2 Fluxite Blocks | |
+| Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, a Fluxite Block | |
+| Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, level-2 honeycomb, level-3 soul sand | |
+| Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone | |
 
-Blaze powder and ender pearls have storage blocks of their own (`mob_drop_blocks.js`), so they compress too.
+Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, comes after it.
+
+Blaze powder, ender pearls and Wooden Ties have storage blocks of their own (`storage_blocks.js`), so they compress too.
 
 ## Just Dire Things
 
@@ -58,7 +89,7 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Steel Ingot | Iron and Coal Coke; Railcraft's Blast Furnace: iron, with fuel |
 | Electrum Ingot | Blazegold and Redstone Ingots |
 | Carbon Fibre Strands | Centrifuge: coal dust |
-| Magnetic Coil | Assembler: steel, 2 nickel, copper |
+| Magnetic Coil | 3 steel, 6 nickel for 4; Assembler: steel, 2 nickel, copper for 6 |
 | Motor | Assembler: steel, nickel, 2 Magnetic Coils |
 | Plastic Sheet | Centrifuge: Polymer Resin or Raw Biopolymer, with water |
 | Machine Plating | Assembler: 2 steel, copper, plastic |
@@ -82,11 +113,12 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Alchemical Coal, Mobius and Aeternalis Fuel | 4 of the fuel below, with the Philosopher's Stone |
 | Iron Band | 8 iron and a lava bucket |
 | Nova Catalyst | TNT and Mobius Fuel |
-| Rejuvenation Catalyst (ProjectNova) | Nova Catalyst and 8 Repair Talismans |
+| Rejuvenation Catalyst (ProjectNova) | Advanced Table: 9 TNT inside 16 Repair Talismans |
 | Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
 | Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
 | Swiftwolf's Rending Gale | Red Matter in place of Dark Matter |
 | Philosopher's Stone, Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
+| Energy Condenser Mk2 | 7 level-2 obsidian and a Red Matter around the Mk1 |
 | Energy Collector Mk1 | Luminessence Blocks in place of glowstone |
 | Energy Collector and Relay Mk2, Mk3 | Level-1 and level-2 compressed Luminessence Blocks or obsidian (Compress), the tier below, Dark or Red Matter |
 
@@ -101,8 +133,10 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Luminessence | 2 from 6 glowstone and a Low, Medium and High Covalence Dust; Industrial Chiller: 100 mB Liquid Glowstone |
 | Liquid Glowstone (KubeJS) | Centrifuge with a Fluid Addon, in as much water: 100 mB per glowstone dust, 400 mB per block, and (n + 1) x 400 mB per level-n compressed block |
 | Basic to Elite Components | Slate, Luminessence, iron and so on |
-| Advanced, Elite and Ultimate Tables | The table below, in its grid: Fluxite Blocks, Motors and Processing Units; Dark Matter, Flux Gates and Advanced Computing Engines; Red Matter, Nether Stars, Super AI Chips and Heisenberg Compensators (`table_tiers.js`) |
-| Auto Tables and Auto Crafters | Their table or crafter, 4 Black Iron, 2 Redstone and 2 Ender Components (in place of Crystaltine); Assembler: one of each |
+| Basic Table | 7 Wooden Ties, a crafting table, an iron block |
+| Basic Auto Table | The Basic Table, 4 Blocks of Wooden Ties and 4 redstone blocks; Assembler: one of each |
+| Advanced, Elite and Ultimate Tables | The table below, in its grid: a Fluxite Block and Processing Units; Dark Matter, Flux Gates and Advanced Computing Engines; Red Matter, Nether Stars, Super AI Chips and Heisenberg Compensators (`table_tiers.js`) |
+| Other Auto Tables and Auto Crafters | Their table or crafter, 4 Black Iron, 2 Redstone and 2 Ender Components (in place of Crystaltine); Assembler: one of each |
 
 ## Compress and Nether Cubed
 
@@ -121,6 +155,7 @@ steel replace Railcraft's.
 | Item | Made from |
 | --- | --- |
 | Coal Coke | Coke Oven: coal (makes creosote too) |
+| Wooden Tie | 3 from 3 wooden slabs and a bucket of creosote, which a Coke Oven makes from 4 logs |
 | Iron and Steel Plate | Rolling Machine: 4 ingots |
 | Steel Nugget | 1 steel ingot for 9 |
 | Invar Ingot | Iron and nickel |
@@ -136,25 +171,27 @@ steel replace Railcraft's.
 | Item | Made from |
 | --- | --- |
 | Vile Dust | 2 double compressed soul sand or soul soil by hand; Pulverizer or Fragmentor: one double compressed soul sand or soul soil (Compress), or more compressed for more dust |
-| Corrupted Essence | 2 Luminessence, 2 obsidian, lapis and redstone; Centrifuge: one Luminessence in 250 mB of Polymorphic Fluid |
+| Corrupted Essence | 4 bone blocks and 2 obsidian; Centrifuge: one bone block in 250 mB of Polymorphic Fluid |
 | Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence; Assembler: one of each |
 
 ## Classic Pipes
 
 Each base pipe is 2 blocks of its material around a Strengthened Glass (Railcraft), and makes 2; Oritech's
 Assembler makes 8 from the same. Classic Pipes' upgrade recipes stay, making 8 pipes of another kind from 8 pipes and a
-part: fluid pipes take a honeycomb, and the other networked pipes their own part, like the Recipe Pipe's Basic Auto
-Crafting Table in place of the removed Crafter.
+part: fluid pipes take a honeycomb, and the other networked pipes their own part.
 
 | Item | Made from |
 | --- | --- |
 | Wooden Pipe | 2 planks of one wood, Strengthened Glass |
 | Metal and gem pipes | 2 blocks of copper, iron, gold, lapis or diamond, Strengthened Glass |
 | Flint Pipe | 2 gravel, Strengthened Glass |
-| Routing Pipe | 2 silicon blocks, Strengthened Glass, a Processing Unit |
-| Power Pipe (ultracube-tweaks) | 2 blocks of redstone, Strengthened Glass |
+| Routing Pipe | 2 silicon blocks, Strengthened Glass, a honeycomb |
+| Provider, Stocking, Storage, Matching Pipes | 8 networked pipes and a copper ingot, lapis, a wooden chest or an iron ingot |
+| Request Pipe | 8 networked pipes, an ender pearl |
+| Recipe Pipe | 8 networked pipes, a Basic Auto Table |
+| Quartz Pipe (ultracube-tweaks) | 2 blocks of quartz, Strengthened Glass |
 | Full Charge Label (ultracube-tweaks) | A Tag Label, redstone, a copper ingot |
-| Partial, Empty Charge Labels (ultracube-tweaks) | The label before it: Full, Partial, Empty, and round again |
+| Partial, Empty, Not Empty, Not Full Charge Labels (ultracube-tweaks) | The label before it: Full, Partial, Empty, Not Empty, Not Full, and round again |
 
 ## Sophisticated
 
@@ -173,5 +210,5 @@ Crafting Table in place of the removed Crafter.
 ## Consumers only
 
 These export nothing useful, and they're the items to build from the tables above: Just A Battery, Battery Box,
-the Power Pipe, Soul Shards' Soul Cage and Railcraft's loaders. ultracube-tweaks has no materials yet;
+the Quartz Pipe, Soul Shards' Soul Cage and Railcraft's loaders. ultracube-tweaks has no materials yet;
 the Rangefinders, Rangefinder Tuner, coils and resonators still need recipes (`TODO.md`).

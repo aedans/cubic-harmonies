@@ -1,4 +1,4 @@
-# Ultracube: only generationPerTick and consumptionPerTick are set; Tiered Furnaces fills in the other defaults.
+# Ultracube: only generationPerTick, consumptionPerTick and bufferCapacity are set; Tiered Furnaces fills in the other defaults.
 
 [energy]
 	# Energy generated per tick when a Peltier element is used as the input in a furnace
@@ -11,3 +11,8 @@
 	# made every item cost 6,000 FE, far more than buying it from a Transmutation Table. Keep it
 	# at 1 or more: the furnace rounds down, so a fraction can make it free.
 	consumptionPerTick = 1.0
+	# Size of furnaces' energy storage buffer
+	# Ultracube: unused. ultracube-tweaks gives each furnace two ticks of what a Peltier Element
+	# burns in it, 2 FE for a Base furnace up to 100 for a Netherite blast furnace, so its buffer
+	# can't serve as a battery.
+	bufferCapacity = 400

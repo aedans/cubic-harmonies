@@ -88,6 +88,12 @@
 		""
 		"Goo dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1, nether wart or blaze powder for tier 2, chorus fruit or ender pearls for tier 3, and sculk for tier 4. A clicker can revive it."
 	]
+	"quest.1CBE000000000041.title": "Bedrock Extractor"
+	"quest.1CBE000000000041.quest_desc": [
+		"The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out. Place it on the node."
+		""
+		"Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to bring it power and carry the ore back."
+	]
 	"quest.1CBE000000000040.title": "Processing Machines"
 	"quest.1CBE000000000040.quest_desc": [
 		"These machines take bulk materials, so automate goo, steel and alloys before building them."
@@ -120,15 +126,19 @@
 	]
 	"quest.1CBE000000000019.title": "Pipes"
 	"quest.1CBE000000000019.quest_desc": [
-		"Like most things, pipes require FE. FE is provided by connecting a power pipe to each group of pipes."
+		"Like most things, pipes require FE. FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or anything else that stores FE next to it."
 		""
-		"Power pipes only carry power, never items, and don't connect to each other."
+		"Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes."
 	]
 	"quest.1CBE000000000020.title": "Logistic Pipes"
 	"quest.1CBE000000000020.quest_desc": [
-		"Networked pipes turn chests into a storage system you can request items from."
+		"Networked pipes move items to where they're needed, instead of pushing them along until something is full."
 		""
-		"Routing, requests and crafts all cost FE from the group's power pipe."
+		"Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them. Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network."
+		""
+		"Storage pipes turn chests into a storage system, and request pipes let you take items out of it by hand."
+		""
+		"Routing, requests and crafts all cost FE from the group's quartz pipes."
 	]
 	"quest.1CBE000000000021.title": "Autocrafting"
 	"quest.1CBE000000000021.quest_desc": [
@@ -146,7 +156,13 @@
 	"quest.1CBE000000000023.quest_desc": [
 		"The only way to carry FE around is with batteries."
 		""
-		"Use a battery box next to The Cube to charge it, or a battery box next to a machine to power it."
+		"Use a battery box next to The Cube to charge it, or a battery box next to a machine to power it. Battery boxes don't share charge with each other, so to move FE, move the batteries."
+		""
+		"Machines hold only a couple of ticks of FE, far less than they used to, so one stops as soon as nothing feeds it. A battery box next to it keeps it running at full speed."
+		""
+		"Put two battery boxes on a machine and one drains while the other waits, as long as one battery's FE/t covers the machine by itself."
+		""
+		"Battery boxes only take batteries. To charge anything else that holds FE, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory, or put the item in oritech's charger with a battery box next to it."
 	]
 	"quest.1CBE000000000024.title": "Charge Labels"
 	"quest.1CBE000000000024.quest_desc": [

@@ -69,7 +69,7 @@ global.duplicates = [
   // Classic Pipes, which carry items between storages through pipes. Ender Linkers share
   // one inventory between storages at any distance.
   'sophisticatedcore:ender_linker',
-  // Classic Pipes, whose Power Pipes pay FE for every item moved. Hoppers, hopper
+  // Classic Pipes, which pay FE for every item moved. Hoppers, hopper
   // minecarts, droppers and Sophisticated Storage's Hopper Upgrades move items between
   // inventories for free. Just Dire Things' Droppers only drop items into the world.
   'minecraft:hopper',

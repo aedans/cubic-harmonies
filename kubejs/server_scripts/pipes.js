@@ -1,13 +1,14 @@
 // Every base pipe is a block of what it's made of on either side of a Strengthened Glass,
 // making 2, and Oritech's Assembler makes 8 from the same. Networked pipes are made of
-// silicon blocks and also take a Processing Unit. The Flint Pipe takes gravel, since there
-// is no flint block. Classic Pipes' upgrade recipes stay: 8 pipes around a part make 8 fluid,
-// advanced, inverted or networked pipes of another kind, so the Recipe Pipe takes 8
-// networked pipes and the Basic Auto Crafting Table (no_duplicates.js). Its other recipes,
-// which made those pipes straight from materials, are removed.
+// silicon blocks and also take a honeycomb, so more of them means farming bees. The Flint Pipe takes gravel, since there is no flint
+// block. Classic Pipes' upgrade recipes stay: 8 pipes around a part make 8 fluid, advanced,
+// inverted or networked pipes of another kind. Its other recipes, which made those pipes
+// straight from materials, are removed.
+//
+// The Request Pipe's part is an ender pearl, and the Recipe Pipe's is the Basic Auto Table.
 
 const PIPE_GLASS = '#railcraft:strengthened_glass'
-const PROCESSING_UNIT = 'oritech:processing_unit'
+const HONEYCOMB = 'minecraft:honeycomb'
 const WOODS = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo', 'crimson', 'warped']
 
 // Each base pipe, by the recipe that makes it, and its block
@@ -22,8 +23,8 @@ const BASE_PIPES = WOODS.map(wood => ({ id: `classicpipes:${wood}_pipe`, block: 
   { id: 'classicpipes:golden_pipe', block: '#c:storage_blocks/gold' },
   { id: 'classicpipes:lapis_pipe', block: '#c:storage_blocks/lapis' },
   { id: 'classicpipes:diamond_pipe', block: '#c:storage_blocks/diamond' },
-  { id: 'ultracube_tweaks:power_pipe', block: '#c:storage_blocks/redstone' },
-  { id: 'classicpipes:routing_pipe', block: '#c:storage_blocks/silicon', part: PROCESSING_UNIT },
+  { id: 'ultracube_tweaks:quartz_pipe', block: 'minecraft:quartz_block' },
+  { id: 'classicpipes:routing_pipe', block: '#c:storage_blocks/silicon', part: HONEYCOMB },
 ])
 
 // Recipes that made a pipe from materials, not from other pipes
@@ -33,11 +34,24 @@ const MATERIAL_RECIPES = WOODS.concat(['copper', 'iron', 'lapis', 'diamond', 'br
   .concat(['provider', 'request', 'stocking', 'storage', 'matching', 'recipe'].map(pipe => `${pipe}_pipe_a`))
   .map(path => `classicpipes:${path}`)
 
+// Networked pipes with a part of their own: 8 networked pipes around `part` make 8
+const NETWORKED_UPGRADES = [
+  { id: 'classicpipes:request_pipe', part: '#c:ender_pearls' },
+  // In place of the removed Crafter
+  { id: 'classicpipes:recipe_pipe', part: 'extendedcrafting:basic_auto_table' },
+]
+
 const assemblerIngredient = ingredient =>
   ingredient.startsWith('#') ? { tag: ingredient.substring(1) } : { item: ingredient }
 
 ServerEvents.recipes(event => {
   MATERIAL_RECIPES.forEach(id => event.remove({ id: id }))
+
+  NETWORKED_UPGRADES.forEach(upgrade => {
+    event.remove({ output: upgrade.id })
+    event.shaped(Item.of(upgrade.id, 8), ['OOO', 'OPO', 'OOO'], { O: '#classicpipes:pipes/networked', P: upgrade.part })
+      .id(`ultracube:pipes/${upgrade.id.split(':')[1]}`)
+  })
 
   BASE_PIPES.forEach(pipe => {
     const name = pipe.id.split(':')[1]

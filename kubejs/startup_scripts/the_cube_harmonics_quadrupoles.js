@@ -87,7 +87,7 @@ StartupEvents.registry('item', event => {
 StartupEvents.registry('block', event => {
   global.cubeHarmonics.createCoil(event, global.cubeHarmonics.quadrupoles, 'quadrupole_coil', 'Quadrupole Coil')
 
-  const setFe = QUADRUPOLE_RESONATOR_FE_PER_TICK * QUADRUPOLE_RESONATOR_TICKS_PER_SET
+  const bufferFe = QUADRUPOLE_RESONATOR_FE_PER_TICK * global.theCube.bufferTicks
   event.create('quadrupole_resonator')
     .displayName('Quadrupole Resonator')
     .soundType('amethyst')
@@ -104,6 +104,6 @@ StartupEvents.registry('block', event => {
         entity.inventory(side, [side], 1, 1, `#${quadrupoleSideTag(side)}`)
       })
       // No sides listed means every side. Capacity, max receive, max extract, auto output.
-      entity.energyStorage('energy', [], setFe, 0, setFe, setFe)
+      entity.energyStorage('energy', [], bufferFe, 0, bufferFe, bufferFe)
     })
 })

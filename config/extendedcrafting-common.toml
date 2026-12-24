@@ -10,9 +10,8 @@
 	# Ultracube: 5 (default 100), for each item pulled from the container above. At 100 a full
 	# grid cost more to load than to craft.
 	autoTableInsertPowerRate = 5
-	# Ultracube: 1,000 (default 500,000), a few seconds of work. A bigger buffer would
-	# also serve as a battery, which only battery blocks should be.
-	# Each tier holds twice the last, so the Ultimate Auto Table holds 8,000.
+	# Ultracube: unused. ultracube-tweaks gives every Auto Table two ticks of FE, 30: a tick of
+	# crafting and an item pulled in, so its buffer can't serve as a battery.
 	autoTablePowerCapacity = 1000
 
 # Ultracube: off, along with their items (kubejs extended_crafting.js). Nothing in the pack

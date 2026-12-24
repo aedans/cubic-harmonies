@@ -6,7 +6,9 @@
 // The Octupole Coil and Resonator are post-game, crafted in the Ultimate Table (table_tiers.js)
 // from what the post-game makes rather than around the quadrupole parts:
 //   - The coil takes a level-3 compressed storage block of eight metals and gems, one for each
-//     corner, a level-3 netherite block, and level-2 Redstone and Ender Ingot blocks. Eight coils make the cube of corners, one
+//     corner (one of iron, gold, diamond and emerald, since the Philosopher's Stone makes each from
+//     the others, and bronze, brass and Fluxite, which take farms of their own; Fluxite
+//     only at level 1, since amethyst clusters grow at their own pace), a level-3 netherite block, and level-2 Redstone and Ender Ingot blocks. Eight coils make the cube of corners, one
 //     a craft.
 //   - The resonator is built around an XYZ Octupole, which only a full cube of eight coils makes,
 //     so the coils have to be placed and running before it's crafted. It also takes level-3
@@ -43,10 +45,10 @@ ServerEvents.recipes(event => {
     key: octupoleTableKey({
       1: 'compress:minecraft/coal_block/3',
       2: 'compress:oritech/platinum_block/3',
-      3: 'compress:minecraft/iron_block/3',
-      4: 'compress:minecraft/gold_block/3',
+      3: 'compress:railcraft/bronze_block/3',
+      4: 'compress:railcraft/brass_block/3',
       5: 'compress:minecraft/lapis_block/3',
-      6: 'compress:minecraft/diamond_block/3',
+      6: 'compress:oritech/fluxite_block/1',
       7: 'compress:minecraft/emerald_block/3',
       8: 'compress:oritech/nickel_block/3',
       C: 'compress:minecraft/netherite_block/3',

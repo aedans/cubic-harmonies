@@ -8,8 +8,8 @@
 // and buffer in chat.
 
 // The Quadrupole Coil and Resonator are crafted in the Elite Table, which takes Dark Matter
-// (table_tiers.js), each around its dipole counterpart. The coil takes level-1 compressed steel
-// blocks and the resonator level-2 Luminessence blocks, for automating both at scale. Twelve coils make the three squares,
+// (table_tiers.js), each around its dipole counterpart. The coil takes a level-2 compressed steel
+// block and a level-1 brass block, and the resonator level-2 Luminessence blocks, for automating both at scale. Twelve coils make the three squares,
 // two a craft.
 const quadrupoleTableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
 const quadrupoleTableKey = key => {
@@ -24,12 +24,13 @@ ServerEvents.recipes(event => {
   event.custom({
     type: 'extendedcrafting:shaped_table',
     tier: 3,
-    pattern: ['DSSWSSD', 'SEGMGES', 'SLEFELS', 'PMFCFMP', 'SLEFELS', 'SEGMGES', 'DSSWSSD'],
+    pattern: ['DSSWSSD', 'SEGMGES', 'SLEFELS', 'PMFCFMP', 'SLEFELS', 'SEGMGES', 'DSSBSSD'],
     key: quadrupoleTableKey({
       D: 'projecte:dark_matter',
       S: 'railcraft:steel_plate',
       P: 'oritech:motor',
-      W: 'compress:oritech/steel_block/1',
+      W: 'compress:oritech/steel_block/2',
+      B: 'compress:railcraft/brass_block/1',
       E: 'oritech:energite_ingot',
       G: 'justdirethings:celestigem',
       L: 'oritech:enderic_lens',
