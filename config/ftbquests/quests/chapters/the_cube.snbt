@@ -44,7 +44,7 @@
 			dependencies: ["1CBE000000000004"]
 			id: "1CBE000000000005"
 			tasks: [
-				{ advancement: "ultracube:quests/stack_upgrade_tier_1", criterion: "", icon: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }, id: "1CBE000000000501", type: "advancement" }
+				{ advancement: "cube:quests/stack_upgrade_tier_1", criterion: "", icon: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }, id: "1CBE000000000501", type: "advancement" }
 				{ id: "1CBE000000000502", item: { count: 1, id: "sophisticatedstorage:copper_chest" }, optional_task: true, type: "item" }
 			]
 			x: 4.0d
@@ -197,7 +197,7 @@
 		{
 			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000019"
-			tasks: [{ id: "1CBE000000001901", item: { count: 1, id: "ultracube_tweaks:quartz_pipe" }, type: "item" }]
+			tasks: [{ id: "1CBE000000001901", item: { count: 1, id: "cube_tweaks:quartz_pipe" }, type: "item" }]
 			x: 2.0d
 			y: 10.0d
 		}
@@ -250,11 +250,11 @@
 			]
 			id: "1CBE000000000024"
 			tasks: [
-				{ id: "1CBE000000002401", item: { count: 1, id: "ultracube_tweaks:full_charge_label" }, type: "item" }
-				{ id: "1CBE000000002402", item: { count: 1, id: "ultracube_tweaks:partial_charge_label" }, type: "item" }
-				{ id: "1CBE000000002403", item: { count: 1, id: "ultracube_tweaks:empty_charge_label" }, type: "item" }
-				{ id: "1CBE000000002404", item: { count: 1, id: "ultracube_tweaks:not_empty_charge_label" }, type: "item" }
-				{ id: "1CBE000000002405", item: { count: 1, id: "ultracube_tweaks:not_full_charge_label" }, type: "item" }
+				{ id: "1CBE000000002401", item: { count: 1, id: "cube_tweaks:full_charge_label" }, type: "item" }
+				{ id: "1CBE000000002402", item: { count: 1, id: "cube_tweaks:partial_charge_label" }, type: "item" }
+				{ id: "1CBE000000002403", item: { count: 1, id: "cube_tweaks:empty_charge_label" }, type: "item" }
+				{ id: "1CBE000000002404", item: { count: 1, id: "cube_tweaks:not_empty_charge_label" }, type: "item" }
+				{ id: "1CBE000000002405", item: { count: 1, id: "cube_tweaks:not_full_charge_label" }, type: "item" }
 			]
 			x: 6.0d
 			y: 8.5d
@@ -296,7 +296,7 @@
 				{ id: "1CBE000000002701", item: { count: 1, id: "soulshards:soul_shard" }, type: "item" }
 				{ id: "1CBE000000002702", item: { count: 1, id: "soulshards:soul_cage" }, type: "item" }
 				{ id: "1CBE000000002703", item: { count: 1, id: "soulshards:vile_sword" }, optional_task: true, type: "item" }
-				{ advancement: "ultracube:quests/soul_stealer_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000002704", optional_task: true, type: "advancement" }
+				{ advancement: "cube:quests/soul_stealer_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000002704", optional_task: true, type: "advancement" }
 			]
 			x: 4.0d
 			y: -1.25d
@@ -379,10 +379,10 @@
 			]
 			id: "1CBE000000000034"
 			tasks: [
-				{ id: "1CBE000000003401", item: { count: 1, id: "ultracube_tweaks:orest_rangefinder" }, type: "item" }
-				{ id: "1CBE000000003402", item: { count: 1, id: "ultracube_tweaks:ore_sapling" }, type: "item" }
-				{ id: "1CBE000000003403", item: { count: 1, id: "ultracube_tweaks:nether_orest_rangefinder" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000003404", item: { count: 1, id: "ultracube_tweaks:nether_ore_sapling" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000003401", item: { count: 1, id: "cube_tweaks:orest_rangefinder" }, type: "item" }
+				{ id: "1CBE000000003402", item: { count: 1, id: "cube_tweaks:ore_sapling" }, type: "item" }
+				{ id: "1CBE000000003403", item: { count: 1, id: "cube_tweaks:nether_orest_rangefinder" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000003404", item: { count: 1, id: "cube_tweaks:nether_ore_sapling" }, optional_task: true, type: "item" }
 			]
 			x: 10.0d
 			y: -3.0d

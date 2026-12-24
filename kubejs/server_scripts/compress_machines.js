@@ -21,7 +21,7 @@
 // A table takes about 29 ticks a craft, so a machine is about 180 times as fast as one table.
 //
 // Compress names its items compress:<namespace>/<path>/<level>, levels 1 to 8; level 0 is
-// the source block itself. ultracube-tweaks fixes two MMR bugs these need: MmrMergedBusesMixin
+// the source block itself. cube-tweaks fixes two MMR bugs these need: MmrMergedBusesMixin
 // counts all of a machine's buses together, and MmrItemOutputMixin fills output slots up to the
 // stack size of 9.
 
@@ -46,8 +46,8 @@ const fePerCraft = compress => FE_PER_TICK * FE_PER_TICK / tableFePerCraft(compr
 // structure, as #AARRGGBB (6 digits fall back to its orange). The compressor is blue and the
 // decompressor amber.
 const MACHINES = [
-  { id: 'ultracube:compressor', name: 'Compressor', compress: true, color: '#FF2A4BA8' },
-  { id: 'ultracube:decompressor', name: 'Decompressor', compress: false, color: '#FFA8601C' },
+  { id: 'cube:compressor', name: 'Compressor', compress: true, color: '#FF2A4BA8' },
+  { id: 'cube:decompressor', name: 'Decompressor', compress: false, color: '#FFA8601C' },
 ]
 
 // 3x3 crafts a run over `levels` levels replaces, one per level: 1 + 9 + 81 + ...

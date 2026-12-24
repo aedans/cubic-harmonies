@@ -42,6 +42,6 @@ ServerEvents.recipes(event => {
       ingredients: [below, goo.corner, goo.side, goo.top].map(item => ({ item: item })),
       results: [{ id: id, count: 1 }],
       time: GOO_ASSEMBLER_TICKS,
-    }).id(`ultracube:assembler/gooblock_tier${goo.tier}`)
+    }).id(`cube:assembler/gooblock_tier${goo.tier}`)
   })
 })

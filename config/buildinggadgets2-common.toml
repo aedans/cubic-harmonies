@@ -18,7 +18,7 @@
 		# Default: 500000
 		# Range: 0 ~ 2147483647
 		maxPower = 500000
-		#Base cost per block exchanged. Ultracube: 50, like Just Dire Things' Block Swapper (Building Gadgets' default is 100)
+		#Base cost per block exchanged. Cubic Harmonies: 50, like Just Dire Things' Block Swapper (Building Gadgets' default is 100)
 		# Default: 100
 		# Range: 0 ~ 2147483647
 		baseCost = 50

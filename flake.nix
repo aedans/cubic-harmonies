@@ -1,5 +1,5 @@
 {
-  description = "Ultracube modpack dev shell";
+  description = "Cubic Harmonies modpack dev shell";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
@@ -9,10 +9,10 @@
 
       # Serves the pack and launches the Prism instance whose pre-launch command syncs from it
       run = pkgs: pkgs.writeShellApplication {
-        name = "ultracube-run";
+        name = "cube-run";
         runtimeInputs = [ pkgs.packwiz pkgs.curl ];
         text = ''
-          instance="''${ULTRACUBE_INSTANCE:-ultracube}"
+          instance="''${CUBE_INSTANCE:-ultracube}"
 
           if [ ! -f pack.toml ]; then
             echo "run this from the pack directory" >&2
@@ -65,7 +65,7 @@
       apps = forAllSystems (pkgs: {
         default = {
           type = "app";
-          program = "${run pkgs}/bin/ultracube-run";
+          program = "${run pkgs}/bin/cube-run";
         };
       });
     };

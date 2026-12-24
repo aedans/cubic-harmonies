@@ -69,13 +69,13 @@ ServerEvents.recipes(event => {
     const count = alloy.count || 1
     alloy.replaces.forEach(id => event.remove({ id: id }))
     if (!alloy.foundryOnly) {
-      event.shapeless(Item.of(alloy.id, count), [alloy.a, alloy.a, alloy.a, alloy.a, alloy.b, alloy.b, alloy.b, alloy.b]).id(`ultracube:alloy/${name}`)
+      event.shapeless(Item.of(alloy.id, count), [alloy.a, alloy.a, alloy.a, alloy.a, alloy.b, alloy.b, alloy.b, alloy.b]).id(`cube:alloy/${name}`)
     }
     event.custom({
       type: 'oritech:foundry',
       ingredients: [ingredientJson(alloy.a), ingredientJson(alloy.b)],
       results: [{ id: alloy.id, count: count }],
       time: FOUNDRY_TICKS,
-    }).id(`ultracube:foundry/${name}`)
+    }).id(`cube:foundry/${name}`)
   })
 })

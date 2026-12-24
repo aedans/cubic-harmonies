@@ -23,7 +23,7 @@ const BASE_PIPES = WOODS.map(wood => ({ id: `classicpipes:${wood}_pipe`, block: 
   { id: 'classicpipes:golden_pipe', block: '#c:storage_blocks/gold' },
   { id: 'classicpipes:lapis_pipe', block: '#c:storage_blocks/lapis' },
   { id: 'classicpipes:diamond_pipe', block: '#c:storage_blocks/diamond' },
-  { id: 'ultracube_tweaks:quartz_pipe', block: 'minecraft:quartz_block' },
+  { id: 'cube_tweaks:quartz_pipe', block: 'minecraft:quartz_block' },
   { id: 'classicpipes:routing_pipe', block: '#c:storage_blocks/silicon', part: HONEYCOMB },
 ])
 
@@ -50,7 +50,7 @@ ServerEvents.recipes(event => {
   NETWORKED_UPGRADES.forEach(upgrade => {
     event.remove({ output: upgrade.id })
     event.shaped(Item.of(upgrade.id, 8), ['OOO', 'OPO', 'OOO'], { O: '#classicpipes:pipes/networked', P: upgrade.part })
-      .id(`ultracube:pipes/${upgrade.id.split(':')[1]}`)
+      .id(`cube:pipes/${upgrade.id.split(':')[1]}`)
   })
 
   BASE_PIPES.forEach(pipe => {
@@ -59,7 +59,7 @@ ServerEvents.recipes(event => {
 
     const pattern = pipe.part == null ? ['ABA'] : ['ABA', ' P ']
     const key = pipe.part == null ? { A: pipe.block, B: PIPE_GLASS } : { A: pipe.block, B: PIPE_GLASS, P: pipe.part }
-    event.shaped(Item.of(pipe.id, 2), pattern, key).id(`ultracube:pipes/${name}`)
+    event.shaped(Item.of(pipe.id, 2), pattern, key).id(`cube:pipes/${name}`)
 
     const ingredients = [pipe.block, pipe.block, PIPE_GLASS].concat(pipe.part == null ? [] : [pipe.part])
     event.custom({
@@ -67,6 +67,6 @@ ServerEvents.recipes(event => {
       ingredients: ingredients.map(assemblerIngredient),
       results: [{ id: pipe.id, count: 8 }],
       time: 48,
-    }).id(`ultracube:assembler/${name}`)
+    }).id(`cube:assembler/${name}`)
   })
 })

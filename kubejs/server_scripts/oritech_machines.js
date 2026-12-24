@@ -126,6 +126,6 @@ ServerEvents.recipes(event => {
       ingredients: machine.assembler.map(machineIngredient),
       results: [{ id: machine.id, count: 1 }],
       time: MACHINE_ASSEMBLER_TICKS,
-    }).id(`ultracube:assembler/${name}`)
+    }).id(`cube:assembler/${name}`)
   })
 })

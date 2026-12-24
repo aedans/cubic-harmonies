@@ -36,7 +36,7 @@ global.duplicates = [
   'oritech:machine_hunter_addon',
   // Just Dire Things' Treefeller upgrade, on an axe in a Tier 2 Block Breaker
   'oritech:treefeller_block',
-  // Oritech's Pump, which ultracube-tweaks prices at 50 FE a fluid block like the Tier 2
+  // Oritech's Pump, which cube-tweaks prices at 50 FE a fluid block like the Tier 2
   // Collector was
   'justdirethings:fluidcollectort1',
   'justdirethings:fluidcollectort2',

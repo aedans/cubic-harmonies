@@ -43,12 +43,12 @@ ServerEvents.recipes(event => {
       ingredients: ingredients,
       results: [{ id: matter.id, count: 1 }],
       time: 80,
-    }).id(`ultracube:foundry/${name}`)
+    }).id(`cube:foundry/${name}`)
     event.custom({
       type: 'oritech:particle_collision',
       ingredients: ingredients,
       results: [{ id: matter.id, count: 2 }],
       time: matter.speed,
-    }).id(`ultracube:particle/${name}`)
+    }).id(`cube:particle/${name}`)
   })
 })

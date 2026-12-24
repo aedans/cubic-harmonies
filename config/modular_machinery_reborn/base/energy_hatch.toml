@@ -1,4 +1,4 @@
-# Ultracube: every hatch holds 80 FE, two ticks of the Compressor and Decompressor's 40 FE/t
+# Cubic Harmonies: every hatch holds 80 FE, two ticks of the Compressor and Decompressor's 40 FE/t
 # (compress_machines.js). A bigger hatch would serve as a battery, which only battery blocks
 # should be. The sizes still differ in how fast they take FE.
 

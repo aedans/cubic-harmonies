@@ -2,7 +2,7 @@
 // server_scripts/no_generators.js and they're hidden from JEI in
 // client_scripts/no_generators.js. Just Dire Things and Oritech have no config to turn
 // them off. Tiered Furnaces' Peltier element does, in config/tieredfurnaces-common.toml.
-// Oritech's Overcharged Crystal is an ingredient, so it stays; ultracube-tweaks stops it
+// Oritech's Overcharged Crystal is an ingredient, so it stays; cube-tweaks stops it
 // charging the energy storage it sits in.
 
 global.generators = [

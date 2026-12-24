@@ -1,6 +1,6 @@
 # Pricing
 
-What things cost in Ultracube, and why. The Cube is the only FE source, so every price is measured against it. When
+What things cost in Cubic Harmonies, and why. The Cube is the only FE source, so every price is measured against it. When
 a price changes, change it here too.
 
 ## Exchange rates
@@ -17,7 +17,7 @@ Every derived price is built from these.
 
 | Action | Price | Set by |
 |---|---|---|
-| Place a block | 50 FE (25 EMC) | Block Placer (Tier 2), `ultracube_tweaks-server.toml` |
+| Place a block | 50 FE (25 EMC) | Block Placer (Tier 2), `cube_tweaks-server.toml` |
 | Break a block | 50 FE (25 EMC) | Block Breaker (Tier 2), and Just Dire Things' area abilities on powered tools |
 | Click | 50 FE | Clicker (Tier 2) |
 | Place or pump a fluid block | 50 FE | Fluid Placer (Tier 2), Oritech's Pump |
@@ -43,7 +43,7 @@ Time Fluid is left out of the price. A Time Crystal (below) turns a Polymorphic 
 
 The amounts players see are in tooltips; these are where they're set.
 
-- Just Dire Things' Tier 2 machines and Oritech's Pump: `ultracube_tweaks-server.toml`, the base prices above.
+- Just Dire Things' Tier 2 machines and Oritech's Pump: `cube_tweaks-server.toml`, the base prices above.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
   is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 92,000 FE, gets roughly 60 iron or 5 diamonds
   from ordinary terrain, where a drill gets 1,830 ores for the same FE. A drill makes at most one ore a tick, which one
@@ -53,7 +53,7 @@ The amounts players see are in tooltips; these are where they're set.
   (`server_scripts/accelerator_speeds.js`). A craft then costs about 20 × Oritech's speed in FE: 10,000 for a diamond
   (speed 500, now 200) up to 300,000 for a Nether Star (15,000, now 1,100), in line with Oritech's other machines
   (up to 250,000 a craft). Oritech's own speeds cost 625,000 to 562,000,000 FE.
-  Each tick a particle loses 1/2,250 of its speed (ultracube-tweaks `particleSpeedLossDivisor`), so holding speed v
+  Each tick a particle loses 1/2,250 of its speed (cube-tweaks `particleSpeedLossDivisor`), so holding speed v
   takes about v² / 2,250 FE/t, and less than that never gets there. Recipes need at most about 270 FE/t (two
   particles at 550). The portal and black hole speeds are Oritech's, so they're what needs a big battery: a nether
   portal (two particles at 2,500) about 5,600 FE/t, past a basic battery; an end portal (two at 5,000) about 22,000,
@@ -65,7 +65,7 @@ The amounts players see are in tooltips; these are where they're set.
   price. Railcraft's Blast Furnace makes steel cheaper still. At Oritech's 10,240 FE
   a craft, it lost to the grid for anything under about 1,700. `config/oritech-common.toml`.
 - Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
-  at 10 FE/t and Elytra at 100 FE/s, `ultracube_tweaks-abilities-server.toml`.
+  at 10 FE/t and Elytra at 100 FE/s, `cube_tweaks-abilities-server.toml`.
 - Oritech's Jetpack and Boosted Elytra: 5 FE/t thrusting (default 128), holding 10,000 FE (default 100,000), a
   tenth of The Cube and half of creative flight, as they come before the Nether. `config/oritech-startup.toml`.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
@@ -75,11 +75,11 @@ The amounts players see are in tooltips; these are where they're set.
   The rest of Extended Crafting is off.
   `config/extendedcrafting-common.toml`.
 - Oritech's Industrial Chiller: 256 FE/t (default 32), taking up to 512 FE/t. In a cold biome it runs twice as fast
-  on an eighth of the FE a recipe (ultracube-tweaks; Oritech's is half), so 64 FE/t: about one Cube, and Oritech's
+  on an eighth of the FE a recipe (cube-tweaks; Oritech's is half), so 64 FE/t: about one Cube, and Oritech's
   default price. A Luminessence from Liquid Glowstone costs 25,600 FE in a warm biome and 3,200 in a cold one.
   `config/oritech-common.toml`.
 - Compressor and Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
-- Classic Pipes: each group of joined pipes is powered through any Quartz Pipe (ultracube-tweaks) joined to it, a
+- Classic Pipes: each group of joined pipes is powered through any Quartz Pipe (cube-tweaks) joined to it, a
   solid quartz pipe that carries power, never items, and joins other Quartz Pipes, so a line of them powers every group
   it touches. The group pays from the FE storage beside its Quartz Pipes, such as a Battery Box, for the work its
   pipes make the server do, in thousandths of an FE: 200 for each item, of any stack size, or bucket of fluid, each
@@ -88,72 +88,72 @@ The amounts players see are in tooltips; these are where they're set.
   40 pipes is 8 FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
   Nothing moves without FE. Using a Quartz Pipe shows the FE beside its group's Quartz Pipes and the group's FE/t over
   the last minute.
-  `ultracube_tweaks-logistics-server.toml`.
+  `cube_tweaks-logistics-server.toml`.
 - Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
-  buffer or tank, never the inventories beside them (ultracube-tweaks), so pipes fill and empty them at the prices
+  buffer or tank, never the inventories beside them (cube-tweaks), so pipes fill and empty them at the prices
   above. A cart travels free once loaded.
 - Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
   paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
   `config/buildinggadgets2-common.toml`.
-- The Rangefinder Tuner (ultracube-tweaks): 500 FE/t for 20 minutes, 12M FE a tuning, and it starts over on any tick
+- The Rangefinder Tuner (cube-tweaks): 500 FE/t for 20 minutes, 12M FE a tuning, and it starts over on any tick
   short of FE. Ten times The Cube's rate, so it takes a buffer of about 10.8M FE, about 3 hours of Cube output.
-  `ultracube_tweaks-rangefinder-server.toml`.
+  `cube_tweaks-rangefinder-server.toml`.
 - Just A Battery: up to 1M FE (1,000 a level, 1,000 levels) and 1,000 FE/t (5 a trace width, 200 widths),
   `config/justabattery.json`. That's 20 times The Cube's rate, but a tenth of a bare Large Energy Storage's 10k FE/t,
   so delivering power fast takes Oritech's storage and its addons. Transfer rates don't limit ProjectFE: it draws a
   payment from each battery in as many calls as it takes, so a table on a battery can buy anything the battery holds
   the FE for.
-- ProjectE items that do an FE machine's job spend half its FE price in EMC, `ultracube_tweaks-emc-server.toml`:
+- ProjectE items that do an FE machine's job spend half its FE price in EMC, `cube_tweaks-emc-server.toml`:
   Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
   block, Dark Matter Furnace 10 EMC/t, Red Matter Furnace 34 EMC/t.
 
 ## Buffers
 
-Only battery blocks store FE: Just A Battery in a Battery Box (which takes no other item that holds FE, ultracube-tweaks),
+Only battery blocks store FE: Just A Battery in a Battery Box (which takes no other item that holds FE, cube-tweaks),
 Oritech's Large Energy Storage with its addons, and
 Oritech's Schrödinger's Safe. Every other block holds two ticks of the most it can draw in one, so it runs only while
 something feeds it, and a block that spends a whole job in one tick holds two jobs. A block that passes FE on holds two
-ticks of a Cube's peak, 4,300 FE (its own 50 FE/t and every resonator burning, 100 + 400 + 1,600). ultracube-tweaks
+ticks of a Cube's peak, 4,300 FE (its own 50 FE/t and every resonator burning, 100 + 400 + 1,600). cube-tweaks
 `Buffers` holds the numbers. A Battery Box pushes up to 1,000 FE/t into each block beside it (a full battery's trace
 width), so it keeps any block here running at full speed that draws no more than that.
 
 | Block | Buffer | The most it draws in a tick | Set in |
 |---|---|---|---|
-| Just Dire Things' Tier 2 Placer, Breaker, Clicker, Fluid Placer, Swapper | 100 | a use, 50 FE | ultracube-tweaks, from `MachineCosts` |
-| Just Dire Things' Tier 2 Dropper, Sensor | 50, 20 | a use, 25 or 10 FE | ultracube-tweaks |
-| Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | ultracube-tweaks |
-| Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | ultracube-tweaks |
+| Just Dire Things' Tier 2 Placer, Breaker, Clicker, Fluid Placer, Swapper | 100 | a use, 50 FE | cube-tweaks, from `MachineCosts` |
+| Just Dire Things' Tier 2 Dropper, Sensor | 50, 20 | a use, 25 or 10 FE | cube-tweaks |
+| Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | cube-tweaks |
+| Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | cube-tweaks |
 | Modular Machinery's energy hatches, every size | 80 | the Compressor's 40 FE/t | `config/modular_machinery_reborn/base/energy_hatch.toml` |
-| Oritech's processing machines | 2 ticks of their FE/t with their addons; before their first recipe 32 (Foundry) to 512 (Chiller, Fragment Forge) | `energyPerTick` × efficiency ÷ speed | ultracube-tweaks; `config/oritech-common.toml` |
+| Oritech's processing machines | 2 ticks of their FE/t with their addons; before their first recipe 32 (Foundry) to 512 (Chiller, Fragment Forge) | `energyPerTick` × efficiency ÷ speed | cube-tweaks; `config/oritech-common.toml` |
 | Oritech's Atomic Forge | its recipe | the whole recipe at once, 1,024 FE a tick of it | Oritech sizes it itself |
 | Oritech's Deep Drill | 50 | a step, 25 FE | `config/oritech-common.toml` |
-| Oritech's Pump | 100 | a fluid block, 50 FE | ultracube-tweaks, from `MachineCosts` |
-| Oritech's Enderic Laser | 256 with no addons | a shot, 128 FE ÷ its speed | ultracube-tweaks, following its addons |
-| Oritech's Stabilized Enchanter | 1,024 | a step, 512 FE every 5 ticks | ultracube-tweaks |
-| Oritech's Drone Port | 2 flights to its target | a flight, 1,024 + 50 × √distance FE | ultracube-tweaks, following its target |
+| Oritech's Pump | 100 | a fluid block, 50 FE | cube-tweaks, from `MachineCosts` |
+| Oritech's Enderic Laser | 256 with no addons | a shot, 128 FE ÷ its speed | cube-tweaks, following its addons |
+| Oritech's Stabilized Enchanter | 1,024 | a step, 512 FE every 5 ticks | cube-tweaks |
+| Oritech's Drone Port | 2 flights to its target | a flight, 1,024 + 50 × √distance FE | cube-tweaks, following its target |
 | Oritech's Accelerator Motor | 30,000 | a pass at the black hole's speed, 15,000 | `config/oritech-common.toml` |
 | Oritech's Cybernetic Augmentation Center | 1,000,000,000 | its dearest research, 500,000,000 FE at once | `config/oritech-common.toml` |
-| Oritech's Addon Splicer | 100,000,000 | a splice, `addonShrinkerRF` at once | ultracube-tweaks |
+| Oritech's Addon Splicer | 100,000,000 | a splice, `addonShrinkerRF` at once | cube-tweaks |
 | Oritech's Charger | 4,300 | it passes FE on | `config/oritech-common.toml` |
 | The Cube, resonators | 2 ticks of their output | | `startup_scripts/the_cube*.js` |
-| The Rangefinder Tuner | 1,000 | 500 FE a tick of its 20-minute tuning | ultracube-tweaks |
+| The Rangefinder Tuner | 1,000 | 500 FE a tick of its 20-minute tuning | cube-tweaks |
 
 The Accelerator Motor at portal and black hole speeds, the Augmentation Center and the Addon Splicer draw more than a
 Battery Box gives, so they take Oritech's storage or the wait to fill. Other blocks can't drain the Motor or the
-Augmentation Center (ultracube-tweaks `MachineOnlyEnergy`), and the Charger only charges items. ProjectFE's blocks hold
+Augmentation Center (cube-tweaks `MachineOnlyEnergy`), and the Charger only charges items. ProjectFE's blocks hold
 only the pending job's price, and Oritech's Arcane Catalyst turns all its FE into soul capacity each tick. Oritech's
 Capacitor addons still add to any machine's buffer.
 
 ## Derived EMC values
 
-Recipes ProjectE can't read itself are mapped by ultracube-tweaks (its README, "EMC for every recipe"): an output is
+Recipes ProjectE can't read itself are mapped by cube-tweaks (its README, "EMC for every recipe"): an output is
 worth its inputs plus its work, FE at 1 EMC per 2 FE and time at the Time Wand rate. A machine's recipe only prices
 what no hand recipe makes first, so an item that crafts by hand is worth its hand price (see Decisions). Oritech's particle accelerator
 counts the FE to bring two particles to the recipe's speed, about speed² / 4 FE. Compress's levels are nine of
 the level below. That covers Oritech, Extended Crafting, Sophisticated and the rest.
 
 The rest have no recipe ProjectE could read at all. Written as ProjectE conversions in
-`kubejs/data/ultracube/pe_custom_conversions/ultracube.json`, with the base prices as fake items, so they follow their
+`kubejs/data/cube/pe_custom_conversions/cube.json`, with the base prices as fake items, so they follow their
 inputs. A value is its inputs plus the base prices of the work, never rounded. It's one file because fake items are
 shared only within the file that defines them.
 
@@ -219,7 +219,7 @@ and the coke on `c:coal_coke` and `c:storage_blocks/coal_coke`.
 ### Fluids
 
 Every bucket is an empty bucket and 1,000 mB of its fluid, and fluids made by a recipe follow from it
-(ultracube-tweaks). The rest are in the same file:
+(cube-tweaks). The rest are in the same file:
 
 | Fluid | From | EMC per 1,000 mB |
 |---|---|---|
@@ -239,10 +239,10 @@ Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
   flight.
 - Nova catalysts are the bulk quarry tool, paid for in what they're made of.
 - Soul Shards cages spawn without FE; each shard is filled by hand.
-- Obsidian crafts from a lava bucket and a water bucket (`data/ultracube/recipe/obsidian_from_buckets.json`), so the
+- Obsidian crafts from a lava bucket and a water bucket (`data/cube/recipe/obsidian_from_buckets.json`), so the
   first condenser doesn't need a diamond pickaxe. Lava limits it, and obsidian keeps ProjectE's 64 EMC. Oritech's
   Industrial Chiller is the FE-priced upgrade, at 2 obsidian per lava.
-- A water bucket crafts from a bucket and ice (`data/ultracube/recipe/water_bucket_from_ice.json`), as ice melts. It
+- A water bucket crafts from a bucket and ice (`data/cube/recipe/water_bucket_from_ice.json`), as ice melts. It
   stays a bucket plus water in EMC.
 
 ## Removed for doing an FE job for free
@@ -255,14 +255,14 @@ Railcraft's charge network among it, in `startup_scripts/no_wireless_energy.js`.
 tin and zinc come only as byproducts of Oritech's raw gold and copper processing (`data/oritech/recipe`), Oritech's
 nickel stands in for its own, and the materials left with no source or use are in
 `startup_scripts/railcraft_materials.js`. Its Coke Oven bakes coal by itself and its Blast Furnace burns only Coal
-Coke (ultracube-tweaks), and its Rolling Machine is a crafting grid. Sophisticated's compacting and compression
+Coke (cube-tweaks), and its Rolling Machine is a crafting grid. Sophisticated's compacting and compression
 upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`). Oritech's Flight
 augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 
 ## Decisions
 
 - **An item is worth what making it by hand costs.** ProjectE keeps the cheapest way to make each item, so a machine
-  that makes it cheaper would set its EMC, and condensing would always beat the crafting grid. ultracube-tweaks leaves
+  that makes it cheaper would set its EMC, and condensing would always beat the crafting grid. cube-tweaks leaves
   a machine's recipe out of the mapping when a hand recipe (crafting, stonecutting, smithing, Extended Crafting's
   tables, Rolling, Compress) makes the item before any machine does, so the Foundry, the particle accelerator and
   Railcraft's Blast Furnace are cheaper than condensing: Steel is 1,800 from its 4 + 4 grid recipe, and Dark Matter

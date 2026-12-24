@@ -189,9 +189,9 @@ part: fluid pipes take a honeycomb, and the other networked pipes their own part
 | Provider, Stocking, Storage, Matching Pipes | 8 networked pipes and a copper ingot, lapis, a wooden chest or an iron ingot |
 | Request Pipe | 8 networked pipes, an ender pearl |
 | Recipe Pipe | 8 networked pipes, a Basic Auto Table |
-| Quartz Pipe (ultracube-tweaks) | 2 blocks of quartz, Strengthened Glass |
-| Full Charge Label (ultracube-tweaks) | A Tag Label, redstone, a copper ingot |
-| Partial, Empty, Not Empty, Not Full Charge Labels (ultracube-tweaks) | The label before it: Full, Partial, Empty, Not Empty, Not Full, and round again |
+| Quartz Pipe (cube-tweaks) | 2 blocks of quartz, Strengthened Glass |
+| Full Charge Label (cube-tweaks) | A Tag Label, redstone, a copper ingot |
+| Partial, Empty, Not Empty, Not Full Charge Labels (cube-tweaks) | The label before it: Full, Partial, Empty, Not Empty, Not Full, and round again |
 
 ## Sophisticated
 
@@ -210,5 +210,5 @@ part: fluid pipes take a honeycomb, and the other networked pipes their own part
 ## Consumers only
 
 These export nothing useful, and they're the items to build from the tables above: Just A Battery, Battery Box,
-the Quartz Pipe, Soul Shards' Soul Cage and Railcraft's loaders. ultracube-tweaks has no materials yet;
+the Quartz Pipe, Soul Shards' Soul Cage and Railcraft's loaders. cube-tweaks has no materials yet;
 the Rangefinders, Rangefinder Tuner, coils and resonators still need recipes (`TODO.md`).

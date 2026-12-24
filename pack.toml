@@ -1,4 +1,4 @@
-name = "ultracube"
+name = "Cubic Harmonies"
 author = "Aedan Smith"
 version = "0.1.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4cb79921332ae21a989c0aa4ded6ee733f69a34920870c875fd6ae8bc4fb77b2"
+hash = "553fc1581e18795b07fe33392dd31600e2c61eee509908f54a5f916f9f48715e"
 
 [versions]
 minecraft = "1.21.1"

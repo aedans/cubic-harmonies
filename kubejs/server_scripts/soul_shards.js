@@ -19,7 +19,7 @@ ServerEvents.recipes(event => {
   event.shapeless('soulshards:corrupted_essence', [
     'minecraft:bone_block', 'minecraft:bone_block', 'minecraft:bone_block', 'minecraft:bone_block',
     'minecraft:obsidian', 'minecraft:obsidian',
-  ]).id('ultracube:crafting/corrupted_essence')
+  ]).id('cube:crafting/corrupted_essence')
   event.custom({
     type: 'oritech:centrifuge_fluid',
     fluidInput: { fluid: 'justdirethings:polymorphic_fluid_source', amount: 250 },
@@ -34,13 +34,13 @@ ServerEvents.recipes(event => {
     ingredients: [{ tag: 'c:ingots/iron' }, { item: 'soulshards:vile_dust' }, { item: 'soulshards:corrupted_essence' }],
     results: [{ id: 'soulshards:corrupted_ingot', count: 1 }],
     time: 96,
-  }).id('ultracube:assembler/corrupted_ingot')
+  }).id('cube:assembler/corrupted_ingot')
 
   event.remove({ id: 'soulshards:vile_dust_from_soul_sand' })
   event.remove({ id: 'soulshards:vile_dust_from_soul_soil' })
   SOULS.forEach(soul => {
     const block = `compress:${soul}/${VILE_DUST_LEVELS[0]}`
-    event.shapeless('soulshards:vile_dust', [block, block]).id(`ultracube:crafting/vile_dust_from_${soul.split('/')[1]}`)
+    event.shapeless('soulshards:vile_dust', [block, block]).id(`cube:crafting/vile_dust_from_${soul.split('/')[1]}`)
   })
   SOULS.forEach(soul => VILE_DUST_LEVELS.forEach(level => {
     const id = `compress:${soul}/${level}`
@@ -51,12 +51,12 @@ ServerEvents.recipes(event => {
       ingredients: [{ item: id }],
       results: [{ id: 'soulshards:vile_dust', count: dust }],
       time: 100,
-    }).id(`ultracube:pulverizer/vile_dust_from_${name}`)
+    }).id(`cube:pulverizer/vile_dust_from_${name}`)
     event.custom({
       type: 'oritech:grinder',
       ingredients: [{ item: id }],
       results: [{ id: 'soulshards:vile_dust', count: 2 * dust }],
       time: 40,
-    }).id(`ultracube:grinder/vile_dust_from_${name}`)
+    }).id(`cube:grinder/vile_dust_from_${name}`)
   }))
 })

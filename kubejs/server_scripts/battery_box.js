@@ -19,5 +19,5 @@ ServerEvents.recipes(event => {
     ],
     results: [{ id: 'batterybox:battery_box', count: 1 }],
     time: 96,
-  }).id('ultracube:assembler/battery_box')
+  }).id('cube:assembler/battery_box')
 })

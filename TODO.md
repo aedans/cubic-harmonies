@@ -37,7 +37,7 @@ The dipole, quadrupole and octupole layers work (kubejs the_cube_harmonics*.js),
 
 ## Rangefinders
 
-The Rangefinders and Rangefinder Tuner work (ultracube-tweaks `rangefinder/`), but aren't finished. The Distant Shrine
+The Rangefinders and Rangefinder Tuner work (cube-tweaks `rangefinder/`), but aren't finished. The Distant Shrine
 is off for now, since the Orest already gives a rare structure to find: its structure and placeholder template are
 kept, without a structure set or Rangefinder.
 
@@ -118,7 +118,7 @@ Enchanter, which spends souls, is the only way to enchant, and it comes late.
 
 - More uses for Oritech's Industrial Chiller (cooler).
 - Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
-  - The Orest (ultracube-tweaks) is in, placed at most once per 4,096-chunk cell, with its own Orest Rangefinder. So is the
+  - The Orest (cube-tweaks) is in, placed at most once per 4,096-chunk cell, with its own Orest Rangefinder. So is the
     Nether Orest, of huge ore fungi in every nether.
   - Orest regrowth is Ore Saplings: Ore Leaves drop them, and one grows a tree of the first ore below it, compressed
     included (Nether Ore Saplings grow huge fungi). Still to decide:

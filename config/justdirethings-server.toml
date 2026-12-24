@@ -51,7 +51,7 @@
 	#hammer
 	hammer = true
 	#lavarepair
-	# Ultracube: off. One lava source fully repaired a Blazegold tool, so its Hammer, Ore Miner and
+	# Cubic Harmonies: off. One lava source fully repaired a Blazegold tool, so its Hammer, Ore Miner and
 	# Treefeller (1 durability a block) were free, against 50 FE a block on powered tools.
 	lavarepair = false
 	#cauterizewounds
@@ -252,7 +252,7 @@
 	#The Time Fluid cost to use the time wand.  This value is multiplied by the acceleration amount. For example, when you go from 128 to 256, it will charge 256 x <this value> in Time Fluid.
 	# Default: 0.5
 	# Range: 0.0 ~ 1.7976931348623157E308
-	# Ultracube: raised from 0.5 so Time Fluid is a real fuel for a sped-up Cube.
+	# Cubic Harmonies: raised from 0.5 so Time Fluid is a real fuel for a sped-up Cube.
 	time_wand_fluid_cost = 10.0
 	#The maximum speed multiplier that can be applied using a Time Wand. This value should be a power of two.
 	time_wand_max_multiplier = 256

@@ -9,5 +9,5 @@ ServerEvents.recipes(event => {
   event.shapeless('3x minecraft:glowstone_dust', [
     'minecraft:gold_ingot', 'minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone',
   ])
-  event.shapeless('6x minecraft:redstone', ['minecraft:glowstone_dust']).id('ultracube:redstone_from_glowstone')
+  event.shapeless('6x minecraft:redstone', ['minecraft:glowstone_dust']).id('cube:redstone_from_glowstone')
 })

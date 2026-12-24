@@ -63,7 +63,7 @@ const CUBE_RINGS = [
     'oritech:motor', 'oritech:processing_unit', 'oritech:magnetic_coil', 'oritech:silicon_wafer',
     'oritech:reinforced_carbon_sheet', 'oritech:machine_plating_block', 'oritech:dubios_container',
     'minecraft:nether_star', 'extendedcrafting:ultimate_catalyst', 'extendedcrafting:ultimate_component',
-    'justabattery:battery', 'batterybox:battery_box', 'ultracube_tweaks:quartz_pipe',
+    'justabattery:battery', 'batterybox:battery_box', 'cube_tweaks:quartz_pipe',
     'projecte:red_matter',
   ],
   [

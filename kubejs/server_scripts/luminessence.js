@@ -45,7 +45,7 @@ ServerEvents.recipes(event => {
       fluidOutputs: [{ fluid: LIQUID_GLOWSTONE, amount: amount }],
       results: [],
       time: 100,
-    }).id(`ultracube:centrifuge/liquid_glowstone_from_${source.name}`)
+    }).id(`cube:centrifuge/liquid_glowstone_from_${source.name}`)
   })
   event.custom({
     type: 'oritech:cooler',
@@ -53,7 +53,7 @@ ServerEvents.recipes(event => {
     ingredients: [],
     results: [{ id: 'extendedcrafting:luminessence', count: 1 }],
     time: 100,
-  }).id('ultracube:cooler/luminessence')
+  }).id('cube:cooler/luminessence')
 
   PROJECTE_MODS.forEach(mod => {
     event.replaceInput({ mod: mod }, 'minecraft:glowstone_dust', 'extendedcrafting:luminessence')

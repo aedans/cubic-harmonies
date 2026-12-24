@@ -41,7 +41,7 @@ ServerEvents.recipes(event => {
     ],
     results: [{ id: 'extendedcrafting:basic_auto_table', count: 1 }],
     time: 96,
-  }).id('ultracube:assembler/basic_auto_table')
+  }).id('cube:assembler/basic_auto_table')
 
   Object.keys(AUTO_CRAFTERS).forEach(id => {
     event.replaceInput({ id: `extendedcrafting:${id}` }, 'extendedcrafting:crystaltine_component', 'extendedcrafting:ender_component')
@@ -56,6 +56,6 @@ ServerEvents.recipes(event => {
       ],
       results: [{ id: `extendedcrafting:${id}`, count: 1 }],
       time: 96,
-    }).id(`ultracube:assembler/${id}`)
+    }).id(`cube:assembler/${id}`)
   })
 })

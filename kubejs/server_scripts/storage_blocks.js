@@ -3,7 +3,7 @@
 ServerEvents.recipes(event => {
   global.storageBlocks.forEach(entry => {
     const block = `kubejs:${entry.block}`
-    event.shaped(block, ['###', '###', '###'], { '#': entry.item }).id(`ultracube:storage/${entry.block}`)
-    event.shapeless(Item.of(entry.item, 9), [block]).id(`ultracube:storage/${entry.block}_to_items`)
+    event.shaped(block, ['###', '###', '###'], { '#': entry.item }).id(`cube:storage/${entry.block}`)
+    event.shapeless(Item.of(entry.item, 9), [block]).id(`cube:storage/${entry.block}_to_items`)
   })
 })

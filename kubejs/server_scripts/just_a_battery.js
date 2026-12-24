@@ -17,5 +17,5 @@ ServerEvents.recipes(event => {
     ],
     results: [{ id: 'justabattery:battery', count: 1 }],
     time: 96,
-  }).id('ultracube:assembler/battery')
+  }).id('cube:assembler/battery')
 })
