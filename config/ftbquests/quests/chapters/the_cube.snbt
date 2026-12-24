@@ -368,7 +368,7 @@
 				"1CBE000000000013"
 			]
 			id: "1CBE000000000033"
-			tasks: [{ id: "1CBE000000003301", item: { count: 1, id: "projectnova:rejuvenation_catalyst" }, type: "item" }]
+			tasks: [{ id: "1CBE000000003301", item: { count: 1, id: "cube_tweaks:rejuvenation_catalyst" }, type: "item" }]
 			x: 8.0d
 			y: -1.5d
 		}

@@ -22,7 +22,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "a7367c079bec22681ff5d8964f468a63d0fab0f16e55b3bf80cb9299391e948a"
+hash = "f8c2f810d19e2cfa9d7eef9835326d1d978a3b6a4e6022068f600f6fef20042d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -418,7 +418,7 @@ hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "3ba19e82ac4885ce73de145c6f5010572e20bec83da6361b9e84b263c2127b97"
+hash = "c45427a9a870ef38b2300364bc7a51816d1876d4d7a53c1aa68456295679fad8"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"
@@ -882,7 +882,7 @@ hash = "6219886327fbb43a9b5d420a048d10f95527ec76fb2eda10408e46a836d422d9"
 
 [[files]]
 file = "kubejs/server_scripts/rejuvenation_catalyst.js"
-hash = "fe55c7ccf27f90bd84851ec8726e12d0eb436494980f56709f6c3adccecbaf6c"
+hash = "471591a839e5faa96b63ecc98878db756ea6fa9da12451ef4fc662e17dafc714"
 
 [[files]]
 file = "kubejs/server_scripts/sophisticated_tiers.js"
@@ -1041,7 +1041,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "0a138b9f017f3148da2a90c1e3cc0ebdab1142b58461ebd0bf7c0013104a6cd9"
+hash = "3ac3cb37bc876bf476644e11110b8bc26e0410fc83ef473bef4cb21d1e610cca"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
@@ -1190,10 +1190,6 @@ metafile = true
 [[files]]
 file = "mods/projectfe-0.1.0.jar"
 hash = "3fb40401c9a2536f20cb2c277c630e85620b524289b7e43c1f27352dd23ddc1c"
-
-[[files]]
-file = "mods/projectnova-0.1.0.jar"
-hash = "13b6f99b6560544a94be4a623d1168e7222bae6ab608c62f361d9d5d6e266464"
 
 [[files]]
 file = "mods/railcraft-reborn.pw.toml"

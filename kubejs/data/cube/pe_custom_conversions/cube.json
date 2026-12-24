@@ -362,8 +362,8 @@
         }
       ]
     },
-    "projectnova": {
-      "comment": "A Filtered Nova Catalyst is a Nova Catalyst crafted with Filters, which come back",
+    "nova_catalysts": {
+      "comment": "A Filtered Nova Catalyst is a Nova Catalyst crafted with sample blocks, which come back",
       "conversions": [
         {
           "ingredients": [
@@ -374,7 +374,7 @@
           ],
           "output": {
             "type": "projecte:item",
-            "id": "projectnova:filtered_catalyst"
+            "id": "cube_tweaks:filtered_catalyst"
           }
         }
       ]

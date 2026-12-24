@@ -103,7 +103,7 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 
 Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a Flux Gate instead.
 
-## ProjectE and ProjectNova
+## ProjectE and the Nova catalysts
 
 | Item | Made from |
 | --- | --- |
@@ -113,7 +113,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Alchemical Coal, Mobius and Aeternalis Fuel | 4 of the fuel below, with the Philosopher's Stone |
 | Iron Band | 8 iron and a lava bucket |
 | Nova Catalyst | TNT and Mobius Fuel |
-| Rejuvenation Catalyst (ProjectNova) | Advanced Table: 9 TNT inside 16 Repair Talismans |
+| Rejuvenation Catalyst (Cube Tweaks) | Advanced Table: 9 TNT inside 16 Repair Talismans |
 | Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
 | Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
 | Swiftwolf's Rending Gale | Red Matter in place of Dark Matter |
