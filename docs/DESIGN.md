@@ -1,0 +1,213 @@
+# Design
+
+What the pack is going for, and the decisions behind it. Prices are in `PRICING.md`, recipe amounts and materials in
+`INGREDIENTS.md`, quest text in `QUESTS.md`, and unfinished ideas in `TODO.md`.
+
+## Principles
+
+- **One Cube.** The pack is about spending one Cube's FE well, in a factory the player designs. The Cube is the only FE
+  source, and only its own harmonics add to it, so FE scarcity is the main balance lever. Anything that makes FE, moves
+  it freely or skips an FE cost undercuts the pack. FE reaches machines only from an adjacent Cube, a battery or
+  Oritech's Enderic Laser.
+- **Challenges, not scarcity.** The pack is already broken on purpose, so a challenge has to stay hard for a player
+  with plenty of everything. Put the difficulty in what it asks for (structures, puzzles, systems that work together),
+  never in waiting or in switching off conveniences. Ore saplings once refused bone meal, and it was only annoying.
+- **Mods interlock.** Production should loop through several mods: Soul Shards and a Clicker make gunpowder, a
+  Rejuvenation Catalyst regrows ore, a Breaker mines it, Oritech processes it. There should be several ways to do each
+  thing, and production should scale.
+- **One tool per job.** When two mods overlap, keep the earlier tier's tool unless the later one is better balanced.
+  Prefer lean mods over big kits that need trimming.
+- **Costs are visible.** Every FE and EMC cost shows its amount in a tooltip, under Shift at least. A cost that depends
+  on its target states the rule ("that block's EMC"). Write rates as "FE/t", don't repeat what the mod's tooltip
+  already says, and match its style.
+
+## Progression
+
+The Cube makes 50 FE/t from the first minute, and nothing raises that before the Advanced Table. So progress is getting
+more out of it: cheaper ways to make things, more farms, and more choice of what to spend FE on. Nothing is locked
+behind a stage. The order below comes only from what things are made of, and the player picks the route through it.
+
+1. **Getting started.** Vanilla tools, backpacks, ore boulders and mob farms. Soul Cages and the first Energy Condenser
+   need only easy obsidian and the Nether at most, so both can come this early.
+2. **The automation toolkit.** Tier 1 Goo and Ferricore, Just Dire Things' machines, the Pulverizer, pipes, batteries
+   and the Basic Auto Table. It's all cheap, because everything after it assumes the player can automate.
+3. **Bulk.** The Deep Drill ends hand mining, and Tier 2 Goo, the Foundry, the Centrifuge and the Assembler take
+   compressed blocks. The Assembler then makes more of them for about a quarter as much.
+4. **The tables.** The Advanced, Elite and Ultimate Tables are the main gates, and each asks for everything its tier can
+   automate. They open deeper compression, and so deeper nethers, and the coils for one degree of harmonics each. The
+   Advanced Table arrives about when The Cube's FE starts limiting builds, and also makes Rejuvenation Catalysts.
+5. **The second Cube.** It takes one of everything the pack's challenges make, around a Black Hole, and ends the FE
+   limit. That's the win. The recipe is still a temporary one (`TODO.md`).
+
+Harmonics are the only way to raise The Cube's output, from 50 FE/t to about 2,000 with every degree, so each table
+raises the budget for the next.
+
+ProjectE runs alongside all of this and is core, never optional: a feature isn't justified by being "the non-ProjectE
+route". The first condenser fills gaps early, and Dark and Red Matter are ingredients of the later tables.
+
+When placing something new, ask what the player can realistically have by then, not which mod or dimension it's from.
+The Nether is easy to reach early, and one machine can always run next to The Cube, so neither makes an item late.
+
+## EMC
+
+EMC lets the player choose what to farm and ties up loose ends in production. Its FE cost makes it impractical for major
+automation.
+
+An item is worth what making it by hand costs, not its cheapest route. Otherwise condensing would always beat the
+crafting grid, and hand recipes would go dead once an item is learned. Efficient machines are the reward instead, so a
+new machine route doesn't lower an item's EMC if a hand recipe exists. Overpricing can't be farmed; underpricing is the
+real bug, because condensing then skips work. Extend `emc/GenericRecipeMapper` in ultracube-tweaks before writing values
+by hand.
+
+## Recipes
+
+- **Individual tech takes a couple of materials**, different ones from the next thing, so a player can decide "I want
+  more X, so I should automate Y and Z". When recipes ask for everything, automating the whole set unlocks lots of tech
+  at once. Farmable materials with no use, as wood was, should get one.
+- **Gates take everything in their tier.** Those are only the Advanced, Elite and Ultimate Tables and the harmonics.
+- **Gates need automation.** Follow Oritech's pattern: a wasteful hand recipe, a machine recipe about four times cheaper,
+  and bulk that grows with the tier. Pick compression levels rather than exact amounts, and mix sources (ore, goo, mob
+  drops) in one gate. Don't strip EMC to force automation: it's meant to leave some choice of what to automate.
+- **The automation toolkit stays cheap**: everything up to Tier 1 Goo, Ferricore and the Basic Auto Table. Soul Cages
+  and other mob farms stay early too.
+- **Foundries and Assemblers are half gates**: a broad bulk recipe by hand, and an Assembler copy from two materials,
+  since players need several.
+- **Bulk ore isn't needed before the Deep Drill**, which comes right after Tier 1 Goo and the Pulverizer.
+- **Rejuvenation Catalysts come after the drill and ore processing**, made in the Advanced Table from TNT and Repair
+  Talismans. Late gates keep needing process farms (goo, tin, zinc, coke, creosote, crystals, oil), so the endgame
+  improves farms instead of spamming catalysts.
+- When a recipe goes over the stack limit of 9, scale everything per item by one factor so its ratios stay intact.
+
+## Early resources
+
+Every early bottleneck up to the first Energy Condenser has a route besides the vanilla one, about as easy as mining and
+only meant to last until the condenser. That route shouldn't need the Nether or a diamond pickaxe.
+
+- **Ore** comes from Oritech's resource node boulders on the surface. A player should never have to find more than one
+  boulder of each ore, so size early costs to fit one boulder, then its node through the Deep Drill. If boulders are too
+  rare, raise their placed features' frequency rather than adding another system.
+- **Gold** matters most after the first diamond, since the Philosopher's Stone turns iron, gold, diamonds and emeralds
+  into each other. A zombified piglin farm is an accepted early source of all of them.
+- **Obsidian** crafts from a lava bucket and a water bucket. It isn't a machine because the Industrial Chiller is
+  already the FE upgrade.
+- **Glowstone** crafts from a gold ingot and 3 redstone, because ProjectFE needs about 12 dust and a bad Nether spawn
+  made that trip painful. Glow ink sacs were too annoying. Any recipe has to cost at least the dust's 384 EMC.
+- **Redstone** crafts from glowstone, 6 at a time.
+
+Rejuvenation Catalysts automate ore later. They restore worldgen features, never structures or block entities. Large Ore
+Deposits and Advanced Finders were removed; a better scanner, such as Scannable, may come later.
+
+## Moving items
+
+Nothing moves between inventories without FE, except by cart. Pipes suit short runs and rail suits bulk over distance.
+AE2 was rejected.
+
+### Pipes
+
+Classic Pipes replaced Pretty Pipes, whose autocrafting was janky. Patch it with ultracube-tweaks mixins (the `pipes`
+package), and fork it only if the patches start fighting its design.
+
+- Connected pipes form a group, powered by any Quartz Pipe touching it. Quartz Pipes carry power and never items, and
+  join each other, so one line of them can power several groups. Fluid pipes form their own groups.
+- The group pays for travel, extraction, routing, requests and crafts. Without FE it stops. Hoppers and machines may
+  push into pipes, since the group pays. Billing individual payers per item was too complex.
+- Items are billed per stack in a pipe per tick, whatever the stack's size, because that's what costs lag. Faster pipes
+  cost less and full stacks pay off. Fluid is billed per bucket per pipe.
+- Base pipes are Strengthened Glass between two blocks of the pipe's material (`server_scripts/pipes.js`). Fluid,
+  advanced, inverted and networked variants keep Classic Pipes' upgrade recipes.
+- Networked pipes come early, with no simpler pull pipe before them: comparator control overshoots because it ignores
+  items in transit, and counting those is already a logistics network.
+- Charge Labels filter batteries by charge: Full, Partial, Empty, Not Empty and Not Full.
+- The Flint Pipe is removed: it's a dispenser for only pipe FE.
+
+### Packaging
+
+PackagedAuto is how one machine makes many recipes. Packaging is free and only moving items costs FE, so nobody builds
+jank to save FE: its machines charge 1 FE a package, about what the move costs, and pipes bill a package for every stack
+inside it. Packagers and Unpackagers are easy to craft as soon as multi-slot machines arrive.
+
+### Rail
+
+Railcraft Reborn and Sophisticated Storage in Motion carts are the long-haul tier. Loaders and unloaders use only their
+own buffers, so pipes pay at both ends while carts travel free. Free chunk loading with World Spikes is fine.
+
+Railcraft's steam engines, charge network, Tunnel Bore, Feed Station and Crusher are removed. The Coke Oven, Blast
+Furnace and Rolling Machine stay, run on fuel or by hand like a vanilla furnace.
+
+Tin and zinc come only as byproducts of pulverizing raw gold and raw copper. They're on raw materials because ore drops
+raw without Silk Touch, and tin is on gold so that bronze isn't copper and copper. Getting them from the condenser was
+rejected. Oritech's machines have few output slots (Pulverizer 2, Centrifuge 2, Fragment Forge 3), which limits
+byproducts per recipe.
+
+## Cube harmonics
+
+The Cube emits harmonics by degree ℓ. Degree 0 is direct FE out of every face. Making it an item would undo the
+adjacency rule, make the first power harder and flood pipes. Higher degrees are bonus items on top, from symmetric coil
+structures, burned in resonators. New degrees need bigger structures and more combining, never extra FE out of a face.
+
+- ℓ=0 is easy, ℓ=1 medium (route three axis streams into a resonator), ℓ=2 hard. Each degree pays about four times the
+  last.
+- ℓ=3's coils sit at the 8 corners and make XYZ. The other six are crafted from a monopole and the axial quadrupoles, in
+  the ratios of the normalized basis (Y's go like X's). Its difficulty is the monopole economy across all three layers.
+
+  | Octupole | Monopole of | X²−Y² | Z² |
+  | --- | --- | --- | --- |
+  | X³ | X | 3 | 1 |
+  | X(Y²−Z²) | X | 1 | 3 |
+  | Z³ | Z | | 4 |
+  | Z(X²−Y²) | Z | 4 | |
+
+  XYZ also crafts from a monopole and the plane quadrupole perpendicular to it.
+- Recipes are mathematically accurate under the cube's symmetry group, and fussy is welcome. Dropping signs is the one
+  simplification: on quadrupoles they only added items, not difficulty.
+- Harmonics don't decay, since timestamps would break stacking. Being items is fine, because batteries can move power
+  anyway.
+- Coil and resonator recipes belong to the table tiers (`server_scripts/table_tiers.js`).
+- Looking at The Cube, a coil or a resonator shows what it's doing, through Jade.
+
+## Rare biomes
+
+A rare biome is millions of blocks away: one site per 4,096-chunk cell, 1 in 10,000. Rarity from biome noise, about 1,000
+blocks, isn't rare enough. It also has to regrow under Rejuvenation Catalysts, which regenerate chunks without
+structures. The Distant Shrine set this rarity and was turned off once the Orest covered it.
+
+New ones reuse the Orest's pattern (`Orest.KINDS` in ultracube-tweaks) rather than a library like TerraBlender. A
+structure set marks the site, the biome step works the site out from the seed alone, and decoration grows the features,
+so a catalyst rebuilds it.
+
+- **The Orest** is a forest of ore trees. Trunks are ore, and the canopy is Ore Leaves that drop Ore Saplings. A sapling
+  grows a tree of whatever ore it's planted on, compressed ore included. Trees pick evenly from the conventional ore
+  tags, so every Orest has every ore, and leftover leaves don't block regrowth.
+- **The Nether Orest** is huge ore fungi, in every nether, deep ones included.
+- Each Rangefinder targets one structure. A tuning keeps the scale of the dimension it was made in, so one tuned in the
+  first nether reads /8 in the second. The Tuner searches its own dimension when the target generates there.
+- Compression that grows with distance was set aside. Emerald cliffs and lapis caves are ideas for later.
+
+## Questbook
+
+- The book guides through milestones and mechanics, and the player finds the path. Write milestones as outcomes (items or
+  rates), not "craft machine X".
+- No acts or stages. Making things more efficiently is the loop, so organize by the jobs a factory does and let progress
+  mean doing them better. It's one quest screen, so requirements can point anywhere.
+- Text explains mechanics JEI can't show: pack rules, FE costs, behaviour, yields. Leave out recipes, layouts and
+  troubleshooting, and keep it short.
+- Ore processing is a choice with tradeoffs (Oritech's machines, Fortune in a Breaker, matter furnaces). Show the
+  routes, never one right answer. Don't present EMC as a main production route.
+- Side progression belongs in the book too: compressed nethers, stack upgrades, upgraded furnaces.
+- Crafting the second Cube is the win, since it ends the FE limit. No quest hands out Cubes; the repeatable free one is
+  a placeholder.
+
+## Adding a mod
+
+Check it for FE generators, tick accelerators, wireless FE (cables, poles, FE carried as items) and fake players that
+work without FE, and remove them through `global.generators`, `global.wirelessEnergy` or `global.duplicates` in KubeJS.
+Scan its jar for `extractEnergy`, `consumeFuel`, `consumePlayerFuel` and `removeEmc` to find costs that need a tooltip.
+Tooltip lines go in ultracube-tweaks (`tooltip/CostLines`) or ProjectFE (`TooltipTable`, `EmcUseTable`), and balance
+mixins in ultracube-tweaks.
+
+## Settled
+
+- Creative flight is the Eclipse Chestplate or ProjectE's Red Matter tier. The jetpack is the early option.
+- Dark and Red Matter tools keep their area abilities for free, as the reward for making them. Just Dire Things' block
+  abilities cost 2 durability when unpowered.
+- The Time Wand doesn't work on The Cube.
