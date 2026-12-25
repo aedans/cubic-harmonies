@@ -137,6 +137,8 @@ Items: Foundry, (Optional) Centrifuge, (Optional) Assembler, (Optional) Atomic F
 These machines take bulk materials, so automate goo, steel and alloys before building them.
 The foundry makes alloys from one of each ingredient instead of four.
 The assembler makes most parts, and more goo and machines, for about a quarter of what crafting takes.
+The foundry runs twice as fast on an eighth of the FE in deserts, badlands and savannas, and the industrial chiller does in cold biomes.
+The foundry pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. The industrial chiller quenches it in creosote without losing any.
 
 ### Just Dire Things Machines
 

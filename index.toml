@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "efd796cf090846b0060fc2a3a8fc10cd3dc7f40b5a1d097cf8bfb4ae4e8dbc59"
+hash = "5fed3edef53f87d1ce3da1c7802dec59796f87403abf87a686900c6697170edc"
 
 [[files]]
 file = "config/jade/plugins.json"
@@ -353,6 +353,62 @@ file = "kubejs/assets/kubejs/textures/item/harmonic_noise.png"
 hash = "ea413f98e32d59a85d92b0382950dc7086190ab2f8141517a8d4a0f6d2fb305b"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_adamant.png"
+hash = "b8e84fb084b0b9ef7ade55bee74c13d55e5fcf034490da621a5d60230688abc7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_biosteel.png"
+hash = "a6d2498fe84fd16096e78a038db5f5f27e54056e4b13ef41e91d2ca36f7fedf6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_black_iron.png"
+hash = "2365fbc96bc04d560b9989fbb5c1a803dacf3c32aa92cf2fa59006464704a292"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_brass.png"
+hash = "efd043feb9c40520cf78f0ae9eeb58a5b6d97a7ed152236573f4d28372a6c60a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_bronze.png"
+hash = "f13fcdb7ade3652343608af581578162f1c4949ed9e261efe2a5f7baddc659f3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_duratium.png"
+hash = "610f3df20b656c4f6eed37e0a1246f5a23b47cc270d9d283369872e051596e2c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_electrum.png"
+hash = "d0d09d03ff7f3a93bad1501eb3d5452d8aad1b88a9906381921dbfdbcf9e3c93"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_ender.png"
+hash = "231e33935e0bc9d2783de16ec66cddc7f5f2abfc246ff7e7dcb58a80d45c3b36"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_energite.png"
+hash = "dbb757cdf821cfde74dad5f59d68f6c88dcbbaa76435f5e500e5e0d50258cd71"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_invar.png"
+hash = "74898b125cb3c7f2368e6380638faa258940214e9de2a78be8ff5c7c7631f130"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_modularium.png"
+hash = "52850d1cfe7acf586829df4f7e203021cad34e41dc70a1ef540cac5344db6f12"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_netherite.png"
+hash = "d29fdca7b09c020a8b58ee194d5c44d4c3208b1044f3ed77d8dd360f69420a4e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_redstone.png"
+hash = "37e313fb7bf146852e27bdd5f40ef5df05ce2b2db2b623749c24ebc3bf15a3ae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/molten_steel.png"
+hash = "0ece6455ef4d6bc05e2dcf435274cce4fb17ddcee45de67d1575f8d31eec3f39"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/x2_y2_quadrupole.png"
 hash = "1561062c346bc0d999d4afc3f96cdb96964e4130abe3a0f813738ca07b122431"
 
@@ -431,6 +487,10 @@ hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
 [[files]]
 file = "kubejs/client_scripts/extended_crafting.js"
 hash = "f51c910d76ed36049fe3b7ced91b9b1afc2781a1a9428690a13c64470a782980"
+
+[[files]]
+file = "kubejs/client_scripts/molten_metals.js"
+hash = "a7acca8ad542c976872f3af79ce6e26efd24b753792bb0cdcd25d43eb5a7b3ce"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -870,7 +930,7 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "b357386f7a8c611641cf9c9d5d145a42145da68bcea7ad03e53a00193401b94c"
+hash = "f229e57f86ef8aeef5b73789b080f61cbad77eac53afc8b38f30d7c4d7c82f8e"
 
 [[files]]
 file = "kubejs/server_scripts/auto_tables.js"
@@ -1049,6 +1109,10 @@ file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
+file = "kubejs/startup_scripts/molten_metals.js"
+hash = "7bb474af8155bad87596a2e9e4cd0fc8f62c73af3c313613f8701163dbb5c945"
+
+[[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
 hash = "103f692e5315172d38f8cc1f6966a8647645cf9f5947dd31b69287a8f4c9705d"
 
@@ -1179,7 +1243,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "24b670b44a8ade7afe6429b335dad17c28e8f9bd21dfa8db2a35a17e10ba6c7e"
+hash = "da47876a735ffe58296a6ca11d4265712f42560bb014ed818879cd94205a2234"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

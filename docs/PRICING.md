@@ -65,6 +65,11 @@ The amounts players see are in tooltips; these are where they're set.
   alloy's are, so the Foundry beats the grid even from condensed metals, and condensing an alloy costs the grid's
   price. Railcraft's Blast Furnace makes steel cheaper still. At Oritech's 10,240 FE
   a craft, it lost to the grid for anything under about 1,700. `config/oritech-common.toml`.
+  In a desert, badlands or savanna it runs twice as fast on an eighth of the FE a recipe (cube-tweaks), 160 FE a craft.
+- Quenching a molten metal in the Industrial Chiller: 10 ticks, so 2,560 FE, or 320 in a cold biome, and 100 mB of
+  creosote (`server_scripts/alloys.js`). A Foundry craft pours two, which make two ingots there and one on average in
+  water. So the extra ingot costs 5,120 FE at a hub and 640 in the cold, against another set of ingredients: a dear
+  alloy like bronze pays anywhere, and a cheap one like steel only in the cold.
 - Just Dire Things' abilities on powered tools: Just Dire Things' prices (50 FE a block for area mining), except Flight
   at 10 FE/t and Elytra at 100 FE/s, `cube_tweaks-abilities-server.toml`.
 - Oritech's Jetpack and Boosted Elytra: 5 FE/t thrusting (default 128), holding 10,000 FE (default 100,000), a
@@ -344,7 +349,7 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore, its machines and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 7.9M, the Elite 34.2M and the Ultimate 88.7M, and The Cube makes
+  the Foundry is about 1.2M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 7.9M, the Elite 34.2M and the Ultimate 88.9M, and The Cube makes
   3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding

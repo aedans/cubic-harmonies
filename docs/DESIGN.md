@@ -126,6 +126,22 @@ PackagedAuto is how one machine makes many recipes. Packaging is free and only m
 jank to save FE: its machines charge 1 FE a package, about what the move costs, and pipes bill a package for every stack
 inside it. Packagers and Unpackagers are easy to craft as soon as multi-slot machines arrive.
 
+### Reasons to go far
+
+A central hub should not be able to hold everything. Some machines have a home climate, where they run twice as fast on
+an eighth of the FE: the Industrial Chiller in cold biomes, the Foundry in deserts, badlands and savannas. They work
+anywhere, but FE is the limit, so bulk belongs at home. Hot and cold biomes rarely touch, and the nethers don't count as
+hot, since a portal would put one beside any base.
+
+- Going far is a bonus, never a requirement. The Foundry pours two molten metal a craft. Water cools it anywhere but
+  loses half, so a craft makes one ingot on average, and the Chiller loses none, which doubles every alloy.
+- Sites should trade both ways, with each other and not only with the hub: molten metal goes from the Foundry to the
+  Chiller, and the Chiller's Luminessence into the Foundry's electrum.
+- Bulk recipes do this, so trains keep running. A part needed a few times fits in a backpack.
+- Discount FE, not time: a slow machine only means building more of them at the hub.
+- Rejected: minimum distances between machines, which are only padding, and goods that spoil on the way, since
+  timestamps break stacking.
+
 ### Rail
 
 Railcraft Reborn and Sophisticated Storage in Motion carts are the long-haul tier. Loaders and unloaders use only their
