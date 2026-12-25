@@ -22,7 +22,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "7c86152a81030ed2bf62fb8dc9e4ce2b6468f6c327e8f137f2f62b708e0adecf"
+hash = "a8e0537e74689562891b92a88f355f4628b4aca948533dd18cf06d8854a5884a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -963,6 +963,10 @@ hash = "d8b6ae982b89f41a0a3b71cab40d5c3a6764bda2466bacdc0b6bc7e72879e52b"
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"
 hash = "6219886327fbb43a9b5d420a048d10f95527ec76fb2eda10408e46a836d422d9"
+
+[[files]]
+file = "kubejs/server_scripts/rangefinders.js"
+hash = "c7a8fb0e0e49ce366b92c99e3296279afecc60f9caf7c50c6c1890db304bb7eb"
 
 [[files]]
 file = "kubejs/server_scripts/rejuvenation_catalyst.js"

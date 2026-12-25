@@ -26,6 +26,9 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Soul Cages | soul sand, bones |
 | Efficiency Addons | crops (Biosteel), coal |
 | Energy Condenser Mk2 | obsidian, and one Red Matter |
+| Orest Rangefinders | steel, lapis |
+| Nether Orest Rangefinders | gold, quartz |
+| Rangefinder Tuners | obsidian, nickel |
 
 Rejuvenation Catalysts regrow anything worldgen places, and mob farms cover mob drops. The late gates also take what
 neither gives: tin, zinc, steel, Wooden Ties, plastic, Biosteel and Fluxite. Between them, the tables and The Cube take
@@ -228,5 +231,5 @@ part: fluid pipes take a honeycomb, and the other networked pipes their own part
 ## Consumers only
 
 These export nothing useful, and they're the items to build from the tables above: Just A Battery, Battery Box,
-the Quartz Pipe, Soul Shards' Soul Cage and Railcraft's loaders. cube-tweaks has no materials yet;
-the Rangefinders, Rangefinder Tuner, coils and resonators still need recipes (`TODO.md`).
+the Quartz Pipe, Soul Shards' Soul Cage, Railcraft's loaders, and cube-tweaks' Rangefinders and Rangefinder Tuner
+(`rangefinders.js`). cube-tweaks has no materials yet.

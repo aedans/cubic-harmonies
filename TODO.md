@@ -21,25 +21,9 @@ An idea for later. The Cube is tagged off the Time Wand for now (`justdirethings
 
 The dipole, quadrupole and octupole layers work (kubejs the_cube_harmonics*.js), but aren't finished.
 
-- Playtest the octupole rates: at full output ℓ = 1 has to make 1.625 monopoles per axis of its 2, so there's
-  little slack. By the numbers, the best setup skips the other resonators: three Octupole Resonators, two of them on
-  crafted XYZ, make about 4,850 FE/t with The Cube, against about 2,070 for one of each. That's fine as it is.
-- Playtest the timing: dipoles (Advanced Table) should arrive once The Cube's FE starts limiting builds, and
-  quadrupoles (Elite Table) before it becomes the fundamental limit, so players build faster sources instead of
-  waiting. Octupoles (Ultimate Table) are the late-game step past that. Recipes are in table_tiers.js and
-  the_cube_harmonics_*.js.
 - A use for Harmonic Noise, which has none.
 - The Cube's recipe (the_cube_recipe.js) is a temporary endgame one around a Black Hole, which keeps it
   unpriceable in EMC. Replace it once the second Cube has a real place in progression.
-
-## Rangefinders
-
-The Rangefinders and Rangefinder Tuner work (cube-tweaks `rangefinder/`), but aren't finished. The Distant Shrine
-is off for now, since the Orest already gives a rare structure to find: its structure and placeholder template are
-kept, without a structure set or Rangefinder.
-
-- Recipes for each Rangefinder (Orest, Nether Orest) and the Rangefinder Tuner; for now they only come from /give
-  or creative. Nether Cubed's compressed obsidian would fit.
 
 ## A reason for a huge Oritech battery
 

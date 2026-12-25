@@ -356,7 +356,7 @@ Structures are not regenerated.
 ### The Orest
 
 Requirements: Nether 2, Batteries
-Items: Orest Rangefinder, Ore Sapling, (Optional) Nether Orest Rangefinder, (Optional) Nether Ore Sapling
+Items: Rangefinder Tuner, Orest Rangefinder, Ore Sapling, (Optional) Nether Orest Rangefinder, (Optional) Nether Ore Sapling
 
 Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore.
 A rangefinder tuner finds the nearest one for 500 FE/t over 20 minutes, and starts over on any tick it runs short, so it needs a big battery.

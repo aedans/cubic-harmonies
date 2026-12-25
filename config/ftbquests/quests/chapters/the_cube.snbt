@@ -402,6 +402,7 @@
 			]
 			id: "1CBE000000000034"
 			tasks: [
+				{ id: "1CBE000000003405", item: { count: 1, id: "cube_tweaks:rangefinder_tuner" }, type: "item" }
 				{ id: "1CBE000000003401", item: { count: 1, id: "cube_tweaks:orest_rangefinder" }, type: "item" }
 				{ id: "1CBE000000003402", item: { count: 1, id: "cube_tweaks:ore_sapling" }, type: "item" }
 				{ id: "1CBE000000003403", item: { count: 1, id: "cube_tweaks:nether_orest_rangefinder" }, optional_task: true, type: "item" }
