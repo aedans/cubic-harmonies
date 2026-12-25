@@ -914,7 +914,7 @@ hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
 
 [[files]]
 file = "kubejs/server_scripts/glowstone.js"
-hash = "a2ab4d87c4783c79a0c74e8083563f3fb855ef38abc735f3698b32b0ce0b371f"
+hash = "95b8b6d6dd0fea6fa5ca83994d97de4d5d54b9aada4b3a3d08c2410e73bd5f98"
 
 [[files]]
 file = "kubejs/server_scripts/goo.js"
