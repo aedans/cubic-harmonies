@@ -2,8 +2,16 @@
 // inside a ring of 16 Repair Talismans, in place of a Nova Catalyst and 8 talismans in a crafting
 // table. A catalyst regrows ore, wood and sand for little work, so the table makes players
 // automate ore with Oritech's machines first, and each catalyst takes farmed sand and gunpowder.
+//
+// Late on, oil makes them in bulk: Oritech's Centrifuge, with a Fluid Addon, turns one talisman into a
+// catalyst in turbofuel, which is diesel and fluxite and stands in for all the TNT. That skips the
+// table, but the Centrifuge, its addon and the Refinery take automated ore just the same. Its EMC
+// stays the table's price, fixed in data/cube/pe_custom_conversions/cube.json.
 
 const ADVANCED_TABLE_TIER = 2
+const CATALYST_CENTRIFUGE_TICKS = 100
+// Half of what one fluxite makes
+const CATALYST_TURBOFUEL_MB = 500
 
 ServerEvents.recipes(event => {
   event.remove({ id: 'cube_tweaks:rejuvenation_catalyst' })
@@ -14,4 +22,12 @@ ServerEvents.recipes(event => {
     key: { T: { item: 'projecte:repair_talisman' }, N: { item: 'minecraft:tnt' } },
     result: { id: 'cube_tweaks:rejuvenation_catalyst' },
   }).id('cube_tweaks:rejuvenation_catalyst')
+
+  event.custom({
+    type: 'oritech:centrifuge_fluid',
+    fluidInput: { fluid: '#c:turbofuel', amount: CATALYST_TURBOFUEL_MB },
+    ingredients: [{ item: 'projecte:repair_talisman' }],
+    results: [{ id: 'cube_tweaks:rejuvenation_catalyst', count: 1 }],
+    time: CATALYST_CENTRIFUGE_TICKS,
+  }).id('cube:centrifuge/rejuvenation_catalyst')
 })

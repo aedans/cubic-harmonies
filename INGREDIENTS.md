@@ -104,6 +104,7 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Machine Plating | Assembler: 2 steel, copper, plastic |
 | Processing Unit | Assembler: plastic, carbon fibre, electrum, redstone |
 | Fluxite | Enderic Laser on an amethyst cluster |
+| Turbofuel | Centrifuge: a fluxite, in 1,000 mB of Diesel, which the Refinery makes from crude or heavy oil, or biofuel |
 | Enderic Compound | Centrifuge: sculk; Pulverizer: ender pearls |
 | Adamant Ingot | Celestigem and Energite |
 | Energite Ingot | Nickel and fluxite |
@@ -122,7 +123,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Alchemical Coal, Mobius and Aeternalis Fuel | 4 of the fuel below, with the Philosopher's Stone |
 | Iron Band | 8 iron and a lava bucket |
 | Nova Catalyst | TNT and Mobius Fuel |
-| Rejuvenation Catalyst (Cube Tweaks) | Advanced Table: 9 TNT inside 16 Repair Talismans |
+| Rejuvenation Catalyst (Cube Tweaks) | Advanced Table: 9 TNT inside 16 Repair Talismans; Centrifuge: a Repair Talisman, in 500 mB of Turbofuel |
 | Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
 | Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
 | Swiftwolf's Rending Gale | Red Matter in place of Dark Matter |

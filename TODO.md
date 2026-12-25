@@ -61,8 +61,6 @@ Items whose main use went with the generators. Give each a real use, or remove i
 - Uranium: raw, dust, gems and pellets were reactor fuel. Left: the Low-Yield Nuke, the HP Boost (ultimate) augment,
   the Giant augment (dust), and the particle accelerator turning dust into plutonium.
 - Plutonium: dust and pellets were reactor fuel. Left: the Flight and Ultimate Armor augments, and the Nuke.
-- Diesel and Turbofuel: fuel generator fuels. Diesel now only becomes Turbofuel, which only fuels the jetpacks (see
-  flight above). Heavy Oil and Biofuel are fine; they also give Naphtha, Sulfuric Acid and Polymer Resin.
 - Solid Biofuel: a bio generator fuel; its only other use is Raw Biopolymer, which Biomass also makes.
 - Steam: nothing makes it without the Steam Boiler, and its only use is the Cooler making snow.
 - Just Dire Things' Coal T1 to T4 and their refined fuels: generator fuels, now only furnace fuel.

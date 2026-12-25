@@ -490,6 +490,11 @@
         "type": "projecte:item",
         "tag": "c:storage_blocks/coal_coke",
         "emc_value": 1746
+      },
+      {
+        "type": "projecte:item",
+        "id": "cube_tweaks:rejuvenation_catalyst",
+        "emc_value": 44292
       }
     ]
   }

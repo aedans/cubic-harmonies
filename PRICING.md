@@ -46,7 +46,8 @@ The amounts players see are in tooltips; these are where they're set.
 - Just Dire Things' Tier 2 machines and Oritech's Pump: `cube_tweaks-server.toml`, the base prices above.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
   is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 92,000 FE, gets roughly 60 iron or 5 diamonds
-  from ordinary terrain, where a drill gets 1,830 ores for the same FE. A drill makes at most one ore a tick, which one
+  from ordinary terrain, where a drill gets 1,830 ores for the same FE. With catalysts from turbofuel a cycle is about
+  29,000 FE, or 580 ores' worth of drilling. A drill makes at most one ore a tick, which one
   Cube through an Enderic Laser just feeds. `config/oritech-common.toml`.
 - Oritech's particle accelerator: 1 FE per point of speed each time a particle passes a motor (`accelerationRFCost`,
   default 10), and each recipe's speed is 9 × the square root of Oritech's, rounded to 10
@@ -195,6 +196,17 @@ worth more.
 | Wither Skeleton Skull | 120 kills: 120 Bones and 40 Coal for 3 skulls | 7,466 |
 | Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
 | Filtered Nova Catalyst | a Nova Catalyst; the sample blocks come back | its catalyst |
+
+### Rejuvenation Catalyst
+
+| Item | From | EMC |
+|---|---|---|
+| Rejuvenation Catalyst | 9 TNT (964 each) and 16 Repair Talismans (2,226 each) in the Advanced Table | 44,292 |
+
+Fixed, so work it out again if TNT or talismans change. Oritech's Centrifuge makes one from a talisman and 500 mB of
+turbofuel, about 26,000 FE with everything it takes counted at 2 FE an EMC and no addons, against about 89,000 in the
+table. cube-tweaks would price it by that recipe, since talismans can be made before TNT, and then condensing would
+match the oil line.
 
 ### Crystals
 

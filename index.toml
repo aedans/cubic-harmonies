@@ -470,7 +470,7 @@ hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "c45427a9a870ef38b2300364bc7a51816d1876d4d7a53c1aa68456295679fad8"
+hash = "a17dff46c23ba0c9cd7b145cadfbe8ba73641a321f45319618f127d71da3a66b"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"
@@ -966,7 +966,7 @@ hash = "6219886327fbb43a9b5d420a048d10f95527ec76fb2eda10408e46a836d422d9"
 
 [[files]]
 file = "kubejs/server_scripts/rejuvenation_catalyst.js"
-hash = "471591a839e5faa96b63ecc98878db756ea6fa9da12451ef4fc662e17dafc714"
+hash = "ecc1a353cd4c35f163c5dac05c3e580967d2d154a61a791ddd6a8d06584e728b"
 
 [[files]]
 file = "kubejs/server_scripts/sophisticated_tiers.js"
