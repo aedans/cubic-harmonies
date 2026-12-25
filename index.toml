@@ -645,6 +645,14 @@ file = "kubejs/data/oritech/recipe/pulverizer/raw/gold.json"
 hash = "3b9c62c278d1a5e9d72fa7c40cbaba64c1ce6105536041d130c01045ff5d9523"
 
 [[files]]
+file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring.json"
+hash = "130014bcd1139b3ee6e6237853bc6cb5b515aded76b9ec6ee6469070a64e3d8c"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring_desert.json"
+hash = "2586c65ebd9192e51e0cb66343bb109d3eba75dbc1d32524c0a218c59d2ea46d"
+
+[[files]]
 file = "kubejs/data/railcraft/neoforge/biome_modifier/add_firestone.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
