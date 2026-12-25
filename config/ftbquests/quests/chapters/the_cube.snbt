@@ -147,6 +147,17 @@
 		}
 		{
 			dependencies: ["1CBE000000000014"]
+			id: "1CBE000000000043"
+			tasks: [
+				{ id: "1CBE000000004301", item: { count: 1, id: "justdirethings:blazegold_hoe" }, type: "item" }
+				{ id: "1CBE000000004302", item: { count: 1, id: "justdirethings:celestigem_hoe" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004303", item: { count: 1, id: "projecte:harvest_goddess_band" }, optional_task: true, type: "item" }
+			]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1CBE000000000014"]
 			id: "1CBE000000000016"
 			tasks: [{ id: "1CBE000000001601", item: { count: 1, id: "justdirethings:ferricore_pickaxe" }, type: "item" }]
 			x: 4.0d

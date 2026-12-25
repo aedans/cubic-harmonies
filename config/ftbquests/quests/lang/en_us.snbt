@@ -108,6 +108,14 @@
 		""
 		"The sensor sends a redstone signal when it sees a block or entity it's set to, which can trigger the others."
 	]
+	"quest.1CBE000000000043.title": "Farming"
+	"quest.1CBE000000000043.quest_desc": [
+		"Just dire things' hoes till soil that makes crops grow faster, as long as there's water nearby. Soil from a blazegold hoe or better also harvests and replants crops, without any FE."
+		""
+		"Harvested crops disappear after 2 seconds on the ground, so pick them up quickly. A celestigem hoe with the drop teleport upgrade can be bound to a chest, and soil it tills sends crops there."
+		""
+		"A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.32 FE a tick. On normal farmland it also harvests them, but doesn't replant."
+	]
 	"quest.1CBE000000000016.title": "Tool Abilities"
 	"quest.1CBE000000000016.quest_desc": [
 		"Just dire things' tools have abilities like hammer, ore miner and treefeller, which you turn on from the tool's settings. Tool abilities can be used in JDT machines, and are charged from them."

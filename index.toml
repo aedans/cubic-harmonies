@@ -22,7 +22,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "6aa4577f479f691d4499b51030ac866b1356b4eb1a9bdeb01cd2a822ee0e93d3"
+hash = "7c86152a81030ed2bf62fb8dc9e4ce2b6468f6c327e8f137f2f62b708e0adecf"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5db3446f9e9c80a3b5963a91ca691a720c0bffe7d73c894e4ed5209438e0fb41"
+hash = "91f50fb720c9cd25ee03dd2a06f713a3da42304504f1ea2d93a9eab0854eb297"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
@@ -813,6 +813,10 @@ file = "kubejs/server_scripts/dump_missing_emc.js"
 hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
 
 [[files]]
+file = "kubejs/server_scripts/efficiency_addon.js"
+hash = "223345aa326db95ab966b04eaf16dd3087977cd10301d5acc51aaae4234430cc"
+
+[[files]]
 file = "kubejs/server_scripts/explorers_compass_string.js"
 hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 
@@ -906,7 +910,7 @@ hash = "8ad191a9c5a8301af6135e5529c9e5dea56e8ec2c22aab2a00875bdfc2d685e1"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
-hash = "fca88a6216893e8fea271c5e8d5518ad9c84e01fa89b1458238bf06a2fed3a51"
+hash = "5b4bb694b2e5df2279f834c001e4cb30def4d0f61abaa72d7d93de6eb711d703"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"

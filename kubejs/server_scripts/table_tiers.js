@@ -13,8 +13,8 @@
 // Each also takes level-2 compressed blocks (729 ingots each) of something the player should be
 // automating by then (Black Iron and Ender Ingots, then Blazegold from Tier 2 Goo, then Celestigem
 // from Tier 3), and compressed blocks of what everyday tech is made from (INGREDIENTS.md): bronze and
-// Wooden Ties, then brass, plastic, honeycomb and soul sand, then Fluxite, level-3 steel, obsidian
-// and bones. Most take farms Rejuvenation Catalysts can't replace (rejuvenation_catalyst.js). Each also takes the table below it, or its Auto Table, as Extended Crafting's did. Besides
+// Wooden Ties, then brass, plastic, honeycomb, soul sand and Biosteel (crops), then Fluxite, level-3
+// steel, obsidian and bones. Most take farms Rejuvenation Catalysts can't replace (rejuvenation_catalyst.js). Each also takes the table below it, or its Auto Table, as Extended Crafting's did. Besides
 // these, the tables gate Compress's levels and so the deeper nethers (compress_tiers.js).
 
 const tableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
@@ -39,7 +39,7 @@ const TABLE_RECIPES = [
   {
     id: 'extendedcrafting:elite_table',
     tier: 2,
-    pattern: ['CDKDC', 'HGFGS', 'EFTFE', 'BGFGP', 'CDKDC'],
+    pattern: ['CDKDC', 'HGFGS', 'EFTFE', 'BGFGP', 'CDODC'],
     key: {
       C: 'oritech:advanced_computing_engine',
       K: 'extendedcrafting:elite_catalyst',
@@ -49,6 +49,7 @@ const TABLE_RECIPES = [
       P: 'compress:oritech/plastic_block/1',
       H: 'compress:minecraft/honeycomb_block/2',
       S: 'compress:minecraft/soul_sand/3',
+      O: 'compress:oritech/biosteel_block/2',
       G: 'justdirethings:celestigem',
       F: 'oritech:flux_gate',
     },

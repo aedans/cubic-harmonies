@@ -147,6 +147,17 @@ Just dire things' advanced machines do a player's work for FE: breaking, placing
 The clicker can use items, attack mobs, and feed and breed animals.
 The sensor sends a redstone signal when it sees a block or entity it's set to, which can trigger the others.
 
+### Farming
+
+Requirements: Goo
+Items: Blazegold Hoe, (Optional) Celestigem Hoe, (Optional) Harvest Goddess Band
+
+Just dire things' hoes till soil that makes crops grow faster, as long as there's water nearby.
+Soil from a blazegold hoe or better also harvests and replants crops, without any FE.
+Harvested crops disappear after 2 seconds on the ground, so pick them up quickly.
+A celestigem hoe with the drop teleport upgrade can be bound to a chest, and soil it tills sends crops there.
+A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.32 FE a tick. On normal farmland it also harvests them, but doesn't replant.
+
 ### Tool Abilities
 
 Requirements: Goo

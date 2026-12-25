@@ -96,6 +96,10 @@ The amounts players see are in tooltips; these are where they're set.
 - Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
   buffer or tank, never the inventories beside them (cube-tweaks), so pipes fill and empty them at the prices
   above. A cart travels free once loaded.
+- Goo soil (Just Dire Things' hoes, Blazegold up) harvests and replants crops for free, like a Soul Cage's mobs: 48
+  plots make about 11 wheat a minute. A Harvest Goddess Band on a pedestal over it spends 0.32 EMC and 0.32 FE a tick
+  (ProjectFE) and makes about ten times that, so roughly 6 FE a wheat. A Breaker and Placer would pay 100, more than
+  condensing it as Hay Bales (about 60), so crops are only worth farming because of the soil.
 - Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
   paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
   `config/buildinggadgets2-common.toml`.

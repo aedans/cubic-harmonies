@@ -24,10 +24,11 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Centrifuges (in the Assembler) | steel, bronze |
 | Assemblers (in the Assembler) | Redstone Ingots, Basic Auto Tables |
 | Soul Cages | soul sand, bones |
+| Efficiency Addons | crops (Biosteel), coal |
 | Energy Condenser Mk2 | obsidian, and one Red Matter |
 
 Rejuvenation Catalysts regrow anything worldgen places, and mob farms cover mob drops. The late gates also take what
-neither gives: tin, zinc, steel, Wooden Ties, plastic and Fluxite. Between them, the tables and The Cube take
+neither gives: tin, zinc, steel, Wooden Ties, plastic, Biosteel and Fluxite. Between them, the tables and The Cube take
 everything in this table.
 
 Alloys are made from one of each metal in Oritech's Foundry, or from four of each in a crafting grid
@@ -50,9 +51,10 @@ and level 2 is 729.
 | Foundry | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel block |
 | Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
 | Assembler | level-2 Redstone Ingot, Adamant, 2 Basic Auto Tables | level-1 Redstone Ingot, a Basic Auto Table |
+| Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
 | Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, a Fluxite Block | |
-| Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, level-2 honeycomb, level-3 soul sand | |
+| Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, level-2 honeycomb, level-3 soul sand, level-2 Biosteel | |
 | Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone | |
 
 Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, comes after it.
@@ -78,6 +80,10 @@ crafted from dirt, clay, sugar and rotten flesh.
 Goo dies half the times it makes an ore, and takes one of its own ingredients to revive (sugar, nether wart, chorus
 fruit or sculk at the cheapest), so a goo line needs that farm.
 
+Hoes till goo soil, which grows crops faster the higher its tier. From Blazegold up it also harvests and replants them,
+without FE. From Celestigem up, a hoe with the Drop Teleport upgrade binds the soil to an inventory for the harvest. A Harvest
+Goddess Band on a Dark Matter Pedestal ripens crops on it faster still, for a little EMC and FE; on ordinary farmland it harvests without replanting.
+
 ## Oritech
 
 Railcraft's Blast Furnace makes Oritech's steel too, without FE.
@@ -92,6 +98,9 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Magnetic Coil | 3 steel, 6 nickel for 4; Assembler: steel, 2 nickel, copper for 6 |
 | Motor | Assembler: steel, nickel, 2 Magnetic Coils |
 | Plastic Sheet | Centrifuge: Polymer Resin or Raw Biopolymer, with water |
+| Raw Biopolymer | Centrifuge, with water: Packed Wheat (4 wheat), or a Biomass Block |
+| Biomass | Pulverizer: 16 from a Packed Wheat or a Hay Bale, 1 from any other crop, seed, food, kelp, moss and so on |
+| Biosteel Ingot | Foundry: iron and Raw Biopolymer |
 | Machine Plating | Assembler: 2 steel, copper, plastic |
 | Processing Unit | Assembler: plastic, carbon fibre, electrum, redstone |
 | Fluxite | Enderic Laser on an amethyst cluster |
