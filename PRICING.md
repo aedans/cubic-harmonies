@@ -93,7 +93,7 @@ The amounts players see are in tooltips; these are where they're set.
   `cube_tweaks-logistics-server.toml`.
 - PackagedAuto: 1 FE a package in the Packager and again in the Unpackager, about what moving four stacks through a
   plain pipe costs. The packaging itself is free, and pipes bill a package for every stack in it (cube-tweaks), so
-  packing items to move them saves nothing.
+  packing items to move them saves nothing. A volume package counts as a stack for each bucket in it, rounded up.
 - Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
   buffer or tank, never the inventories beside them (cube-tweaks), so pipes fill and empty them at the prices
   above. A cart travels free once loaded.
