@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ProjectE/mapping.toml"
+hash = "5e2ead4cc821b4b11946f189b5075ecc836befa518a0056fefe74341b71b64b1"
+
+[[files]]
 file = "config/buildinggadgets2-common.toml"
 hash = "de0db9d9c1c5db6603beb3de5fb228e51a1875b6ea883b85936174c8539f5b96"
 
@@ -465,6 +469,10 @@ file = "kubejs/client_scripts/the_cube_harmonics.js"
 hash = "d330089ea2160364b3eb009ee55ef9f0cc6d8085ad987b145b699951fe721f2f"
 
 [[files]]
+file = "kubejs/client_scripts/unobtainable.js"
+hash = "f73183117efae33e8f64506d2e1471d7696e5d121d15ea5aea0461400102df85"
+
+[[files]]
 file = "kubejs/data/cube/advancement/quests/soul_stealer_book.json"
 hash = "090a926ca9903a8b6daabf1e6668476f741e1b5648eda6f7f1d90f60599d12ec"
 
@@ -474,7 +482,7 @@ hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "3673132135966d25ea2bc826bac0bce7bf06b37de0c425b63923737ef3226a72"
+hash = "25ab5ed44a1db54b4eec735c026af8d93c6f289f17b0d1b104094d96958e191b"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"
@@ -886,7 +894,7 @@ hash = "2569e264f846afb2b934212201cdd1e8ea9b82d87f50de3997f757e63f9b2ae7"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"
-hash = "01f830dd3f97f2298d4cd6e016ef08b97eca03cee768a45460c32784a1725571"
+hash = "6b397dff926132f189a180b7f6e32542ea63a8771fb9ca38c0cd975613df6a12"
 
 [[files]]
 file = "kubejs/server_scripts/efficiency_addon.js"
@@ -1021,6 +1029,10 @@ file = "kubejs/server_scripts/tiered_furnaces.js"
 hash = "590e164bc565a1e50e502552e03295562bcba062e4b22461f86f582437aaff9b"
 
 [[files]]
+file = "kubejs/server_scripts/unobtainable.js"
+hash = "d24b877913675406f6768f98ba5968053f757aef7d6a7c1dd9e002f72575dcf3"
+
+[[files]]
 file = "kubejs/server_scripts/wool_to_string.js"
 hash = "765916cf26d074365d9230dd53eb09536befe0e1b18b8a861968b908eff7aee2"
 
@@ -1091,6 +1103,10 @@ hash = "77ac9cef7c11d18fd472a4573ae85f99fbbdcdacb4ad8d124012b495f2d8e3ee"
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_quadrupoles.js"
 hash = "3b3f07d9391b079a438971f3ac107bdc11a29a5b595e58e5a18cdd6047464230"
+
+[[files]]
+file = "kubejs/startup_scripts/unobtainable.js"
+hash = "b1fd09cf976e55b065d549e4ccabfcc13823e7f58e38a84450122c5aa99417ba"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"

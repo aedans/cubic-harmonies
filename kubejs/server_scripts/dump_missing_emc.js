@@ -1,15 +1,28 @@
-// Lists every registered item that ProjectE has no EMC value for, grouped by mod.
+// Lists every item a player can get that ProjectE has no EMC value for, grouped by mod. It leaves out
+// what JEI hides (startup_scripts/unobtainable.js), and what has none on purpose.
 // Output goes to logs/kubejs/server.log, prefixed with [missing emc].
 
 const EMCProxy = Java.loadClass('moze_intel.projecte.api.proxy.IEMCProxy').INSTANCE
 const hasValue = stack => EMCProxy['hasValue(net.minecraft.world.item.ItemStack)'](stack)
 const ItemRegistry = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
 
+// The Cube and its harmonics pay for themselves, so they can't be bought, and a Black Hole has to
+// be made. Potions and packages are
+// worth what's in them, and these are the empty ones.
+const isUnpricedOnPurpose = id => id === global.theCube.id || id === global.cubeHarmonics.noiseId
+  || id === global.cubeHarmonics.octupoles.resonator.id || /^kubejs:.*_(monopole|dipole|quadrupole|octupole)$/.test(id)
+  || /^minecraft:(potion|splash_potion|lingering_potion|tipped_arrow)$/.test(id)
+  || id === 'oritech:black_hole_block'
+  || /^packagedauto:(package|volume_package)$/.test(id)
+
 // ProjectE registers its values after ServerEvents.loaded fires, so wait for a login.
 PlayerEvents.loggedIn(() => {
+  const hidden = {}
+  global.hiddenItems.concat(global.hiddenCompressed).forEach(id => { hidden[id] = true })
   const missing = ItemRegistry.keySet().toArray()
     .map(key => String(key))
-    .filter(id => id !== 'minecraft:air' && !hasValue(Item.of(id)))
+    .filter(id => id !== 'minecraft:air' && !hidden[id] && !id.endsWith('_spawn_egg') && !isUnpricedOnPurpose(id))
+    .filter(id => !hasValue(Item.of(id)))
     .sort()
 
   const byMod = {}

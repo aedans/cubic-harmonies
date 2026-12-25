@@ -252,9 +252,57 @@ Every bucket is an empty bucket and 1,000 mB of its fluid, and fluids made by a 
 
 Just Dire Things' XP fluid stays without EMC, since the pack removes XP.
 
-Left without EMC on purpose: blocks only Silk Touch gets (mushroom blocks, bee nests, amethyst buds,
-gilded blackstone), like ores, since Fortune and Silk Touch decide their worth; one-off world loot (trial keys, the
-Ominous Bottle, the Dragon Head); and the Totem of Undying, which has no source.
+### Animals in buckets
+
+Bred, with the 5 minutes a pair waits before breeding again; feeding and scooping are clicks.
+
+| Item | From | EMC |
+|---|---|---|
+| Bucket of Axolotl | a Water Bucket, 2 Tropical Fish and 3 clicks | 1,971 |
+| Bucket of Tadpole | 7 Water Buckets, 4 Slimeballs and 11 clicks, for the 7 tadpoles two breedings make | 1,111 |
+
+### Fixed values
+
+| Item | Why | EMC |
+|---|---|---|
+| Stone, Smooth Stone, Cobblestone, Stone Brick and End Stone Brick Slabs, Glass and Pink Stained Glass Panes | A fraction of a 1 EMC block, which ProjectE rounds to nothing. Set after it maps recipes, so nothing made from them changes | 1 |
+| Quarried and Abyssal Stone | Railcraft's stones, found in forests and under deep oceans, priced like Andesite. Their bricks and pavers follow | 16 |
+| Banana | From jungle leaves, priced like an Apple | 128 |
+
+### Ores and processing
+
+An ore is worth what it drops on average without Fortune, and a raw ore, clump or gem the ingot it ends up as. Fortune
+and Oritech's processing get more out of each, so condensing ores to process gains EMC, for the FE of condensing,
+processing and burning. That's fine: the FE rate balances it. ProjectE's own mappers set ores and raw ores to 0, so
+they're off in `config/ProjectE/mapping.toml`.
+
+| Item | From | EMC |
+|---|---|---|
+| Copper, Lapis and Redstone Ore | 3.5 Raw Copper, 6.5 Lapis, 4.5 Redstone | 448, 5,616, 288 |
+| Goo's ores | 3.5 of their item | 1,620 (Coal T1) to 516,964 (Eclipse Alloy) |
+| Raw Uranium | A Diamond, twice platinum | 8,192 |
+| Mineral Slurry | 4 Quartz, which a Refinery makes from 1,000 mB | 1,024 per 1,000 mB |
+
+### Buds, loot and one-offs
+
+| Item | From | EMC |
+|---|---|---|
+| Amethyst and Time Crystal buds | Their share of a cluster's growth, and breaking them | 1,165, 2,305, 3,435 |
+| Time Crystal Cluster | A Time Crystal | 4,575 |
+| Budding Time Crystal, Tainted Refinery | The Budding Amethyst or Refinery they're made from in the world; neither drops itself | 75,403, 34,379 |
+| Mushroom blocks and stems, Gilded Blackstone | About their average drops | 10, 83 |
+| Bee Nest, Seasons Crowbar, Template and Redprint | A Beehive, a Steel Crowbar, Paper | 96, 5,464, 32 |
+| Ominous Bottle, Trial Key, Ominous Trial Key, Dragon Head | How rare they are | 1,024, 2,048, 8,192, 8,192 |
+| Heart of the Machine | The Addon Splicer's 50M FE, without the addons in it | 25,000,000 |
+
+### Without EMC
+
+- The Cube, harmonics, and the Octupole Resonator, which is made from one. Resonators burn harmonics for FE.
+- The Black Hole, so it has to be made in a particle accelerator.
+- Items a player can't get, which JEI hides (`startup_scripts/unobtainable.js`).
+- Empty potions and packages; potions have a value by their effect, and packages none.
+
+Everything else has a value. `server_scripts/dump_missing_emc.js` logs anything that doesn't at each login.
 
 ## Deliberately free or unpriced
 
@@ -296,7 +344,7 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore, its machines and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 6.4M, the Elite 17M and the Ultimate 71M, and The Cube makes
+  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 6.4M, the Elite 19.5M and the Ultimate 74M, and The Cube makes
   3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding
