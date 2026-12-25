@@ -1163,7 +1163,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "70f18b31dfcbf4e34cf5c040563480685004442d6cb695e1f2bb77b0610b4263"
+hash = "55f0aacdeb603b9a420dcde541c9e0c9bdbcb653445657e483fcf48c021b0814"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
