@@ -513,6 +513,18 @@ file = "kubejs/data/cube/recipe/water_bucket_from_ice.json"
 hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/barrel.json"
+hash = "21f9a840c6df88d3f981f37c8adbfec3f0a2df62a3bde8d150c6e069408cb094"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/chest.json"
+hash = "ee350783768333566cae030e443309885f925a65240300afad4415c2720c9318"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/trapped_chest.json"
+hash = "18f01eddeadf8ea678d63575440edf9e6d305ff15fadeabf5ce1c95643098d96"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/chests/village/village_armorer.json"
 hash = "ea86ae1b68c278e36c3ad34022fdfc2df2731450494925350832e13606aed808"
 
@@ -530,7 +542,7 @@ hash = "927d23fcc73c37d9b7849c9d944bea3450da2e1b8674e3bb2ed5e38a28b6eb2a"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/village/village_fisher.json"
-hash = "dbf01a3748815b6458177ba353ed707b874cf28460ec6a7c81173b1da11d1a1b"
+hash = "dfa746d996c08d5e4e6aefd18a8ec1632998cbe221c9dceed21f70582ef7fc98"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/village/village_fletcher.json"
@@ -862,7 +874,7 @@ hash = "076746bef1a91e0c924ee671e99075034d10bb3fb93ee61b6042fe8750ae824b"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "9dc801e8d4906291029e9d370583fc5fcfeed42c3e39416fb24712264e41dfe3"
+hash = "8f852f914ed8eae91071d49ccd275df2347b8230798b55bffda9c4a67448e021"
 
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
@@ -910,7 +922,7 @@ hash = "526ff75aa859c160a8f03ee83bdef82c1dafd9eb432d51e1f24a61c614de6d50"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "e1aa36865e8271ad00838ed56ec354140025c659726ebc5b4c18f5fdfa85c65c"
+hash = "56ce4ae5a8436affeae82fce6d3ff2ec1ccaf42416f1547fa3b8d9ab2ef62d32"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
@@ -1018,7 +1030,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "188a61d0772c54fce9d33cc0783b4613398d73c88e3183637ee3f6becf5ba731"
+hash = "103f692e5315172d38f8cc1f6966a8647645cf9f5947dd31b69287a8f4c9705d"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
@@ -1143,7 +1155,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "461039d7f6e7cea8480957ae6dcb45c389087e566a520564e257735d04c532d8"
+hash = "70f18b31dfcbf4e34cf5c040563480685004442d6cb695e1f2bb77b0610b4263"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

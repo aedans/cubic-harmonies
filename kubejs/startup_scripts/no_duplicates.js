@@ -131,4 +131,11 @@ global.duplicates = [
   'railcraft:feed_station',
   // Oritech's Pulverizer and Fragmentor, in place of Railcraft's Crusher, which doubles ores
   'railcraft:crusher',
+  // Sophisticated Storage's chests and barrels, and Storage in Motion's minecarts. Structures
+  // still generate the vanilla blocks, which drop Sophisticated ones
+  // (data/minecraft/loot_table/blocks).
+  'minecraft:chest',
+  'minecraft:trapped_chest',
+  'minecraft:barrel',
+  'minecraft:chest_minecart',
 ]

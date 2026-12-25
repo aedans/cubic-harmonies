@@ -173,12 +173,12 @@ ServerEvents.recipes(event => {
       h: '#classicpipes:pipes/item',
       m: `${MMR}:casing_reinforced`,
       b: `${MMR}:${kind}bus_small`,
-      c: 'minecraft:chest',
+      c: 'sophisticatedstorage:chest',
     }).id(`kubejs:mmr/${kind}bus_reinforced`)
     event.shaped(`${MMR}:${kind}bus_ludicrous`, ['cmc', 'mbm', 'cmc'], {
       m: `${MMR}:casing_reinforced`,
       b: `${MMR}:${kind}bus_reinforced`,
-      c: 'minecraft:chest',
+      c: 'sophisticatedstorage:chest',
     }).id(`kubejs:mmr/${kind}bus_ludicrous`)
   })
 

@@ -86,4 +86,23 @@ ServerEvents.recipes(event => {
   event.replaceInput({}, 'minecraft:hopper', '#classicpipes:pipes/item')
   event.replaceInput({}, 'minecraft:dropper', 'justdirethings:droppert2')
   event.replaceInput({}, 'minecraft:dispenser', 'justdirethings:droppert2')
+
+  // Recipes made with a vanilla chest or barrel take Sophisticated Storage's instead. Its
+  // conversions from the vanilla ones go first, or they'd turn a chest into itself.
+  event.remove({ id: /^sophisticatedstorage:.*_from_vanilla_(chest|barrel)$/ })
+  event.replaceInput({}, 'minecraft:chest', 'sophisticatedstorage:chest')
+  event.replaceInput({}, 'minecraft:barrel', 'sophisticatedstorage:barrel')
+})
+
+// Recipes that take any wooden chest or barrel take only Sophisticated Storage's. It leaves its
+// chest out of the wooden chests tag.
+ServerEvents.tags('item', event => {
+  event.remove('c:chests/wooden', ['minecraft:chest', 'minecraft:trapped_chest'])
+  event.add('c:chests/wooden', 'sophisticatedstorage:chest')
+  event.remove('c:barrels/wooden', 'minecraft:barrel')
+})
+
+// Railcraft's chests hold chest minecarts
+LootJS.modifiers(event => {
+  event.addTableModifier(/.*/).removeLoot('minecraft:chest_minecart')
 })

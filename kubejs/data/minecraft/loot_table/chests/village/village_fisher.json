@@ -61,9 +61,15 @@
                 "min": 1.0
               },
               "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "sophisticatedstorage:wood_type": "spruce"
+              }
             }
           ],
-          "name": "minecraft:barrel"
+          "name": "sophisticatedstorage:barrel"
         },
         {
           "type": "minecraft:item",
