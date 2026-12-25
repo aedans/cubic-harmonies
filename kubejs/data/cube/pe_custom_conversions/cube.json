@@ -239,7 +239,7 @@
       ]
     },
     "drops": {
-      "comment": "Mob drops with no recipe. A rare drop is worth the rest of that mob's drops per kill, over its chance without Looting, so Looting makes a farm worth more. A goat drops nothing else, so its horns are worth breeding and growing it.",
+      "comment": "Mob drops with no recipe. A rare drop is worth the rest of that mob's drops per kill, over its chance without Looting, so Looting makes a farm worth more. A goat drops nothing else, so its horns are worth breeding and growing it. Ore Leaves drop an Ore Sapling 1 time in 20 without Fortune and nothing else, so one is worth breaking 20 leaves.",
       "conversions": [
         {
           "count": 3,
@@ -280,6 +280,32 @@
             "id": "minecraft:goat_horn"
           },
           "comment": "Two goats bred with a Wheat each make a kid that grows up in 20 minutes, and a goat drops 2 horns ramming"
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 20
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cube_tweaks:ore_sapling"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 20
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "cube_tweaks:nether_ore_sapling"
+          }
         }
       ]
     },

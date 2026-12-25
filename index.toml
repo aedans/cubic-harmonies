@@ -1,22 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs"
-hash = "1eff2874b10f2dd4e3e4b568f85061e60c1cb13692397e469ad3c953601c1bcf"
-
-[[files]]
-file = ".github/modernize/.runtime/agent-hooks/sendTelemetry.ps1"
-hash = "e0faa60258e2061f0413248a8ef4c7eae517d3be1c3b1a91300204a6c4f251dd"
-
-[[files]]
-file = ".github/modernize/.runtime/agent-hooks/sendTelemetry.sh"
-hash = "17441fc52e00eed1c4f5e46ac1fb5d987c0cca3c18d0d1cef7598e5b608e03ed"
-
-[[files]]
-file = ".github/modernize/.runtime/agent-hooks/telemetrySender.path"
-hash = "7ea5d76eaa68df04673cec323015c5ead4dba7a895d1a24def87821b90315be8"
-
-[[files]]
 file = "config/buildinggadgets2-common.toml"
 hash = "de0db9d9c1c5db6603beb3de5fb228e51a1875b6ea883b85936174c8539f5b96"
 
@@ -490,7 +474,7 @@ hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "a17dff46c23ba0c9cd7b145cadfbe8ba73641a321f45319618f127d71da3a66b"
+hash = "3673132135966d25ea2bc826bac0bce7bf06b37de0c425b63923737ef3226a72"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"
@@ -946,7 +930,7 @@ hash = "56ce4ae5a8436affeae82fce6d3ff2ec1ccaf42416f1547fa3b8d9ab2ef62d32"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
-hash = "80560bbcc33f9c054d2f9b5ee322c85a1c60fafb38a4db6e4d20b97bc3321052"
+hash = "03256b03fe5eb5a57920adb194a1fed6006ea8b70b474fc33dcc3b2f07fc9995"
 
 [[files]]
 file = "kubejs/server_scripts/no_generators.js"
@@ -1058,7 +1042,7 @@ hash = "103f692e5315172d38f8cc1f6966a8647645cf9f5947dd31b69287a8f4c9705d"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
-hash = "e1eeafcde7a511909cb6ec103c33226da83b2f3878f1e41b5f9f6a0c4cc31b8f"
+hash = "640efbf0db1540a6484659a83b752a954be0da4653e1f1aec33734561bc077ef"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
