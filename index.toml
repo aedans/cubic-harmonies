@@ -1,6 +1,22 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs"
+hash = "1eff2874b10f2dd4e3e4b568f85061e60c1cb13692397e469ad3c953601c1bcf"
+
+[[files]]
+file = ".github/modernize/.runtime/agent-hooks/sendTelemetry.ps1"
+hash = "e0faa60258e2061f0413248a8ef4c7eae517d3be1c3b1a91300204a6c4f251dd"
+
+[[files]]
+file = ".github/modernize/.runtime/agent-hooks/sendTelemetry.sh"
+hash = "17441fc52e00eed1c4f5e46ac1fb5d987c0cca3c18d0d1cef7598e5b608e03ed"
+
+[[files]]
+file = ".github/modernize/.runtime/agent-hooks/telemetrySender.path"
+hash = "7ea5d76eaa68df04673cec323015c5ead4dba7a895d1a24def87821b90315be8"
+
+[[files]]
 file = "config/buildinggadgets2-common.toml"
 hash = "de0db9d9c1c5db6603beb3de5fb228e51a1875b6ea883b85936174c8539f5b96"
 
@@ -31,6 +47,10 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "efd796cf090846b0060fc2a3a8fc10cd3dc7f40b5a1d097cf8bfb4ae4e8dbc59"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "1125e4b1a4279d6e3ada12544c1f755ea3889c6a88e110cfa0c35033b13ea470"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
