@@ -40,8 +40,6 @@ kept, without a structure set or Rangefinder.
 
 - Recipes for each Rangefinder (Orest, Nether Orest) and the Rangefinder Tuner; for now they only come from /give
   or creative. Nether Cubed's compressed obsidian would fit.
-- If the Distant Shrine comes back: the real shrine build in place of the placeholder `distant_shrine.nbt` (a 5×5 crying obsidian floor, a lodestone
-  and end rods), and something worth the trip inside it.
 
 ## A reason for a huge Oritech battery
 
@@ -107,15 +105,3 @@ Enchanter, which spends souls, is the only way to enchant, and it comes late.
 - Budding Amethyst lost its EMC with Cognition's Molecular Metamorpher. Oritech's Assembler still makes it (two
   amethyst, an Enderic Compound and an Overcharged Crystal), but ProjectE may not map that; check
   `dump_missing_emc.js` and price it there if not.
-
-## Misc
-
-- More uses for Oritech's Industrial Chiller (cooler).
-- Rare Biomes (i.e. emerald cliffs, lapis caves) w/ their own locator; blacklist them in Nature's Compass
-  - The Orest (cube-tweaks) is in, placed at most once per 4,096-chunk cell, with its own Orest Rangefinder. So is the
-    Nether Orest, of huge ore fungi in every nether.
-  - Orest regrowth is Ore Saplings: Ore Leaves drop them, and one grows a tree of the first ore below it, compressed
-    included (Nether Ore Saplings grow huge fungi). Still to decide:
-    - Growth rate and pricing: a sapling grows in about 16 minutes like a vanilla one (bone meal speeds it) and has no EMC; a compressed
-      ore below makes each tree 9^level richer.
-- Biome/Structure farmer multiblocks (w/ higher tier catalysts)
