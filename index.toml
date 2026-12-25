@@ -482,7 +482,7 @@ hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "25ab5ed44a1db54b4eec735c026af8d93c6f289f17b0d1b104094d96958e191b"
+hash = "927fe315f0073fae04968e13cf286e044bd3e1c84958d62729d43eb1cc82070a"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"

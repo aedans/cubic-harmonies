@@ -1475,22 +1475,22 @@
       {
         "type": "projecte:item",
         "tag": "c:ingots/tin",
-        "emc_value": 252
+        "emc_value": 4797
       },
       {
         "type": "projecte:item",
         "tag": "c:ingots/zinc",
-        "emc_value": 252
+        "emc_value": 4797
       },
       {
         "type": "projecte:item",
         "tag": "c:ingots/bronze",
-        "emc_value": 1512
+        "emc_value": 19692
       },
       {
         "type": "projecte:item",
         "tag": "c:ingots/brass",
-        "emc_value": 1512
+        "emc_value": 19692
       },
       {
         "type": "projecte:item",

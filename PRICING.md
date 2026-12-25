@@ -229,9 +229,9 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 
 | Item | From | EMC |
 |---|---|---|
-| Tin Ingot | A byproduct of Oritech's raw gold processing; ProjectE's own value is one Iron Ingot (256) | 252 |
-| Zinc Ingot | A byproduct of Oritech's raw copper processing, priced like tin | 252 |
-| Bronze and Brass Ingots | 4 Tin or Zinc and 4 Copper in a crafting grid, 1,520 (`server_scripts/alloys.js`) | 1,512 |
+| Tin Ingot | 3 Raw Gold through Oritech's Pulverizer, 3 nuggets each: 9,600 FE without addons. The gold comes back as dust, so only the FE counts | 4,797 |
+| Zinc Ingot | 3 Raw Copper, the same way | 4,797 |
+| Bronze and Brass Ingots | 4 Tin or Zinc and 4 Copper in a crafting grid, 19,700 (`server_scripts/alloys.js`) | 19,692 |
 | Coal Coke | A Coal (128) and 20 seconds in a Coke Oven (66); the creosote it makes is left out | 194 |
 | Steel Ingot | 4 Iron Ingots and 4 Coal Coke in a crafting grid. The Foundry (about 1,100) and Railcraft's Blast Furnace (about 430, 1/16 of a Block of Coal Coke and 400 ticks an ingot) make it cheaper | 1,800 |
 | Block of Coal Coke | Nine Coal Coke, near a Block of Coal's 180 seconds in the oven (1,752) | 1,746 |
@@ -344,7 +344,7 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore, its machines and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 6.4M, the Elite 19.5M and the Ultimate 74M, and The Cube makes
+  the Foundry is about 1.4M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 7.9M, the Elite 34.2M and the Ultimate 88.7M, and The Cube makes
   3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding
