@@ -7,7 +7,7 @@
 // unloaded coils) are dropped. Every coil The Cube reaches is stamped with the tick; a coil
 // not stamped for two periods turns black, and remembers which Cube reached it.
 //
-// Right-clicking The Cube or a coil with an empty hand describes it in chat: The Cube lists
+// Looking at The Cube or a coil describes it in Jade (cube-tweaks' Readouts): The Cube lists
 // what each layer makes a period, a coil its state, its share and, if unmatched, where the
 // missing coils go.
 //
@@ -15,7 +15,7 @@
 // input that came through one of its own faces goes in the buffer, up to its limit; everything
 // else is destroyed. It burns each input's count over ticksPerSet ticks, making fePerTick each
 // tick, and waits while its FE buffer has no room. Buffer counts and the burn left are kept in
-// its persistent data, and right-clicking it with an empty hand shows its FE and buffer in chat.
+// its persistent data, and looking at it shows its burn and buffer in Jade.
 //
 // Rhino keeps a `const` declared in a loop body at its first value, so loops here use forEach.
 
@@ -24,6 +24,8 @@ let harmonicsTick = 0
 
 // Coils by coil id, then by position: { dimension, x, y, z, seen }.
 const harmonicCoils = {}
+
+const HarmonicReadouts = Java.loadClass('cubetweaks.readout.Readouts')
 
 const AXIS_NAMES = ['x', 'y', 'z']
 
@@ -166,17 +168,21 @@ const isReached = coil => {
   return age >= 0 && age <= 2 * global.cubeHarmonics.period
 }
 
-const itemName = itemId => String(Item.of(itemId).getHoverName().getString())
+// Names and lines are components, not strings, so each player reads them in their own language.
+const itemName = itemId => Item.of(itemId).getHoverName()
+const grayLine = parts => parts.reduce((line, part) => line.append(part), Text.gray(''))
+// The parts of every list, with ', ' between lists.
+const joinParts = lists => lists.reduce((all, parts) => all.concat(all.length > 0 ? [', '] : [], parts), [])
 const amountText = amount => String(Math.round(amount * 100) / 100)
 const positionText = position => `${position.x} ${position.y} ${position.z}`
 
-// Each item a layer makes this period, totalled, as "2 X Dipole, 1 X Monopole".
-const totalsText = outputs => {
+// Each item a layer makes this period, totalled, as the parts of "2 X Dipole, 1 X Monopole".
+const totalsParts = outputs => {
   const totals = {}
   outputs.forEach(output => { totals[output.itemId] = (totals[output.itemId] || 0) + output.amount })
   const itemIds = Object.keys(totals)
-  if (itemIds.length == 0) return 'nothing'
-  return itemIds.map(itemId => `${amountText(totals[itemId])} ${itemName(itemId)}`).join(', ')
+  if (itemIds.length == 0) return ['nothing']
+  return joinParts(itemIds.map(itemId => [`${amountText(totals[itemId])} `, itemName(itemId)]))
 }
 
 const describeCube = cube => {
@@ -185,7 +191,7 @@ const describeCube = cube => {
   const layers = global.cubeHarmonics.layers.slice().sort((a, b) => a.degree - b.degree)
   layers.forEach(layer => {
     const coils = coilsInRange(cube, layer)
-    lines.push(Text.gray(`${layer.name}, ${coils.length} coils: ${totalsText(shareHarmonics(layer, coils))}`))
+    lines.push(grayLine([`${layer.name}, ${coils.length} coils: `].concat(totalsParts(shareHarmonics(layer, coils)))))
   })
   return lines
 }
@@ -212,7 +218,7 @@ const describeCoil = (coil, layer) => {
   const output = outputs[0]
   const lines = [
     Text.gold(stateText(output.state)),
-    Text.gray(`Makes ${amountText(output.amount)} ${itemName(output.itemId)} a period`),
+    grayLine([`Makes ${amountText(output.amount)} `, itemName(output.itemId), ' a period']),
   ]
   if (output.state == 'unmatched') {
     // Rhino throws on a `const` in a nested block the second time this runs
@@ -222,16 +228,14 @@ const describeCoil = (coil, layer) => {
     let positions = missing.map(image => positionText({ x: cube.x + image.x, y: cube.y + image.y, z: cube.z + image.z }))
     lines.push(Text.gray(`Missing coils at ${positions.join(', ')}`))
   }
-  const stack = coil.entity.attachments.get('harmonics').getStackInSlot(0)
-  if (!stack.isEmpty()) lines.push(Text.gray(`Holding ${stack.count} ${String(stack.getHoverName().getString())}`))
   return lines
 }
 
-// Readouts for an empty main hand only, so placing blocks against these still works.
+// Shows the lines `describe` returns for a block to whoever looks at it, through Jade. Jade adds
+// the block's FE and items itself.
 const onReadout = (blockId, describe) => {
-  BlockEvents.rightClicked(blockId, event => {
-    if (String(event.hand) != 'MAIN_HAND' || !event.item.isEmpty()) return
-    describe(event.block).forEach(line => event.player.tell(line))
+  HarmonicReadouts.register(blockId, (level, pos, lines) => {
+    describe(level.getBlock(pos)).forEach(line => lines.accept(line))
   })
 }
 
@@ -273,22 +277,17 @@ const tickResonator = (resonator, block) => {
 }
 
 const describeResonator = (resonator, block) => {
-  const entity = block.entity
-  const data = entity.persistentData
-  const energy = entity.attachments.get('energy')
+  const data = block.entity.persistentData
   const burn = data.getInt('burn')
   const inputs = resonator.inputs.map(input => ({
     name: itemName(input.itemId),
     count: data.getInt(resonatorBufferKey(input.itemId)),
     needed: input.count,
   }))
-  const missing = inputs.filter(input => input.count < input.needed).map(input => input.name)
-  const burnText = burn > 0 ? `burning, ${burn} ticks left` : 'not burning'
-  const lines = [
-    Text.gold(`${energy.getEnergyStored()} / ${energy.getMaxEnergyStored()} FE, ${burnText}`),
-    Text.gray(inputs.map(input => `${input.count}/${resonator.buffer} ${input.name}`).join(', ')),
-  ]
-  if (burn == 0 && missing.length > 0) lines.push(Text.gray(`Waiting for ${missing.join(', ')}`))
+  const missing = inputs.filter(input => input.count < input.needed).map(input => [input.name])
+  const lines = [Text.gold(burn > 0 ? `Burning, ${burn} ticks left` : 'Not burning')]
+    .concat(inputs.map(input => grayLine([`${input.count}/${resonator.buffer} `, input.name])))
+  if (burn == 0 && missing.length > 0) lines.push(grayLine(['Waiting for '].concat(joinParts(missing))))
   return lines
 }
 

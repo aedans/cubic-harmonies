@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "91f50fb720c9cd25ee03dd2a06f713a3da42304504f1ea2d93a9eab0854eb297"
+hash = "efd796cf090846b0060fc2a3a8fc10cd3dc7f40b5a1d097cf8bfb4ae4e8dbc59"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
@@ -458,7 +458,7 @@ hash = "cf66a74deb80700c908851f68730ad50549149805f9cd39b33f238305385c885"
 
 [[files]]
 file = "kubejs/client_scripts/the_cube_harmonics.js"
-hash = "ff8508199abf69cc543591f3c247395eccf301ff3b7a98c4672482d001b929ec"
+hash = "d330089ea2160364b3eb009ee55ef9f0cc6d8085ad987b145b699951fe721f2f"
 
 [[files]]
 file = "kubejs/data/cube/advancement/quests/soul_stealer_book.json"
@@ -970,7 +970,7 @@ hash = "5a647372366c0d920d9508d14619a2539e71dc05ed7d6bcf1268c0cc76dcd439"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics.js"
-hash = "0445903b4a05e8c9d31887754e832681d9807b2d13e320f6f84e0bb8f4d3e463"
+hash = "822c771098598cc6104b1a83800d71070915ab27f093f51385a26666673c5561"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_dipoles.js"
@@ -1065,6 +1065,21 @@ file = "kubejs/startup_scripts/the_cube_harmonics_quadrupoles.js"
 hash = "3b3f07d9391b079a438971f3ac107bdc11a29a5b595e58e5a18cdd6047464230"
 
 [[files]]
+file = "mods/ai-improvements.pw.toml"
+hash = "035d27b4ea4da57db6cb1b2999c5ee2017737310811f86fb29f80526718b05fc"
+metafile = true
+
+[[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
@@ -1072,6 +1087,11 @@ metafile = true
 [[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
@@ -1104,17 +1124,27 @@ file = "mods/compress-0.1.0.jar"
 hash = "043b334fe54739b74f1cf0fdafe337cd63400e4665d907c76ddcf07f6f9982ba"
 
 [[files]]
+file = "mods/connectivity.pw.toml"
+hash = "89340330d49ebf646a46af0da4cd457c98e0dca4337490981421d86bfcd2fd94"
+metafile = true
+
+[[files]]
 file = "mods/creeperhost-presents-soul-shards.pw.toml"
 hash = "9c94ed1c9ca6d3c74076593dc400cc977ce628fd10b6647d21f4502cbf45b8e2"
 metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "eff8d9ac74c49aa4b3fbd47b68cb91c6716326f204ad3ef650627e4070b05f0e"
+hash = "461039d7f6e7cea8480957ae6dcb45c389087e566a520564e257735d04c532d8"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
 hash = "b2059d79bf6e41281a26b5b75a8f0cb20804079fe49a22042a26aa5ce28ba7f5"
+metafile = true
+
+[[files]]
+file = "mods/cupboard.pw.toml"
+hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
 metafile = true
 
 [[files]]
@@ -1135,6 +1165,26 @@ metafile = true
 [[files]]
 file = "mods/extended-crafting.pw.toml"
 hash = "ba64df29d7c2f4c93f22df576ac4d217eeb695cab602769dc03bbebf1868aa6b"
+metafile = true
+
+[[files]]
+file = "mods/fastfurnace.pw.toml"
+hash = "4f7c443c70a28284bfb40e613c835167c9c71f2db257714275041f16e280b6d9"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "83e60a73e109258def123fbcab5cf606857f36feca621a4c40c9d7c10b285bca"
+metafile = true
+
+[[files]]
+file = "mods/fastworkbench.pw.toml"
+hash = "0d13e70b59a7f4623237f6b03e22368235d123030f36f18312fd20a8f7d2e459"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
@@ -1163,6 +1213,11 @@ hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
 metafile = true
 
 [[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
@@ -1173,8 +1228,23 @@ hash = "1ad92ffac4c6bd88c6479464cc36fd4c61e3432a6a82039b95f13d96b6326e14"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+metafile = true
+
+[[files]]
+file = "mods/invasive-optimizations.pw.toml"
+hash = "3eacccedaa9fe55104a5c2410e7d576f5bcad590712736d865c34a0ced3597ea"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
@@ -1223,8 +1293,18 @@ hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
 metafile = true
 
 [[files]]
+file = "mods/modernfix.pw.toml"
+hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
+metafile = true
+
+[[files]]
 file = "mods/modular-machinery-reborn.pw.toml"
 hash = "d1c60449fcc367541e6cc0fe678de595280c6e53b8b30293bfa4b7a2dce4d999"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
 
 [[files]]
@@ -1239,7 +1319,12 @@ metafile = true
 
 [[files]]
 file = "mods/nether_cubed-0.1.0.jar"
-hash = "952fb80da8d5e8e3a10fc89e110b31f257da5dc13f2890094b2add0f6c89d46a"
+hash = "eab3a9a687966a01a7aad0ef30c30f4cb7ef3cc8d6badcc0d164c41eb95d83b3"
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "748bdcbc7788a77881979189827f1baf3f6ef5fdaeb58b00e51e043c2c0abe39"
+metafile = true
 
 [[files]]
 file = "mods/no-experience.pw.toml"
@@ -1254,6 +1339,11 @@ metafile = true
 [[files]]
 file = "mods/packagedauto.pw.toml"
 hash = "76a43adc4c7505a5824296a37249c16af3d27b632fb9f56be5d6171e00383f11"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "1762970777e293ba6d7a6a7b43dde2ac87604820e0fd90dd712beb744d068266"
 metafile = true
 
 [[files]]
@@ -1288,6 +1378,11 @@ metafile = true
 [[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "9d9330972174ff5c68779f15ecd7023b357eb2e0a5bdc99b63ca7768e90616f1"
+metafile = true
+
+[[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "b3b444ca79a5786d5c7589a7119fcf4c3e4cf73c70860c17acb63c88fc06749a"
 metafile = true
 
 [[files]]

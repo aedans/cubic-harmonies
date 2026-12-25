@@ -375,7 +375,7 @@ Items: Dipole Coil, Harmonic Resonator, (Optional) Quadrupole Coil, (Optional) Q
 The Cube gives off more than FE: harmonics, which coils within 8 blocks of it collect.
 Coils only work in full sets at the same distance from The Cube: dipole coils in pairs on opposite sides of an axis, quadrupole coils in squares towards its edges, and octupole coils at all eight corners.
 A coil missing part of its set makes a monopole or harmonic noise instead, and a coil in no set makes noise and takes a share from the rest.
-Right-click The Cube, a coil or a resonator with an empty hand to see what it's doing.
+Look at The Cube, a coil or a resonator to see what it's doing.
 
 Each tier crafts some of its inputs from the tiers below, so feeding the higher ones means leaving dipole coils unpaired on purpose.
 Dipoles alone make 100 FE/t, quadrupoles bring the total to 500 FE/t, and octupoles to about 2,000 FE/t, with five unpaired dipole coils per axis besides the pair.
