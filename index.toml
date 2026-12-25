@@ -621,6 +621,10 @@ file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/woodland_mansion
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/is_overworld.json"
+hash = "d01748dc15a537f731c7975f4e17ec1efd1810c72091d4215b3d8734b6ca6ba6"
+
+[[files]]
 file = "kubejs/data/oritech/loot_table/blocks/black_hole_block.json"
 hash = "8d1ed36ea5c5badc3c6943de1510da45f19ae48179bbe2d92d9b0f7a353d4885"
 
@@ -1086,6 +1090,11 @@ hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
 metafile = true
 
 [[files]]
+file = "mods/c2me-neoforge.pw.toml"
+hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
+metafile = true
+
+[[files]]
 file = "mods/classic-pipes.pw.toml"
 hash = "d4abafebd17fc47003e1e3b44ffbb2dc3eea6b40c58082b15ac7fb0e319d6b19"
 metafile = true
@@ -1159,6 +1168,11 @@ hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
+file = "mods/hybrid-beta.pw.toml"
+hash = "1ad92ffac4c6bd88c6479464cc36fd4c61e3432a6a82039b95f13d96b6326e14"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
@@ -1191,6 +1205,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
@@ -1264,6 +1283,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "9d9330972174ff5c68779f15ecd7023b357eb2e0a5bdc99b63ca7768e90616f1"
 metafile = true
 
 [[files]]
