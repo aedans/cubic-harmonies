@@ -11,12 +11,13 @@
 // what each layer makes a period, a coil its state, its share and, if unmatched, where the
 // missing coils go.
 //
-// Also runs every buffered resonator (one with `buffered` set). It empties every face into its
-// buffer each tick, so no face ever blocks; what arrives past the buffer's limit is lost. It
-// burns each input's count over ticksPerSet ticks, making fePerTick each tick, and waits while
-// its FE buffer has no room. Buffer counts and the burn left are kept in its persistent data,
-// and right-clicking it with an empty hand shows its FE and buffer in chat. Rhino keeps a `const` declared in a loop body at its first value, so loops
-// here use forEach.
+// Also runs every layer's resonator. It empties every face each tick, so no face ever blocks. An
+// input that came through one of its own faces goes in the buffer, up to its limit; everything
+// else is destroyed. It burns each input's count over ticksPerSet ticks, making fePerTick each
+// tick, and waits while its FE buffer has no room. Buffer counts and the burn left are kept in
+// its persistent data, and right-clicking it with an empty hand shows its FE and buffer in chat.
+//
+// Rhino keeps a `const` declared in a loop body at its first value, so loops here use forEach.
 
 // KubeJS hides the level's game time, so game ticks are counted here instead.
 let harmonicsTick = 0
@@ -214,10 +215,11 @@ const describeCoil = (coil, layer) => {
     Text.gray(`Makes ${amountText(output.amount)} ${itemName(output.itemId)} a period`),
   ]
   if (output.state == 'unmatched') {
-    const occupied = {}
+    // Rhino throws on a `const` in a nested block the second time this runs
+    let occupied = {}
     coils.forEach(other => { occupied[offsetKey(other.offset)] = true })
-    const missing = imagesOf(groupOf(layer, offset), offset).filter(image => !occupied[offsetKey(image)])
-    const positions = missing.map(image => positionText({ x: cube.x + image.x, y: cube.y + image.y, z: cube.z + image.z }))
+    let missing = imagesOf(groupOf(layer, offset), offset).filter(image => !occupied[offsetKey(image)])
+    let positions = missing.map(image => positionText({ x: cube.x + image.x, y: cube.y + image.y, z: cube.z + image.z }))
     lines.push(Text.gray(`Missing coils at ${positions.join(', ')}`))
   }
   const stack = coil.entity.attachments.get('harmonics').getStackInSlot(0)
@@ -238,7 +240,7 @@ global.cubeHarmonics.layers.forEach(layer => onReadout(layer.coilId, coil => des
 
 const resonatorBufferKey = itemId => `buffer ${itemId}`
 
-const tickBufferedResonator = (resonator, block) => {
+const tickResonator = (resonator, block) => {
   const entity = block.entity
   const data = entity.persistentData
 
@@ -246,9 +248,12 @@ const tickBufferedResonator = (resonator, block) => {
     const slot = entity.attachments.get(side)
     const stack = slot.getStackInSlot(0)
     if (stack.isEmpty()) return
-    const key = resonatorBufferKey(String(stack.id))
+    const itemId = String(stack.id)
     const count = stack.count
-    data.putInt(key, Math.min(resonator.buffer, data.getInt(key) + count))
+    if (resonator.inputs.some(input => input.itemId == itemId && input.sides.indexOf(side) >= 0)) {
+      let key = resonatorBufferKey(itemId)
+      data.putInt(key, Math.min(resonator.buffer, data.getInt(key) + count))
+    }
     slot.extractItem(0, count, false)
   })
 
@@ -267,7 +272,7 @@ const tickBufferedResonator = (resonator, block) => {
   data.putInt('burn', burn - 1)
 }
 
-const describeBufferedResonator = (resonator, block) => {
+const describeResonator = (resonator, block) => {
   const entity = block.entity
   const data = entity.persistentData
   const energy = entity.attachments.get('energy')
@@ -287,7 +292,7 @@ const describeBufferedResonator = (resonator, block) => {
   return lines
 }
 
-global.cubeHarmonics.layers.filter(layer => layer.resonator.buffered).forEach(layer => {
-  BlockEvents.blockEntityTick(layer.resonator.id, event => tickBufferedResonator(layer.resonator, event.block))
-  onReadout(layer.resonator.id, block => describeBufferedResonator(layer.resonator, block))
+global.cubeHarmonics.layers.forEach(layer => {
+  BlockEvents.blockEntityTick(layer.resonator.id, event => tickResonator(layer.resonator, event.block))
+  onReadout(layer.resonator.id, block => describeResonator(layer.resonator, block))
 })

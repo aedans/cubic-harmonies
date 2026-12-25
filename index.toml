@@ -22,7 +22,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "f8c2f810d19e2cfa9d7eef9835326d1d978a3b6a4e6022068f600f6fef20042d"
+hash = "6aa4577f479f691d4499b51030ac866b1356b4eb1a9bdeb01cd2a822ee0e93d3"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "46715334b794c52580734b55a2576a0b9d9d1d813091ddf46386a024db6e5ae8"
+hash = "5db3446f9e9c80a3b5963a91ca691a720c0bffe7d73c894e4ed5209438e0fb41"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
@@ -71,6 +71,10 @@ hash = "94b46ceb6fcbed139be382beaa281dc9ea9f200f92ff5948af430765add31253"
 [[files]]
 file = "config/oritech-startup.toml"
 hash = "34b8894d4109b71bfb618a54586c716345a19a31c0c2439ac2f877b151cd32cf"
+
+[[files]]
+file = "config/packagedauto-server.toml"
+hash = "86c980040b60405ee13a61f36a710de48ca41f9679ae6dc8182f558de637567d"
 
 [[files]]
 file = "config/soulshards/soulshards.json"
@@ -406,7 +410,7 @@ hash = "cf66a74deb80700c908851f68730ad50549149805f9cd39b33f238305385c885"
 
 [[files]]
 file = "kubejs/client_scripts/the_cube_harmonics.js"
-hash = "d14831a772f01273a104293b43975534507d8738453b8325fd334c5a024a9c16"
+hash = "ff8508199abf69cc543591f3c247395eccf301ff3b7a98c4672482d001b929ec"
 
 [[files]]
 file = "kubejs/data/cube/advancement/quests/soul_stealer_book.json"
@@ -869,8 +873,12 @@ file = "kubejs/server_scripts/oritech_machines.js"
 hash = "3f308e0f4d58ef55b98eb443231ed5d8cacf7415342a798f2690ec21992d52e6"
 
 [[files]]
+file = "kubejs/server_scripts/packaging.js"
+hash = "6ab80607c3ab7d62351293c31e5607092224901a8e126771619987f8df29c7c0"
+
+[[files]]
 file = "kubejs/server_scripts/pipes.js"
-hash = "3e971a53279f6cba18b93b507fa63789149fd0852548a8abdf0ce4e7c9dc025c"
+hash = "178fb19bfedecc007f8b0df0a1dbb01069c5a713e78895ab33ac280fdbe9f3d0"
 
 [[files]]
 file = "kubejs/server_scripts/projecte_tiers.js"
@@ -906,11 +914,11 @@ hash = "5a647372366c0d920d9508d14619a2539e71dc05ed7d6bcf1268c0cc76dcd439"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics.js"
-hash = "5c073d1d25a013aa82665419e2576ecdd9495683338f715fc44e6cb2c31d459d"
+hash = "0445903b4a05e8c9d31887754e832681d9807b2d13e320f6f84e0bb8f4d3e463"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_dipoles.js"
-hash = "48d1e66f05a3d358a05bb0ffdf571e8e15e93a534b2c9431eeb0b832409ed76e"
+hash = "1e2985a268c45f1f84ccac985cff6dcc71392eaad08a9d062c4302b58eb92ee7"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_octupoles.js"
@@ -918,7 +926,7 @@ hash = "46d454f4c80e62abb325e0fbc668e3b4bcbfbedc8878465c8e344fd54bdfbfa3"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_quadrupoles.js"
-hash = "70495fb93a9714dae59a256ff6d726cfdade0c3dda6a51a98405ff904f137885"
+hash = "243ee35cd8d07cbc4884dc0a63b3fcd4bbe8194b74e625f752b319fdd0fcef07"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_recipe.js"
@@ -946,7 +954,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "86652122ec9f19ce4c4704f199eeae404d50eda83b2f3e2e34e7710084b2d1d7"
+hash = "188a61d0772c54fce9d33cc0783b4613398d73c88e3183637ee3f6becf5ba731"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
@@ -982,23 +990,23 @@ hash = "5e4cf6aa5c4228dbe723f9ab3942a96e006c981fc44c757bc56d70f3bd4c1eed"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
-hash = "19622e5b23cee4e52b80b7a089afdebee2339fee99e9153365fc6242dc334251"
+hash = "7762751671e144aa9eb10c5e184fa26dd18cf630629df0712e1767bd7bbd8e61"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics.js"
-hash = "9ee1f7a20310d45d81e52fbdbd5457b7401a7a9adb5aee29762892df318c71d2"
+hash = "2f5279ea76bcaf13b1ce4f32d0e0dbf74a610e8ff312b30a41bf06352af95b8b"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_dipoles.js"
-hash = "877281cc27a1a418b9cba732a0dd34d643216eb843a1cabd4a9b5353a5905b73"
+hash = "fbe0c695d79a029da8b0071fe2720585e8ccb32f39751582685549419ec3b177"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_octupoles.js"
-hash = "66dc283968559ad6e650885a53b53bb27fd3463c513b62fd3218e0c4bbe758f2"
+hash = "85cfc5a9b6de8d1701f0e290e60a049af9e84ef8da0fbdc33095bd1ca225b192"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_quadrupoles.js"
-hash = "982f5aacdfe224926116f0bbbcfbed7ac5ca9b834bee58fd7ddba3d861f43cca"
+hash = "218c38ed786a695b200a7cdc21fa0d423855c934736b5045f1958266b744c50a"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
@@ -1041,7 +1049,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "3ac3cb37bc876bf476644e11110b8bc26e0410fc83ef473bef4cb21d1e610cca"
+hash = "52ef40cdef611b41ab05e222c524afa82510c70b0325ad2e96b6a15e7ac9650d"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
@@ -1170,6 +1178,11 @@ metafile = true
 [[files]]
 file = "mods/oritech.pw.toml"
 hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
+metafile = true
+
+[[files]]
+file = "mods/packagedauto.pw.toml"
+hash = "76a43adc4c7505a5824296a37249c16af3d27b632fb9f56be5d6171e00383f11"
 metafile = true
 
 [[files]]

@@ -30,6 +30,8 @@ StartupEvents.registry('block', event => {
     .tagBlock('minecraft:mineable/pickaxe')
     .tagBlock('projecte:blacklist/time_watch')
     .tagBlock('justdirethings:tick_speed_deny')
+    // Quartz Pipes only join blocks with this tag
+    .tagBlock('cube_tweaks:powers_quartz_pipes')
     .blockEntity(entity => {
       entity.serverTicking()
       // No sides listed means every side. Capacity, max receive, max extract, auto output.

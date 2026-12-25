@@ -24,8 +24,7 @@
 //
 // An Octupole Resonator burns one of each of the seven. Each axis's two octupoles go in along
 // that axis, as dipoles do: X through east and west, Y top and bottom, Z north and south. XYZ
-// goes in through any face. Inputs are buffered up to BUFFER of each; what arrives beyond that
-// is lost.
+// goes in through any face.
 //
 // Rates: one burn a second takes an eighth of a craft of each crafted octupole, at eight a
 // craft. That's a quarter of a monopole per axis, and one and a half each of X²−Y² and Z², which
@@ -35,11 +34,14 @@
 // besides the pair make 1.67, leaving about 17 FE/t. A burn of 32,000 FE is 1,600 FE/t, a net
 // gain of about 1,500, four times ℓ = 2's, and the full stack of about 2,070 FE/t is forty
 // times The Cube's 50.
+//
+// Crafting XYZ pays more. With every Dipole Coil unmatched and the other resonators idle, three
+// Octupole Resonators, one on the corner coils' XYZ and two on crafted XYZ, take 1.96 of the 2
+// monopoles per axis and make 4,800 FE/t. That's allowed.
 
 const OCTUPOLES_PER_PERIOD = 1
 const OCTUPOLE_RESONATOR_FE_PER_TICK = 1600
 const OCTUPOLE_RESONATOR_TICKS_PER_SET = 20
-const OCTUPOLE_RESONATOR_BUFFER = 16
 
 // The two octupoles of each axis, and the faces they go in through
 const OCTUPOLE_AXES = [
@@ -48,7 +50,6 @@ const OCTUPOLE_AXES = [
   { axis: 'z', edge: 'z_x2_y2', edgeName: 'Z(X²−Y²)', sides: ['north', 'south'] },
 ]
 
-const octupoleSideTag = side => global.cubeHarmonics.resonatorSideTag('octupole_resonator', side)
 const edgeOctupoleId = axis => `kubejs:${axis.edge}_octupole`
 const axialOctupoleId = axis => `kubejs:${axis.axis}3_octupole`
 
@@ -70,37 +71,34 @@ global.cubeHarmonics.octupoles = {
     id: 'kubejs:octupole_resonator',
     fePerTick: OCTUPOLE_RESONATOR_FE_PER_TICK,
     ticksPerSet: OCTUPOLE_RESONATOR_TICKS_PER_SET,
-    buffer: OCTUPOLE_RESONATOR_BUFFER,
-    buffered: true,
+    buffer: global.cubeHarmonics.resonatorBuffer,
     // What one burn takes: one of each component.
-    inputs: [{ itemId: 'kubejs:xyz_octupole', count: 1 }]
-      .concat(OCTUPOLE_AXES.map(axis => ({ itemId: edgeOctupoleId(axis), count: 1 })))
-      .concat(OCTUPOLE_AXES.map(axis => ({ itemId: axialOctupoleId(axis), count: 1 }))),
+    inputs: [{ itemId: 'kubejs:xyz_octupole', count: 1, sides: global.cubeHarmonics.resonatorSides }]
+      .concat(OCTUPOLE_AXES.map(axis => ({ itemId: edgeOctupoleId(axis), count: 1, sides: axis.sides })))
+      .concat(OCTUPOLE_AXES.map(axis => ({ itemId: axialOctupoleId(axis), count: 1, sides: axis.sides }))),
   },
 }
 global.cubeHarmonics.layers.push(global.cubeHarmonics.octupoles)
 
-// Each item is tagged with the resonator faces it may enter through.
 StartupEvents.registry('item', event => {
   event.create('xyz_octupole')
     .displayName('XYZ Octupole')
     .texture('kubejs:item/xyz_octupole')
-    .tag(['kubejs:harmonics'].concat(global.cubeHarmonics.resonatorSides.map(octupoleSideTag)))
+    .tag(['kubejs:harmonics'])
   OCTUPOLE_AXES.forEach(axis => {
     event.create(`${axis.edge}_octupole`)
       .displayName(`${axis.edgeName} Octupole`)
       .texture(`kubejs:item/${axis.edge}_octupole`)
-      .tag(axis.sides.map(octupoleSideTag))
+      .tag(['kubejs:harmonics'])
     event.create(`${axis.axis}3_octupole`)
       .displayName(`${axis.axis.toUpperCase()}³ Octupole`)
       .texture(`kubejs:item/${axis.axis}3_octupole`)
-      .tag(axis.sides.map(octupoleSideTag))
+      .tag(['kubejs:harmonics'])
   })
 })
 
-// Blocks register before items, so inventory filters name the items' tags, not their ids.
 StartupEvents.registry('block', event => {
   global.cubeHarmonics.createCoil(event, global.cubeHarmonics.octupoles, 'octupole_coil', 'Octupole Coil')
-  global.cubeHarmonics.createBufferedResonator(event, global.cubeHarmonics.octupoles, 'octupole_resonator',
+  global.cubeHarmonics.createResonator(event, global.cubeHarmonics.octupoles, 'octupole_resonator',
     'Octupole Resonator', 'color_orange', 'minecraft:block/raw_copper_block')
 })

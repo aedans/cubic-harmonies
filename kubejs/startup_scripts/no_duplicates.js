@@ -66,6 +66,12 @@ global.duplicates = [
   'oritech:exo_boots',
   // Extended Crafting's Auto Crafting Tables, which hold several recipes and pay FE per craft
   'minecraft:crafter',
+  // The Auto Tables again, for PackagedAuto's Package Crafter. Its Package Crafting Machine Proxy only
+  // reaches machines like it, and a second Packager does the Packager Extension's job.
+  'packagedauto:crafter',
+  'packagedauto:crafting_proxy',
+  'packagedauto:proxy_marker',
+  'packagedauto:packager_extension',
   // Classic Pipes, which carry items between storages through pipes. Ender Linkers share
   // one inventory between storages at any distance.
   'sophisticatedcore:ender_linker',
@@ -81,6 +87,9 @@ global.duplicates = [
   // dispenser drops items, places and scoops fluids with buckets, and bone meals, shears
   // and bottles for free.
   'minecraft:dispenser',
+  // The same machines. Classic Pipes' Flint Pipe dispenses whatever reaches its open end, for only
+  // the FE of moving it through the pipe.
+  'classicpipes:flint_pipe',
   // Tiered Furnaces
   'sophisticatedbackpacks:auto_smelting_upgrade',
   'sophisticatedbackpacks:auto_blasting_upgrade',

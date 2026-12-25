@@ -32,12 +32,16 @@
 // with out of range (black), unaligned (gray) and unmatched (white).
 //
 // Only matched items make FE, in each layer's resonator. Monopoles and Harmonic Noise are for
-// crafting. Resonators past the first are buffered: each face empties into a buffer every tick,
-// what arrives past its limit is lost, and a burn takes a set count of every input. A layer
-// whose resonator has `buffered` set is run by server_scripts/the_cube_harmonics.js.
+// crafting. Every face of a resonator takes any harmonic and empties into a buffer every tick. An
+// input that came through one of its own faces is kept up to RESONATOR_BUFFER; everything else is
+// destroyed: other harmonics, inputs through the wrong face and what doesn't fit. A burn takes a
+// set count of every input.
 
 const COIL_RANGE = 8
 const PERIOD = 20
+// How many of each input every resonator holds: one full stack, at the pack's stack size of 9
+// (max_stack_size.js)
+const RESONATOR_BUFFER = 9
 
 const RESONATOR_SIDES = ['north', 'south', 'east', 'west', 'up', 'down']
 
@@ -53,10 +57,12 @@ global.cubeHarmonics = {
   // `degree` where the order shows.
   layers: [],
   resonatorSides: RESONATOR_SIDES,
+  resonatorBuffer: RESONATOR_BUFFER,
 }
 
 // Registers a layer's coil block: `name` under kubejs, with a `state` property over its
-// states. Every item a coil makes is tagged kubejs:harmonics so its one slot accepts it.
+// states. Every harmonic, crafted ones included, is tagged kubejs:harmonics, which coils' and
+// resonators' slots accept.
 global.cubeHarmonics.createCoil = (event, layer, name, displayName) => {
   event.create(name)
     .displayName(displayName)
@@ -77,13 +83,11 @@ global.cubeHarmonics.createCoil = (event, layer, name, displayName) => {
     })
 }
 
-// The tag of the items a buffered resonator takes through one face.
-global.cubeHarmonics.resonatorSideTag = (name, side) => `kubejs:${name}_${side}`
-
-// Registers a layer's buffered resonator: `name` under kubejs, with one slot per face that
-// takes the items tagged for that face, and an FE buffer that holds as many ticks of its output
-// as The Cube's, so a burn's FE waits in its items until something takes it.
-global.cubeHarmonics.createBufferedResonator = (event, layer, name, displayName, mapColor, texture) => {
+// Registers a layer's resonator: `name` under kubejs, with one slot per face that takes any
+// harmonic, and an FE buffer that holds as many ticks of its output as The Cube's, so a burn's FE
+// waits in its items until something takes it. Blocks register before items, so inventory filters
+// name the items' tag, not their ids.
+global.cubeHarmonics.createResonator = (event, layer, name, displayName, mapColor, texture) => {
   const bufferFe = layer.resonator.fePerTick * global.theCube.bufferTicks
   event.create(name)
     .displayName(displayName)
@@ -93,12 +97,13 @@ global.cubeHarmonics.createBufferedResonator = (event, layer, name, displayName,
     .resistance(1200)
     .requiresTool(true)
     .tagBlock('minecraft:mineable/pickaxe')
+    .tagBlock('cube_tweaks:powers_quartz_pipes')
     .texture(texture)
     .blockEntity(entity => {
       entity.serverTicking()
       // One slot per face, emptied into the buffer every tick.
       RESONATOR_SIDES.forEach(side => {
-        entity.inventory(side, [side], 1, 1, `#${global.cubeHarmonics.resonatorSideTag(name, side)}`)
+        entity.inventory(side, [side], 1, 1, '#kubejs:harmonics')
       })
       // No sides listed means every side. Capacity, max receive, max extract, auto output.
       entity.energyStorage('energy', [], bufferFe, 0, bufferFe, bufferFe)

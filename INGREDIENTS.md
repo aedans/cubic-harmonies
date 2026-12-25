@@ -184,7 +184,6 @@ part: fluid pipes take a honeycomb, and the other networked pipes their own part
 | --- | --- |
 | Wooden Pipe | 2 planks of one wood, Strengthened Glass |
 | Metal and gem pipes | 2 blocks of copper, iron, gold, lapis or diamond, Strengthened Glass |
-| Flint Pipe | 2 gravel, Strengthened Glass |
 | Routing Pipe | 2 silicon blocks, Strengthened Glass, a honeycomb |
 | Provider, Stocking, Storage, Matching Pipes | 8 networked pipes and a copper ingot, lapis, a wooden chest or an iron ingot |
 | Request Pipe | 8 networked pipes, an ender pearl |
@@ -192,6 +191,15 @@ part: fluid pipes take a honeycomb, and the other networked pipes their own part
 | Quartz Pipe (cube-tweaks) | 2 blocks of quartz, Strengthened Glass |
 | Full Charge Label (cube-tweaks) | A Tag Label, redstone, a copper ingot |
 | Partial, Empty, Not Empty, Not Full Charge Labels (cube-tweaks) | The label before it: Full, Partial, Empty, Not Empty, Not Full, and round again |
+
+## PackagedAuto
+
+| Item | Made from |
+| --- | --- |
+| Packaging Component | 4 planks, 4 gold, an ender pearl; Assembler: one of each |
+| Packager | A Packaging Component, a crafting table, a piston, 4 iron, 2 redstone; Assembler: one of each, no redstone |
+| Unpackager | A Packaging Component, a wooden chest, an item pipe, 4 iron, 2 redstone; Assembler: one of each, no redstone |
+| Package Recipe Holder | 2 from a Packaging Component, glowstone, glass, copper and redstone; Assembler: 4 from one of each, no redstone |
 
 ## Sophisticated
 

@@ -82,13 +82,17 @@ The amounts players see are in tooltips; these are where they're set.
 - Classic Pipes: each group of joined pipes is powered through any Quartz Pipe (cube-tweaks) joined to it, a
   solid quartz pipe that carries power, never items, and joins other Quartz Pipes, so a line of them powers every group
   it touches. The group pays from the FE storage beside its Quartz Pipes, such as a Battery Box, for the work its
-  pipes make the server do, in thousandths of an FE: 200 for each item, of any stack size, or bucket of fluid, each
-  pipe passes on; 5 per slot or tank checked; and 20 per networked pipe in the network each time one decides where an
-  item goes or a request is worked out. Classic Pipes keeps its own speeds, since the price is per pipe. A stack sent
-  40 pipes is 8 FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
+  pipes make the server do, in thousandths of an FE: 6 a tick for each stack in a pipe, whether it's one item or a
+  full stack; 200 for each bucket of fluid each pipe passes on; 5 per slot or tank checked; and 20 per networked pipe in the network each time one decides where an
+  item goes or a request is worked out. A plain pipe takes 32 ticks to cross, about 0.19 FE. A stack sent
+  40 plain pipes is about 7.7 FE, and 40 Golden Pipes about 0.65, so faster pipes and full stacks (Advanced Copper
+  Pipes; Copper Pipes pull one item at a time) both save FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
   Nothing moves without FE. Using a Quartz Pipe shows the FE beside its group's Quartz Pipes and the group's FE/t over
   the last minute.
   `cube_tweaks-logistics-server.toml`.
+- PackagedAuto: 1 FE a package in the Packager and again in the Unpackager, about what moving four stacks through a
+  plain pipe costs. The packaging itself is free, and pipes bill a package for every stack in it (cube-tweaks), so
+  packing items to move them saves nothing.
 - Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
   buffer or tank, never the inventories beside them (cube-tweaks), so pipes fill and empty them at the prices
   above. A cart travels free once loaded.
@@ -123,6 +127,8 @@ width), so it keeps any block here running at full speed that draws no more than
 | Just Dire Things' Tier 2 Dropper, Sensor | 50, 20 | a use, 25 or 10 FE | cube-tweaks |
 | Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | cube-tweaks |
 | Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | cube-tweaks |
+| PackagedAuto's Packager and Fluid Package Filler | 2 | a package, 1 FE | `config/packagedauto-server.toml` |
+| PackagedAuto's Unpackager | 18 | 9 packages, 1 FE each | `config/packagedauto-server.toml` |
 | Modular Machinery's energy hatches, every size | 80 | the Compressor's 40 FE/t | `config/modular_machinery_reborn/base/energy_hatch.toml` |
 | Oritech's processing machines | 2 ticks of their FE/t with their addons; before their first recipe 32 (Foundry) to 512 (Chiller, Fragment Forge) | `energyPerTick` × efficiency ÷ speed | cube-tweaks; `config/oritech-common.toml` |
 | Oritech's Atomic Forge | its recipe | the whole recipe at once, 1,024 FE a tick of it | Oritech sizes it itself |

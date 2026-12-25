@@ -1,0 +1,13 @@
+name = "PackagedAuto"
+filename = "PackagedAuto-1.21.1-4.0.8.23.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ugIdhQx4/versions/g8IiDbDX/PackagedAuto-1.21.1-4.0.8.23.jar"
+hash-format = "sha512"
+hash = "fe9749e4f3380df311728544fcdbfbaaa36a13bc82aa82e98cb386fc320ae514f9499dbf6f4e59fbff379ac7d68f311de299fe2af731b3a97674b01f7568b2e4"
+
+[update]
+[update.modrinth]
+mod-id = "ugIdhQx4"
+version = "g8IiDbDX"

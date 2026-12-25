@@ -22,9 +22,8 @@ An idea for later. The Cube is tagged off the Time Wand for now (`justdirethings
 The dipole, quadrupole and octupole layers work (kubejs the_cube_harmonics*.js), but aren't finished.
 
 - Playtest the octupole rates: at full output ℓ = 1 has to make 1.625 monopoles per axis of its 2, so there's
-  little slack. Whether crafting XYZ instead of building the corners ever pays should be checked too.
-- Move the Quadrupole Resonator onto the shared buffered resonator in the_cube_harmonics.js (`buffered: true`,
-  `createBufferedResonator`) and drop its copy from the_cube_harmonics_quadrupoles.js.
+  little slack. By the numbers, the best setup skips the other resonators: three Octupole Resonators, two of them on
+  crafted XYZ, make about 4,850 FE/t with The Cube, against about 2,070 for one of each. That's fine as it is.
 - Playtest the timing: dipoles (Advanced Table) should arrive once The Cube's FE starts limiting builds, and
   quadrupoles (Elite Table) before it becomes the fundamental limit, so players build faster sources instead of
   waiting. Octupoles (Ultimate Table) are the late-game step past that. Recipes are in table_tiers.js and

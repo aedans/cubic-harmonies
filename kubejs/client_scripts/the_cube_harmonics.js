@@ -22,6 +22,7 @@ ItemEvents.modifyTooltips(event => {
   event.add(dipoles.resonator.id, [
     Text.gray(`Turns one X, Y and Z Dipole into ${fe(dipoles.resonator)} FE, at ${dipoles.resonator.fePerTick} FE/t`),
     Text.gray('X Dipoles go in east and west, Y top and bottom, Z north and south'),
+    Text.gray(`Holds ${dipoles.resonator.buffer} of each. Destroys any more, other harmonics and any put in the wrong face`),
     details,
   ])
   event.add(quadrupoles.coilId, [
@@ -34,7 +35,7 @@ ItemEvents.modifyTooltips(event => {
     Text.gray(`Turns two each of XY, YZ, ZX, X²−Y² and Z² Quadrupoles into ${fe(quadrupoles.resonator)} FE,`),
     Text.gray(`at ${quadrupoles.resonator.fePerTick} FE/t. XY goes in north and south, YZ east and west,`),
     Text.gray('ZX top and bottom; X²−Y² and Z² through any face'),
-    Text.gray(`Holds ${quadrupoles.resonator.buffer} of each; any more is lost`),
+    Text.gray(`Holds ${quadrupoles.resonator.buffer} of each. Destroys any more, other harmonics and any put in the wrong face`),
     details,
   ])
   event.add(octupoles.coilId, [
@@ -46,7 +47,7 @@ ItemEvents.modifyTooltips(event => {
     Text.gray(`Turns one each of XYZ, X(Y²−Z²), Y(Z²−X²), Z(X²−Y²), X³, Y³ and Z³ Octupoles into`),
     Text.gray(`${fe(octupoles.resonator)} FE, at ${octupoles.resonator.fePerTick} FE/t. X goes in east and west, Y top and`),
     Text.gray('bottom, Z north and south; XYZ through any face'),
-    Text.gray(`Holds ${octupoles.resonator.buffer} of each; any more is lost`),
+    Text.gray(`Holds ${octupoles.resonator.buffer} of each. Destroys any more, other harmonics and any put in the wrong face`),
     details,
   ])
 })

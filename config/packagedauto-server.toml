@@ -1,0 +1,21 @@
+# PackagedAuto's machines only charge for moving items: 1 FE a package, about what four stacks cost to cross a plain
+# pipe. Their buffers hold two ticks of the most they draw, like every other block's (PRICING.md, "Buffers").
+
+[encoder]
+	# Only the Package Crafter makes these, and it's removed for Extended Crafting's Auto Tables
+	disabled_recipe_types = ["packagedauto:crafting"]
+
+[packager]
+	energy_capacity = 2
+	energy_req = 1
+	energy_usage = 1
+
+[unpackager]
+	# It can take in 9 packages in a tick, one from each slot
+	energy_capacity = 18
+	energy_usage = 1
+
+[fluid_package_filler]
+	energy_capacity = 2
+	energy_req = 1
+	energy_usage = 1

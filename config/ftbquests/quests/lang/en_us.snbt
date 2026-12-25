@@ -126,7 +126,7 @@
 	]
 	"quest.1CBE000000000019.title": "Pipes"
 	"quest.1CBE000000000019.quest_desc": [
-		"Like most things, pipes require FE. FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or anything else that stores FE next to it."
+		"Like most things, pipes require FE. FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or The Cube next to it."
 		""
 		"Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes."
 	]
@@ -145,6 +145,14 @@
 		"The crafter has been removed, so autocrafting is done with Extended Crafting's auto tables, which cost FE for every craft. An auto table pulls ingredients from a chest on top of it, once you save the recipe in one of its recipe slots."
 		""
 		"Put a double chest on the table and the recipe pipe beside the table, under the other half of the chest. Send the ingredients up into the chest, and take the result from the table."
+	]
+	"quest.1CBE000000000042.title": "Packaging"
+	"quest.1CBE000000000042.quest_desc": [
+		"A packager bundles all the ingredients of one craft into a package. An unpackager takes packages and puts their contents into the machine next to it, one whole craft at a time."
+		""
+		"Both read their recipes from a package recipe holder, which you write in the package recipe encoder. In blocking mode, an unpackager waits until the machine is empty before sending the next craft."
+		""
+		"Packing and unpacking cost 1 FE a package each. Pipes charge for every stack inside a package."
 	]
 	"quest.1CBE000000000022.title": "Long-distance Pipes"
 	"quest.1CBE000000000022.quest_desc": [
@@ -257,6 +265,6 @@
 		""
 		"Each tier crafts some of its inputs from the tiers below, so feeding the higher ones means leaving dipole coils unpaired on purpose. Dipoles alone make 100 FE/t, quadrupoles bring the total to 500 FE/t, and octupoles to about 2,000 FE/t, with five unpaired dipole coils per axis besides the pair."
 		""
-		"The quadrupole and octupole resonators destroy whatever doesn't fit in their buffers, so their inputs need to be balanced."
+		"Resonators destroy whatever doesn't fit in their buffers, so their inputs need to be balanced. They also destroy harmonics they don't use, and any that go in through the wrong side."
 	]
 }
