@@ -5,7 +5,7 @@ import { FACES, SIZE, texels } from './cube.ts'
 import { glow } from './glow.ts'
 import { HARMONICS, rgb } from './harmonics.ts'
 import { BEAT_SECONDS } from './motion.ts'
-import { png } from './png.ts'
+import { png } from '../png/index.ts'
 
 const TICKS_PER_FRAME = 2
 const FRAMES = (HARMONICS.length * BEAT_SECONDS * 20) / TICKS_PER_FRAME

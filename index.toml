@@ -125,6 +125,10 @@ file = "kubejs/assets/kubejs/models/block/dipole_coil_z.json"
 hash = "14e4fbe9bb06ec5e1fd6baae6c9b0168022e274b591373ad4ea29d8a05c76ae1"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/block/harmonic_resonator.json"
+hash = "ccfb8f972acd1aaf53fc3844b611ddf9441e94c736083ba84d172760bee46964"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/block/octupole_coil_out_of_range.json"
 hash = "2e45347c0e81441f8188793d3d30654e693a8a202483bdfcf2889cfa630a7902"
 
@@ -139,6 +143,10 @@ hash = "808173f4aef5b84bd197c75defa9b481752c5dfba66e025e647b6498111d500e"
 [[files]]
 file = "kubejs/assets/kubejs/models/block/octupole_coil_xyz.json"
 hash = "07029556aefbe7c317207b995491ac80b57993665790c8ec1a068d7c23bbd3db"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/octupole_resonator.json"
+hash = "481517d36352791bcaac1d6193fbbd418233281584b04f4c05e71938330164a6"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/quadrupole_coil_out_of_range.json"
@@ -165,80 +173,120 @@ file = "kubejs/assets/kubejs/models/block/quadrupole_coil_zx.json"
 hash = "0270c304304c382a6bf17b61bb5f1713374631240c6ac97fc7853d540af07236"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/block/quadrupole_resonator.json"
+hash = "106b6e855531ec958e4fff1e08057a447bd3145fdc2a1fc5c838486a53c13456"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/block/the_cube.json"
 hash = "d2b8be6f95a37d72569aed0d30e67eab0700375cda36e29616f44fe4ff2eb8fa"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/blaze_powder_block.png"
-hash = "696e3317e9c1a1ba94962ff3d8fca7173ab51e892f0ce13866df9cc5232a9932"
+hash = "7f677951fade1e2287710cabf862b3053917fa3a246ddac006b710aa9f150cd9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_out_of_range.png"
-hash = "22502e022e9f0648ff2522dd68a52352b090fc77ef5b4710871a2be94cbf695e"
+hash = "0d02143a1f9ec666d5b9cebcb36e12e13c714962fb27497790d8d814fc5d4e83"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_unaligned.png"
-hash = "48aef8bb73ba8ae0f7c19c027f58539d7b46bf789132dddd6a678fae7731eda9"
+hash = "a66b52c2c05ac62f8898a86620776fe394d27a20c1468afd5e1df71644fb5afc"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_unmatched.png"
-hash = "20951720652e086d7c2902b06319aab698a90f3af864a0702f2bc2fdabf7b459"
+hash = "8090728378ccd8b1e13966621df8f13f646d8c427175133ca1e557cdada4c7ca"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_x.png"
-hash = "272a7954784850b09944953bcf369c195e4f1dded584dde37aaeb3e83a8223f6"
+hash = "1f8638b3e70e78393a3f61dae70a3f967a2cfe6dacb79040690a97e5a254067f"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_y.png"
-hash = "9d9a33107c1a8eaaa958868b82a262cd39c041e640e7dab434a3541fe3561f56"
+hash = "cb867d0d369749d1944a074278182135d841ba69ad6adf1f8ed11fa0b5f0306f"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/dipole_coil_z.png"
-hash = "2d508ef2437cbd5b4b3765c569f9cef7d5d02cced91e7fc326fd8d7dd0789461"
+hash = "f39d2d88fdd19645c9a092119a14cf6e198cf4c7d641021d0185493f36ece627"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/ender_pearl_block.png"
-hash = "84c7894c97b7bda3a81258fc0c32b23c8445a270362a83a7b1bd66d0ca216b74"
+hash = "8813ea6019b24fcb790426e1e479c7550097cfdd4bcd2199ec13a118e92f364f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/harmonic_resonator_x.png"
+hash = "4e58586566ad5710730cc284622d3159c0e4b863def85f77a06248141bd17c52"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/harmonic_resonator_y.png"
+hash = "a54917ac739b96e6dfa353040927df5b5daf63b9ce247b477d04d6280aef2127"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/harmonic_resonator_z.png"
+hash = "7e500841c4457cfad34449dfdbff660f331837dade2bb9170b927eab8ae7e106"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/octupole_coil_out_of_range.png"
-hash = "ffb35d20c040daa50046aa6b2aac3cd3d27cb43e028a79d8ebae546862a9fd87"
+hash = "fb785cf65c97e33d62ba40e2db213911e8efbacd45d1dfb37b0e28a453fab991"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/octupole_coil_unaligned.png"
-hash = "556098ce88e96b83a379392aaa36c12e3d8624cbb5f7c3f194d9ec04a82f7457"
+hash = "2f510322f1c84260d1d01c515e7c3de44cefdf5776f462d70c5140461c59176c"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/octupole_coil_unmatched.png"
-hash = "8f30e4826745143c40f7f1962f9bf1ca2919dd724e0f1841e7faec418a041ec8"
+hash = "9523e8edb29a07c6f3a69826ac008c0817abfae3027de11862a6c8572bf288e2"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/octupole_coil_xyz.png"
-hash = "2a53f1250b7b2d81e991b36b9fd8334f32308bb3061ba634beade04180c55175"
+hash = "904efcfa6ccee26e1afe33d7675cf6f22e8e706c30d876d8b12bffd54ad0105d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/octupole_resonator_x.png"
+hash = "d5fece8a1837acb8b32d904455f03fc750f097b3d5c33a07b380d65b617b2676"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/octupole_resonator_y.png"
+hash = "5a005298c8ef49b078aaa37207dece4bb6de28e1f32f8b50e80caf1c27989c3d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/octupole_resonator_z.png"
+hash = "530aad0320aad3c23ca10982a346912c614959ab54d5d26810fc29913459cad8"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_out_of_range.png"
-hash = "871a917d3f39750becd706743b5612160220be7b6570713cf68b60327a18e071"
+hash = "eea7786b11852812037c13a35a6cc7cc243d4a6fb805a39d94b0300e86a58657"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_unaligned.png"
-hash = "cfb8d888a21331b2928ec7f8d2a69dcca78d85a8129eb29db5389ff92109e51f"
+hash = "c341db7438fd0447b88bed3133b30f6a678c01ce59efb5a396417b545e6a4746"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_unmatched.png"
-hash = "966ced183329711f8bf4778c354c80c68574006744d7c19409027432a0cfca7e"
+hash = "9a5d65f8868e7d1fb7307b9b2db558e7bb5769ac9abe7164dd812f6f070153f7"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_xy.png"
-hash = "e894ae699f5c28bd932cef8998998ec149be1a434778ad27c4187140b6091518"
+hash = "fb83048438827c88579c3cee82647dbfbbd49f6dad0d579ff12ce1dcea6eaeac"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_yz.png"
-hash = "ccc47dd64f71fde73069564cc8841e28b55394c37a3f339bfc5444fca68b63d8"
+hash = "bdea9b69cc478f0e49576fd73b4a4154d7398a7072a0754ddef0f88d02ef1064"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_zx.png"
-hash = "0190d54b0c6b59628115056a6cc710daf86c6586bef520d8682e446c2a0369b2"
+hash = "d4638d6b9ac2e432815a9a22fec829bd6e73bc5fed06edbb99166aaf2e8cc4f8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/quadrupole_resonator_x.png"
+hash = "fae5353b5029746bbc126e5b262ec526a202977186b29cdbe7e87a872bd07b2d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/quadrupole_resonator_y.png"
+hash = "41c74d6b20be06db0db8ac23c59e803e56ecdc0242ae297c623c880c721a4c7e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/quadrupole_resonator_z.png"
+hash = "fcd11a437ac1de2e4d819ad165f2b2f1630f47ae93eeed106bfe6a8b006cca48"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/the_cube_down.png"
@@ -290,83 +338,83 @@ hash = "3db38e9b44bff4ca07f82839063bbdd550248788fdb83f0e17b9f32834b44b5d"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/wooden_tie_block.png"
-hash = "a1889c5655447bab4e70e9e77f74f56a6f0880c8d2e9a86d970bde5c8815fe9f"
+hash = "a7d12b89f0a669f134ec9751f2b69e46ea3b8ff791c53f4c0515eb78e5cda58a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/harmonic_noise.png"
-hash = "b59e2fd55524d88fdf36b253e03a850198c49e5911f1d2f8fbe1e1bb5f9f4bca"
+hash = "ea413f98e32d59a85d92b0382950dc7086190ab2f8141517a8d4a0f6d2fb305b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/x2_y2_quadrupole.png"
-hash = "53ce7cc655fda81247db5e93cb90bae2658280bf59264147c2108b5ddd572e3b"
+hash = "1561062c346bc0d999d4afc3f96cdb96964e4130abe3a0f813738ca07b122431"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/x3_octupole.png"
-hash = "e898a7fa70ba23e95a9074188e94cc064bfc47cb34f2cbbf682fe2f22770c812"
+hash = "386dab08ace96b880ec79f8f9029db02c06d04bf7d8d5e6c890252eb91b99c26"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/x_dipole.png"
-hash = "0dce9416091a3921478f7615287f2ca6a64fb35f04f0a0ba29940734f1797c78"
+hash = "a06925249354022247ab0c4c8b4d5116a5286bb10461a83f028414a3b55f78c7"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/x_monopole.png"
-hash = "956e6d7a913c6ca0eeb2cae97171094d3e8212c3dd1b1f02a0bbd96ee80a5a2a"
+hash = "068eb39e5db7e0523b3a2354fa20def10eb5cf94f54065bad6f029c3b224b7b9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/x_y2_z2_octupole.png"
-hash = "ae4f2cca17685c4f9b2b7e0731d05eaa49ebeef217e476be21350b2f7462e939"
+hash = "fc3d10235c8b903c670140f0dc80d87807d612504597d42f0f3f41a500fd9142"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/xy_quadrupole.png"
-hash = "8c81e6cc913730555075c85d62d540a1cac9a0c34d4176a94b6db2b9706d0358"
+hash = "3d5477277bf3941ef90edf1c782a63ea769982ef3d826153bff42e0d9729417a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/xyz_octupole.png"
-hash = "8ff8e71204b83375edf5518c84150b83b3fce1f2e2182ebff538413755bad735"
+hash = "517596c7c46a7ae669d2ab9ff0fabe92bd21b40211a0b53b31cde1d52fb090fd"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/y3_octupole.png"
-hash = "25a81f692d5c38ed9c401a1f578328c0e0f4754830a459eb4cdbcf42534162a0"
+hash = "9e9b1be7e694d051679d467fc80c68a2bdabeb3fbd045c6ced72310b5aacef12"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/y_dipole.png"
-hash = "0bb4abae6daa92be55782b4487b7a76b7cfaa2488405d7ef943ec5598030bead"
+hash = "c73da30fadd0b8654d9ee36aeb49cdf524417bae1a19095535953c2b83c5f7a6"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/y_monopole.png"
-hash = "09f97ddbe814eed9f2010b303a2a109560505b2e4be65b2494792bdb30736f1f"
+hash = "d0a8e442f28ea89a7921c2459bb663d4bc425d1f2e4f54dbc07182268e1785ba"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/y_z2_x2_octupole.png"
-hash = "3910ec30fa6ac17f7f5f2ef5c4f220d15ad9cc23e9cb25bb818c0a6726bc3887"
+hash = "dbf3534dce6670c935d56076ac75cf101627b9aae7df075510e273c163c495b0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/yz_quadrupole.png"
-hash = "d0a790000d4ecb97eaa0316e001ed42a2bf63b46903badbb38303854d52659a9"
+hash = "4920756deca56a1cc5f7167c730e203e8adb12ffcc62f98d6d906333d0ef40b3"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/z2_quadrupole.png"
-hash = "2317fb9160edbc2cfee5feea90418cccaed48b8b2d7962c9d4fa105100b38e85"
+hash = "cba2ed5306722b511b43ebd3837a4a34b379583667621bb576e477f1ef9eb820"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/z3_octupole.png"
-hash = "24d94b9ae292d07d6a3468f9bd50852e7f6cd476f90e9014b3ba7575790177db"
+hash = "ea5045ddb910b3848b8685074990f4be4cfddd72eb61130cdabe836aa75e52c9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/z_dipole.png"
-hash = "e9934c2fc3c5daa70273994d8ec0eff6704b6f152c0173e4e92e0fd49e28aa09"
+hash = "c83f44e6b5f030f75423dff034f49174925b690cfd19a744977701ff6726f5a7"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/z_monopole.png"
-hash = "efe8881457491e1496296655059cd7064808ec0b9fa5c4859eba9a82f36f2c84"
+hash = "136463ca72042325f51aa08fe2bfabc264f71bd9da9f48f4f929107996c9abcb"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/z_x2_y2_octupole.png"
-hash = "43bf99b2671ea371ffd4edcfb82a8bd53a6825c08c9c56604d506f114d70c8c3"
+hash = "1de02725501214f209d38bc0f2ab8d1f9689ade0877c6845b01506c056c16e70"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/zx_quadrupole.png"
-hash = "a61760dae92cafc2089fff59234644e3177e60dfb5e9871783d58e2c75e72c1a"
+hash = "62dfc9ac320fbac6580e231923a05c423573b642fff734b7689ccac001dea2d9"
 
 [[files]]
 file = "kubejs/assets/oritech/lang/en_us.json"
@@ -998,19 +1046,19 @@ hash = "7762751671e144aa9eb10c5e184fa26dd18cf630629df0712e1767bd7bbd8e61"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics.js"
-hash = "2f5279ea76bcaf13b1ce4f32d0e0dbf74a610e8ff312b30a41bf06352af95b8b"
+hash = "81d90d97a26f2d5579a11ef186be7ee7d72445530858da4a650d03555cfec990"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_dipoles.js"
-hash = "fbe0c695d79a029da8b0071fe2720585e8ccb32f39751582685549419ec3b177"
+hash = "9e753c78ba38a0dec52626bc2394853bd752affd049319c528a4835dcea1a5a4"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_octupoles.js"
-hash = "85cfc5a9b6de8d1701f0e290e60a049af9e84ef8da0fbdc33095bd1ca225b192"
+hash = "77ac9cef7c11d18fd472a4573ae85f99fbbdcdacb4ad8d124012b495f2d8e3ee"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_quadrupoles.js"
-hash = "218c38ed786a695b200a7cdc21fa0d423855c934736b5045f1958266b744c50a"
+hash = "3b3f07d9391b079a438971f3ac107bdc11a29a5b595e58e5a18cdd6047464230"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
@@ -1053,7 +1101,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "52ef40cdef611b41ab05e222c524afa82510c70b0325ad2e96b6a15e7ac9650d"
+hash = "eff8d9ac74c49aa4b3fbd47b68cb91c6716326f204ad3ef650627e4070b05f0e"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

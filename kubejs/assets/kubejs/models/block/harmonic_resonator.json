@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "kubejs:block/harmonic_resonator_y",
+    "north": "kubejs:block/harmonic_resonator_z",
+    "south": "kubejs:block/harmonic_resonator_z",
+    "east": "kubejs:block/harmonic_resonator_x",
+    "west": "kubejs:block/harmonic_resonator_x",
+    "up": "kubejs:block/harmonic_resonator_y",
+    "down": "kubejs:block/harmonic_resonator_y"
+  }
+}

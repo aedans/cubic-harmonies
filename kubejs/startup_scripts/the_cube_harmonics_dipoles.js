@@ -62,5 +62,5 @@ StartupEvents.registry('block', event => {
   global.cubeHarmonics.createCoil(event, global.cubeHarmonics.dipoles, 'dipole_coil', 'Dipole Coil')
 
   global.cubeHarmonics.createResonator(event, global.cubeHarmonics.dipoles, 'harmonic_resonator',
-    'Harmonic Resonator', 'color_purple', 'minecraft:block/amethyst_block')
+    'Harmonic Resonator', 'color_purple')
 })

@@ -1,0 +1,81 @@
+// Draws the still textures: the pack's harmonics and storage blocks, and Cube Tweaks' pipe, Orest
+// plants and Rangefinders, whose repo sits next to this one. Run from anywhere with: node tools/textures/main.ts
+// Then run `packwiz refresh`, since the pack's index holds a hash of every file.
+import { writeFileSync } from 'node:fs'
+import { COLOURS } from '../cube-texture/index.ts'
+import { png } from '../png/index.ts'
+import { coils } from './coils.ts'
+import { netherOreLeaves, netherOreSapling, oreLeaves, oreSapling } from './orest.ts'
+import { chain, corners, cross, crossed, dipole, monopole, noise, plane, ringed } from './orbs.ts'
+import { quartzPipe } from './pipes.ts'
+import { netherOrestRangefinder, orestRangefinder, tunerBottom, tunerSide, tunerTop } from './rangefinders.ts'
+import { resonator } from './resonators.ts'
+import { blazePowder, enderPearls, woodenTies } from './storage.ts'
+import { SIZE } from './texture.ts'
+import type { Texture } from './texture.ts'
+
+const PACK = new URL('../../kubejs/assets/kubejs/textures/', import.meta.url)
+const TWEAKS = new URL('../../../ultracube-tweaks/src/main/resources/assets/cube_tweaks/textures/', import.meta.url)
+
+const { red, green, blue, yellow, cyan, pink, orange, rose, lime, violet } = COLOURS
+
+const named = (prefix: string, textures: Record<string, Texture>): Record<string, Texture> =>
+  Object.fromEntries(Object.entries(textures).map(([name, texture]) => [`${prefix}_${name}`, texture]))
+
+const pack: Record<string, Texture> = {
+  'item/x_dipole': dipole.right(red),
+  'item/y_dipole': dipole.up(green),
+  'item/z_dipole': dipole.left(blue),
+  'item/xy_quadrupole': plane(yellow),
+  'item/yz_quadrupole': plane(cyan),
+  'item/zx_quadrupole': plane(pink),
+  'item/x2_y2_quadrupole': cross(green, red),
+  'item/z2_quadrupole': ringed(blue, yellow),
+  'item/x3_octupole': chain.right(rose),
+  'item/y3_octupole': chain.up(lime),
+  'item/z3_octupole': chain.left(violet),
+  'item/xyz_octupole': corners(orange),
+  'item/x_y2_z2_octupole': crossed(green, blue, red),
+  'item/y_z2_x2_octupole': crossed(blue, red, green),
+  'item/z_x2_y2_octupole': crossed(green, red, blue),
+  'item/x_monopole': monopole(red),
+  'item/y_monopole': monopole(green),
+  'item/z_monopole': monopole(blue),
+  'item/harmonic_noise': noise(4),
+  ...named('block/dipole_coil', coils('dipole', { x: red, y: green, z: blue })),
+  ...named('block/quadrupole_coil', coils('quadrupole', { xy: yellow, yz: cyan, zx: pink })),
+  ...named('block/octupole_coil', coils('octupole', { xyz: orange })),
+  // By the axis of the faces they're on: what goes in there is in startup_scripts/the_cube_harmonics_*.js.
+  ...named('block/harmonic_resonator', {
+    x: resonator('dipole', red), y: resonator('dipole', green), z: resonator('dipole', blue),
+  }),
+  ...named('block/quadrupole_resonator', {
+    x: resonator('quadrupole', cyan), y: resonator('quadrupole', pink), z: resonator('quadrupole', yellow),
+  }),
+  ...named('block/octupole_resonator', {
+    x: resonator('octupole', rose, orange), y: resonator('octupole', lime, orange), z: resonator('octupole', violet, orange),
+  }),
+  'block/blaze_powder_block': blazePowder,
+  'block/ender_pearl_block': enderPearls,
+  'block/wooden_tie_block': woodenTies,
+}
+
+const tweaks: Record<string, Texture> = {
+  'block/quartz_pipe': quartzPipe,
+  'block/ore_leaves': oreLeaves,
+  'block/nether_ore_leaves': netherOreLeaves,
+  'block/ore_sapling': oreSapling,
+  'block/nether_ore_sapling': netherOreSapling,
+  'block/rangefinder_tuner_top': tunerTop,
+  'block/rangefinder_tuner_side': tunerSide,
+  'block/rangefinder_tuner_bottom': tunerBottom,
+  'item/orest_rangefinder': orestRangefinder,
+  'item/nether_orest_rangefinder': netherOrestRangefinder,
+}
+
+const write = (folder: URL, textures: Record<string, Texture>) =>
+  Object.entries(textures).forEach(([name, at]) =>
+    writeFileSync(new URL(`${name}.png`, folder), png({ width: SIZE, height: SIZE, at })))
+
+write(PACK, pack)
+write(TWEAKS, tweaks)

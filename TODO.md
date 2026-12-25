@@ -28,8 +28,6 @@ The dipole, quadrupole and octupole layers work (kubejs the_cube_harmonics*.js),
   quadrupoles (Elite Table) before it becomes the fundamental limit, so players build faster sources instead of
   waiting. Octupoles (Ultimate Table) are the late-game step past that. Recipes are in table_tiers.js and
   the_cube_harmonics_*.js.
-- Real textures for the coils, the resonators (amethyst and budding amethyst for now) and the harmonic items, in place
-  of the generated placeholders.
 - A use for Harmonic Noise, which has none.
 - The Cube's recipe (the_cube_recipe.js) is a temporary endgame one around a Black Hole, which keeps it
   unpriceable in EMC. Replace it once the second Cube has a real place in progression.
@@ -44,7 +42,6 @@ kept, without a structure set or Rangefinder.
   or creative. Nether Cubed's compressed obsidian would fit.
 - If the Distant Shrine comes back: the real shrine build in place of the placeholder `distant_shrine.nbt` (a 5×5 crying obsidian floor, a lodestone
   and end rods), and something worth the trip inside it.
-- Real textures for the Rangefinder (the recovery compass for now) and the Tuner (deepslate with a lodestone top).
 
 ## A reason for a huge Oritech battery
 
@@ -121,8 +118,6 @@ Enchanter, which spends souls, is the only way to enchant, and it comes late.
     Nether Orest, of huge ore fungi in every nether.
   - Orest regrowth is Ore Saplings: Ore Leaves drop them, and one grows a tree of the first ore below it, compressed
     included (Nether Ore Saplings grow huge fungi). Still to decide:
-    - Real textures for Ore Leaves, Nether Ore Leaves and both saplings (spruce leaves, warped wart, dead bush and
-      warped fungus for now).
     - Growth rate and pricing: a sapling grows in about 16 minutes like a vanilla one (bone meal speeds it) and has no EMC; a compressed
       ore below makes each tree 9^level richer.
 - Biome/Structure farmer multiblocks (w/ higher tier catalysts)

@@ -86,8 +86,9 @@ global.cubeHarmonics.createCoil = (event, layer, name, displayName) => {
 // Registers a layer's resonator: `name` under kubejs, with one slot per face that takes any
 // harmonic, and an FE buffer that holds as many ticks of its output as The Cube's, so a burn's FE
 // waits in its items until something takes it. Blocks register before items, so inventory filters
-// name the items' tag, not their ids.
-global.cubeHarmonics.createResonator = (event, layer, name, displayName, mapColor, texture) => {
+// name the items' tag, not their ids. Its model is assets/kubejs/models/block/<name>.json, whose faces
+// are coloured for the harmonics that go in there.
+global.cubeHarmonics.createResonator = (event, layer, name, displayName, mapColor) => {
   const bufferFe = layer.resonator.fePerTick * global.theCube.bufferTicks
   event.create(name)
     .displayName(displayName)
@@ -98,7 +99,6 @@ global.cubeHarmonics.createResonator = (event, layer, name, displayName, mapColo
     .requiresTool(true)
     .tagBlock('minecraft:mineable/pickaxe')
     .tagBlock('cube_tweaks:powers_quartz_pipes')
-    .texture(texture)
     .blockEntity(entity => {
       entity.serverTicking()
       // One slot per face, emptied into the buffer every tick.

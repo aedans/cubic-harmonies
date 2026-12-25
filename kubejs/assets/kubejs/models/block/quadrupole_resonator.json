@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "kubejs:block/quadrupole_resonator_y",
+    "north": "kubejs:block/quadrupole_resonator_z",
+    "south": "kubejs:block/quadrupole_resonator_z",
+    "east": "kubejs:block/quadrupole_resonator_x",
+    "west": "kubejs:block/quadrupole_resonator_x",
+    "up": "kubejs:block/quadrupole_resonator_y",
+    "down": "kubejs:block/quadrupole_resonator_y"
+  }
+}

@@ -100,5 +100,5 @@ StartupEvents.registry('item', event => {
 StartupEvents.registry('block', event => {
   global.cubeHarmonics.createCoil(event, global.cubeHarmonics.octupoles, 'octupole_coil', 'Octupole Coil')
   global.cubeHarmonics.createResonator(event, global.cubeHarmonics.octupoles, 'octupole_resonator',
-    'Octupole Resonator', 'color_orange', 'minecraft:block/raw_copper_block')
+    'Octupole Resonator', 'color_orange')
 })

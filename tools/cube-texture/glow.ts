@@ -2,8 +2,9 @@
 import { FACES, texels } from './cube.ts'
 import type { Texel } from './cube.ts'
 import { HARMONICS, rgb } from './harmonics.ts'
-import type { Direction, Harmonic, Rgb, Tint } from './harmonics.ts'
+import type { Direction, Harmonic, Tint } from './harmonics.ts'
 import { strength } from './motion.ts'
+import type { Rgb } from '../png/index.ts'
 
 type Balanced = { value: (d: Direction) => number; tint: Tint; soloStrength: number }
 type Push = { amount: number; colour: Rgb; dims: boolean }

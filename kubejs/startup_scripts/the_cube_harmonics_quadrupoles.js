@@ -82,5 +82,5 @@ StartupEvents.registry('block', event => {
   global.cubeHarmonics.createCoil(event, global.cubeHarmonics.quadrupoles, 'quadrupole_coil', 'Quadrupole Coil')
 
   global.cubeHarmonics.createResonator(event, global.cubeHarmonics.quadrupoles, 'quadrupole_resonator',
-    'Quadrupole Resonator', 'color_magenta', 'minecraft:block/budding_amethyst')
+    'Quadrupole Resonator', 'color_magenta')
 })
