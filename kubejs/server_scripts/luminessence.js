@@ -1,11 +1,12 @@
-// Extended Crafting's Luminessence is crafted two at a time from six glowstone dust and a
-// ProjectE Covalence Dust of each tier. Oritech's Centrifuge, with a Fluid Addon, dissolves
-// glowstone in water into as much Liquid Glowstone (startup_scripts/liquid_glowstone.js),
-// and its Industrial Chiller sets each 100 mB into a Luminessence: a glowstone dust's worth,
-// a third of what crafting takes. Compressed glowstone (Compress) makes one more block's
-// worth per level, like Vile Dust: far less per glowstone, but fewer machine runs, so less
-// FE. ProjectE's and ProjectExtended's recipes take Luminessence in place of glowstone dust,
-// and a Luminessence Block in place of a glowstone block.
+// Extended Crafting's Luminessence is crafted two at a time from six glowstone dust, two redstone
+// and a gunpowder: its own recipe, with more glowstone and redstone. Oritech's Centrifuge, with a
+// Fluid Addon, dissolves glowstone in water into as much Liquid Glowstone
+// (startup_scripts/liquid_glowstone.js), and its Industrial Chiller sets each 100 mB into a
+// Luminessence: a glowstone dust's worth, a third of what crafting takes. Compressed glowstone
+// (Compress) makes one more block's worth per level, like Vile Dust: far less per glowstone, but
+// fewer machine runs, so less FE. ProjectE's and ProjectExtended's recipes take Luminessence in
+// place of glowstone dust, and a Luminessence Block in place of a glowstone block, except the
+// Philosopher's Stone, which takes no glowstone at all (philosophers_stone.js).
 
 const PROJECTE_MODS = ['projecte', 'projectextended']
 const LIQUID_GLOWSTONE = 'kubejs:liquid_glowstone'
@@ -33,7 +34,7 @@ ServerEvents.recipes(event => {
   event.shapeless(Item.of('extendedcrafting:luminessence', 2), [
     '#c:dusts/glowstone', '#c:dusts/glowstone', '#c:dusts/glowstone',
     '#c:dusts/glowstone', '#c:dusts/glowstone', '#c:dusts/glowstone',
-    'projecte:low_covalence_dust', 'projecte:medium_covalence_dust', 'projecte:high_covalence_dust',
+    '#c:dusts/redstone', '#c:dusts/redstone', 'minecraft:gunpowder',
   ]).id('extendedcrafting:luminessence')
 
   GLOWSTONE_SOURCES.forEach(source => {

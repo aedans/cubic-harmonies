@@ -302,7 +302,6 @@ ProjectE has been modified to use FE for most things that consume or produce EMC
 Blocks like the Energy Condenser take FE from blocks next to it.
 Items like the philosopher's stone take FE from items in your inventory.
 Crafting with the philosophers stone doesn't take any FE.
-Redstone left in sunlight slowly turns to glowstone dust, so the philosopher's stone doesn't need the Nether.
 
 ### Energy Mass Constant
 

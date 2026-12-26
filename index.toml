@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1771520989cca2a920c02ea52304cccb9acc08ed31e3c0b8faa1827ec9d9f8e5"
+hash = "55bdb90538c1910b0a15457ff2bb8ec8b9340df8338fd2dc510425496acd5578"
 
 [[files]]
 file = "config/jade/plugins.json"
@@ -487,10 +487,6 @@ hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
 [[files]]
 file = "kubejs/client_scripts/extended_crafting.js"
 hash = "f51c910d76ed36049fe3b7ced91b9b1afc2781a1a9428690a13c64470a782980"
-
-[[files]]
-file = "kubejs/client_scripts/glowstone.js"
-hash = "e1dbe349322e885f6d83518e78dfcd146c055391e140fa44ce4554e7c075e384"
 
 [[files]]
 file = "kubejs/client_scripts/molten_metals.js"
@@ -977,10 +973,6 @@ file = "kubejs/server_scripts/flight.js"
 hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
 
 [[files]]
-file = "kubejs/server_scripts/glowstone.js"
-hash = "9893308999454b70c3a25fd7e65595cb67751cc9520ae9db120886422f0fabb0"
-
-[[files]]
 file = "kubejs/server_scripts/goo.js"
 hash = "498229151c5b54f022a5dbe7d78322b6fb1d0bfafafe315fcf609d2deb025eb0"
 
@@ -990,7 +982,7 @@ hash = "8e7338680c142d2c90fdda980de3d2ce3f635da9bb2001a8a97c213a578ec908"
 
 [[files]]
 file = "kubejs/server_scripts/luminessence.js"
-hash = "12c24ac8393d71f2cc3dc418656a5d41a9870621dfe4cade79a9c1627692524f"
+hash = "eebb53ad7f9c7618cbaad7c7f8757d53065618bb8be44fb9b83fe428c10aed1c"
 
 [[files]]
 file = "kubejs/server_scripts/matter.js"
@@ -1027,6 +1019,10 @@ hash = "3f308e0f4d58ef55b98eb443231ed5d8cacf7415342a798f2690ec21992d52e6"
 [[files]]
 file = "kubejs/server_scripts/packaging.js"
 hash = "6ab80607c3ab7d62351293c31e5607092224901a8e126771619987f8df29c7c0"
+
+[[files]]
+file = "kubejs/server_scripts/philosophers_stone.js"
+hash = "451227be467f446c9c10e80a2994105125ccfe15d8a72e327db226dc9cc2bed4"
 
 [[files]]
 file = "kubejs/server_scripts/pipes.js"
@@ -1247,7 +1243,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "2541db65a7c1f5c33d3c42a667c8de38ad2f6181a6cf35c93e1f2dd45a1b0b0b"
+hash = "4281bcd4aae1e906634c7aa9ec25dc08f6b944178cfef110cfac14f52ba4a021"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

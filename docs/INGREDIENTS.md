@@ -132,7 +132,8 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
 | Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
 | Swiftwolf's Rending Gale | Red Matter in place of Dark Matter |
-| Philosopher's Stone, Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
+| Philosopher's Stone | A diamond, 2 redstone and 2 of each Covalence Dust |
+| Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
 | Energy Condenser Mk2 | 7 level-2 obsidian and a Red Matter around the Mk1 |
 | Energy Collector Mk1 | Luminessence Blocks in place of glowstone |
 | Energy Collector and Relay Mk2, Mk3 | Level-1 and level-2 compressed Luminessence Blocks or obsidian (Compress), the tier below, Dark or Red Matter |
@@ -145,7 +146,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Black Iron Slate | 2 Black Iron |
 | Redstone Ingot | Ferricore and redstone |
 | Ender Ingot | Ferricore and an ender pearl |
-| Luminessence | 2 from 6 glowstone and a Low, Medium and High Covalence Dust; Industrial Chiller: 100 mB Liquid Glowstone |
+| Luminessence | 2 from 6 glowstone dust, 2 redstone and a gunpowder; Industrial Chiller: 100 mB Liquid Glowstone |
 | Liquid Glowstone (KubeJS) | Centrifuge with a Fluid Addon, in as much water: 100 mB per glowstone dust, 400 mB per block, and (n + 1) x 400 mB per level-n compressed block |
 | Basic to Elite Components | Slate, Luminessence, iron and so on |
 | Basic Table | 7 Wooden Ties, a crafting table, an iron block |
