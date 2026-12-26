@@ -1,16 +1,23 @@
-// A gold ingot and 3 redstone craft into 3 glowstone dust, so the Philosopher's Stone doesn't need
-// a trip to the Nether. Both come from Oritech's "other" boulders. It loses EMC (2,240 in, 1,152
-// out), so the Nether stays the bulk source.
+// Redstone left in sunlight turns to glowstone, and glowstone left in the dark fades back to redstone
+// (cube-tweaks), so the Philosopher's Stone doesn't need a trip to the Nether, and the Nether's
+// glowstone gives plenty of redstone before Oritech's Deep Drill. Each takes a minute of lying on the
+// ground: under open sky in the day (glass lets it through), or where no light reaches at all.
 //
-// The other way, a copper ingot and 3 glowstone dust craft into 18 redstone, as 2 blocks since a
-// stack only holds 9: the glowstone's worth in EMC, losing the copper (1,280 in, 1,152 out). So the
-// Nether's glowstone gives plenty of redstone before Oritech's Deep Drill.
+// Six redstone make a glowstone dust on average, and a glowstone dust six redstone, so it keeps their
+// EMC (6 × 64 = 384) both ways. It's slow next to the Nether, which stays the bulk source.
 
-ServerEvents.recipes(event => {
-  event.shapeless('3x minecraft:glowstone_dust', [
-    'minecraft:gold_ingot', 'minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone',
-  ])
-  event.shapeless('2x minecraft:redstone_block', [
-    'minecraft:copper_ingot', 'minecraft:glowstone_dust', 'minecraft:glowstone_dust', 'minecraft:glowstone_dust',
-  ]).id('cube:redstone_from_glowstone')
+const LIGHT_TICKS = 1200
+const REDSTONE_PER_GLOWSTONE = 6
+
+ServerEvents.generateData('after_mods', event => {
+  event.json('cube_tweaks:data_maps/item/sunlight', {
+    values: {
+      'minecraft:redstone': { result: 'minecraft:glowstone_dust', chance: 1 / REDSTONE_PER_GLOWSTONE, ticks: LIGHT_TICKS },
+    },
+  })
+  event.json('cube_tweaks:data_maps/item/darkness', {
+    values: {
+      'minecraft:glowstone_dust': { result: 'minecraft:redstone', count: REDSTONE_PER_GLOWSTONE, ticks: LIGHT_TICKS },
+    },
+  })
 })

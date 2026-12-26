@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3a3b753674dff92b6a24e95bd9ff84512eb403b83ab1210db05d71c0f7debfce"
+hash = "1771520989cca2a920c02ea52304cccb9acc08ed31e3c0b8faa1827ec9d9f8e5"
 
 [[files]]
 file = "config/jade/plugins.json"
@@ -487,6 +487,10 @@ hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
 [[files]]
 file = "kubejs/client_scripts/extended_crafting.js"
 hash = "f51c910d76ed36049fe3b7ced91b9b1afc2781a1a9428690a13c64470a782980"
+
+[[files]]
+file = "kubejs/client_scripts/glowstone.js"
+hash = "e1dbe349322e885f6d83518e78dfcd146c055391e140fa44ce4554e7c075e384"
 
 [[files]]
 file = "kubejs/client_scripts/molten_metals.js"
@@ -974,7 +978,7 @@ hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
 
 [[files]]
 file = "kubejs/server_scripts/glowstone.js"
-hash = "95b8b6d6dd0fea6fa5ca83994d97de4d5d54b9aada4b3a3d08c2410e73bd5f98"
+hash = "9893308999454b70c3a25fd7e65595cb67751cc9520ae9db120886422f0fabb0"
 
 [[files]]
 file = "kubejs/server_scripts/goo.js"
@@ -1243,7 +1247,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "8c952c6acd1db3f74a110db70514a4f8bfb1fcabf37ad2eb74b074b7cbfb9ae7"
+hash = "2541db65a7c1f5c33d3c42a667c8de38ad2f6181a6cf35c93e1f2dd45a1b0b0b"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

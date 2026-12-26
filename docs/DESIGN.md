@@ -90,9 +90,10 @@ only meant to last until the condenser. That route shouldn't need the Nether or 
   into each other. A zombified piglin farm is an accepted early source of all of them.
 - **Obsidian** crafts from a lava bucket and a water bucket. It isn't a machine because the Industrial Chiller is
   already the FE upgrade.
-- **Glowstone** crafts from a gold ingot and 3 redstone, because ProjectFE needs about 12 dust and a bad Nether spawn
-  made that trip painful. Glow ink sacs were too annoying. Any recipe has to cost at least the dust's 384 EMC.
-- **Redstone** crafts 18 at a time, as 2 blocks, from a copper ingot and 3 glowstone dust, mirroring the glowstone recipe.
+- **Glowstone** comes from redstone left in sunlight for a minute, one dust in six, because ProjectFE needs about 12
+  dust and a bad Nether spawn made that trip painful. Glow ink sacs were too annoying, and a crafting recipe felt
+  mechanical. Any route has to cost at least the dust's 384 EMC.
+- **Redstone** comes from glowstone dust left in total darkness for a minute, 6 a dust, mirroring it.
 
 Rejuvenation Catalysts automate ore later. They restore worldgen features, never structures or block entities. Large Ore
 Deposits and Advanced Finders were removed; a better scanner, such as Scannable, may come later.
