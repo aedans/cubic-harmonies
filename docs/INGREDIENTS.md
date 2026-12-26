@@ -36,7 +36,9 @@ everything in this table.
 
 Alloys are made from one of each metal in Oritech's Foundry, or from four of each in a crafting grid
 (`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name the two
-ingredients.
+ingredients. The Foundry pours each alloy as two molten metal (`startup_scripts/molten_metals.js`). Dropped in water,
+each has a 50% chance to become an ingot, and two craft into one; the Industrial Chiller always makes one, in 100 mB of
+creosote. Molten Modularium makes 8.
 
 ## Hand, machine, bulk
 
@@ -96,7 +98,7 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Nickel Ingot | Nickel ore, smelted |
 | Silicon | Raw Silicon (quartz dust and sand), smelted |
 | Steel Ingot | Iron and Coal Coke; Railcraft's Blast Furnace: iron, with fuel |
-| Electrum Ingot | Blazegold and Redstone Ingots |
+| Electrum Ingot | Blazegold and Luminessence |
 | Carbon Fibre Strands | Centrifuge: coal dust |
 | Magnetic Coil | 3 steel, 6 nickel for 4; Assembler: steel, 2 nickel, copper for 6 |
 | Motor | Assembler: steel, nickel, 2 Magnetic Coils |
@@ -167,7 +169,7 @@ steel replace Railcraft's.
 
 | Item | Made from |
 | --- | --- |
-| Coal Coke | Coke Oven: coal (makes creosote too) |
+| Coal Coke | Coke Oven: coal (makes creosote too, which quenches molten metal) |
 | Wooden Tie | 3 from 3 wooden slabs and a bucket of creosote, which a Coke Oven makes from 4 logs |
 | Iron and Steel Plate | Rolling Machine: 4 ingots |
 | Steel Nugget | 1 steel ingot for 9 |
