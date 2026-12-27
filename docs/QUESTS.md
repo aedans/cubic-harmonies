@@ -243,8 +243,8 @@ Battery boxes don't share charge with each other, so to move FE, move the batter
 Machines hold only a couple of ticks of FE, far less than they used to, so one stops as soon as nothing feeds it. 
 A battery box next to it keeps it running at full speed.
 Put two battery boxes on a machine and one drains while the other waits, as long as one battery's FE/t covers the machine by itself.
-A battery box splits its FE evenly between the machines next to it. Sneak and right-click it with an empty hand to choose which sides get FE first, or last.
-Aim at the edge of a face for the side next to it, or a corner for the back.
+A battery box splits its FE evenly between the machines next to it. Right-click it to choose which sides get FE first, or last, and to set the most FE/t it gives.
+With a limit on its FE/t, a battery box keeps a machine going on a little: the machine saves up and works in bursts. A transmutation table pays all at once, so on a box with a limit it can't buy anything that costs more than that.
 Battery boxes only take batteries.
 To charge anything else that holds FE, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory, or put the item in oritech's charger with a battery box next to it.
 
@@ -262,8 +262,10 @@ Items: Networked Stock Sensor Pipe
 
 A redstone signal stops a battery box giving FE, but it still charges. A comparator reads how charged it is.
 A stock sensor pipe gives a signal when there's enough of an item in its network, or in the container it faces.
-Put one next to the battery box powering an energy condenser to stop it once you have enough.
+Put one next to the battery box powering an energy condenser to stop it once you have enough. A comparator reads how close it is to that amount.
 Counting costs no FE, and works without any for a container. A network without FE keeps the total it had, so don't let its sensor switch off the battery box powering it.
+A redstone signal stops stocking, provider, matching and storage pipes too, and lights red bands on them. When FE runs low, stop the stocking pipes filling machines with full batteries, so they go where they matter. A stopped provider pipe keeps its container in reserve. A stock sensor pipe doesn't stop the pipes right next to it.
+Analog redstone gates compare and remember signal strengths, so a battery box's charge can decide what runs. Set an analog lever to a charge level, and a comparator can stop one battery box while another is at or below it. An analog cell can hold that signal until the charge reaches a higher level, so nothing flickers.
 
 ### Enderic Laser
 

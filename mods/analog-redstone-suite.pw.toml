@@ -1,0 +1,13 @@
+name = "Analog Redstone Suite"
+filename = "arss-neoforge-0.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "187b7b10d22f8cbc1b0a7580c342d35c198e7bf4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6862746
+project-id = 652011

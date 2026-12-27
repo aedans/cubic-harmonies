@@ -28,3 +28,14 @@ const stockSensor = (strip: ReturnType<typeof ramp>): Texture => (x, y) => {
 }
 export const stockSensorPipe = stockSensor(ramp('#3D0A0A', '#6B1410'))
 export const stockSensorPipeOn = stockSensor(ramp('#E0261A', '#FF9A84'))
+
+// Drawn over a Classic Pipes logistics pipe that a redstone signal stops: a lit redstone band across each arm at both
+// ends, the sensor's lit red with darker corners, leaving the pipe's own arrows between them. Only the arms show it,
+// so the middle is clear.
+const BAND = ramp('#6B1410', '#E0261A')
+export const stoppedPipeOverlay: Texture = (x, y) => {
+  const across = Math.min(x, SIZE - 1 - x), down = Math.min(y, SIZE - 1 - y)
+  // Along an arm, how far from the block's edge; and across it, how far from the arm's side
+  const [along, side] = across < HALF_WIDTH ? [across, down - HALF_WIDTH] : down < HALF_WIDTH ? [down, across - HALF_WIDTH] : [-1, -1]
+  return (along === 0 || along === HALF_WIDTH - 1) && side >= 0 ? shade(BAND, side === 0 ? 0 : 1) : undefined
+}

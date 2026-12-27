@@ -87,6 +87,8 @@ global.duplicates = [
   // dispenser drops items, places and scoops fluids with buckets, and bone meals, shears
   // and bottles for free.
   'minecraft:dispenser',
+  // Analog Redstone Suite's Precise Dispenser, which shoots items for free like a dispenser
+  'arss:analog_dispenser',
   // The same machines. Classic Pipes' Flint Pipe dispenses whatever reaches its open end, for only
   // the FE of moving it through the pipe.
   'classicpipes:flint_pipe',

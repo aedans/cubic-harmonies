@@ -141,14 +141,30 @@ feeds nearly all of them. A machine beside The Cube needs a box between them to 
 
 - A redstone signal stops a Battery Box giving FE. It still charges. A comparator reads its charge.
 - The Stock Sensor Pipe gives a signal while there's enough of an item, in the whole network or the container it faces.
-  It has an amount to turn on at and a lower one to turn off below, so it doesn't flicker. Counting is
+  It has an amount to turn on at and a lower one to turn off below, so it doesn't flicker. A comparator reads how close
+  the stock is to the first, for comparing two stocks. Counting is
   free: one container is no more than a comparator reads, and a network's pipes already paid to check theirs. Those stop
   checking without FE, so a sensor counting the network shouldn't switch off the box that powers it.
 - A Battery Box fills sides set to go first before the rest, and sides set last get what's left. Everything else that
-  gives FE, The Cube included, splits it evenly. There's no screen: sneak and use an empty hand, and where it's aimed on the face picks the side, so sides covered
-  by machines can be reached. That was how a battery came out, so an empty hand now takes it without sneaking.
-- Rejected: a power switch block, since a row of them would be an FE cable, and redstone on Stocking Pipes, which
-  switching the box already covers.
+  gives FE, The Cube included, splits it evenly.
+- A Battery Box can have a limit on the FE/t it gives, so a machine can be kept running on a little. It's one number for
+  the whole box: a machine that needs its own can have its own box. It's in FE/t and not a share of the battery's trace
+  width, so a better battery doesn't change it. Redstone strength doesn't set it, since a step on a full battery would be
+  67 FE/t, more than The Cube makes, and any signal already stops the box.
+- These are on the box's screen, with the battery. Before the limit there was no screen, and sneaking set a side's
+  priority. Sneaking with an empty hand takes the battery again, as Battery Box had it.
+- Analog Redstone Suite does logic on signal strength, so a box's charge can be compared to a set level, and an Analog
+  Cell holds a signal between two levels. Its gates are free, since they only decide where FE goes. Resonant Gates
+  carry redstone any distance, but never FE. Its Precise Dispenser is removed, like every dispenser.
+- A redstone signal stops a Stocking Pipe stocking, a Provider Pipe offering its container, and a Matching Pipe taking
+  what's sorted to it. A Storage Pipe does neither. Switching the box doesn't cover them: the pipes stocking a machine
+  usually run on another box, so a stopped machine still took full batteries that were needed elsewhere when FE was
+  short. Checking the signal is free, like the gates. A stopped pipe shows red bands, even without FE or a container, and
+  Jade says it's stopped. The bands are drawn over Classic
+  Pipes' textures, which are CC BY-NC-SA, rather than copying them.
+- A Stock Sensor Pipe's signal doesn't stop the pipes beside it. It sits in the network among them, so it stopped the
+  Provider Pipe it counted through as soon as it turned on.
+- Rejected: a power switch block, since a row of them would be an FE cable.
 
 ### Packaging
 

@@ -1,5 +1,6 @@
 // Draws the still textures: the pack's harmonics and storage blocks, and Cube Tweaks' pipe, Orest
-// plants and Rangefinders, whose repo sits next to this one. Run from anywhere with: node tools/textures/main.ts
+// plants and Rangefinders, whose repo sits next to this one. Run from the pack with: nix develop -c node tools/textures/main.ts
+// The flake pins Node, since its zlib decides the PNGs' bytes.
 // Then run `packwiz refresh`, since the pack's index holds a hash of every file.
 import { writeFileSync } from 'node:fs'
 import { COLOURS } from '../cube-texture/index.ts'
@@ -7,7 +8,7 @@ import { png } from '../png/index.ts'
 import { coils } from './coils.ts'
 import { netherOreLeaves, netherOreSapling, oreLeaves, oreSapling } from './orest.ts'
 import { chain, corners, cross, crossed, dipole, monopole, noise, plane, ringed } from './orbs.ts'
-import { quartzPipe, stockSensorPipe, stockSensorPipeOn } from './pipes.ts'
+import { quartzPipe, stockSensorPipe, stockSensorPipeOn, stoppedPipeOverlay } from './pipes.ts'
 import { netherOrestRangefinder, orestRangefinder, tunerBottom, tunerSide, tunerTop } from './rangefinders.ts'
 import { resonator } from './resonators.ts'
 import { blazePowder, enderPearls, woodenTies } from './storage.ts'
@@ -64,6 +65,7 @@ const tweaks: Record<string, Texture> = {
   'block/quartz_pipe': quartzPipe,
   'block/stock_sensor_pipe': stockSensorPipe,
   'block/stock_sensor_pipe_on': stockSensorPipeOn,
+  'block/stopped_pipe_overlay': stoppedPipeOverlay,
   'block/ore_leaves': oreLeaves,
   'block/nether_ore_leaves': netherOreLeaves,
   'block/ore_sapling': oreSapling,

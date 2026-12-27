@@ -133,7 +133,7 @@ ticks of a Cube's peak, 4,300 FE (its own 50 FE/t and every resonator burning, 1
 `Buffers` holds the numbers. A Battery Box pushes up to 1,000 FE/t into each block beside it (a full battery's trace
 width), so it keeps any block here running at full speed that draws no more than that. A Battery Box, The Cube and its
 resonators split their FE evenly between the blocks beside them that still take FE, and full blocks get no share
-(cube-tweaks `EvenSplit`). Players can set a Battery Box's sides to get FE first or last.
+(cube-tweaks `EvenSplit`). Players can set a Battery Box's sides to get FE first or last, and the most FE/t it gives.
 
 | Block | Buffer | The most it draws in a tick | Set in |
 |---|---|---|---|

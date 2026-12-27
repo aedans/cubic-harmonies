@@ -58,6 +58,7 @@
         default = pkgs.mkShell {
           packages = [
             pkgs.packwiz # modpack manager
+            pkgs.nodejs # runs tools/, so textures come out byte for byte the same on every machine
           ];
         };
       });

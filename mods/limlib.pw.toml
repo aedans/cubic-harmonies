@@ -1,0 +1,13 @@
+name = "LimLib"
+filename = "lim_lib-neoforge-0.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8dc4e1c11f968e6d8d07f9503ea9a33bf6d3d7f1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6862741
+project-id = 687343
