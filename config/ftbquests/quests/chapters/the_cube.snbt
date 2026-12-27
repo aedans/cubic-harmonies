@@ -98,15 +98,8 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["1CBE000000000011"]
-			id: "1CBE000000000012"
-			tasks: [{ id: "1CBE000000001201", item: { count: 1, id: "extendedcrafting:basic_table" }, type: "item" }]
-			x: 4.0d
-			y: 2.5d
-		}
-		{
 			dependencies: [
-				"1CBE000000000012"
+				"1CBE000000000011"
 				"1CBE000000000025"
 			]
 			id: "1CBE000000000013"
@@ -167,6 +160,7 @@
 			dependencies: [
 				"1CBE000000000014"
 				"1CBE000000000017"
+				"1CBE000000000025"
 			]
 			id: "1CBE000000000041"
 			tasks: [{ id: "1CBE000000004101", item: { count: 1, id: "oritech:deep_drill_block" }, type: "item" }]

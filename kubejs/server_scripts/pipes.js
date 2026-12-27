@@ -6,6 +6,9 @@
 // are removed, and so is the Flint Pipe (no_duplicates.js).
 //
 // The Request Pipe's part is an ender pearl, and the Recipe Pipe's is the Basic Auto Table.
+//
+// Oritech's Assembler also makes Strengthened Glass: 2 glass, a quartz and one of the hand
+// recipe's metals (data/railcraft/recipe) make 6, as many as by hand, without its water bucket.
 
 const PIPE_GLASS = '#railcraft:strengthened_glass'
 const HONEYCOMB = 'minecraft:honeycomb'
@@ -40,6 +43,8 @@ const NETWORKED_UPGRADES = [
   { id: 'classicpipes:recipe_pipe', part: 'extendedcrafting:basic_auto_table' },
 ]
 
+const STRENGTHENED_GLASS_METALS = ['iron', 'tin', 'nickel', 'invar', 'brass']
+
 const assemblerIngredient = ingredient =>
   ingredient.startsWith('#') ? { tag: ingredient.substring(1) } : { item: ingredient }
 
@@ -50,6 +55,15 @@ ServerEvents.recipes(event => {
     event.remove({ output: upgrade.id })
     event.shaped(Item.of(upgrade.id, 8), ['OOO', 'OPO', 'OOO'], { O: '#classicpipes:pipes/networked', P: upgrade.part })
       .id(`cube:pipes/${upgrade.id.split(':')[1]}`)
+  })
+
+  STRENGTHENED_GLASS_METALS.forEach(metal => {
+    event.custom({
+      type: 'oritech:assembler',
+      ingredients: [{ tag: 'c:glass_blocks' }, { tag: 'c:glass_blocks' }, { item: 'minecraft:quartz' }, { tag: `c:ingots/${metal}` }],
+      results: [{ id: 'railcraft:white_strengthened_glass', count: 6 }],
+      time: 48,
+    }).id(`cube:assembler/strengthened_glass_${metal}`)
   })
 
   BASE_PIPES.forEach(pipe => {

@@ -29,13 +29,14 @@ ServerEvents.recipes(event => {
 
   // Just Dire Things' Tier 2 machines were made from their removed Tier 1s, so each takes its
   // Tier 1's recipe instead: Ferricore (Blazegold for the Swapper) and lapis around the
-  // block it's built on, with a diamond, Eye of Ender or redstone on top. The Placer,
-  // Clicker and Fluid Placer take a piston in place of the removed dispenser, and the
-  // Dropper an observer in place of the removed dropper.
+  // block it's built on, with a diamond, Eye of Ender, Ender Pearl or redstone on top. The
+  // Clicker takes an Ender Pearl in place of the Eye, without its blaze powder, so it comes
+  // before the Nether. The Placer, Clicker and Fluid Placer take a piston in place of the
+  // removed dispenser, and the Dropper an observer in place of the removed dropper.
   const JDT_MACHINES = [
     { tier2: 'blockplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:piston' },
     { tier2: 'blockbreakert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:observer' },
-    { tier2: 'clickert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:piston' },
+    { tier2: 'clickert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_pearl', core: 'minecraft:piston' },
     { tier2: 'fluidplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:bucket', core: 'minecraft:piston' },
     { tier2: 'blockswappert2', metal: 'justdirethings:blazegold_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
     { tier2: 'sensort2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
@@ -92,6 +93,25 @@ ServerEvents.recipes(event => {
   event.remove({ id: /^sophisticatedstorage:.*_from_vanilla_(chest|barrel)$/ })
   event.replaceInput({}, 'minecraft:chest', 'sophisticatedstorage:chest')
   event.replaceInput({}, 'minecraft:barrel', 'sophisticatedstorage:barrel')
+
+  // Sophisticated Storage's chest takes the vanilla chest's ring of planks, without the lever in
+  // the middle. Its recipes have their own types, so this rewrites their JSON and adds it back
+  // under the same id.
+  const leverless = []
+  event.forEachRecipe({ mod: 'sophisticatedstorage', output: 'sophisticatedstorage:chest' }, recipe => {
+    const json = JSON.parse(String(recipe.json.toString()))
+    if (!json.key || !json.pattern) return
+    const symbols = Object.keys(json.key)
+    const lever = symbols.find(symbol => json.key[symbol].item == 'minecraft:lever')
+    if (lever == null) return
+    delete json.key[lever]
+    json.pattern = json.pattern.map(row => row.split(lever).join(' '))
+    leverless.push({ id: String(recipe.getId()), json: json })
+  })
+  leverless.forEach(recipe => {
+    event.remove({ id: recipe.id })
+    event.custom(recipe.json).id(recipe.id)
+  })
 })
 
 // Recipes that take any wooden chest or barrel take only Sophisticated Storage's. It leaves its

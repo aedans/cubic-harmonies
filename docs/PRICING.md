@@ -131,7 +131,9 @@ Oritech's Schrödinger's Safe. Every other block holds two ticks of the most it 
 something feeds it, and a block that spends a whole job in one tick holds two jobs. A block that passes FE on holds two
 ticks of a Cube's peak, 4,300 FE (its own 50 FE/t and every resonator burning, 100 + 400 + 1,600). cube-tweaks
 `Buffers` holds the numbers. A Battery Box pushes up to 1,000 FE/t into each block beside it (a full battery's trace
-width), so it keeps any block here running at full speed that draws no more than that.
+width), so it keeps any block here running at full speed that draws no more than that. A Battery Box, The Cube and its
+resonators split their FE evenly between the blocks beside them that still take FE, and full blocks get no share
+(cube-tweaks `EvenSplit`).
 
 | Block | Buffer | The most it draws in a tick | Set in |
 |---|---|---|---|

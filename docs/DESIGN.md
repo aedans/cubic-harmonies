@@ -8,7 +8,9 @@ What the pack is going for, and the decisions behind it. Prices are in `PRICING.
 - **One Cube.** The pack is about spending one Cube's FE well, in a factory the player designs. The Cube is the only FE
   source, and only its own harmonics add to it, so FE scarcity is the main balance lever. Anything that makes FE, moves
   it freely or skips an FE cost undercuts the pack. FE reaches machines only from an adjacent Cube, a battery or
-  Oritech's Enderic Laser.
+  Oritech's Enderic Laser. A carried Cube powers the items in its player's inventory at the same 50 FE/t, holding 5,000
+  FE so the Philosopher's Stone can pay for a mob randomize or a batch of world transmutations at once. It's still the
+  one Cube, and carried it emits no harmonics.
 - **Challenges, not scarcity.** The pack is already broken on purpose, so a challenge has to stay hard for a player
   with plenty of everything. Put the difficulty in what it asks for (structures, puzzles, systems that work together),
   never in waiting or in switching off conveniences. Ore saplings once refused bone meal, and it was only annoying.
@@ -94,6 +96,9 @@ only meant to last until the condenser. That route shouldn't need the Nether or 
   Covalence Dust and redstone around a diamond. Ways to get glowstone early were tried and dropped: glow ink sacs were
   annoying, crafting it felt mechanical, and leaving redstone in sunlight wasn't convincing either.
 - **Redstone** needs no route of its own, since it has surface boulders.
+- **Honeycomb**, which the first networked pipes take, drops from a bee nest broken without Silk Touch: one, two from
+  half full and three from full (`data/minecraft/loot_table/blocks/bee_nest.json`), so the first needs no shears or
+  waiting. Bees still make the bulk.
 
 Rejuvenation Catalysts automate ore later. They restore worldgen features, never structures or block entities. Large Ore
 Deposits and Advanced Finders were removed; a better scanner, such as Scannable, may come later.
@@ -112,12 +117,17 @@ package), and fork it only if the patches start fighting its design.
   join each other, so one line of them can power several groups. Fluid pipes form their own groups.
 - The group pays for travel, extraction, routing, requests and crafts. Without FE it stops. Hoppers and machines may
   push into pipes, since the group pays. Billing individual payers per item was too complex.
+- A group that runs dry restarts only once it has a second's spending stored, so a short supply runs it in bursts.
+  Restarting at any FE stopped and started pipes every tick, and items flickered back and forth.
 - Items are billed per stack in a pipe per tick, whatever the stack's size, because that's what costs lag. Faster pipes
   cost less and full stacks pay off. Fluid is billed per bucket per pipe.
 - Base pipes are Strengthened Glass between two blocks of the pipe's material (`server_scripts/pipes.js`). Fluid,
   advanced, inverted and networked variants keep Classic Pipes' upgrade recipes.
 - Networked pipes come early, with no simpler pull pipe before them: comparator control overshoots because it ignores
   items in transit, and counting those is already a logistics network.
+- Requests time out after 10 minutes without a delivery (Classic Pipes' 20), enough for three of the slowest crafts in
+  a row. Longer crafts should be stocked in parts, which the Autocrafting quest says, so there's no screen for watching
+  or cancelling requests.
 - Charge Labels filter batteries by charge: Full, Partial, Empty, Not Empty and Not Full.
 - The Flint Pipe is removed: it's a dispenser for only pipe FE.
 
@@ -136,8 +146,8 @@ hot, since a portal would put one beside any base.
 
 - Going far is a bonus, never a requirement. The Foundry pours two molten metal a craft. Water cools it anywhere but
   loses half, so a craft makes one ingot on average, and the Chiller loses none, which doubles every alloy for less
-  FE than the Foundry took, so it pays even at the hub. Two molten metal also craft into one ingot, the water's
-  average without the luck, so an Auto Table automates the lossy route.
+  FE than the Foundry took, so it pays even at the hub. Two molten metal also craft with a water bucket into one
+  ingot, the water's average without the luck, so an Auto Table automates the lossy route.
 - Sites should trade both ways, with each other and not only with the hub: molten metal goes from the Foundry to the
   Chiller, and the Chiller's Luminessence into the Foundry's electrum.
 - Bulk recipes do this, so trains keep running. A part needed a few times fits in a backpack.

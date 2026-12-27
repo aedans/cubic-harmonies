@@ -9,6 +9,7 @@ ItemEvents.modifyTooltips(event => {
 
   event.add(global.theCube.id, [
     Text.gray(`Makes ${global.theCube.fePerTick} FE/t out of every face, and harmonics for coils nearby`),
+    Text.gray(`Carried, makes ${global.theCube.fePerTick} FE/t into your FE items and holds 5,000 for the Philosopher's Stone`),
   ])
 
   event.add(dipoles.coilId, [

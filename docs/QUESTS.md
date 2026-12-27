@@ -92,20 +92,14 @@ Nine blocks of almost anything compress into one, and compressed blocks compress
 Level 1 takes a crafting table, and levels 2 to 5 take extended crafting's basic, advanced, elite and ultimate tables.
 Levels 6 to 8 need the ultimate table and the compressor.
 
-### Crafting Tables
-
-Requirements: Compression
-Items: Basic Table
-
-Extended crafting's tables are crafting tables with bigger grids: 3x3 for the basic table, then 5x5, 7x7 and 9x9 for the ultimate table.
-A table's recipes only work in a table of that tier, not a bigger one.
-
 ### Bigger Tables
 
-Requirements: Crafting Tables, Enderic Laser
+Requirements: Compression, Enderic Laser
 Items: Advanced Table, (Optional) Elite Table, (Optional) Ultimate Table
 
+Extended crafting's tables are crafting tables with bigger grids: 3x3 for the basic table, then 5x5, 7x7 and 9x9 for the ultimate table.
 Each table is crafted in the grid of the one below it.
+A table's recipes only work in a table of that tier, not a bigger one.
 Bigger tables enable further compression and craft the coils that collect The Cube's harmonics.
 
 ### Goo
@@ -122,7 +116,7 @@ A clicker can revive it.
 
 ### Bedrock Extractor
 
-Requirements: Goo, Tin and Zinc
+Requirements: Goo, Tin and Zinc, Enderic Laser
 Items: Bedrock Extractor
 
 The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out.
@@ -138,7 +132,7 @@ These machines take bulk materials, so automate goo, steel and alloys before bui
 The foundry makes alloys from one of each ingredient instead of four.
 The assembler makes most parts, and more goo and machines, for about a quarter of what crafting takes.
 The foundry runs twice as fast on an eighth of the FE in deserts, badlands and savannas, and the industrial chiller does in cold biomes.
-The foundry pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft into one ingot, which an auto table can automate. The industrial chiller quenches it in creosote without losing any, for less FE than the foundry took.
+The foundry pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft with a water bucket into one ingot, which an auto table can automate. The industrial chiller quenches it in creosote without losing any, for less FE than the foundry took.
 
 ### Just Dire Things Machines
 
@@ -214,6 +208,8 @@ The crafter has been removed, so autocrafting is done with Extended Crafting's a
 An auto table pulls ingredients from a chest on top of it, once you save the recipe in one of its recipe slots.
 Put a double chest on the table and the recipe pipe beside the table, under the other half of the chest.
 Send the ingredients up into the chest, and take the result from the table.
+Requests give up after 10 minutes without a delivery.
+For slow crafts, or ones with many steps, keep the parts in stock with active stocking pipes instead of crafting everything on demand.
 
 ### Packaging
 

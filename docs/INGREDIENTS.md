@@ -37,8 +37,8 @@ everything in this table.
 Alloys are made from one of each metal in Oritech's Foundry, or from four of each in a crafting grid
 (`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name the two
 ingredients. The Foundry pours each alloy as two molten metal (`startup_scripts/molten_metals.js`). Dropped in water,
-each has a 50% chance to become an ingot, and two craft into one; the Industrial Chiller always makes one, in 100 mB of
-creosote. Molten Modularium makes 8.
+each has a 50% chance to become an ingot, and two craft with a water bucket into one; the Industrial Chiller always
+makes one, in 100 mB of creosote. Molten Modularium makes 8.
 
 ## Hand, machine, bulk
 
@@ -124,7 +124,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | --- | --- |
 | Low Covalence Dust | 8 cobblestone and charcoal |
 | Medium Covalence Dust | Iron and redstone |
-| High Covalence Dust | Diamond and coal |
+| High Covalence Dust | Diamond or emerald and coal |
 | Alchemical Coal, Mobius and Aeternalis Fuel | 4 of the fuel below, with the Philosopher's Stone |
 | Iron Band | 8 iron and a lava bucket |
 | Nova Catalyst | TNT and Mobius Fuel |
@@ -132,7 +132,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
 | Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
 | Swiftwolf's Rending Gale | Red Matter in place of Dark Matter |
-| Philosopher's Stone | A diamond, 2 redstone and 2 of each Covalence Dust |
+| Philosopher's Stone | A diamond or emerald, 2 redstone and 2 of each Covalence Dust |
 | Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
 | Energy Condenser Mk2 | 7 level-2 obsidian and a Red Matter around the Mk1 |
 | Energy Collector Mk1 | Luminessence Blocks in place of glowstone |
@@ -194,7 +194,8 @@ steel replace Railcraft's.
 
 Each base pipe is 2 blocks of its material around a Strengthened Glass (Railcraft), and makes 2; Oritech's
 Assembler makes 8 from the same. Classic Pipes' upgrade recipes stay, making 8 pipes of another kind from 8 pipes and a
-part: fluid pipes take a honeycomb, and the other networked pipes their own part.
+part: fluid pipes take a honeycomb, and the other networked pipes their own part. Strengthened Glass takes 6 glass, a
+metal, a quartz and a water bucket for 6 by hand; the Assembler makes 6 from 2 glass, the quartz and the metal.
 
 | Item | Made from |
 | --- | --- |
@@ -222,6 +223,7 @@ part: fluid pipes take a honeycomb, and the other networked pipes their own part
 | Item | Made from |
 | --- | --- |
 | Backpack Upgrade Base | 4 string, 4 iron, leather |
+| Chest | 8 planks, without the lever |
 | Storage Upgrade Base | 4 iron, 5 planks |
 
 ## Modular Machinery Reborn

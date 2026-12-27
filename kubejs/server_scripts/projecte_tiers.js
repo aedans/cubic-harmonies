@@ -3,7 +3,8 @@
 // Red Matter and the tier below as before. Collectors take Luminessence Blocks
 // (luminessence.js), Relays obsidian. The Energy Condenser Mk2 takes level-2 obsidian and one Red
 // Matter around the Mk1, in place of four blocks each of Dark and Red Matter, so its bulk is one
-// material.
+// material. The Dark Matter Pedestal is likewise one Dark Matter on obsidian, in place of four
+// Red Matter and five Dark Matter Blocks.
 
 // Each tier's recipe, the block it's built from, and the tier and matter it upgrades
 const PROJECTE_TIERS = [
@@ -20,6 +21,12 @@ ServerEvents.recipes(event => {
     M: 'projecte:red_matter',
     C: 'projecte:condenser_mk1',
   }).id('projecte:condenser_mk2')
+
+  event.remove({ id: 'projecte:dm_pedestal' })
+  event.shaped('projecte:dm_pedestal', ['ODO', ' O ', 'OOO'], {
+    O: 'minecraft:obsidian',
+    D: 'projecte:dark_matter',
+  }).id('projecte:dm_pedestal')
 
   PROJECTE_TIERS.forEach(tier => {
     event.remove({ id: `projecte:${tier.id}` })

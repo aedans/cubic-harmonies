@@ -14,8 +14,8 @@
 // each machine takes about 540.
 //
 // The Foundry pours molten metal, two for each craft (startup_scripts/molten_metals.js). In water half
-// of it is lost, so a craft makes one ingot on average, and two craft into one ingot, which an Auto Table
-// automates. Oritech's Industrial Chiller loses none, so it
+// of it is lost, so a craft makes one ingot on average, and two craft with a water bucket into one ingot,
+// which an Auto Table automates. Oritech's Industrial Chiller loses none, so it
 // doubles every alloy, for FE and Railcraft's creosote. The Foundry spends an eighth of its FE in hot
 // biomes and the Chiller in cold ones (cube-tweaks), so the molten metal is worth carrying between them,
 // and electrum takes the Chiller's Luminessence (luminessence.js) the other way. Creosote rather than
@@ -122,7 +122,7 @@ ServerEvents.recipes(event => {
       results: [{ id: alloy.id, count: count }],
       time: QUENCH_TICKS,
     }).id(`cube:cooler/${name}`)
-    event.shapeless(Item.of(alloy.id, count), [moltenOf(alloy.id), moltenOf(alloy.id)]).id(`cube:cool/${name}`)
+    event.shapeless(Item.of(alloy.id, count), [moltenOf(alloy.id), moltenOf(alloy.id), 'minecraft:water_bucket']).id(`cube:cool/${name}`)
   })
 })
 

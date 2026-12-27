@@ -26,7 +26,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "a8e0537e74689562891b92a88f355f4628b4aca948533dd18cf06d8854a5884a"
+hash = "b42d8e9b613610c4504700497dd0959a81c367b99fdf9e664710f6b0459c851d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -34,7 +34,11 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "55bdb90538c1910b0a15457ff2bb8ec8b9340df8338fd2dc510425496acd5578"
+hash = "40df3cf8b843d20b94ffb06d20add6c53b881b6e3f7faeeb72fbc8e62128685d"
+
+[[files]]
+file = "config/iris.properties"
+hash = "e728beb285fdb5ba8d28c9ebacda522e627b7b569f680f830478e0d349149971"
 
 [[files]]
 file = "config/jade/plugins.json"
@@ -490,7 +494,7 @@ hash = "f51c910d76ed36049fe3b7ced91b9b1afc2781a1a9428690a13c64470a782980"
 
 [[files]]
 file = "kubejs/client_scripts/molten_metals.js"
-hash = "1cb50ee0634423ec7528f59dbbd79a0b9daeaced185cea2c958a5b6eb7238d3d"
+hash = "54195fa8f1b14b394421fe060001e9d1733c9fb484f8e232531e70031792bb57"
 
 [[files]]
 file = "kubejs/client_scripts/no_duplicates.js"
@@ -526,11 +530,15 @@ hash = "cf66a74deb80700c908851f68730ad50549149805f9cd39b33f238305385c885"
 
 [[files]]
 file = "kubejs/client_scripts/the_cube_harmonics.js"
-hash = "d330089ea2160364b3eb009ee55ef9f0cc6d8085ad987b145b699951fe721f2f"
+hash = "85fc86e2f2076a5748c8ac5a66d7f1786209ecdb2f136d58cb518f7c875794b3"
 
 [[files]]
 file = "kubejs/client_scripts/unobtainable.js"
 hash = "f73183117efae33e8f64506d2e1471d7696e5d121d15ea5aea0461400102df85"
+
+[[files]]
+file = "kubejs/client_scripts/world_info.js"
+hash = "09b18249e9aaf5b7720d16bdb61133297df79901d4a97033b905a2eaefc215bd"
 
 [[files]]
 file = "kubejs/data/cube/advancement/quests/soul_stealer_book.json"
@@ -565,6 +573,10 @@ file = "kubejs/data/cube/pe_world_transmutations/stone.json"
 hash = "13ab3811138b89ad09a623b211681df239236b5a6be15bbebb2317f1a0336827"
 
 [[files]]
+file = "kubejs/data/cube/recipe/high_covalence_dust_from_emerald.json"
+hash = "575d466f0dcbdae468a368f8c655d3b66e0fa3d6a2815d16788bcaade420b94f"
+
+[[files]]
 file = "kubejs/data/cube/recipe/obsidian_from_buckets.json"
 hash = "8ae2b6d384df8b966b60048bd26d4d832ea689687e6c73607924e759aa8db047"
 
@@ -587,6 +599,10 @@ hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
 [[files]]
 file = "kubejs/data/minecraft/loot_table/blocks/barrel.json"
 hash = "21f9a840c6df88d3f981f37c8adbfec3f0a2df62a3bde8d150c6e069408cb094"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/bee_nest.json"
+hash = "9f1c54ca8524ba161f0f449a57a5c70cbf2c169a00981c5e771facb25838f651"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/blocks/chest.json"
@@ -930,7 +946,7 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "fcd6283ad18d3b574839398068ea89e0f83cea53cbdbbb7ed92b13c6d86b25f7"
+hash = "3a9611436803d3907bb43b12eea7488b087d93f1dc381db77f25e6a3f501f318"
 
 [[files]]
 file = "kubejs/server_scripts/auto_tables.js"
@@ -990,7 +1006,7 @@ hash = "526ff75aa859c160a8f03ee83bdef82c1dafd9eb432d51e1f24a61c614de6d50"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "56ce4ae5a8436affeae82fce6d3ff2ec1ccaf42416f1547fa3b8d9ab2ef62d32"
+hash = "172e37ac07fadc6786fcc59bfc92c5188954f3b568d3cd06be154a24cafef8e5"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
@@ -1022,11 +1038,11 @@ hash = "6ab80607c3ab7d62351293c31e5607092224901a8e126771619987f8df29c7c0"
 
 [[files]]
 file = "kubejs/server_scripts/philosophers_stone.js"
-hash = "451227be467f446c9c10e80a2994105125ccfe15d8a72e327db226dc9cc2bed4"
+hash = "52d4fe3784e8ec5e9b4b7be166a39b3e7f6823eb0262540319fd1bde18f39520"
 
 [[files]]
 file = "kubejs/server_scripts/pipes.js"
-hash = "178fb19bfedecc007f8b0df0a1dbb01069c5a713e78895ab33ac280fdbe9f3d0"
+hash = "81ecfd7ec708f588eb4f8299ea6337df91dbb493c484b9bd1f609f572caf8dbd"
 
 [[files]]
 file = "kubejs/server_scripts/projecte_tiers.js"
@@ -1091,6 +1107,10 @@ hash = "590e164bc565a1e50e502552e03295562bcba062e4b22461f86f582437aaff9b"
 [[files]]
 file = "kubejs/server_scripts/unobtainable.js"
 hash = "d24b877913675406f6768f98ba5968053f757aef7d6a7c1dd9e002f72575dcf3"
+
+[[files]]
+file = "kubejs/server_scripts/wooden_chests.js"
+hash = "0ff18a26cde55ec82ddec7da6a9d17cb122473b3fa977c4d4f9145d6c25236cc"
 
 [[files]]
 file = "kubejs/server_scripts/wool_to_string.js"
@@ -1243,7 +1263,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "4281bcd4aae1e906634c7aa9ec25dc08f6b944178cfef110cfac14f52ba4a021"
+hash = "c760386064887c10201054939a2bbe8d8ea4c610cc8fe27a597245bea0598047"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
