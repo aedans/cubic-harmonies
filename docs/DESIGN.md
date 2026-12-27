@@ -115,6 +115,9 @@ package), and fork it only if the patches start fighting its design.
 
 - Connected pipes form a group, powered by any Quartz Pipe touching it. Quartz Pipes carry power and never items, and
   join each other, so one line of them can power several groups. Fluid pipes form their own groups.
+- A group's Quartz Pipes share one small FE buffer, about a second of what it spends however many there are, so a line
+  is neither a battery nor an FE cable. Battery Boxes and The Cube fill it like a machine, so it gets its even share and
+  a box's side priority works on it. Drawing straight from the box left pipes with whatever machines didn't take.
 - The group pays for travel, extraction, routing, requests and crafts. Without FE it stops. Hoppers and machines may
   push into pipes, since the group pays. Billing individual payers per item was too complex.
 - A group that runs dry restarts only once it has a second's spending stored, so a short supply runs it in bursts.
@@ -130,6 +133,22 @@ package), and fork it only if the patches start fighting its design.
   or cancelling requests.
 - Charge Labels filter batteries by charge: Full, Partial, Empty, Not Empty and Not Full.
 - The Flint Pipe is removed: it's a dispenser for only pipe FE.
+
+### Redstone control
+
+Redstone decides where FE goes, by stock and by need. It switches the Battery Box and not each machine, since a box
+feeds nearly all of them. A machine beside The Cube needs a box between them to be switched.
+
+- A redstone signal stops a Battery Box giving FE. It still charges. A comparator reads its charge.
+- The Stock Sensor Pipe gives a signal while there's enough of an item, in the whole network or the container it faces.
+  It has an amount to turn on at and a lower one to turn off below, so it doesn't flicker. Counting is
+  free: one container is no more than a comparator reads, and a network's pipes already paid to check theirs. Those stop
+  checking without FE, so a sensor counting the network shouldn't switch off the box that powers it.
+- A Battery Box fills sides set to go first before the rest, and sides set last get what's left. Everything else that
+  gives FE, The Cube included, splits it evenly. There's no screen: sneak and use an empty hand, and where it's aimed on the face picks the side, so sides covered
+  by machines can be reached. That was how a battery came out, so an empty hand now takes it without sneaking.
+- Rejected: a power switch block, since a row of them would be an FE cable, and redstone on Stocking Pipes, which
+  switching the box already covers.
 
 ### Packaging
 

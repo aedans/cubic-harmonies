@@ -26,7 +26,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "b42d8e9b613610c4504700497dd0959a81c367b99fdf9e664710f6b0459c851d"
+hash = "9d5b39b6c824b5017986d45fe8f23245f2e1fbdf3b08ce5431c34079db6aa966"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "40df3cf8b843d20b94ffb06d20add6c53b881b6e3f7faeeb72fbc8e62128685d"
+hash = "756ab8bea605859f5e40ba79ebe9255fa92d3b0a75c84c8a87478d67f5a5e2f0"
 
 [[files]]
 file = "config/iris.properties"
@@ -99,6 +99,10 @@ hash = "d04a9bf47e6dba3944fbbab3f6d3d9ce49a0bf4a42fe7a78d5c540c65c1b5598"
 [[files]]
 file = "config/tieredfurnaces-common.toml"
 hash = "3ce3deb1ba05600a542bcd930584090c9096406faa2594c9fa4f85cbac2e2323"
+
+[[files]]
+file = "kubejs/assets/batterybox/lang/en_us.json"
+hash = "b36e917e02797a9900b01e5647d2599dac0e07880146336f3851fbfd3adf0e16"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/dipole_coil.json"
@@ -487,6 +491,10 @@ hash = "62dfc9ac320fbac6580e231923a05c423573b642fff734b7689ccac001dea2d9"
 [[files]]
 file = "kubejs/assets/oritech/lang/en_us.json"
 hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
+
+[[files]]
+file = "kubejs/client_scripts/black_hole_band.js"
+hash = "0d288e072c0bfc1a2ec24ef2c8861ae5544f906be77335917554104bd3c6c025"
 
 [[files]]
 file = "kubejs/client_scripts/extended_crafting.js"
@@ -1046,7 +1054,7 @@ hash = "81ecfd7ec708f588eb4f8299ea6337df91dbb493c484b9bd1f609f572caf8dbd"
 
 [[files]]
 file = "kubejs/server_scripts/projecte_tiers.js"
-hash = "d8b6ae982b89f41a0a3b71cab40d5c3a6764bda2466bacdc0b6bc7e72879e52b"
+hash = "3c7ba3707217a35393fa1b0e7a56139a04d404c48521b0717e7572d09bd932dd"
 
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"
@@ -1263,7 +1271,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "c760386064887c10201054939a2bbe8d8ea4c610cc8fe27a597245bea0598047"
+hash = "a6d3da3f2a651b502552bb48e7293044a76b657fa6ef88e6bdef8f93647ac090"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

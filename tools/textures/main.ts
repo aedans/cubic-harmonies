@@ -7,7 +7,7 @@ import { png } from '../png/index.ts'
 import { coils } from './coils.ts'
 import { netherOreLeaves, netherOreSapling, oreLeaves, oreSapling } from './orest.ts'
 import { chain, corners, cross, crossed, dipole, monopole, noise, plane, ringed } from './orbs.ts'
-import { quartzPipe } from './pipes.ts'
+import { quartzPipe, stockSensorPipe, stockSensorPipeOn } from './pipes.ts'
 import { netherOrestRangefinder, orestRangefinder, tunerBottom, tunerSide, tunerTop } from './rangefinders.ts'
 import { resonator } from './resonators.ts'
 import { blazePowder, enderPearls, woodenTies } from './storage.ts'
@@ -62,6 +62,8 @@ const pack: Record<string, Texture> = {
 
 const tweaks: Record<string, Texture> = {
   'block/quartz_pipe': quartzPipe,
+  'block/stock_sensor_pipe': stockSensorPipe,
+  'block/stock_sensor_pipe_on': stockSensorPipeOn,
   'block/ore_leaves': oreLeaves,
   'block/nether_ore_leaves': netherOreLeaves,
   'block/ore_sapling': oreSapling,

@@ -243,6 +243,8 @@ Battery boxes don't share charge with each other, so to move FE, move the batter
 Machines hold only a couple of ticks of FE, far less than they used to, so one stops as soon as nothing feeds it. 
 A battery box next to it keeps it running at full speed.
 Put two battery boxes on a machine and one drains while the other waits, as long as one battery's FE/t covers the machine by itself.
+A battery box splits its FE evenly between the machines next to it. Sneak and right-click it with an empty hand to choose which sides get FE first, or last.
+Aim at the edge of a face for the side next to it, or a corner for the back.
 Battery boxes only take batteries.
 To charge anything else that holds FE, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory, or put the item in oritech's charger with a battery box next to it.
 
@@ -252,6 +254,16 @@ Requirements: Pipes, Batteries
 Items: Full Charge Label, Partial Charge Label, Empty Charge Label, Not Empty Charge Label, Not Full Charge Label
 
 Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries.
+
+### Redstone Control
+
+Requirements: Logistic Pipes, Batteries
+Items: Networked Stock Sensor Pipe
+
+A redstone signal stops a battery box giving FE, but it still charges. A comparator reads how charged it is.
+A stock sensor pipe gives a signal when there's enough of an item in its network, or in the container it faces.
+Put one next to the battery box powering an energy condenser to stop it once you have enough.
+Counting costs no FE, and works without any for a container. A network without FE keeps the total it had, so don't let its sensor switch off the battery box powering it.
 
 ### Enderic Laser
 

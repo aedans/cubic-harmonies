@@ -1,4 +1,4 @@
-// The Quartz Pipe: a quartz tube with a glowing conductor inside. Its model shows the middle 8 pixels of
+// The pipes Cube Tweaks adds. The Quartz Pipe: a quartz tube with a glowing conductor inside. Its model shows the middle 8 pixels of
 // the texture, across for a pipe running sideways and down for one running up, and the middle
 // square for the joint and the ends.
 import { ramp, shade, SIZE } from './texture.ts'
@@ -16,3 +16,15 @@ export const quartzPipe: Texture = (x, y) => {
   // The corners, which only broken pieces show, are plain quartz.
   return shade(SHADES, (outer < HALF_WIDTH ? JOINT[outer] : TUBE[inner]) ?? 1)
 }
+
+// The Stock Sensor Pipe: a dark tube like Classic Pipes' networked pipes, with a redstone strip along it that lights
+// while it gives a signal.
+const CASING = ramp('#17171C', '#2A2A33', '#43434F')
+const stockSensor = (strip: ReturnType<typeof ramp>): Texture => (x, y) => {
+  const across = Math.floor(Math.abs(x - (SIZE - 1) / 2)), down = Math.floor(Math.abs(y - (SIZE - 1) / 2))
+  const outer = Math.max(across, down), inner = Math.min(across, down)
+  const from = outer < HALF_WIDTH ? outer : inner
+  return from < 2 ? shade(strip, 1 - from) : shade(CASING, from === 2 ? 2 : (x + y) % 4 === 0 ? 1 : 0)
+}
+export const stockSensorPipe = stockSensor(ramp('#3D0A0A', '#6B1410'))
+export const stockSensorPipeOn = stockSensor(ramp('#E0261A', '#FF9A84'))

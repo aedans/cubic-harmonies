@@ -89,13 +89,13 @@ The amounts players see are in tooltips; these are where they're set.
 - Compressor and Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
 - Classic Pipes: each group of joined pipes is powered through any Quartz Pipe (cube-tweaks) joined to it, a
   solid quartz pipe that carries power, never items, and joins other Quartz Pipes, so a line of them powers every group
-  it touches. The group pays from the FE storage beside its Quartz Pipes, such as a Battery Box, for the work its
+  it touches. The group pays from an FE buffer its Quartz Pipes share, which a Battery Box or The Cube fills, for the work its
   pipes make the server do, in thousandths of an FE: 6 a tick for each stack in a pipe, whether it's one item or a
   full stack; 200 for each bucket of fluid each pipe passes on; 5 per slot or tank checked; and 20 per networked pipe in the network each time one decides where an
   item goes or a request is worked out. A plain pipe takes 32 ticks to cross, about 0.19 FE. A stack sent
   40 plain pipes is about 7.7 FE, and 40 Golden Pipes about 0.65, so faster pipes and full stacks (Advanced Copper
   Pipes; Copper Pipes pull one item at a time) both save FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
-  Nothing moves without FE. Using a Quartz Pipe shows the FE beside its group's Quartz Pipes and the group's FE/t over
+  Nothing moves without FE. Jade shows the FE a Quartz Pipe's group holds and its FE/t over
   the last minute.
   `cube_tweaks-logistics-server.toml`.
 - PackagedAuto: 1 FE a package in the Packager and again in the Unpackager, about what moving four stacks through a
@@ -133,7 +133,7 @@ ticks of a Cube's peak, 4,300 FE (its own 50 FE/t and every resonator burning, 1
 `Buffers` holds the numbers. A Battery Box pushes up to 1,000 FE/t into each block beside it (a full battery's trace
 width), so it keeps any block here running at full speed that draws no more than that. A Battery Box, The Cube and its
 resonators split their FE evenly between the blocks beside them that still take FE, and full blocks get no share
-(cube-tweaks `EvenSplit`).
+(cube-tweaks `EvenSplit`). Players can set a Battery Box's sides to get FE first or last.
 
 | Block | Buffer | The most it draws in a tick | Set in |
 |---|---|---|---|
@@ -141,6 +141,7 @@ resonators split their FE evenly between the blocks beside them that still take 
 | Just Dire Things' Tier 2 Dropper, Sensor | 50, 20 | a use, 25 or 10 FE | cube-tweaks |
 | Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | cube-tweaks |
 | Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | cube-tweaks |
+| Quartz Pipes, for a whole group | a second of what it last spent, at least 10 | its pipes' work | cube-tweaks |
 | PackagedAuto's Packager and Fluid Package Filler | 2 | a package, 1 FE | `config/packagedauto-server.toml` |
 | PackagedAuto's Unpackager | 18 | 9 packages, 1 FE each | `config/packagedauto-server.toml` |
 | Modular Machinery's energy hatches, every size | 80 | the Compressor's 40 FE/t | `config/modular_machinery_reborn/base/energy_hatch.toml` |

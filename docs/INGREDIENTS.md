@@ -205,6 +205,7 @@ metal, a quartz and a water bucket for 6 by hand; the Assembler makes 6 from 2 g
 | Provider, Stocking, Storage, Matching Pipes | 8 networked pipes and a copper ingot, lapis, a wooden chest or an iron ingot |
 | Request Pipe | 8 networked pipes, an ender pearl |
 | Recipe Pipe | 8 networked pipes, a Basic Auto Table |
+| Stock Sensor Pipe (cube-tweaks) | 8 networked pipes, a comparator |
 | Quartz Pipe (cube-tweaks) | 2 blocks of quartz, Strengthened Glass |
 | Full Charge Label (cube-tweaks) | A Tag Label, redstone, a copper ingot |
 | Partial, Empty, Not Empty, Not Full Charge Labels (cube-tweaks) | The label before it: Full, Partial, Empty, Not Empty, Not Full, and round again |
