@@ -118,7 +118,7 @@ The amounts players see are in tooltips; these are where they're set.
   `config/justabattery.json`. That's 20 times The Cube's rate, but a tenth of a bare Large Energy Storage's 10k FE/t,
   so delivering power fast takes Oritech's storage and its addons. Transfer rates don't limit ProjectFE: it draws a
   payment from each battery in as many calls as it takes, so a table on a battery can buy anything the battery holds
-  the FE for.
+  the FE for. Gold widens a battery's trace and copper narrows it again (cube-tweaks), a nugget a width.
 - ProjectE items that do an FE machine's job spend half its FE price in EMC, `cube_tweaks-emc-server.toml`:
   Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
   block, Dark Matter Furnace 10 EMC/t, Red Matter Furnace 34 EMC/t.
