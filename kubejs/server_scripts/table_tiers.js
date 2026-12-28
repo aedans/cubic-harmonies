@@ -13,8 +13,9 @@
 // Each also takes level-2 compressed blocks (729 ingots each) of something the player should be
 // automating by then (Black Iron and Ender Ingots, then Blazegold from Tier 2 Goo, then Celestigem
 // from Tier 3), and compressed blocks of what everyday tech is made from (INGREDIENTS.md): bronze and
-// Wooden Ties, then brass, plastic, honeycomb, soul sand and Biosteel (crops), then Fluxite, level-3
-// steel, obsidian and bones. Most take farms Rejuvenation Catalysts can't replace (rejuvenation_catalyst.js). Each also takes the table below it, or its Auto Table, as Extended Crafting's did. Besides
+// Wooden Ties, then brass, plastic, soul sand and Biosteel (crops), then Fluxite, level-3
+// steel, obsidian and bones. Most take farms Rejuvenation Catalysts can't replace (rejuvenation_catalyst.js).
+// The Elite Table's Honeycomb Block is a single one, since bees have no processing to automate. Each also takes the table below it, or its Auto Table, as Extended Crafting's did. Besides
 // these, the tables gate Compress's levels and so the deeper nethers (compress_tiers.js).
 
 const tableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
@@ -47,7 +48,7 @@ const TABLE_RECIPES = [
       E: 'compress:justdirethings/blazegold_block/2',
       B: 'compress:railcraft/brass_block/2',
       P: 'compress:oritech/plastic_block/1',
-      H: 'compress:minecraft/honeycomb_block/2',
+      H: 'minecraft:honeycomb_block',
       S: 'compress:minecraft/soul_sand/3',
       O: 'compress:oritech/biosteel_block/2',
       G: 'justdirethings:celestigem',

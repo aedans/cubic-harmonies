@@ -1,6 +1,7 @@
 // Every base pipe is a block of what it's made of on either side of a Strengthened Glass,
 // making 2, and Oritech's Assembler makes 8 from the same. Networked pipes are made of
-// silicon blocks and also take a honeycomb, so more of them means farming bees. Classic Pipes'
+// silicon blocks, so more of them means more silicon. They also take a honeycomb, few enough to
+// find or condense, since bees have no processing to automate. Classic Pipes'
 // upgrade recipes stay: 8 pipes around a part make 8 fluid, advanced, inverted or networked
 // pipes of another kind. Its other recipes, which made those pipes straight from materials,
 // are removed, and so is the Flint Pipe (no_duplicates.js).

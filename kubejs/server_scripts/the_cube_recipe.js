@@ -23,7 +23,7 @@
 //      - Fluxite and what's alloyed from it, level 1 (81): amethyst clusters grow at their own
 //        pace, so it can't scale like the rest.
 //      - What everyday tech is made from (INGREDIENTS.md): silicon, soul sand and obsidian at
-//        59,049, bones at 6,561 blocks, and plastic, Wooden Ties and honeycomb, which take slower
+//        59,049, bones at 6,561 blocks, and plastic, Wooden Ties and Biosteel, which take slower
 //        farms, at level 3.
 //      Materials another block here already takes are left out: iron, gold and diamonds, which the
 //      Philosopher's Stone makes from emeralds; coal, in steel and Red Matter; redstone, in
@@ -95,7 +95,7 @@ const CUBE_RINGS = [
     'compress:oritech/silicon_block/4',
     'compress:oritech/plastic_block/3',
     'compress:kubejs/wooden_tie_block/3',
-    'compress:minecraft/honeycomb_block/3',
+    'compress:oritech/biosteel_block/3',
     'compress:minecraft/bone_block/4',
     'compress:minecraft/soul_sand/5',
     'compress:minecraft/obsidian/5',

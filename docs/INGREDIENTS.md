@@ -15,7 +15,7 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | --- | --- |
 | Batteries | nickel, zinc |
 | Battery Boxes | copper, tin |
-| Networked pipes | silicon, honeycomb |
+| Networked pipes | silicon, and a honeycomb to find or condense |
 | Request Pipes | networked pipes, ender pearls |
 | Basic Auto Tables | wood (Wooden Ties), redstone |
 | Deep Drills | Ferricore, steel |
@@ -59,7 +59,7 @@ and level 2 is 729.
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
 | Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, a Fluxite Block | |
-| Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, level-2 honeycomb, level-3 soul sand, level-2 Biosteel | |
+| Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, a Honeycomb Block, level-3 soul sand, level-2 Biosteel | |
 | Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone | |
 
 Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, comes after it.

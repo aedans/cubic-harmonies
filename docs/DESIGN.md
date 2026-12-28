@@ -17,6 +17,9 @@ What the pack is going for, and the decisions behind it. Prices are in `PRICING.
 - **Mods interlock.** Production should loop through several mods: Soul Shards and a Clicker make gunpowder, a
   Rejuvenation Catalyst regrows ore, a Breaker mines it, Oritech processes it. There should be several ways to do each
   thing, and production should scale.
+- **Processing, not acquisition.** The challenge is in what happens to a material after it's collected. A material with
+  no processing depth, like honeycomb, can be in recipes, since EMC covers small amounts, but never as a bulk
+  requirement.
 - **One tool per job.** When two mods overlap, keep the earlier tier's tool unless the later one is better balanced.
   Prefer lean mods over big kits that need trimming.
 - **Costs are visible.** Every FE and EMC cost shows its amount in a tooltip, under Shift at least. A cost that depends
@@ -98,7 +101,7 @@ only meant to last until the condenser. That route shouldn't need the Nether or 
 - **Redstone** needs no route of its own, since it has surface boulders.
 - **Honeycomb**, which the first networked pipes take, drops from a bee nest broken without Silk Touch: one, two from
   half full and three from full (`data/minecraft/loot_table/blocks/bee_nest.json`), so the first needs no shears or
-  waiting. Bees still make the bulk.
+  waiting. Nothing takes honeycomb in bulk, and the condenser makes the rest.
 
 Rejuvenation Catalysts automate ore later. They restore worldgen features, never structures or block entities. Large Ore
 Deposits and Advanced Finders were removed; a better scanner, such as Scannable, may come later.

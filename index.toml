@@ -1050,7 +1050,7 @@ hash = "52d4fe3784e8ec5e9b4b7be166a39b3e7f6823eb0262540319fd1bde18f39520"
 
 [[files]]
 file = "kubejs/server_scripts/pipes.js"
-hash = "81ecfd7ec708f588eb4f8299ea6337df91dbb493c484b9bd1f609f572caf8dbd"
+hash = "954dfd657c6ba2d6a7083c7b3e092b9f722d7973351b003ccd65a0f56aa8eb97"
 
 [[files]]
 file = "kubejs/server_scripts/projecte_tiers.js"
@@ -1086,7 +1086,7 @@ hash = "8ad191a9c5a8301af6135e5529c9e5dea56e8ec2c22aab2a00875bdfc2d685e1"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
-hash = "5b4bb694b2e5df2279f834c001e4cb30def4d0f61abaa72d7d93de6eb711d703"
+hash = "8ea0b25222bfc8a6e303dae85cdb26a6da3319040eafd6e6769f9f57f56f2ac4"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -1110,7 +1110,7 @@ hash = "243ee35cd8d07cbc4884dc0a63b3fcd4bbe8194b74e625f752b319fdd0fcef07"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_recipe.js"
-hash = "0da091ba52c4f24035e525ad38ec4c9642daa76659f80fa45af21b26dd473c8d"
+hash = "256e82423df5e4558ae23dcd91a10165313d6747c6d98d0b787ee0addb8385e7"
 
 [[files]]
 file = "kubejs/server_scripts/tiered_furnaces.js"
