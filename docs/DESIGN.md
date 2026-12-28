@@ -126,8 +126,20 @@ package), and fork it only if the patches start fighting its design.
   cost less and full stacks pay off. Fluid is billed per bucket per pipe.
 - Base pipes are Strengthened Glass between two blocks of the pipe's material (`server_scripts/pipes.js`). Fluid,
   advanced, inverted and networked variants keep Classic Pipes' upgrade recipes.
-- Networked pipes come early, with no simpler pull pipe before them: comparator control overshoots because it ignores
-  items in transit, and counting those is already a logistics network.
+- Items in plain pipes wait for room, as on Factorio's belts, and a line backs up to the Copper Pipe pulling it. They
+  used to turn back from a full container, so even a chest feeding a furnace filled its pipes with items going round.
+  Items keep a gap, so they never stack up, and a line of the slowest pipes carries about a stack every 8 ticks.
+  Items go where the pipe takes them and never look ahead for room. A junction only sees its own branches, like a
+  splitter: each fills with two waiting items, and the ones with space take turns, a whole stack
+  at a time. Mixed items can block a line, which is
+  what sorting pipes and networked pipes are for.
+- Pipes should be nice to use before anything else. Items never drop out of them, unless one, or what it leads to, is
+  broken, or a Request Pipe delivers them. Items in a network pass each other, so it never needs separate lines for each direction. A line into a
+  network with nowhere for its items backs up, and a backed up line out of one counts as a full container.
+- Items are never sent toward a Copper Pipe that only brings items in, so lines can join without one-way pipes.
+- Rejected: Copper Pipes that check every container they lead to and pull only what fits, which is more complex and
+  harder to see, and Sophisticated Storage's Hopper Upgrades on FE, which would be a second way to move items.
+- Comparator control can't keep a set amount of an item, because it ignores items in transit. That takes networked pipes.
 - Requests time out after 10 minutes without a delivery (Classic Pipes' 20), enough for three of the slowest crafts in
   a row. Longer crafts should be stocked in parts, which the Autocrafting quest says, so there's no screen for watching
   or cancelling requests.

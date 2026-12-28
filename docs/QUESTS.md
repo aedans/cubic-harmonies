@@ -187,16 +187,19 @@ Items: Quartz Pipe
 Like most things, pipes require FE.
 FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or The Cube next to it.
 Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes.
+Items wait in the pipes until there's room for them, and a copper pipe stops pulling once its line is backed up.
+An item with nowhere to go blocks the ones behind it, so keep different items apart or sort them.
 
 ### Logistic Pipes
 
 Requirements: Pipes
 Items: Networked Provider Pipe, Networked Stocking Pipe, (Optional) Networked Storage Pipe, (Optional) Networked Request Pipe
 
-Networked pipes move items to where they're needed, instead of pushing them along until something is full.
+Networked pipes send items only where they're needed, instead of filling everything they lead to.
 Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them.
 Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network.
 Storage pipes turn chests into a storage system, and request pipes let you take items out of it by hand.
+Items with nowhere to go wait where they join the network. Set a storage or routing pipe as the default route to take anything left over.
 Routing, requests and crafts all cost FE from the group's quartz pipes.
 
 ### Autocrafting

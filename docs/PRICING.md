@@ -91,8 +91,9 @@ The amounts players see are in tooltips; these are where they're set.
   solid quartz pipe that carries power, never items, and joins other Quartz Pipes, so a line of them powers every group
   it touches. The group pays from an FE buffer its Quartz Pipes share, which a Battery Box or The Cube fills, for the work its
   pipes make the server do, in thousandths of an FE: 6 a tick for each stack in a pipe, whether it's one item or a
-  full stack; 200 for each bucket of fluid each pipe passes on; 5 per slot or tank checked; and 20 per networked pipe in the network each time one decides where an
-  item goes or a request is worked out. A plain pipe takes 32 ticks to cross, about 0.19 FE. A stack sent
+  full stack; 200 for each bucket of fluid each pipe passes on; 5 per slot or tank checked, and a stack waiting for room pays only to check a full container's slots every 8 ticks; and 20 per networked pipe in the network each time one decides where an
+  item goes or a request is worked out. An item waiting in a
+  network with nowhere to go has it decided again once a second. A plain pipe takes 32 ticks to cross, about 0.19 FE. A stack sent
   40 plain pipes is about 7.7 FE, and 40 Golden Pipes about 0.65, so faster pipes and full stacks (Advanced Copper
   Pipes; Copper Pipes pull one item at a time) both save FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
   Nothing moves without FE. Jade shows the FE a Quartz Pipe's group holds and its FE/t over
