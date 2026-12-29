@@ -143,4 +143,16 @@ global.duplicates = [
   'minecraft:trapped_chest',
   'minecraft:barrel',
   'minecraft:chest_minecart',
+  // Iron Ladders' Iron to Netherite Ladders, which take Just Dire Things' goo materials
+  // (server_scripts/ladders.js). These would be cheap ways around them.
+  'ironladders:tin_ladder',
+  'ironladders:aluminium_ladder',
+  'ironladders:bronze_ladder',
+  'ironladders:lead_ladder',
+  'ironladders:silver_ladder',
+  'ironladders:steel_ladder',
+  'ironladders:platinum_ladder',
+  'ironladders:obsidian_ladder',
+  'ironladders:crying_obsidian_ladder',
+  'ironladders:bedrock_ladder',
 ]

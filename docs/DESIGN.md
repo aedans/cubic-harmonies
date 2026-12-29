@@ -103,6 +103,10 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
   it, and a casing, its alloy and 23 buses each were a lot of mod for two machines that only Compress's blocks go through.
 - **Foundries and Assemblers are half gates**: a broad bulk recipe by hand, and an Assembler copy from two materials,
   since players need several.
+- **Ladders are the way down to the drills**, so they're fast: Iron Ladders' tiers take one Ferricore, Blazegold, Celestigem or
+  Eclipse Alloy for eight, not the alloys furnaces and storage take, which would cost too much for a shaft. The Ferricore
+  one is the big step, four times a vanilla ladder's speed going down, since that's when the Deep Drill comes. The mod's
+  other ladders are removed as cheap ways around them.
 - **Bulk ore isn't needed before the Deep Drill**, which comes right after Tier 1 Goo and the Pulverizer.
 - **Rejuvenation Catalysts come after the drill and ore processing**, made in the Advanced Table from TNT and Repair
   Talismans. Late gates keep needing process farms (goo, tin, zinc, coke, creosote, crystals, oil), so the endgame

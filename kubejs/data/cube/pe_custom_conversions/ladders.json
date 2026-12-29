@@ -1,0 +1,45 @@
+{
+  "comment": "Iron Ladders' copper ladders weather like copper blocks, so each stage is worth what the plain one is. Waxed ones get theirs from the honeycomb recipe.",
+  "groups": {
+    "weathering": {
+      "conversions": [
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ironladders:copper_ladder"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ironladders:exposed_copper_ladder"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ironladders:copper_ladder"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ironladders:weathered_copper_ladder"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "ironladders:copper_ladder"
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "ironladders:oxidized_copper_ladder"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -41,6 +41,10 @@ file = "config/iris.properties"
 hash = "e728beb285fdb5ba8d28c9ebacda522e627b7b569f680f830478e0d349149971"
 
 [[files]]
+file = "config/ironladders-common.toml"
+hash = "8f134efb1b7a217da3901d2c906f6c5c2cf44921cf14221145ac6d0e025d4ae0"
+
+[[files]]
 file = "config/jade/plugins.json"
 hash = "987142384a94920c6294cef7983100d00405df22c42c2fccd6bca55fea6249ae"
 
@@ -901,6 +905,10 @@ file = "kubejs/data/cube/pe_custom_conversions/cube.json"
 hash = "6a3f9eaca022b9eacbf96c580efb6d107e03cb7923da3258fa8fca3d58d2f8ed"
 
 [[files]]
+file = "kubejs/data/cube/pe_custom_conversions/ladders.json"
+hash = "562c01c4045cb1f309a26c476fcf5a5fae565ea755ba526fad33ceacf91bf4a5"
+
+[[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"
 hash = "5eabb014f50ca75ffeeb024303b2c4fc1fcedb97101b59bc8669a7cb10023eda"
 
@@ -1413,6 +1421,10 @@ file = "kubejs/server_scripts/just_a_battery.js"
 hash = "08a20c3a41e78d612fba6936318bde1b7c58d101889074f1e0b2523d5b6374ac"
 
 [[files]]
+file = "kubejs/server_scripts/ladders.js"
+hash = "4fc13560d53746220cebb2fda15bf4211bef535ab227cd6ddc5db76860659e3a"
+
+[[files]]
 file = "kubejs/server_scripts/luminessence.js"
 hash = "eebb53ad7f9c7618cbaad7c7f8757d53065618bb8be44fb9b83fe428c10aed1c"
 
@@ -1574,7 +1586,7 @@ hash = "8aecb59005a23c37652054d25f10d6e23111540649c94e6bb9e81f1167f1e7d6"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "f57f2ce8d7d5f0cac3f24c94b06aece8b491399da2d41b034c0fa66c3cee36af"
+hash = "5d8b36dad8b66ce368bfd29eb06752ad944fb2154add5ff5894d888f32a217ed"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
@@ -1818,6 +1830,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/iron-ladders.pw.toml"
+hash = "6cf5cddc5b6071812ba58ec1ea1f03df0754f9b8f3ff6a6d338be0f6057e77a8"
 metafile = true
 
 [[files]]

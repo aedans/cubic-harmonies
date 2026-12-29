@@ -1,0 +1,38 @@
+[general]
+	#Hides ladders with invalid recipe ingredients (from the creative tab and JEI/REI/EMI panel)
+	#If you tweak ladder recipes, you may want to set this to false
+	hide_uncraftable_ladders = true
+
+[speed]
+	#Global Speed Multiplier
+	#Set to 0 to disable ladder speed boosts
+	global_speed_multiplier = 1.0
+
+	#Ladders speed settings
+	#Value = blocks per tick added while climbing (up/down)
+	#Allowed range: > 0
+
+	#Vanilla ladders
+	copper_speed_multiplier = 0.15
+	iron_speed_multiplier = 0.45
+	gold_speed_multiplier = 0.65
+	diamond_speed_multiplier = 0.85
+	obsidian_speed_multiplier = 0.16
+	netherite_speed_multiplier = 1.35
+	bedrock_speed_multiplier = 0.3
+
+	#Non-vanilla ladders
+	tin_speed_multiplier = 0.042
+	aluminium_speed_multiplier = 0.044
+	bronze_speed_multiplier = 0.105
+	lead_speed_multiplier = 0.107
+	silver_speed_multiplier = 0.11
+	steel_speed_multiplier = 0.112
+	platinum_speed_multiplier = 0.22
+
+	#Apply speed multiplier only to players, not to other entities
+	ladders_speed_multiplying_only_for_players = false
+
+	#Enable automatic slowdown when approaching 2-block high openings
+	#Prevents skipping through narrow spaces when moving at high speed
+	enable_narrow_opening_detection = true
