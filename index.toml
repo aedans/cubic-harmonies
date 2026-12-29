@@ -26,7 +26,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "f2a8033946e613c90f15c1960242fcb871b97472532109de023b84f1967f2092"
+hash = "1887eab8c0e1cc12ea9aafb945c4165b94429c7ae131ec508d89205bb8483f74"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f4d4c52dde9bc340f0c12a0554403c61486a53d05fcb580b5b9b80cc1ec15c26"
+hash = "5cd995c8f30fb5cad8826cd395e5faa93d76cdae958cffc67249f6bbace429d1"
 
 [[files]]
 file = "config/iris.properties"
@@ -1466,7 +1466,7 @@ hash = "954dfd657c6ba2d6a7083c7b3e092b9f722d7973351b003ccd65a0f56aa8eb97"
 
 [[files]]
 file = "kubejs/server_scripts/projecte_tiers.js"
-hash = "3c7ba3707217a35393fa1b0e7a56139a04d404c48521b0717e7572d09bd932dd"
+hash = "61098d1bd1f76d85dcf37e59b49abd06df0e7d698f5034ef87afd5a8f5deebe2"
 
 [[files]]
 file = "kubejs/server_scripts/railcraft_materials.js"

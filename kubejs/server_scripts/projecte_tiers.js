@@ -4,7 +4,9 @@
 // (luminessence.js), Relays obsidian. The Energy Condenser Mk2 takes level-2 obsidian and one Red
 // Matter around the Mk1, in place of four blocks each of Dark and Red Matter, so its bulk is one
 // material. The Dark Matter Pedestal is likewise one Dark Matter on obsidian, in place of four
-// Red Matter and five Dark Matter Blocks.
+// Red Matter and five Dark Matter Blocks, and the Transmutation Tablet one on stone around a
+// Transmutation Table, in place of four Dark Matter Blocks. It saves inventory space, so it comes
+// early, and the FE it takes from carried items limits it.
 
 // Each tier's recipe, the block it's built from, and the tier and matter it upgrades
 const PROJECTE_TIERS = [
@@ -27,6 +29,13 @@ ServerEvents.recipes(event => {
     O: 'minecraft:obsidian',
     D: 'projecte:dark_matter',
   }).id('projecte:dm_pedestal')
+
+  event.remove({ id: 'projecte:transmutation_tablet' })
+  event.shaped('projecte:transmutation_tablet', ['SDS', 'STS', 'SSS'], {
+    S: '#c:stones',
+    D: 'projecte:dark_matter',
+    T: 'projecte:transmutation_table',
+  }).id('projecte:transmutation_tablet')
 
   PROJECTE_TIERS.forEach(tier => {
     event.remove({ id: `projecte:${tier.id}` })

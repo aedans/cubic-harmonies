@@ -414,6 +414,13 @@
 			y: 1.75d
 		}
 		{
+			dependencies: ["1CBE000000000029"]
+			id: "1CBE000000000048"
+			tasks: [{ id: "1CBE000000004801", item: { count: 1, id: "projecte:transmutation_tablet" }, type: "item" }]
+			x: 8.0d
+			y: 2.9d
+		}
+		{
 			dependencies: ["1CBE000000000028"]
 			id: "1CBE000000000032"
 			tasks: [{ id: "1CBE000000003201", item: { count: 1, id: "projecte:nova_catalyst" }, type: "item" }]

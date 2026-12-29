@@ -64,6 +64,9 @@ new machine route doesn't lower an item's EMC if a hand recipe exists. Overprici
 real bug, because condensing then skips work. Extend `emc/GenericRecipeMapper` in ultracube-tweaks before writing values
 by hand.
 
+The Transmutation Tablet comes early, for one Dark Matter, because inventory space is short. FE is its limit: it pays
+from what the player carries, all at once, and a carried Cube holds only 5,000 FE, so pricier items need a battery.
+
 ## Recipes
 
 - **Individual tech takes a couple of materials**, different ones from the next thing, so a player can decide "I want

@@ -390,6 +390,14 @@ Items: Dark Matter Furnace, (Optional) Red Matter Furnace
 Matter furnaces multiply ore: the dark matter furnace doubles ore blocks and raw ore, and the red matter furnace triples them.
 They burn ordinary fuel for free, or EMC for FE.
 
+### Transmutation Tablet
+
+Requirements: Dark and Red Matter
+Items: Transmutation Tablet
+
+A transmutation tablet is a transmutation table you can use anywhere, so you can sell what fills your inventory and buy what you need.
+It takes FE from items in your inventory, all at once: 100 FE per item plus 1 FE per EMC, both ways.
+
 ### Nova Catalyst
 
 Requirements: ProjectFE

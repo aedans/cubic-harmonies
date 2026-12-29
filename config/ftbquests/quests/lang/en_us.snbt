@@ -283,6 +283,12 @@
 		""
 		"They burn ordinary fuel for free, or EMC for FE."
 	]
+	"quest.1CBE000000000048.title": "Transmutation Tablet"
+	"quest.1CBE000000000048.quest_desc": [
+		"A transmutation tablet is a transmutation table you can use anywhere, so you can sell what fills your inventory and buy what you need."
+		""
+		"It takes FE from items in your inventory, all at once: 100 FE per item plus 1 FE per EMC, both ways. A carried Cube only holds 5,000 FE, so carry a battery for anything pricier."
+	]
 	"quest.1CBE000000000032.title": "Nova Catalyst"
 	"quest.1CBE000000000032.quest_desc": [
 		"A nova catalyst blows up everything around it and drops it all in one pile."

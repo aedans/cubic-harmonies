@@ -133,6 +133,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Rejuvenation Catalyst (Cube Tweaks) | Advanced Table: 9 TNT inside 16 Repair Talismans; Centrifuge: a Repair Talisman, in 500 mB of Turbofuel |
 | Dark Matter | 2 diamonds and 2 compressed coal blocks (Compress level 1); Foundry: one of each; particle accelerator: one of each, for 2 |
 | Red Matter | 2 Dark Matter and 2 level-2 compressed Alchemical Coal Blocks; Foundry: one of each; particle accelerator: one of each, for 2 |
+| Transmutation Tablet | A Transmutation Table, a Dark Matter and 7 stone |
 | Swiftwolf's Rending Gale | Red Matter in place of Dark Matter |
 | Philosopher's Stone | A diamond or emerald, 2 redstone and 2 of each Covalence Dust |
 | Soul Stone, Interdiction Torch and Lantern | Luminessence in place of glowstone dust |
