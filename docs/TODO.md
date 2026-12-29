@@ -17,6 +17,41 @@ Emerald pieces used to have a chance to make emeralds when their wearer attacked
 stand and hit things. It could be an automation challenge: a Clicker that wears a piece from its own slot, which wears
 out, so a line of emerald jewelry has to keep it supplied. That takes a mixin, since only players have Curios slots.
 
+## Wolves instead of a Clicker
+
+A themed way to run a mob farm: the Clicker runs on FE, and wolves run on meat. All of this is worked out, not tested.
+
+- A Wolf Bowl in cube-tweaks that pipes fill with raw meat. Hurt wolves walk over and eat, and one meat heals a wolf fully,
+  about 5 kills' worth. Feeding them with a Clicker costs 50 FE a click and breeds the ones at full health.
+- Tamed wolves near a bowl hunt hostile mobs on their own, except creepers, ghasts and endermen. Vanilla ones only seek out skeletons.
+- Their hits already count as a player's, so mob gear drops. Player-only drops like skulls need the owner online and in the
+  same dimension.
+- Fed wolves count as Looting I, through NeoForge's event for it, since vanilla reads Looting from the main hand. At home, for a
+  mob that drops 0 to 2 of something and meat at 75 FE:
+
+  | | Drops a mob | FE a drop |
+  |---|---|---|
+  | Clicker | 1 | 175 |
+  | Clicker, Looting III | 2.5 | 85 |
+  | Fed wolves | 1 | 90 |
+  | Fed wolves, Looting I | 1.5 | 68 |
+
+- Wolves should be cheaper a drop but need a meat farm, room and a pack (at least 6 for a tier 3 cage, 15 for tier 5). Clickers
+  stay compact, hit every mob, and get more from each cage once they have Looting III.
+- Build the bowl and hunting first, measure the damage wolves take per kill at a tier 3 cage, then set the rest. If wolves are
+  too good early on, make a meat last fewer kills. Check that the Clicker's sword can take Looting.
+
+## Other animals that do a machine's job
+
+Ideas in the same spirit as the wolves, unpriced and untested. Each does one machine's job, runs on something farmed instead of
+FE, and is slower or fussier. Watch the tick time, since each farm adds many mobs with AI.
+
+- Allays collect items in place of pipes around a mob farm. Each picks up one kind of item and brings it to a note block, paid in
+  amethyst or cookies, so mob gear gets sorted from bulk drops. It would give allays a way back (Lost with villagers, below),
+  maybe as a craftable one.
+- Bees grow crops, as an alternative to the Harvest Goddess Band. Pollination is free but slow, and flowers piped into a hive could
+  speed it up. Honeycomb comes out too, for networked pipes and the Elite Table, which would give bees something to automate.
+
 ## Time Fluid for The Cube
 
 An idea for later. The Cube is tagged off the Time Wand for now (`justdirethings:tick_speed_deny`).
