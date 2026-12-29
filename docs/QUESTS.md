@@ -129,9 +129,10 @@ Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to brin
 Requirements: Bedrock Extractor
 Items: Foundry, (Optional) Centrifuge, (Optional) Assembler, (Optional) Atomic Forge
 
-These machines take bulk materials, so automate goo, steel and alloys before building them.
+These machines take bulk materials, so automate goo, tin, zinc and steel before building them.
 The foundry makes alloys from one of each ingredient instead of four.
-The assembler makes most parts, and more goo and machines, for about a quarter of what crafting takes.
+The assembler makes batteries, battery boxes, just dire things' machines and most other parts for a fraction of what crafting takes, and more goo and machines for about a quarter.
+Neither needs the other, so start with whichever you'll use more.
 The foundry runs twice as fast on an eighth of the FE in deserts, badlands and savannas, and the industrial chiller does in cold biomes.
 The foundry pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft with a water bucket into one ingot, which an auto table can automate. The industrial chiller quenches it in creosote without losing any, for less FE than the foundry took.
 
@@ -141,8 +142,11 @@ Requirements: Goo
 Items: Advanced Block Breaker, Advanced Block Placer, Advanced Clicker, (Optional) Advanced Sensor, (Optional) Advanced Dropper, (Optional) Advanced Swapper, (Optional) Advanced Fluid Placer
 
 Just dire things' advanced machines do a player's work for FE: breaking, placing or swapping a block costs 50 FE, a click 50 FE, dropping an item 25 FE, and a scan 10 FE.
+Those prices are for the block right in front. Each block farther away costs the same again, so 3 blocks past it a break is 200 FE. One machine with a big area is easy to set up, but machines placed right beside their work use much less FE.
+A sensor pays for the farthest block it scans.
 The clicker can use items, attack mobs, and feed and breed animals.
 The sensor sends a redstone signal when it sees a block or entity it's set to, which can trigger the others.
+By hand each takes four blocks of metal. The assembler needs only one ingot.
 
 ### Farming
 
@@ -190,6 +194,7 @@ FE is provided by connecting a quartz pipe to each group of pipes, with a batter
 Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes.
 Items wait in the pipes until there's room for them, and a copper pipe stops pulling once its line is backed up.
 An item with nowhere to go blocks the ones behind it, so keep different items apart or sort them.
+Extended crafting's basic table makes eight pipes from what a crafting table makes one from, and an auto table automates it.
 
 ### Logistic Pipes
 
@@ -197,6 +202,7 @@ Requirements: Pipes
 Items: Networked Provider Pipe, Networked Stocking Pipe, (Optional) Networked Storage Pipe, (Optional) Networked Request Pipe
 
 Networked pipes send items only where they're needed, instead of filling everything they lead to.
+They take a lot of silicon. A pulverizer makes four quartz dust from a block of quartz for the FE of one from a loose quartz, so craft quartz into blocks first.
 Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them.
 Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network.
 Storage pipes turn chests into a storage system, and request pipes let you take items out of it by hand.
@@ -212,6 +218,7 @@ The crafter has been removed, so autocrafting is done with Extended Crafting's a
 An auto table pulls ingredients from a chest on top of it, once you save the recipe in one of its recipe slots.
 Put a double chest on the table and the recipe pipe beside the table, under the other half of the chest.
 Send the ingredients up into the chest, and take the result from the table.
+Recipe pipes are expensive by hand, and the assembler makes two from one auto table. Until then, an auto table with active stocking keeps parts in stock without one.
 Requests give up after 10 minutes without a delivery.
 For slow crafts, or ones with many steps, keep the parts in stock with active stocking pipes instead of crafting everything on demand.
 
@@ -235,6 +242,7 @@ Items: Item Loader, Item Unloader
 Pipes cost FE for every block an item moves.
 For moving lots of items long distances, it's significantly more efficient to use rails.
 You can put sophisticated storage containers in a minecart.
+Extended crafting's basic table makes rails, and an auto table automates it.
 
 ### Batteries
 
@@ -244,6 +252,7 @@ Items: Battery, Battery Box
 The only way to carry FE around is with batteries.
 Use a battery box next to The Cube to charge it, or a battery box next to a machine to power it.
 Battery boxes don't share charge with each other, so to move FE, move the batteries.
+Both are expensive by hand, and the assembler makes them for about an eighth as much.
 Machines hold only a couple of ticks of FE, far less than they used to, so one stops as soon as nothing feeds it. 
 A battery box next to it keeps it running at full speed.
 Put two battery boxes on a machine and one drains while the other waits, as long as one battery's FE/t covers the machine by itself.
@@ -310,6 +319,9 @@ Shards of one mob craft together from tier 2 up, which fills one for less.
 A filled shard in a soul cage spawns that mob for 50 FE each in its home dimension.
 Anywhere else a mob costs 400 FE and the cage is half as fast.
 Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
+A clicker pays 50 FE for each mob it hits right in front of it, so give it a dark matter sword, which kills most mobs in two hits and never wears out.
+An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can herd them to the clicker where water can't, like in the Nether or with endermen.
+Put it behind a wall, since its light can stop mobs spawning.
 
 ### Mob Gear
 

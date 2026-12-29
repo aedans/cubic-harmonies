@@ -1,8 +1,8 @@
 // Oritech's Efficiency Addon is the reason to automate crops. It's made of Biosteel, which only the
 // Foundry makes, from iron and the Raw Biopolymer that Oritech's Centrifuge makes from wheat or biomass,
 // and carbon fibre, from coal. Every machine wants a few, since each saves FE on every craft, so more of
-// them means more crops. By hand it takes four times the Assembler's Biosteel. The Speed Addon keeps
-// Oritech's recipe, so the two don't share a farm.
+// them means more crops. By hand it takes four times the Assembler's Biosteel. The Speed Addon takes
+// blaze powder (speed_addon.js), so the two don't share a farm.
 
 const EFFICIENCY_ADDON = 'oritech:machine_efficiency_addon'
 const EFFICIENCY_ADDON_RECIPE = 'oritech:crafting/addon/eff'

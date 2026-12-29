@@ -131,6 +131,9 @@ global.duplicates = [
   // Just Dire Things' Advanced Clicker, which feeds and breeds animals for FE a click, in
   // place of Railcraft's Feed Station
   'railcraft:feed_station',
+  // Extended Crafting's Basic Table and Basic Auto Table, in place of Railcraft's Rolling Machine, a crafting grid
+  // that pipes can't reach (server_scripts/rolling.js)
+  'railcraft:manual_rolling_machine',
   // Oritech's Pulverizer and Fragmentor, in place of Railcraft's Crusher, which doubles ores
   'railcraft:crusher',
   // Sophisticated Storage's chests and barrels, and Storage in Motion's minecarts. Structures

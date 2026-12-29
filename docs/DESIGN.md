@@ -35,7 +35,8 @@ behind a stage. The order below comes only from what things are made of, and the
 1. **Getting started.** Vanilla tools, backpacks, ore boulders and mob farms. Soul Cages and the first Energy Condenser
    need only easy obsidian and the Nether at most, so both can come this early.
 2. **The automation toolkit.** Tier 1 Goo and Ferricore, Just Dire Things' machines, the Pulverizer, pipes, batteries
-   and the Basic Auto Table. It's all cheap, because everything after it assumes the player can automate.
+   and the Basic Auto Table. The first few of each are cheap enough to craft by hand. A factory's worth takes a part gate
+   (Recipes, below).
 3. **Bulk.** The Deep Drill ends hand mining, and Tier 2 Goo, the Foundry, the Centrifuge and the Assembler take
    compressed blocks. The Assembler then makes more of them for about a quarter as much.
 4. **The tables.** The Advanced, Elite and Ultimate Tables are the main gates, and each asks for everything its tier can
@@ -76,8 +77,25 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
 - **Gates need automation.** Follow Oritech's pattern: a wasteful hand recipe, a machine recipe about four times cheaper,
   and bulk that grows with the tier. Pick compression levels rather than exact amounts, and mix sources (ore, goo, mob
   drops) in one gate. Don't strip EMC to force automation: it's meant to leave some choice of what to automate.
-- **The automation toolkit stays cheap**: everything up to Tier 1 Goo, Ferricore and the Basic Auto Table. Soul Cages
-  and other mob farms stay early too.
+- **The tools to automate with stay cheap**: Tier 1 Goo, Ferricore, the Basic Auto Table and wooden pipes. Soul Cages and
+  other mob farms stay early too.
+- **Parts have gates of their own.** Pipes, batteries, Battery Boxes and Just Dire Things' machines cost about eight times as
+  much by hand as in the machine that makes them (four times for some of the machines), so a few can be made by hand and
+  a big factory needs the efficient recipe. Their EMC is the hand price, so players craft and stock them instead of condensing
+  them when they run out.
+- **Spread the part making out.** The Basic Auto Table makes pipes, and comes first. The Assembler makes batteries, boxes and
+  machines, and the Foundry alloys. Those two are level, and neither needs the other, so a player picks which to have first.
+- **Each kind of pipe has its own step.** Wooden pipes are cheap by hand, the others take the Basic Table, networked pipes a
+  silicon line (quartz blocks from an Auto Table into a Pulverizer), and Recipe Pipes the Assembler.
+- **Crafting on request comes after keeping stock.** Recipe Pipes are cheap only in the Assembler, so players first build
+  lines that keep parts in stock, with an Auto Table and stocking pipes. It isn't a bulk gate, since autocrafting is how
+  players get through those.
+- **A gate costs at least 20 minutes of The Cube to buy with EMC**, so waiting for it is never quicker than building its
+  farm. The Deep Drill is the exception, since it comes before bulk ore.
+- **A gate's farm keeps paying off.** Something players build many of takes the same material afterwards: blaze powder goes
+  into Tier 2 Goo and then Speed Addons, and tin and zinc into the Assembler and then batteries and boxes.
+- **Farming should beat condensing** by about twice in FE for what gates take, counting the kills and the moving, not only
+  the spawns (`PRICING.md`, Mob farms).
 - **Custom machines are single blocks** in cube-tweaks. Modular Machinery is gone: only the Compressor and Decompressor used
   it, and a casing, its alloy and 23 buses each were a lot of mod for two machines that only Compress's blocks go through.
 - **Foundries and Assemblers are half gates**: a broad bulk recipe by hand, and an Assembler copy from two materials,
@@ -215,13 +233,27 @@ hot, since a portal would put one beside any base.
 Railcraft Reborn and Sophisticated Storage in Motion carts are the long-haul tier. Loaders and unloaders use only their
 own buffers, so pipes pay at both ends while carts travel free. Free chunk loading with World Spikes is fine.
 
-Railcraft's steam engines, charge network, Tunnel Bore, Feed Station and Crusher are removed. The Coke Oven, Blast
-Furnace and Rolling Machine stay, run on fuel or by hand like a vanilla furnace.
+Railcraft's steam engines, charge network, Tunnel Bore, Feed Station and Crusher are removed. The Coke Oven and Blast
+Furnace stay, run on fuel like a vanilla furnace. The Rolling Machines are gone too: Extended Crafting's Basic Table makes
+rails, plates and rebar, so a Basic Auto Table can automate them.
 
 Tin and zinc come only as byproducts of pulverizing raw gold and raw copper. They're on raw materials because ore drops
 raw without Silk Touch, and tin is on gold so that bronze isn't copper and copper. Getting them from the condenser was
 rejected. Oritech's machines have few output slots (Pulverizer 2, Centrifuge 2, Fragment Forge 3), which limits
 byproducts per recipe.
+
+## Machine reach
+
+Just Dire Things' machines pay their price again for each block they reach past the one in front of them (`PRICING.md`,
+Machines and abilities). A big area is the easy way to start, and a packed build, with a machine and power at every face,
+is the efficient one. Without it, one Breaker with an 11-wide box did the work of a whole layout, and one beside The Cube
+could work through walls a dozen blocks away, which was close to wireless FE.
+
+- The build to aim for is a goo block with a Breaker and a Placer on each side and a Clicker on top. No Battery Box touches
+  them all, so placing the boxes is part of the puzzle. Machines don't pass FE to each other, since that would be a cable.
+- Distance counts in steps along the axes, and the price is linear. Squared, mining a patch of regrown ore with one
+  Breaker would cost about 2,000 FE a block, which is as good as a ban.
+- Rejected: a hard limit on area or offset, which takes the convenience away instead of pricing it.
 
 ## Cube harmonics
 
@@ -270,8 +302,8 @@ asks for a different kind of automation, like goo's tiers.
 - The Cube gives no light. It powers what it touches, and lit up a cage beside it enough to stop every monster.
 - Soul Cages take FE like a machine with a home climate: an eighth of it, at twice the speed, in the mob's own
   dimension. Every nether counts as the Nether. Going far stays a bonus.
-- The Soul Infuser makes shards from a mob's own drops and FE. Each tier takes many more drops, about 20 minutes of the
-  cage before it and an hour for tier 5, so a farm's output grows it. Every mob has a drop of its own there, and
+- The Soul Infuser makes shards from a mob's own drops and FE. Each tier takes many more drops, about 10 minutes of the
+  cage before it and 25 for tier 5, so a farm's output grows it. Every mob has a drop of its own there, and
   rarer ones count as several (`soul_shards.js`). Combining shards is cheaper than filling one, for more blanks and handling, but starts at tier 2: sixteen tier 1 shards
   would skip almost all the drops.
 - Copper Pipes can leave what's in their filter, so one can empty a repair chest of what's finished.

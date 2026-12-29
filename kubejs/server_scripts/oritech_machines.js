@@ -7,8 +7,9 @@
 //   - Foundry: Ferricore from goo, steel from the Blast Furnace, and Electrum (Blazegold, so Tier 2
 //     Goo). Copies take Ferricore and steel.
 //   - Centrifuge: steel and bronze, whose tin comes from pulverizing gold. Copies take the same.
-//   - Assembler: Redstone Ingots, which the Foundry makes from a quarter of the Ferricore, and
-//     Adamant. Copies take Redstone Ingots and a Basic Auto Table.
+//   - Assembler: tin, zinc, nickel, redstone and Ferricore, and no alloys, so it's level with the Foundry and
+//     doesn't need one: a player picks cheap parts or cheap alloys first. Copies take tin and zinc, which it
+//     also makes batteries from, and a Basic Auto Table.
 //   - Enderic Laser: amethyst and ender pearls. It carries FE to a Deep Drill away from The Cube, so
 //     it comes before the Assembler, without its Enderic Lens.
 //   - Atomic Forge (in the Advanced Table): Electrum and Processing Units from the Assembler.
@@ -77,14 +78,17 @@ const ORITECH_MACHINES = [
   {
     id: 'oritech:assembler_block',
     replaces: ['oritech:crafting/assembler', 'oritech:crafting/assembleralt'],
-    pattern: ['CRC', 'TAT', 'CCC'],
+    pattern: ['CRC', 'TFT', 'ZNB'],
     key: {
       C: '#c:ingots/copper',
-      R: 'compress:extendedcrafting/redstone_ingot_block/2',
+      R: 'compress:minecraft/redstone_block/2',
       T: 'extendedcrafting:basic_auto_table',
-      A: 'oritech:adamant_ingot',
+      F: 'compress:justdirethings/ferricore_block/1',
+      Z: 'compress:railcraft/zinc_block/1',
+      N: 'compress:oritech/nickel_block/1',
+      B: 'compress:railcraft/tin_block/1',
     },
-    assembler: ['compress:extendedcrafting/redstone_ingot_block/1', 'extendedcrafting:basic_auto_table'],
+    assembler: ['railcraft:tin_block', 'railcraft:zinc_block', 'extendedcrafting:basic_auto_table'],
   },
   {
     id: 'oritech:atomic_forge_block',

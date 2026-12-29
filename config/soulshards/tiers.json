@@ -13,7 +13,7 @@
     "checkLight": true,
     "checkRedstone": false,
     "spawnAmount": 2,
-    "cooldown": 400
+    "cooldown": 200
   },
   {
     "killRequirement": 48,
@@ -21,14 +21,14 @@
     "checkLight": true,
     "checkRedstone": false,
     "spawnAmount": 4,
-    "cooldown": 200
+    "cooldown": 100
   },
   {
     "killRequirement": 96,
     "checkPlayer": false,
     "checkLight": true,
     "checkRedstone": false,
-    "spawnAmount": 4,
+    "spawnAmount": 6,
     "cooldown": 100
   },
   {
@@ -36,8 +36,8 @@
     "checkPlayer": false,
     "checkLight": false,
     "checkRedstone": false,
-    "spawnAmount": 4,
-    "cooldown": 100
+    "spawnAmount": 6,
+    "cooldown": 60
   },
   {
     "killRequirement": 256,

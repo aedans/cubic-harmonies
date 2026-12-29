@@ -35,6 +35,14 @@ global.wirelessEnergy = [
   'railcraft:energy_minecart',
   'railcraft:electric_rail',
   'railcraft:high_speed_electric_transition_track',
+  'railcraft:powered_rolling_machine',
+  // Parts only the charge network's blocks are made of
+  'railcraft:charge_motor',
+  'railcraft:charge_coil',
+  'railcraft:charge_terminal',
+  'railcraft:charge_spool_large',
+  'railcraft:charge_spool_medium',
+  'railcraft:charge_spool_small',
 ]
 
 // The batteries' electrodes, which make nothing else

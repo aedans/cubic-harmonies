@@ -27,6 +27,7 @@ Every derived price is built from these.
 | Smelt an item | 200 FE (100 EMC) | Peltier Element at 1 FE/t, `config/tieredfurnaces-common.toml` |
 | A minute of waiting | 400 FE (200 EMC) | What a Time Wand spends to skip it, below. Counted in 3-second units of 10 EMC, since ProjectE rounds fractions down |
 | A point of durability | about 7 FE | ProjectE's Repair Talisman mends 1 a second on each item, at the waiting rate. There's no XP (No Experience), so no Mending |
+| Moving a farm's drop | 25 FE | An allowance, as much as a Dropper's drop. A stack takes about 8 FE through 40 plain pipes, and drops often travel one to a stack, plus batteries to carry to a cage in another dimension |
 | A kill | what the mob's common drops are worth | ProjectE's own drop values, like Gunpowder at 192 and Bones at 144, so a common mob's kill is worth roughly 150 to 200 EMC |
 
 ### Time
@@ -44,6 +45,10 @@ Time Fluid is left out of the price. A Time Crystal (below) turns a Polymorphic 
 The amounts players see are in tooltips; these are where they're set.
 
 - Just Dire Things' Tier 2 machines and Oritech's Pump: `cube_tweaks-server.toml`, the base prices above.
+- Those machines' prices are for the block in front, and each step along the axes away from it costs the base price again
+  (cube-tweaks `Reach`): a break is 50 FE in front, 100 a step aside, 200 at 3 steps and 350 at 6. A Clicker pays for the
+  nearest block a mob is in, a Sensor for the farthest block it scans, and a Swapper for each block by its distance from
+  the swapper on its own side. Prices here that take a break, a place or a click assume the block in front.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
   is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 92,000 FE, gets roughly 60 iron or 5 diamonds
   from ordinary terrain, where a drill gets 1,830 ores for the same FE. With catalysts from turbofuel a cycle is about
@@ -103,6 +108,22 @@ The amounts players see are in tooltips; these are where they're set.
 - Soul Shards' cages: 400 FE a mob, about what a common mob's drops are worth, or 50 in its home dimension, a click's
   price, at twice the speed. That's 7.5 FE/t for a top cage at home and 30 away. `cube_tweaks-mobs-server.toml`; the
   `cube_tweaks:nether_mobs` and `end_mobs` tags set the homes.
+- Mob farms: priced with a Clicker holding a Dark Matter Sword (82,000 EMC, 13 damage, and it never wears out). A click costs 50 FE
+  for each mob it hits in front of it. A mob with 20 health takes two, so at home its kill is 150 FE with its spawn, and an
+  Enderman's, which takes four, 250. With 25 FE to move each drop, against burning something and condensing the drop in bulk:
+
+  | Drop | Farmed | Condensed |
+  |---|---|---|
+  | Blaze Powder, 1 a kill | 175 FE | 1,536 FE |
+  | Ender Pearl, 1 in 2 kills | 525 FE | 2,048 FE |
+  | Gunpowder, Bone, Rotten Flesh, 1 a kill | 175 FE | 384 FE |
+
+  Rotten Flesh (ProjectE's 32) and Bones (144) are raised to Gunpowder's 192 so that farming them is worth it. A cage at home makes
+  0.01, 0.04, 0.06, 0.1 and 0.15 mobs a tick by tier (`config/soulshards/tiers.json`), so a tier 3 blaze cage makes powder
+  faster than The Cube could condense it, about 0.033 a tick. These are worked out from average drops, not measured.
+  The table assumes the mobs are herded against the block in front of the Clicker. Each step further away adds a click's price to every
+  hit, 100 FE a kill, so Gunpowder, Bones and Rotten Flesh cost 275 FE one step away and 375 at two, no better than condensing.
+  Blaze Powder and Ender Pearls still pay there.
 - The Soul Infuser: 250 FE a soul to tier 1 and twice as much each tier after, so 4,000 FE fills a shard to tier 1,
   68,000 to tier 3 and 580,000 to tier 5, at up to 100 FE/t. Nether mobs cost twice as much and End mobs four times. It
   takes 1 drop a soul to tier 1, then 4, 8, 16 and 32: 16, 144, 528, 1,552 and 4,624 drops in all. Shards combine from tier
@@ -152,8 +173,9 @@ resonators split their FE evenly between the blocks beside them that still take 
 
 | Block | Buffer | The most it draws in a tick | Set in |
 |---|---|---|---|
-| Just Dire Things' Tier 2 Placer, Breaker, Clicker, Fluid Placer, Swapper | 100 | a use, 50 FE | cube-tweaks, from `MachineCosts` |
-| Just Dire Things' Tier 2 Dropper, Sensor | 50, 20 | a use, 25 or 10 FE | cube-tweaks |
+| Just Dire Things' Tier 2 Placer, Breaker, Clicker, Fluid Placer | 100, more with reach | a use at the farthest block they reach, 50 FE in front | cube-tweaks, from `MachineCosts` and `Reach` |
+| Just Dire Things' Tier 2 Swapper | 200, more with its area | a swap of its whole area on both sides, 100 FE for one block | cube-tweaks |
+| Just Dire Things' Tier 2 Dropper, Sensor | 50, 20, more with reach | a use, 25 or 10 FE in front | cube-tweaks |
 | Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | cube-tweaks |
 | Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | cube-tweaks |
 | Soul Cages | two waves of their mob | a wave, up to 300 FE at home or 2,400 away | cube-tweaks, following the shard |
@@ -268,7 +290,7 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 
 | Item | From | EMC |
 |---|---|---|
-| Tin Ingot | 3 Raw Gold through Oritech's Pulverizer, 3 nuggets each: 9,600 FE without addons. The gold comes back as dust, so only the FE counts | 4,797 |
+| Tin Ingot | Raw Gold through Oritech's Pulverizer at 3 nuggets each: 9,600 FE without addons. The gold comes back as dust, so only the FE counts. Each now makes 6, so farming tin takes half the FE of condensing it | 4,797 |
 | Zinc Ingot | 3 Raw Copper, the same way | 4,797 |
 | Bronze and Brass Ingots | 4 Tin or Zinc and 4 Copper in a crafting grid, 19,700 (`server_scripts/alloys.js`) | 19,692 |
 | Coal Coke | A Coal (128) and 20 seconds in a Coke Oven (66); the creosote it makes is left out | 194 |
@@ -369,7 +391,7 @@ Railcraft's charge network among it, in `startup_scripts/no_wireless_energy.js`.
 tin and zinc come only as byproducts of Oritech's raw gold and copper processing (`data/oritech/recipe`), Oritech's
 nickel stands in for its own, and the materials left with no source or use are in
 `startup_scripts/railcraft_materials.js`. Its Coke Oven bakes coal by itself and its Blast Furnace burns only Coal
-Coke (cube-tweaks), and its Rolling Machine is a crafting grid. Sophisticated's compacting and compression
+Coke (cube-tweaks), and its Rolling Machines are gone, their recipes in the Basic Table (`server_scripts/rolling.js`). Sophisticated's compacting and compression
 upgrades stay, since they only reach Compress's level 1 (`server_scripts/compress_tiers.js`). Oritech's Flight
 augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 
@@ -378,17 +400,25 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **An item is worth what making it by hand costs.** ProjectE keeps the cheapest way to make each item, so a machine
   that makes it cheaper would set its EMC, and condensing would always beat the crafting grid. cube-tweaks leaves
   a machine's recipe out of the mapping when a hand recipe (crafting, stonecutting, smithing, Extended Crafting's
-  tables, Rolling, Compress) makes the item before any machine does, so the Foundry, the particle accelerator and
+  tables, Compress) makes the item before any machine does, so the Foundry, the particle accelerator and
   Railcraft's Blast Furnace are cheaper than condensing: Steel is 1,800 from its 4 + 4 grid recipe, and Dark Matter
   its 2 + 2. Items only a machine makes, like Energite, Duratium and Processing Units, keep their machine's price. An
   EMC value above the real cost can't be farmed: burning pays 1 FE per EMC, and spending it another, which is the
   2 FE per EMC jobs cost anyway.
 
-- **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore, its machines and the Basic Auto Table stay cheap, as the
+- **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Foundry is about 1.2M EMC, the Assembler 2.8M, Tier 3 Goo 3.2M, the Advanced Table 7.9M, the Elite 34.2M and the Ultimate 88.9M, and The Cube makes
+  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 8.1M, the Elite 34.4M and the Ultimate 92.5M, and The Cube makes
   3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
+
+- **Parts are priced by hand too.** A cheaper recipe in an Extended Crafting table counts as a machine's when a crafting
+  grid makes the same thing (cube-tweaks), so pipes keep their hand price. By hand, a Battery is about 49,000 EMC, a Battery Box
+  87,000, an Iron Pipe 4,700, and Just Dire Things' Ferricore machines 31,000 to 39,000.
+
+- **Silicon is priced so its line is worth building.** Quartz dust is set to 3,000 EMC, which makes silicon 2,000. Condensing a
+  silicon costs about 4,000 FE, pulverizing loose quartz about 2,500, and pulverizing quartz blocks, which give 4 dust for the
+  FE of one, about 900. At the recipe's own price, 440 EMC, condensing it was as cheap as the best line.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding
   crystals.

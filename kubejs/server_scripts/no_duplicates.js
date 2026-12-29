@@ -31,33 +31,6 @@ ServerEvents.recipes(event => {
     'projecte:black_hole_band',
   )
 
-  // Just Dire Things' Tier 2 machines were made from their removed Tier 1s, so each takes its
-  // Tier 1's recipe instead: Ferricore (Blazegold for the Swapper) and lapis around the
-  // block it's built on, with a diamond, Eye of Ender, Ender Pearl or redstone on top. The
-  // Clicker takes an Ender Pearl in place of the Eye, without its blaze powder, so it comes
-  // before the Nether. The Placer, Clicker and Fluid Placer take a piston in place of the
-  // removed dispenser, and the Dropper an observer in place of the removed dropper.
-  const JDT_MACHINES = [
-    { tier2: 'blockplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:piston' },
-    { tier2: 'blockbreakert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:diamond', core: 'minecraft:observer' },
-    { tier2: 'clickert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_pearl', core: 'minecraft:piston' },
-    { tier2: 'fluidplacert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:bucket', core: 'minecraft:piston' },
-    { tier2: 'blockswappert2', metal: 'justdirethings:blazegold_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
-    { tier2: 'sensort2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:ender_eye', core: 'minecraft:observer' },
-    { tier2: 'droppert2', metal: 'justdirethings:ferricore_ingot', top: 'minecraft:redstone', core: 'minecraft:observer' },
-  ]
-  JDT_MACHINES.forEach(machine => {
-    const id = `justdirethings:${machine.tier2}`
-    event.remove({ id: id })
-    event.shaped(id, ['fdf', 'lol', 'frf'], {
-      f: machine.metal,
-      d: machine.top,
-      l: 'minecraft:lapis_lazuli',
-      o: machine.core,
-      r: 'minecraft:redstone',
-    }).id(id)
-  })
-
   // Oritech's Prometheum Pickaxe and Axe are made from two Destroyers each. They take Tier 2
   // Block Breakers instead.
   event.replaceInput(

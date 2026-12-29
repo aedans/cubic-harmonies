@@ -15,17 +15,19 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | --- | --- |
 | Batteries | nickel, zinc |
 | Battery Boxes | copper, tin |
-| Networked pipes | silicon, and a honeycomb to find or condense |
+| Networked pipes (in a Basic Auto Table) | silicon, and a honeycomb to find or condense |
 | Request Pipes | networked pipes, ender pearls |
 | Basic Auto Tables | wood (Wooden Ties), redstone |
 | Deep Drills | Ferricore, steel |
 | Enderic Lasers | amethyst, ender pearls |
 | Foundries (in the Assembler) | Ferricore, steel |
 | Centrifuges (in the Assembler) | steel, bronze |
-| Assemblers (in the Assembler) | Redstone Ingots, Basic Auto Tables |
+| Assemblers (in the Assembler) | tin and zinc, Basic Auto Tables |
+| Just Dire Things' machines (in the Assembler) | Ferricore |
 | Soul Cages | soul sand, bones |
 | Precision Uncrafters | jewelry from every Nether mob farm (a block of each gem) |
 | Efficiency Addons | crops (Biosteel), coal |
+| Speed Addons | blaze powder |
 | Energy Condenser Mk2 | obsidian, and one Red Matter |
 | Orest Rangefinders | steel, lapis |
 | Nether Orest Rangefinders | gold, quartz |
@@ -44,24 +46,34 @@ makes one, in 100 mB of creosote.
 ## Hand, machine, bulk
 
 Items with a machine recipe follow Oritech's pattern: a wasteful recipe by hand, a machine recipe that takes about a
-quarter as much, and bulk amounts that grow with the tier. Tier 1 Goo, Ferricore, its machines and the Basic Auto Table
+quarter as much, and bulk amounts that grow with the tier. Tier 1 Goo, Ferricore, the Basic Auto Table and wooden pipes
 are the tools to automate with, so they stay cheap. Anything past them can take compressed blocks: level 1 is 81 ingots
 and level 2 is 729.
 
 | Gate | Bulk by hand | Assembler |
 | --- | --- | --- |
-| Tier 2 Goo (`goo.js`) | 4 blaze powder, 2 nether wart and 2 redstone blocks, all level 1 | one of each |
+| Tier 2 Goo (`goo.js`) | 2 level-2 and 2 level-1 blaze powder, 2 level-1 nether wart, 2 level-1 redstone | one of each, all level 1 |
 | Tier 3 Goo | 4 level-2 ender pearl and 2 level-2 end stone, 2 dragon's breath | one of each |
 | Tier 4 Goo | 4 level-2 sculk, 2 echo shards, 2 shriekers | one of each |
 | Deep Drill (`oritech_machines.js`) | level-1 Ferricore, a steel block, a Pulverizer | a Ferricore and a steel block, a Pulverizer |
 | Foundry | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel block |
 | Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
-| Assembler | level-2 Redstone Ingot, Adamant, 2 Basic Auto Tables | level-1 Redstone Ingot, a Basic Auto Table |
+| Assembler | level-1 tin, zinc, nickel and Ferricore, level-2 redstone, 2 Basic Auto Tables | a tin and a zinc block, a Basic Auto Table |
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
+| Speed Addon (`speed_addon.js`) | 8 Blocks of Blaze Powder, a Magnetic Coil | 2 Blocks of Blaze Powder, a Magnetic Coil |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
 | Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, level-2 rotten flesh, level-2 gunpowder, a Fluxite Block | |
 | Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, a Honeycomb Block, level-3 soul sand, level-2 Biosteel | |
 | Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone | |
+
+Parts have a wider gap between the two, so a factory that uses many needs the machine:
+
+| Part | By hand | Efficient |
+| --- | --- | --- |
+| Pipes, except wooden (`pipes.js`) | 1 | Basic Table: 8 from the same |
+| Battery (`just_a_battery.js`) | a zinc block, 6 nickel | Assembler: a zinc, a nickel |
+| Battery Box (`battery_box.js`) | 2 tin blocks, 6 copper, a repeater | Assembler: 2 tin, a copper, a repeater |
+| Just Dire Things' machines (`jdt_machines.js`) | 4 Ferricore blocks and their parts | Assembler: a Ferricore and their parts |
 
 Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, comes after it.
 
@@ -98,7 +110,8 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Item | Made from |
 | --- | --- |
 | Nickel Ingot | Nickel ore, smelted |
-| Silicon | Raw Silicon (quartz dust and sand), smelted |
+| Quartz Dust | Pulverizer: 1 from a quartz, or 4 from a block of it for the same FE |
+| Silicon | Raw Silicon (2 quartz dust and 2 sand for 3), smelted |
 | Steel Ingot | Iron and Coal Coke; Railcraft's Blast Furnace: iron, with fuel |
 | Electrum Ingot | Blazegold and Luminessence |
 | Carbon Fibre Strands | Centrifuge: coal dust |
@@ -176,14 +189,14 @@ steel replace Railcraft's.
 | --- | --- |
 | Coal Coke | Coke Oven: coal (makes creosote too, which quenches molten metal) |
 | Wooden Tie | 3 from 3 wooden slabs and a bucket of creosote, which a Coke Oven makes from 4 logs |
-| Iron and Steel Plate | Rolling Machine: 4 ingots |
+| Iron and Steel Plate | Basic Table: 4 from 4 ingots |
 | Steel Nugget | 1 steel ingot for 9 |
 | Invar Ingot | Iron and nickel |
 | Bronze Ingot | Copper and tin |
 | Brass Ingot | Copper and zinc |
-| Bushing Gear | 4 brass |
+| Bushing Gear | 4 brass or bronze; Basic Table: 4 from 4 plates |
 | Iron and Steel Gear | 4 ingots around a Bushing Gear |
-| Rebar, Track Parts | Rolling Machine: bronze, iron or steel |
+| Rails, Rebar, Track Parts | Basic Table: bronze, iron or steel |
 | Signal, Receiver and Controller Circuits | Gold, lapis, redstone, slime, repeater, wool |
 
 ## Soul Shards
@@ -199,19 +212,20 @@ steel replace Railcraft's.
 
 ## Classic Pipes
 
-Each base pipe is 2 blocks of its material around a Strengthened Glass (Railcraft), and makes 2; Oritech's
-Assembler makes 8 from the same. Classic Pipes' upgrade recipes stay, making 8 pipes of another kind from 8 pipes and a
+Each base pipe is 2 blocks of its material around a Strengthened Glass (Railcraft), and makes 1, or 2 wooden ones. Extended
+Crafting's Basic Table or Basic Auto Table makes 8 from the same. Classic Pipes' upgrade recipes stay, making 8 pipes of another kind from 8 pipes and a
 part: fluid pipes take a honeycomb, and the other networked pipes their own part. Strengthened Glass takes 6 glass, a
-metal, a quartz and a water bucket for 6 by hand; the Assembler makes 6 from 2 glass, the quartz and the metal.
+metal, a quartz and a water bucket for 6 by hand; the Basic Table makes 6 from 2 glass, the quartz and the metal.
 
 | Item | Made from |
 | --- | --- |
 | Wooden Pipe | 2 planks of one wood, Strengthened Glass |
 | Metal and gem pipes | 2 blocks of copper, iron, gold, lapis or diamond, Strengthened Glass |
-| Routing Pipe | 2 silicon blocks, Strengthened Glass, a honeycomb |
+| Routing Pipe | 4 silicon blocks, Strengthened Glass, a honeycomb |
 | Provider, Stocking, Storage, Matching Pipes | 8 networked pipes and a copper ingot, lapis, a wooden chest or an iron ingot |
 | Request Pipe | 8 networked pipes, an ender pearl |
-| Recipe Pipe | 8 networked pipes, a Basic Auto Table |
+| Pipe Slicer | An iron pipe, an ender pearl, 2 quartz, a stick |
+| Recipe Pipe | A networked pipe, 2 Basic Auto Tables; Assembler: 2 from a networked pipe and a Basic Auto Table |
 | Stock Sensor Pipe (cube-tweaks) | 8 networked pipes, a comparator |
 | Quartz Pipe (cube-tweaks) | 2 blocks of quartz, Strengthened Glass |
 | Full Charge Label (cube-tweaks) | A Tag Label, redstone, a copper ingot |
