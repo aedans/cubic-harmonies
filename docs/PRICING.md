@@ -47,7 +47,7 @@ The amounts players see are in tooltips; these are where they're set.
 - Just Dire Things' Tier 2 machines and Oritech's Pump: `cube_tweaks-server.toml`, the base prices above.
 - Those machines' prices are for the block in front, and each step along the axes away from it costs the base price again
   (cube-tweaks `Reach`): a break is 50 FE in front, 100 a step aside, 200 at 3 steps and 350 at 6. A Clicker pays for the
-  nearest block a mob is in, a Sensor for the farthest block it scans, and a Swapper for each block by its distance from
+  nearest block a mob is in, at only 5 FE a step, a Sensor for the farthest block it scans, and a Swapper for each block by its distance from
   the swapper on its own side. Prices here that take a break, a place or a click assume the block in front.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
   is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 92,000 FE, gets roughly 60 iron or 5 diamonds
@@ -109,7 +109,7 @@ The amounts players see are in tooltips; these are where they're set.
   price, at twice the speed. That's 7.5 FE/t for a top cage at home and 30 away. `cube_tweaks-mobs-server.toml`; the
   `cube_tweaks:nether_mobs` and `end_mobs` tags set the homes.
 - Mob farms: priced with a Clicker holding a Dark Matter Sword (82,000 EMC, 13 damage, and it never wears out). A click costs 50 FE
-  for each mob it hits in front of it. A mob with 20 health takes two, so at home its kill is 150 FE with its spawn, and an
+  for each mob it hits in front of it, and 5 FE more for each block away. A mob with 20 health takes two, so at home its kill is 150 FE with its spawn, and an
   Enderman's, which takes four, 250. With 25 FE to move each drop, against burning something and condensing the drop in bulk:
 
   | Drop | Farmed | Condensed |
@@ -121,9 +121,16 @@ The amounts players see are in tooltips; these are where they're set.
   Rotten Flesh (ProjectE's 32) and Bones (144) are raised to Gunpowder's 192 so that farming them is worth it. A cage at home makes
   0.01, 0.04, 0.06, 0.1 and 0.15 mobs a tick by tier (`config/soulshards/tiers.json`), so a tier 3 blaze cage makes powder
   faster than The Cube could condense it, about 0.033 a tick. These are worked out from average drops, not measured.
-  The table assumes the mobs are herded against the block in front of the Clicker. Each step further away adds a click's price to every
-  hit, 100 FE a kill, so Gunpowder, Bones and Rotten Flesh cost 275 FE one step away and 375 at two, no better than condensing.
-  Blaze Powder and Ender Pearls still pay there.
+  The table assumes the mobs are herded against the block in front of the Clicker. Left where a cage scatters them, up to 4 blocks away,
+  they average 3 blocks from a Clicker beside the cage, 5 from the room's edge and 7 from its corner. A step costs a hit 5 FE
+  (`clickerFePerMobStep`), so a farm that doesn't herd at all still beats condensing, and herding saves another 15 to 30%:
+
+  | Drop | Herded | 3 blocks | 5 blocks | 7 blocks | Condensed |
+  |---|---|---|---|---|---|
+  | Blaze Powder | 175 | 205 | 225 | 245 | 1,536 |
+  | Ender Pearl | 525 | 645 | 725 | 805 | 2,048 |
+  | Gunpowder, Bone, Rotten Flesh | 175 | 205 | 225 | 245 | 384 |
+
 - The Soul Infuser: 250 FE a soul to tier 1 and twice as much each tier after, so 4,000 FE fills a shard to tier 1,
   68,000 to tier 3 and 580,000 to tier 5, at up to 100 FE/t. Nether mobs cost twice as much and End mobs four times. It
   takes 1 drop a soul to tier 1, then 4, 8, 16 and 32: 16, 144, 528, 1,552 and 4,624 drops in all. Shards combine from tier

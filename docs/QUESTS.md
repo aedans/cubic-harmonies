@@ -319,7 +319,7 @@ Shards of one mob craft together from tier 2 up, which fills one for less.
 A filled shard in a soul cage spawns that mob for 50 FE each in its home dimension.
 Anywhere else a mob costs 400 FE and the cage is half as fast.
 Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
-A clicker pays 50 FE for each mob it hits right in front of it, so give it a dark matter sword, which kills most mobs in two hits and never wears out.
+A clicker pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so give it a dark matter sword, which kills most mobs in two hits and never wears out.
 An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can herd them to the clicker where water can't, like in the Nether or with endermen.
 Put it behind a wall, since its light can stop mobs spawning.
 

@@ -253,6 +253,8 @@ could work through walls a dozen blocks away, which was close to wireless FE.
   them all, so placing the boxes is part of the puzzle. Machines don't pass FE to each other, since that would be a cable.
 - Distance counts in steps along the axes, and the price is linear. Squared, mining a patch of regrown ore with one
   Breaker would cost about 2,000 FE a block, which is as good as a ban.
+- A Clicker's hits on mobs cost only a tenth as much for distance. Mobs wander where blocks don't, and a farm that doesn't
+  herd them should still beat condensing. Herding is a bonus.
 - Rejected: a hard limit on area or offset, which takes the convenience away instead of pricing it.
 
 ## Cube harmonics
