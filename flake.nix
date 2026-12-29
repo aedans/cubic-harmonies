@@ -1,56 +1,137 @@
 {
-  description = "Cubic Harmonies modpack dev shell";
+  description = "Cubic Harmonies modpack: dev shell and a self-contained way to play it";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-  outputs = { nixpkgs, ... }:
+  outputs = { self, nixpkgs, ... }:
     let
       forAllSystems = f: nixpkgs.lib.genAttrs [ "x86_64-linux" "aarch64-linux" ] (system: f nixpkgs.legacyPackages.${system});
 
-      # Serves the pack and launches the Prism instance whose pre-launch command syncs from it
-      run = pkgs: pkgs.writeShellApplication {
-        name = "cube-run";
-        runtimeInputs = [ pkgs.packwiz pkgs.curl ];
-        text = ''
-          instance="''${CUBE_INSTANCE:-ultracube}"
+      versions = (builtins.fromTOML (builtins.readFile ./pack.toml)).versions;
 
-          if [ ! -f pack.toml ]; then
-            echo "run this from the pack directory" >&2
-            exit 1
-          fi
-          if ! command -v prismlauncher >/dev/null; then
-            echo "prismlauncher is not on PATH" >&2
-            exit 1
-          fi
+      # Shell setup for both commands: where they keep their files, and which pack they use. Run in a checkout that's
+      # the working tree, anywhere else the revision of the flake.
+      locate = ''
+        root="''${CUBE_HOME:-''${XDG_DATA_HOME:-$HOME/.local/share}/cubic-harmonies}"
 
-          # Point the instance at this flake's Java 21; a bogus signature makes Prism re-probe it instead of
-          # falling back to the global cached probe
-          prism_cfg="''${XDG_DATA_HOME:-$HOME/.local/share}/PrismLauncher/prismlauncher.cfg"
-          instance_dir="$(sed -n 's/^InstanceDir=//p' "$prism_cfg" 2>/dev/null || true)"
-          instance_cfg="''${instance_dir:-''${prism_cfg%/*}/instances}/$instance/instance.cfg"
-          if [ -f "$instance_cfg" ]; then
-            sed -i \
-              -e '/^JavaPath=/d' -e '/^JavaSignature=/d' -e '/^JavaVersion=/d' \
-              -e '/^OverrideJavaLocation=/d' -e '/^AutomaticJava=/d' \
-              -e 's|^\[General\]$|[General]\nJavaPath=${pkgs.jdk21}/bin/java\nOverrideJavaLocation=true\nAutomaticJava=false\nJavaSignature=recheck|' \
-              "$instance_cfg"
-          else
-            echo "warning: no Prism instance at $instance_cfg" >&2
-          fi
+        if [ -f pack.toml ]; then
+          packwiz refresh
+          pack="$PWD"
+        else
+          pack="${self}"
+        fi
+      '';
 
-          packwiz serve &
-          server=$!
-          trap 'kill "$server" 2>/dev/null' EXIT
+      # The command that installs or updates a pack in the current directory, given the path of its pack.toml
+      install = pkgs:
+        let
+          installer = pkgs.fetchurl {
+            url = "https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar";
+            hash = "sha256-yfZGkI00DYR3OUipp9mLwdriUNNeEBbcbiuEWXYLVZg=";
+          };
+          bootstrap = pkgs.fetchurl {
+            url = "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar";
+            hash = "sha256-qPuyTcYEJ46X9GiOgtPZGjGLmO/AjV2/y8vKtkQ9EWw=";
+          };
+        in
+        "${pkgs.jdk21}/bin/java -jar ${bootstrap} --bootstrap-no-update --bootstrap-main-jar ${installer}";
 
-          until curl -sf http://localhost:8080/pack.toml >/dev/null; do
-            if ! kill -0 "$server" 2>/dev/null; then
-              echo "packwiz serve exited" >&2
-              exit 1
+      # Plays the pack from a Prism root of its own, apart from any Prism the player already has
+      run = pkgs:
+        let
+          # Prism's pre-launch command, run in the game directory
+          sync = pkgs.writeShellScript "cube-sync" ''
+            exec ${install pkgs} "$INST_DIR/pack/pack.toml"
+          '';
+
+          components = (pkgs.formats.json { }).generate "mmc-pack.json" {
+            formatVersion = 1;
+            components = [
+              { uid = "net.minecraft"; version = versions.minecraft; important = true; }
+              { uid = "net.neoforged"; version = versions.neoforge; }
+            ];
+          };
+
+          instanceDefaults = pkgs.writeText "instance.cfg" ''
+            [General]
+            ConfigVersion=1.3
+            InstanceType=OneSix
+            name=Cubic Harmonies
+            OverrideCommands=true
+            PreLaunchCommand=$INST_DIR/sync
+          '';
+        in
+        pkgs.writeShellApplication {
+          name = "cube-run";
+          runtimeInputs = [ pkgs.packwiz pkgs.prismlauncher ];
+          text = ''
+            ${locate}
+            instance="$root/instances/cube"
+            mkdir -p "$instance"
+
+            # The settings are only written once, so the player can change them in Prism. They name these links, which
+            # follow the flake.
+            ln -sfn "$pack" "$instance/pack"
+            ln -sfn ${sync} "$instance/sync"
+            ln -sfn ${pkgs.jdk21} "$root/jdk"
+            install -m 644 ${components} "$instance/mmc-pack.json"
+
+            if [ ! -f "$instance/instance.cfg" ]; then
+              install -m 644 ${instanceDefaults} "$instance/instance.cfg"
             fi
-            sleep 0.2
-          done
+            if [ ! -f "$root/prismlauncher.cfg" ]; then
+              cat >"$root/prismlauncher.cfg" <<CFG
+            [General]
+            ConfigVersion=1.3
+            ApplicationTheme=system
+            IconTheme=pe_colored
+            Language=en_US
+            JavaPath=$root/jdk/bin/java
+            IgnoreJavaWizard=true
+            AutomaticJavaSwitch=false
+            AutomaticJavaDownload=false
+            UserAskedAboutAutomaticJavaDownload=true
+            MinMemAlloc=512
+            MaxMemAlloc=8192
+            CFG
+            fi
 
-          prismlauncher -l "$instance"
+            exec prismlauncher -d "$root" -l cube "$@"
+          '';
+        };
+
+      # Runs a dedicated server for the pack, with its console in the terminal
+      serve = pkgs: pkgs.writeShellApplication {
+        name = "cube-server";
+        runtimeInputs = [ pkgs.packwiz pkgs.curl pkgs.jdk21 ];
+        text = ''
+          ${locate}
+          server="$root/server"
+          mkdir -p "$server"
+          cd "$server"
+
+          # Only written once, so the host can change it
+          if [ ! -f user_jvm_args.txt ]; then
+            echo "-Xmx6G" >user_jvm_args.txt
+          fi
+
+          # Recorded after the install succeeds, so one cut short starts over
+          if [ "$(cat .neoforge-version 2>/dev/null)" != "${versions.neoforge}" ]; then
+            curl -fL -o neoforge-installer.jar \
+              "https://maven.neoforged.net/releases/net/neoforged/neoforge/${versions.neoforge}/neoforge-${versions.neoforge}-installer.jar"
+            java -jar neoforge-installer.jar --installServer .
+            rm -f neoforge-installer.jar
+            echo "${versions.neoforge}" >.neoforge-version
+          fi
+
+          ${install pkgs} -g -s server "$pack/pack.toml"
+
+          if ! grep -qs '^eula=true' eula.txt; then
+            echo "To host a server, read https://aka.ms/MinecraftEULA, then put eula=true in $server/eula.txt" >&2
+            exit 1
+          fi
+
+          exec java @user_jvm_args.txt "@libraries/net/neoforged/neoforge/${versions.neoforge}/unix_args.txt" nogui "$@"
         '';
       };
     in {
@@ -63,11 +144,6 @@
         };
       });
 
-      apps = forAllSystems (pkgs: {
-        default = {
-          type = "app";
-          program = "${run pkgs}/bin/cube-run";
-        };
-      });
+      packages = forAllSystems (pkgs: { default = run pkgs; server = serve pkgs; });
     };
 }

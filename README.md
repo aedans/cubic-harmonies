@@ -6,3 +6,9 @@ A short but difficult automation modpack with only a single source of FE: The Cu
 - A variety of processing lines for efficiently generating resources rather than horizontally scaling production.
 - Free-form progression through lots of optional content designed to be played start to end without spending a hundred hours.
 - ProjectE accessible early where (almost) every item has an EMC value, balanced by high FE requirements for transmuting items.
+
+## Playing with Nix
+
+`nix run github:aedans/cubic-harmonies --refresh` installs and starts the pack, and running it again updates it. It keeps its own Prism Launcher in `~/.local/share/cubic-harmonies` (or `$CUBE_HOME`), so you only have to sign in the first time. From a checkout, `nix run` plays your working copy instead.
+
+`nix run github:aedans/cubic-harmonies#server --refresh` does the same for a server, kept in the `server` folder next to the launcher's files. The first run stops to ask you to accept Minecraft's EULA.
