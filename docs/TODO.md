@@ -8,7 +8,8 @@ It's built (`DESIGN.md`, `PRICING.md`). What's left:
 - Oritech has no way to process jewelry of its own. The Precision Uncrafter, made with one of its Processing Units, is
   the later, cheaper step for now.
 - Finished pieces could make something the other levels can't, like a full matching set or fully repaired diamond armor.
-- Uncrafting doesn't show in JEI.
+- Nothing takes Blocks of Shulker Shells, so a full set of shulker box colors only makes shells. Put them in a late
+  recipe, like the Elite or Ultimate Table.
 
 ### Emeralds from jewelry
 
