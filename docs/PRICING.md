@@ -86,7 +86,8 @@ The amounts players see are in tooltips; these are where they're set.
   on an eighth of the FE a recipe (cube-tweaks; Oritech's is half), so 64 FE/t: about one Cube, and Oritech's
   default price. A Luminessence from Liquid Glowstone costs 25,600 FE in a warm biome and 3,200 in a cold one.
   `config/oritech-common.toml`.
-- Compressor and Decompressor (Modular Machinery Reborn): 40 FE/t, `server_scripts/compress_machines.js`.
+- Compressor and Decompressor (cube-tweaks): 5,360 and 6,400 FE for four levels at up to 40 FE/t, less for the shorter
+  runs below level 4. `cube_tweaks-server.toml`; how they compare to tables is in `server_scripts/compress_machines.js`.
 - Classic Pipes: each group of joined pipes is powered through any Quartz Pipe (cube-tweaks) joined to it, a
   solid quartz pipe that carries power, never items, and joins other Quartz Pipes, so a line of them powers every group
   it touches. The group pays from an FE buffer its Quartz Pipes share, which a Battery Box or The Cube fills, for the work its
@@ -145,7 +146,7 @@ resonators split their FE evenly between the blocks beside them that still take 
 | Quartz Pipes, for a whole group | a second of what it last spent, at least 10 | its pipes' work | cube-tweaks |
 | PackagedAuto's Packager and Fluid Package Filler | 2 | a package, 1 FE | `config/packagedauto-server.toml` |
 | PackagedAuto's Unpackager | 18 | 9 packages, 1 FE each | `config/packagedauto-server.toml` |
-| Modular Machinery's energy hatches, every size | 80 | the Compressor's 40 FE/t | `config/modular_machinery_reborn/base/energy_hatch.toml` |
+| Compressor, Decompressor | 80 | 40 FE | cube-tweaks |
 | Oritech's processing machines | 2 ticks of their FE/t with their addons; before their first recipe 32 (Foundry) to 512 (Chiller, Fragment Forge) | `energyPerTick` × efficiency ÷ speed | cube-tweaks; `config/oritech-common.toml` |
 | Oritech's Atomic Forge | its recipe | the whole recipe at once, 1,024 FE a tick of it | Oritech sizes it itself |
 | Oritech's Deep Drill | 50 | a step, 25 FE | `config/oritech-common.toml` |

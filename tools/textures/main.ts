@@ -8,6 +8,7 @@ import { png } from '../png/index.ts'
 import { coils } from './coils.ts'
 import { netherOreLeaves, netherOreSapling, oreLeaves, oreSapling } from './orest.ts'
 import { chain, corners, cross, crossed, dipole, monopole, noise, plane, ringed } from './orbs.ts'
+import { compressor, decompressor } from './presses.ts'
 import { quartzPipe, stockSensorPipe, stockSensorPipeOn, stoppedPipeOverlay } from './pipes.ts'
 import { netherOrestRangefinder, orestRangefinder, tunerBottom, tunerSide, tunerTop } from './rangefinders.ts'
 import { resonator } from './resonators.ts'
@@ -73,6 +74,8 @@ const tweaks: Record<string, Texture> = {
   'block/rangefinder_tuner_top': tunerTop,
   'block/rangefinder_tuner_side': tunerSide,
   'block/rangefinder_tuner_bottom': tunerBottom,
+  ...named('block/compressor', compressor),
+  ...named('block/decompressor', decompressor),
   'item/orest_rangefinder': orestRangefinder,
   'item/nether_orest_rangefinder': netherOrestRangefinder,
 }

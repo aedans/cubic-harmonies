@@ -42,7 +42,7 @@ hash = "e728beb285fdb5ba8d28c9ebacda522e627b7b569f680f830478e0d349149971"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "1125e4b1a4279d6e3ada12544c1f755ea3889c6a88e110cfa0c35033b13ea470"
+hash = "987142384a94920c6294cef7983100d00405df22c42c2fccd6bca55fea6249ae"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
@@ -59,10 +59,6 @@ hash = "9417859554cee5117a547d534f80831e83ac32e7261409265c2c9c93f35e6132"
 [[files]]
 file = "config/justdirethings-server.toml"
 hash = "3b812add481d9e47ce1af4c65b816a6749a7a3bf490b63e9293148e1336162b3"
-
-[[files]]
-file = "config/modular_machinery_reborn/base/energy_hatch.toml"
-hash = "0676c836466f102717d7ed5ed945223fb2bb48945bfb6ebb7040070971138b8d"
 
 [[files]]
 file = "config/naturescompass-common.toml"
@@ -399,10 +395,6 @@ hash = "dbb757cdf821cfde74dad5f59d68f6c88dcbbaa76435f5e500e5e0d50258cd71"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/molten_invar.png"
 hash = "74898b125cb3c7f2368e6380638faa258940214e9de2a78be8ff5c7c7631f130"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/molten_modularium.png"
-hash = "52850d1cfe7acf586829df4f7e203021cad34e41dc70a1ef540cac5344db6f12"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/molten_netherite.png"
@@ -954,7 +946,7 @@ hash = "f32e72c71248d5607f50e62b71ced4f7551483f88616e1069fc347de3276daca"
 
 [[files]]
 file = "kubejs/server_scripts/alloys.js"
-hash = "3a9611436803d3907bb43b12eea7488b087d93f1dc381db77f25e6a3f501f318"
+hash = "2e6b874ac71181dac9f8e3ea7b881f86b90e9f0ba129253ce13c63ef6e874893"
 
 [[files]]
 file = "kubejs/server_scripts/auto_tables.js"
@@ -970,7 +962,7 @@ hash = "076746bef1a91e0c924ee671e99075034d10bb3fb93ee61b6042fe8750ae824b"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
-hash = "8f852f914ed8eae91071d49ccd275df2347b8230798b55bffda9c4a67448e021"
+hash = "fad78d8945f8738af7ec4ad73ba49995a2d00890b96b9af4b39e17424e5343e1"
 
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
@@ -1014,7 +1006,7 @@ hash = "526ff75aa859c160a8f03ee83bdef82c1dafd9eb432d51e1f24a61c614de6d50"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "172e37ac07fadc6786fcc59bfc92c5188954f3b568d3cd06be154a24cafef8e5"
+hash = "9455e8fd95e8c52f8d103c236461a905f35c1ef8b764ab75ff936c5b21e09630"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
@@ -1142,7 +1134,7 @@ hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
 
 [[files]]
 file = "kubejs/startup_scripts/molten_metals.js"
-hash = "67fb04da7bba0a5eca5c0249d60dce047156e0fb7f562c4e8e8f0f7f9bbc93bf"
+hash = "8aecb59005a23c37652054d25f10d6e23111540649c94e6bb9e81f1167f1e7d6"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
@@ -1150,7 +1142,7 @@ hash = "7ee62b70a0c66533be06d141dfc1a4b188dcc3b6b725bed2522d7104bbe065ea"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
-hash = "640efbf0db1540a6484659a83b752a954be0da4653e1f1aec33734561bc077ef"
+hash = "288c463cbdfa79ad3a2bae552e3e903923cf6ddb200f087a0af98d2b5d15541e"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -1202,7 +1194,7 @@ hash = "3b3f07d9391b079a438971f3ac107bdc11a29a5b595e58e5a18cdd6047464230"
 
 [[files]]
 file = "kubejs/startup_scripts/unobtainable.js"
-hash = "b1fd09cf976e55b065d549e4ccabfcc13823e7f58e38a84450122c5aa99417ba"
+hash = "fd2695a607e6c7d1f83c781e9a5a8b7580d2f8154018f67aa4daf2f2cb6dec7e"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"
@@ -1280,7 +1272,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "980b84da2773608588dbb5de0278913c9877355a96ab8c2d25bf7ba2c8e34b17"
+hash = "0c7ff8f185abaabcd6bf5e40afeb151412e21467fb4c7f3dd81b6d8ffe44b1cb"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
@@ -1295,11 +1287,6 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
-metafile = true
-
-[[files]]
-file = "mods/experiencelib.pw.toml"
-hash = "2b7322212c48fbc1a635096a51849dbbcbcb532da8feea9678b26d77e9150e46"
 metafile = true
 
 [[files]]
@@ -1445,11 +1432,6 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
-metafile = true
-
-[[files]]
-file = "mods/modular-machinery-reborn.pw.toml"
-hash = "d1c60449fcc367541e6cc0fe678de595280c6e53b8b30293bfa4b7a2dce4d999"
 metafile = true
 
 [[files]]

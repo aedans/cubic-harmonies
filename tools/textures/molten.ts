@@ -4,10 +4,8 @@
 // Then run `packwiz refresh`.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { rgb } from '../cube-texture/index.ts'
 import { decoded } from '../png/decode.ts'
 import { png } from '../png/index.ts'
-import type { Rgb } from '../png/index.ts'
 import { mix, ramp, shade, SIZE } from './texture.ts'
 import type { Texture } from './texture.ts'
 
@@ -28,11 +26,7 @@ const METALS = {
   adamant: 'oritech/textures/item/adamant_ingot',
   duratium: 'oritech/textures/item/duratium_ingot',
   netherite: 'minecraft/textures/item/netherite_ingot',
-  modularium: 'modular_machinery_reborn/textures/item/modularium',
 }
-
-// Modular Machinery draws modularium grey and colours it in game, by its general_casing_color
-const TINTS: Record<string, Rgb> = { modularium: rgb('#FF4900') }
 
 const EMBER = ramp('#6B1A08', '#B5320C', '#E8541A', '#FF8A2A', '#FFC24A', '#FFF0B0')
 
@@ -59,16 +53,6 @@ const MELT = [
 // How far the ingot's own colour shows through where the melt starts, by column
 const SEAM: Record<number, number> = { 7: 0.4 }
 
-const tinted = (texture: Texture, tint: Rgb): Texture => (x, y) => {
-  const pixel = texture(x, y)
-  return pixel && {
-    r: Math.round(pixel.r * tint.r / 255),
-    g: Math.round(pixel.g * tint.g / 255),
-    b: Math.round(pixel.b * tint.b / 255),
-  }
-}
-const WHITE = rgb('#FFFFFF')
-
 const melted = (ingot: Texture): Texture => (x, y) => {
   const mark = MELT[y]?.[x] ?? '.'
   if (mark === '_') return undefined
@@ -84,5 +68,5 @@ Object.entries(METALS).forEach(([name, texture]) =>
   writeFileSync(new URL(`molten_${name}.png`, OUT), png({
     width: SIZE,
     height: SIZE,
-    at: melted(tinted(decoded(readFileSync(join(source, 'assets', `${texture}.png`))), TINTS[name] ?? WHITE)),
+    at: melted(decoded(readFileSync(join(source, 'assets', `${texture}.png`)))),
   })))

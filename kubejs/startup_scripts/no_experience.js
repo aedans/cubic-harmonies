@@ -22,10 +22,3 @@ global.noExperience = [
   'sophisticatedstorage:xp_pump_upgrade',
   'sophisticatedbackpacks:anvil_upgrade',
 ]
-
-// Modular Machinery's XP hatches, for machines that take or make XP
-const XP_HATCH_SIZES = ['tiny', 'small', 'normal', 'reinforced', 'big', 'huge', 'ludicrous', 'vacuum']
-XP_HATCH_SIZES.forEach(size => {
-  global.noExperience.push(`modular_machinery_reborn:experienceinputhatch_${size}`)
-  global.noExperience.push(`modular_machinery_reborn:experienceoutputhatch_${size}`)
-})

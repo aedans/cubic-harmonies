@@ -38,7 +38,7 @@ Alloys are made from one of each metal in Oritech's Foundry, or from four of eac
 (`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name the two
 ingredients. The Foundry pours each alloy as two molten metal (`startup_scripts/molten_metals.js`). Dropped in water,
 each has a 50% chance to become an ingot, and two craft with a water bucket into one; the Industrial Chiller always
-makes one, in 100 mB of creosote. Molten Modularium makes 8.
+makes one, in 100 mB of creosote.
 
 ## Hand, machine, bulk
 
@@ -157,7 +157,8 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 ## Compress and Nether Cubed
 
 Compressed blocks of almost anything. Level 1 is a crafting table, levels 2 to 5 take Extended Crafting's Basic to
-Ultimate Tables, and 6 to 8 the Ultimate Table and the Compressor (`compress_tiers.js`). A compressed block is a
+Ultimate Tables, and 6 to 8 the Ultimate Table and cube-tweaks' Compressor (`compress_tiers.js`), which takes 9 Ultimate Auto Tables, 27 Red
+Matter blocks and 27 netherite blocks (`compress_machines.js`). A compressed block is a
 good ingredient for anything that should scale with tier, like "a level-k block of whatever the key item is made
 of".
 
@@ -226,13 +227,6 @@ metal, a quartz and a water bucket for 6 by hand; the Assembler makes 6 from 2 g
 | Backpack Upgrade Base | 4 string, 4 iron, leather |
 | Chest | 8 planks, without the lever |
 | Storage Upgrade Base | 4 iron, 5 planks |
-
-## Modular Machinery Reborn
-
-| Item | Made from |
-| --- | --- |
-| Modularium | Gold, iron, redstone, glowstone |
-| Plain Casing | 4 Modularium and a redstone block |
 
 ## Consumers only
 

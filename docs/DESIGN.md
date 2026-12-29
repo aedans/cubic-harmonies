@@ -75,6 +75,8 @@ by hand.
   drops) in one gate. Don't strip EMC to force automation: it's meant to leave some choice of what to automate.
 - **The automation toolkit stays cheap**: everything up to Tier 1 Goo, Ferricore and the Basic Auto Table. Soul Cages
   and other mob farms stay early too.
+- **Custom machines are single blocks** in cube-tweaks. Modular Machinery is gone: only the Compressor and Decompressor used
+  it, and a casing, its alloy and 23 buses each were a lot of mod for two machines that only Compress's blocks go through.
 - **Foundries and Assemblers are half gates**: a broad bulk recipe by hand, and an Assembler copy from two materials,
   since players need several.
 - **Bulk ore isn't needed before the Deep Drill**, which comes right after Tier 1 Goo and the Pulverizer.

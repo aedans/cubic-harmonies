@@ -77,13 +77,8 @@ ServerEvents.recipes(event => {
   event.replaceInput({ output: 'oritech:exo_jetpack' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
   event.replaceInput({ output: 'oritech:jetpack_exo_elytra' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')
 
-  // Recipes made with a hopper take any of Classic Pipes' item pipes instead, or a fluid
-  // pipe for Modular Machinery's fluid hatches. Recipes made with a dropper or dispenser
-  // take Just Dire Things' Tier 2 Dropper.
-  const FLUID_HATCHES = ['fluidinputhatch_tiny', 'fluidinputhatch_small', 'fluidoutputhatch_tiny', 'fluidoutputhatch_small']
-  FLUID_HATCHES.forEach(hatch => {
-    event.replaceInput({ output: `modular_machinery_reborn:${hatch}` }, 'minecraft:hopper', '#classicpipes:pipes/fluid')
-  })
+  // Recipes made with a hopper take any of Classic Pipes' item pipes instead. Recipes made with a dropper or
+  // dispenser take Just Dire Things' Tier 2 Dropper.
   event.replaceInput({}, 'minecraft:hopper', '#classicpipes:pipes/item')
   event.replaceInput({}, 'minecraft:dropper', 'justdirethings:droppert2')
   event.replaceInput({}, 'minecraft:dispenser', 'justdirethings:droppert2')

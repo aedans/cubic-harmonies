@@ -22,7 +22,6 @@ global.moltenMetals = {
     { name: 'adamant', ingot: 'oritech:adamant_ingot' },
     { name: 'duratium', ingot: 'oritech:duratium_ingot' },
     { name: 'netherite', ingot: 'minecraft:netherite_ingot' },
-    { name: 'modularium', ingot: 'modular_machinery_reborn:modularium' },
   ],
 }
 
