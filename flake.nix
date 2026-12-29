@@ -1,5 +1,5 @@
 {
-  description = "Cubic Harmonies modpack: dev shell and a self-contained way to play it";
+  description = "Cubic Harmonies modpack: dev shell and commands to play and host it";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
@@ -36,12 +36,12 @@
         in
         "${pkgs.jdk21}/bin/java -jar ${bootstrap} --bootstrap-no-update --bootstrap-main-jar ${installer}";
 
-      # Plays the pack from a Prism root of its own, apart from any Prism the player already has
+      # Plays the pack in the player's own Prism, from an instance this creates and keeps up to date
       run = pkgs:
         let
           # Prism's pre-launch command, run in the game directory
           sync = pkgs.writeShellScript "cube-sync" ''
-            exec ${install pkgs} "$INST_DIR/pack/pack.toml"
+            exec ${install pkgs} "$1/pack.toml"
           '';
 
           components = (pkgs.formats.json { }).generate "mmc-pack.json" {
@@ -51,52 +51,54 @@
               { uid = "net.neoforged"; version = versions.neoforge; }
             ];
           };
+        in
+        pkgs.writeShellApplication {
+          name = "cube-run";
+          runtimeInputs = [ pkgs.packwiz ];
+          text = ''
+            ${locate}
 
-          instanceDefaults = pkgs.writeText "instance.cfg" ''
+            if ! command -v prismlauncher >/dev/null; then
+              echo "Install Prism Launcher first: https://prismlauncher.org" >&2
+              exit 1
+            fi
+
+            prism="''${XDG_DATA_HOME:-$HOME/.local/share}/PrismLauncher"
+            instances="$(sed -n 's/^InstanceDir=//p' "$prism/prismlauncher.cfg" 2>/dev/null || true)"
+            case "$instances" in
+              /*) ;;
+              *) instances="$prism/''${instances:-instances}" ;;
+            esac
+            instance="$instances/cubic-harmonies"
+            mkdir -p "$root" "$instance"
+
+            # The instance's settings are only written once, so the player can change them in Prism. They name these
+            # links, which follow the flake.
+            ln -sfn "$pack" "$root/pack"
+            ln -sfn ${sync} "$root/sync"
+            ln -sfn ${pkgs.jdk21} "$root/jdk"
+            install -m 644 ${components} "$instance/mmc-pack.json"
+
+            # The bogus Java signature makes Prism probe this Java, not reuse what it knows about its default one
+            if [ ! -f "$instance/instance.cfg" ]; then
+              cat >"$instance/instance.cfg" <<CFG
             [General]
             ConfigVersion=1.3
             InstanceType=OneSix
             name=Cubic Harmonies
             OverrideCommands=true
-            PreLaunchCommand=$INST_DIR/sync
-          '';
-        in
-        pkgs.writeShellApplication {
-          name = "cube-run";
-          runtimeInputs = [ pkgs.packwiz pkgs.prismlauncher ];
-          text = ''
-            ${locate}
-            instance="$root/instances/cube"
-            mkdir -p "$instance"
-
-            # The settings are only written once, so the player can change them in Prism. They name these links, which
-            # follow the flake.
-            ln -sfn "$pack" "$instance/pack"
-            ln -sfn ${sync} "$instance/sync"
-            ln -sfn ${pkgs.jdk21} "$root/jdk"
-            install -m 644 ${components} "$instance/mmc-pack.json"
-
-            if [ ! -f "$instance/instance.cfg" ]; then
-              install -m 644 ${instanceDefaults} "$instance/instance.cfg"
-            fi
-            if [ ! -f "$root/prismlauncher.cfg" ]; then
-              cat >"$root/prismlauncher.cfg" <<CFG
-            [General]
-            ConfigVersion=1.3
-            ApplicationTheme=system
-            IconTheme=pe_colored
-            Language=en_US
+            PreLaunchCommand=$root/sync $root/pack
+            OverrideJavaLocation=true
+            AutomaticJava=false
             JavaPath=$root/jdk/bin/java
-            IgnoreJavaWizard=true
-            AutomaticJavaSwitch=false
-            AutomaticJavaDownload=false
-            UserAskedAboutAutomaticJavaDownload=true
+            JavaSignature=recheck
+            OverrideMemory=true
             MinMemAlloc=512
             MaxMemAlloc=8192
             CFG
             fi
 
-            exec prismlauncher -d "$root" -l cube "$@"
+            exec prismlauncher -l cubic-harmonies "$@"
           '';
         };
 

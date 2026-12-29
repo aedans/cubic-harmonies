@@ -9,6 +9,6 @@ A short but difficult automation modpack with only a single source of FE: The Cu
 
 ## Playing with Nix
 
-`nix run github:aedans/cubic-harmonies --refresh` installs and starts the pack, and running it again updates it. It keeps its own Prism Launcher in `~/.local/share/cubic-harmonies` (or `$CUBE_HOME`), so you only have to sign in the first time. From a checkout, `nix run` plays your working copy instead.
+`nix run github:aedans/cubic-harmonies --refresh` installs and starts the pack, and running it again updates it. You need [Prism Launcher](https://prismlauncher.org) installed and signed in; the pack shows up there as its own instance, Cubic Harmonies. From a checkout, `nix run` plays your working copy instead.
 
-`nix run github:aedans/cubic-harmonies#server --refresh` does the same for a server, kept in the `server` folder next to the launcher's files. The first run stops to ask you to accept Minecraft's EULA.
+`nix run github:aedans/cubic-harmonies#server --refresh` does the same for a server, kept in `~/.local/share/cubic-harmonies/server` (or `$CUBE_HOME/server`). The first run stops to ask you to accept Minecraft's EULA.
