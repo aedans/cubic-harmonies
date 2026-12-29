@@ -101,6 +101,10 @@ file = "config/tieredfurnaces-common.toml"
 hash = "3ce3deb1ba05600a542bcd930584090c9096406faa2594c9fa4f85cbac2e2323"
 
 [[files]]
+file = "config/vanillabackport-common.toml"
+hash = "4f70eadc9330ad5f53ebf950abd31e13e5181b1c476754c5c41186a1540e0947"
+
+[[files]]
 file = "kubejs/assets/batterybox/lang/en_us.json"
 hash = "c148f126d1ec02f092017a33b42dea5fdb38afe818a69d8b817ef75de79f7282"
 
@@ -902,7 +906,7 @@ hash = "3abd259b3b349c20c402136b0fbf5557d24c940304ff20c5ae3948ab9880aa8e"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "6a3f9eaca022b9eacbf96c580efb6d107e03cb7923da3258fa8fca3d58d2f8ed"
+hash = "4ac071f3b3bda45937803a237481ab7fba21e0243f589ed06dd8ffa94fd9a1e3"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/ladders.json"
@@ -1434,7 +1438,7 @@ hash = "526ff75aa859c160a8f03ee83bdef82c1dafd9eb432d51e1f24a61c614de6d50"
 
 [[files]]
 file = "kubejs/server_scripts/mob_gear.js"
-hash = "5b52d730baea06a0842886df58f58f049e6c20d248fcfd662783ca7a99cc2640"
+hash = "8e44b5b33bd73f4a0bb47abc59d141d7bade4d5ffc5b70c3772839047d7b90b9"
 
 [[files]]
 file = "kubejs/server_scripts/nether_jewelry.js"
@@ -1442,7 +1446,7 @@ hash = "875cd70aafe3a2c3bf3c3655a0cfdb0b1ddfb7abd8e731a41afddd524f72becc"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "eb893572117a9e0dd664eecda9a0138c3296fd82dc2615aff5a20930c2b1e045"
+hash = "28c188f37aa721afdb2be7a896576c2c4fee22055bd51458d474e35cb1d09e9d"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
@@ -1510,7 +1514,7 @@ hash = "ea5ce781dc278e8695e75c6ada42ca540bef36242604ac6978537b607f83b296"
 
 [[files]]
 file = "kubejs/server_scripts/soul_shards.js"
-hash = "6bdedc09b34102c78c4a3301cb70338f2227199498ada7afac039aea831914ff"
+hash = "3030ef01434864d69baa02f7dde00655106cb2e6d1b563dfbb149b2276068d07"
 
 [[files]]
 file = "kubejs/server_scripts/speed_addon.js"
@@ -1554,7 +1558,7 @@ hash = "590e164bc565a1e50e502552e03295562bcba062e4b22461f86f582437aaff9b"
 
 [[files]]
 file = "kubejs/server_scripts/unobtainable.js"
-hash = "d24b877913675406f6768f98ba5968053f757aef7d6a7c1dd9e002f72575dcf3"
+hash = "91bbec2d7715016a863c4c99aef0c81aee907e68b0ac54135d96e30ba30c1825"
 
 [[files]]
 file = "kubejs/server_scripts/wooden_chests.js"
@@ -1586,7 +1590,7 @@ hash = "8aecb59005a23c37652054d25f10d6e23111540649c94e6bb9e81f1167f1e7d6"
 
 [[files]]
 file = "kubejs/startup_scripts/no_duplicates.js"
-hash = "5d8b36dad8b66ce368bfd29eb06752ad944fb2154add5ff5894d888f32a217ed"
+hash = "071b6a22dc91080e993b77bb4eeed9435f2283564dcc646d73108bbbb8028d4c"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
@@ -1642,7 +1646,7 @@ hash = "3b3f07d9391b079a438971f3ac107bdc11a29a5b595e58e5a18cdd6047464230"
 
 [[files]]
 file = "kubejs/startup_scripts/unobtainable.js"
-hash = "fd2695a607e6c7d1f83c781e9a5a8b7580d2f8154018f67aa4daf2f2cb6dec7e"
+hash = "f26d71662fc17827d5fb7adc26767649082f142a5dbd328554257d9c71c154eb"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"
@@ -1952,6 +1956,11 @@ hash = "1762970777e293ba6d7a6a7b43dde2ac87604820e0fd90dd712beb744d068266"
 metafile = true
 
 [[files]]
+file = "mods/platform.pw.toml"
+hash = "a76b6068b10171b1fc244d5cb0a9dfbd0694b33e25c62eeeb5726c73d297cd3d"
+metafile = true
+
+[[files]]
 file = "mods/polylib.pw.toml"
 hash = "bb53e2c30a71e477476f8964b9a8c5294207969659c755b5c9993bca94139385"
 metafile = true
@@ -2031,8 +2040,18 @@ hash = "b43fd8343ee66b129ea22bcd7ba47ad392e7edc33cb24be0ed604b2225ed0229"
 metafile = true
 
 [[files]]
+file = "mods/terrablender.pw.toml"
+hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
+metafile = true
+
+[[files]]
 file = "mods/tiered-furnaces.pw.toml"
 hash = "069f293a263d6b71c851d742bc205f8483ee06e8b25ca4b0c5f42f8fc3f574cb"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
 metafile = true
 
 [[files]]

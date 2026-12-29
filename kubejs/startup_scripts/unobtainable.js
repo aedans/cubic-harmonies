@@ -63,8 +63,8 @@ global.unobtainable = [
   'oritech:resource_node_platinum',
   'oritech:resource_node_redstone',
   'oritech:resource_node_uranium',
-  // No recipe or drop here: evokers are gone, and with them totems; bundles are experimental; ProjectE's Tome is off
-  // in its config; PackagedAuto's parts are for AE2; and only Railcraft's removed Crusher made its cobblestones and slag
+  // No recipe or drop here: evokers are gone, and with them totems; bundles are off,
+  // since backpacks do their job; ProjectE's Tome is off in its config; PackagedAuto's parts are for AE2; and only Railcraft's removed Crusher made its cobblestones and slag
   'justdirethings:upgrade_deathprotection',
   'minecraft:bundle',
   'minecraft:player_head',
@@ -76,6 +76,12 @@ global.unobtainable = [
   'railcraft:quarried_cobblestone',
   'railcraft:slag',
 ]
+
+// Bundles in 16 colors, and what a Copper Golem turns into. Vanilla Backport's config turns off its recipes for bundles, and
+// building golems, which move items for free
+global.colors.forEach(color => global.unobtainable.push(`minecraft:${color}_bundle`))
+;['', 'exposed_', 'weathered_', 'oxidized_'].forEach(stage => global.unobtainable.push(
+  `minecraft:${stage}copper_golem_statue`, `minecraft:waxed_${stage}copper_golem_statue`))
 
 // Every item the pack hides. This file loads last, alphabetically, so the other lists are filled.
 global.hiddenItems = global.unobtainable.concat(

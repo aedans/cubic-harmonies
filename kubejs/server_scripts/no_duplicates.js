@@ -1,6 +1,9 @@
 // Removes every recipe that makes one of global.duplicates.
 
 ServerEvents.recipes(event => {
+  // Small Copper Dust smelts into the Copper Nugget that stays
+  event.replaceOutput({}, 'oritech:copper_nugget', 'minecraft:copper_nugget')
+
   // KubeJS can't read the output of some modded recipe types, like Sophisticated's tier
   // upgrades, so the recipe named after each item goes too
   global.duplicates.forEach(id => {
@@ -92,6 +95,7 @@ ServerEvents.tags('item', event => {
   event.remove('c:chests/wooden', ['minecraft:chest', 'minecraft:trapped_chest'])
   event.add('c:chests/wooden', 'sophisticatedstorage:chest')
   event.remove('c:barrels/wooden', 'minecraft:barrel')
+  event.remove('c:nuggets/copper', 'oritech:copper_nugget')
 })
 
 // Railcraft's chests hold chest minecarts

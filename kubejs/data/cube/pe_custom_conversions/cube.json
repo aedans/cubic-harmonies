@@ -1,5 +1,5 @@
 {
-  "comment": "Values for items ProjectE can't map, built from the pack's base prices (see PRICING.md in the pack repo) as fake items: placing or breaking a block is 25 EMC (50 FE, like the Block Placer and Breaker), and 3 seconds of waiting are 10 EMC (what a Time Wand spends to skip it, about 1/3 FE a tick; ProjectE rounds fractions down, so time is counted in whole 3-second units). They're in one file because fake items are shared only within the file that defines them. Rotten flesh and bones are gunpowder's 192, so farming any of them takes less than half the FE of condensing it. Sculk is an Ender Pearl's 1,024, since either makes an Enderic Compound. Quartz dust is 3,000, near the 3,250 FE of pulverizing a loose quartz, so that silicon, 2,000, takes a Pulverizer line. Railcraft's tin and zinc ingots are set to 4,797, the FE of pulverizing them at 3 nuggets a craft, though a craft now makes 6 so that farming them beats condensing, and bronze and brass to 19,692, their crafting grid price, four of them and four copper: values that divide by 9, so nine nuggets cost an ingot. Railcraft's Coal Coke is a coal (128) and its 20 seconds in a Coke Oven (66), 194, and a Block of Coal Coke nine of them; its creosote is left out. Railcraft's Quarried and Abyssal Stone are 16, like Andesite, and Oritech's Banana 128, like an Apple. The slabs and panes under values.after are fractions of a 1 EMC block, which would round to nothing; they're set after mapping, so what's made from them keeps its price. Raw uranium is a Diamond's, twice platinum. The Heart of the Machine is the 50M FE of a splice, at 2 FE an EMC, without the addons in it. Trial keys, the Ominous Bottle and the Dragon Head are set by how rare they are; mushroom blocks and gilded blackstone by their average drops. Iron's gems are all 2,048, ProjectE's own value for ruby, sapphire and peridot. A Ring or Necklace is 1 only so that cube-tweaks can price each piece by its parts. Blast and Silk Charms are the gunpowder and string they give whole.",
+  "comment": "Values for items ProjectE can't map, built from the pack's base prices (see PRICING.md in the pack repo) as fake items: placing or breaking a block is 25 EMC (50 FE, like the Block Placer and Breaker), and 3 seconds of waiting are 10 EMC (what a Time Wand spends to skip it, about 1/3 FE a tick; ProjectE rounds fractions down, so time is counted in whole 3-second units). They're in one file because fake items are shared only within the file that defines them. Rotten flesh and bones are gunpowder's 192, so farming any of them takes less than half the FE of condensing it. Sculk is an Ender Pearl's 1,024, since either makes an Enderic Compound. Quartz dust is 3,000, near the 3,250 FE of pulverizing a loose quartz, so that silicon, 2,000, takes a Pulverizer line. Railcraft's tin and zinc ingots are set to 4,797, the FE of pulverizing them at 3 nuggets a craft, though a craft now makes 6 so that farming them beats condensing, and bronze and brass to 19,692, their crafting grid price, four of them and four copper: values that divide by 9, so nine nuggets cost an ingot. Railcraft's Coal Coke is a coal (128) and its 20 seconds in a Coke Oven (66), 194, and a Block of Coal Coke nine of them; its creosote is left out. Railcraft's Quarried and Abyssal Stone are 16, like Andesite, and Oritech's Banana 128, like an Apple. The slabs and panes under values.after are fractions of a 1 EMC block, which would round to nothing; they're set after mapping, so what's made from them keeps its price. Raw uranium is a Diamond's, twice platinum. The Heart of the Machine is the 50M FE of a splice, at 2 FE an EMC, without the addons in it. Trial keys, the Ominous Bottle and the Dragon Head are set by how rare they are; mushroom blocks and gilded blackstone by their average drops. Iron's gems are all 2,048, ProjectE's own value for ruby, sapphire and peridot. A Ring or Necklace is 1 only so that cube-tweaks can price each piece by its parts. Blast and Silk Charms are the gunpowder and string they give whole. Vanilla Backport's stones, plants, animal armor and discs are worth what the vanilla ones like them are: Cinnabar and Sulfur an Andesite, four Sulfur Spikes a Sulfur, Pale Moss a Moss, Nautilus Armor the same metal's Horse Armor, and copper's half of iron's.",
   "groups": {
     "goo": {
       "comment": "Goo turns a storage block into an ore that drops 3 to 4, so two ores give 7. Each ore costs its source block, placing it and breaking the ore, and the goo's wait of 120 or 240 seconds. Goo dies half the times it makes an ore (config/justdirethings-server.toml), so two ores also take one item to revive it and the click, priced like handling a block. The metals' values go on the ingot: ProjectE gives raw ores no EMC, so smelting is free. Blocks follow from crafting.",
@@ -1295,7 +1295,7 @@
       ]
     },
     "crystals": {
-      "comment": "Budding Amethyst, and a Budding Time Crystal once it's been through the Overworld, Nether and End: each random tick (about every 68 seconds) has a 1 in 5 chance to grow a bud a step, and a cluster takes 4 steps, so a fully exposed block makes one cluster every 20 random ticks, about 22¾ minutes. A time crystal cluster drops one Time Crystal, with no Fortune bonus. An Amethyst Cluster is priced as grown, not by its shards, which Fortune multiplies: at most 16 shards are worth less than the wait, so condensing clusters to break makes no EMC. The budding block isn't used up, so only the wait and the break count.",
+      "comment": "Budding Amethyst, and a Budding Time Crystal once it's been through the Overworld, Nether and End: each random tick (about every 68 seconds) has a 1 in 5 chance to grow a bud a step, and a cluster takes 4 steps, so a fully exposed block makes one cluster every 20 random ticks, about 22\u00be minutes. A time crystal cluster drops one Time Crystal, with no Fortune bonus. An Amethyst Cluster is priced as grown, not by its shards, which Fortune multiplies: at most 16 shards are worth less than the wait, so condensing clusters to break makes no EMC. The budding block isn't used up, so only the wait and the break count.",
       "conversions": [
         {
           "ingredients": [
@@ -1455,6 +1455,521 @@
           "output": {
             "type": "projecte:fluid",
             "id": "railcraft:steam"
+          }
+        }
+      ]
+    },
+    "vanilla_backport": {
+      "comment": "What Vanilla Backport adds without a recipe. Weathered copper is worth what it was before, and waxing takes a Honeycomb, as with the blocks ProjectE knows.",
+      "conversions": [
+        {
+          "count": 5,
+          "ingredients": [
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 7
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:resin_clump"
+          },
+          "comment": "Two hits on a Creaking make about five clumps, each broken off a log"
+        },
+        {
+          "count": 2,
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:bucket",
+              "amount": 2
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:rotten_flesh",
+              "amount": 1
+            },
+            {
+              "type": "projecte:fake",
+              "description": "block_handled",
+              "amount": 2
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:sulfur_cube_bucket"
+          },
+          "comment": "A killed cube, worth a common mob's drop, splits into two small ones that each go in a bucket"
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:egg",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:blue_egg"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:egg",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:brown_egg"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_bars",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:exposed_copper_bars"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_bars",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:weathered_copper_bars"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_bars",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:oxidized_copper_bars"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_bars",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_copper_bars"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:exposed_copper_bars",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_exposed_copper_bars"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:weathered_copper_bars",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_weathered_copper_bars"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:oxidized_copper_bars",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_oxidized_copper_bars"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_chain",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:exposed_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_chain",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:weathered_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_chain",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:oxidized_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_chain",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:exposed_copper_chain",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_exposed_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:weathered_copper_chain",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_weathered_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:oxidized_copper_chain",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_oxidized_copper_chain"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_lantern",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_lantern",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_lantern",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:copper_lantern",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:exposed_copper_lantern",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_exposed_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:weathered_copper_lantern",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_weathered_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:oxidized_copper_lantern",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_oxidized_copper_lantern"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lightning_rod",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:exposed_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lightning_rod",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:weathered_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lightning_rod",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:oxidized_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:lightning_rod",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:exposed_lightning_rod",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_exposed_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:weathered_lightning_rod",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_weathered_lightning_rod"
+          }
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
+              "id": "minecraft:oxidized_lightning_rod",
+              "amount": 1
+            },
+            {
+              "type": "projecte:item",
+              "id": "minecraft:honeycomb",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "minecraft:waxed_oxidized_lightning_rod"
           }
         }
       ]
@@ -1671,6 +2186,106 @@
         "type": "projecte:item",
         "id": "kubejs:silk_charm",
         "emc_value": 96
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:sulfur_spike",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:cinnabar",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:pale_moss_block",
+        "emc_value": 12
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:pale_hanging_moss",
+        "emc_value": 8
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:cactus_flower",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:wildflowers",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:firefly_bush",
+        "emc_value": 16
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:shelf_mushroom",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:bush",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:short_dry_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:tall_dry_grass",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:red_shrub",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:copper_horse_armor",
+        "emc_value": 1024
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:copper_nautilus_armor",
+        "emc_value": 1024
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:iron_nautilus_armor",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:golden_nautilus_armor",
+        "emc_value": 16384
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:diamond_nautilus_armor",
+        "emc_value": 65536
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_tears",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_lava_chicken",
+        "emc_value": 2048
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_bounce",
+        "emc_value": 2048
       }
     ],
     "after": [

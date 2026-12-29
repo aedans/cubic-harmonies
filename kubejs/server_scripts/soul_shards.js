@@ -25,16 +25,18 @@ const SOUL_DROPS = {
   zombie: 'rotten_flesh', skeleton: 'bone', creeper: 'gunpowder', spider: 'string', cave_spider: 'spider_eye', slime: 'slime_ball',
   husk: 'sand', drowned: 'copper_ingot', stray: 'tipped_arrow', bogged: 'brown_mushroom', mooshroom: 'red_mushroom',
   phantom: 'phantom_membrane', guardian: 'prismarine_shard',
+  parched: 'red_sand', camel_husk: 'cactus', zombie_horse: 'wheat', zombie_nautilus: 'kelp', creaking: 'resin_clump', sulfur_cube: 'sulfur',
   cow: 'beef', pig: 'porkchop', chicken: 'feather', sheep: 'mutton', rabbit: 'rabbit_hide', squid: 'ink_sac', glow_squid: 'glow_ink_sac',
   cod: 'cod', salmon: 'salmon', pufferfish: 'pufferfish', tropical_fish: 'tropical_fish',
   blaze: 'blaze_rod', magma_cube: 'magma_cream', hoglin: 'leather', zombified_piglin: 'gold_nugget', enderman: 'ender_pearl', shulker: 'shulker_shell',
 }
 const RARE_SOUL_DROPS = {
   ghast: { item: 'ghast_tear', worth: 2 },
+  nautilus: { item: 'nautilus_shell', worth: 16 },
   wither_skeleton: { item: 'wither_skeleton_skull', worth: 16 },
 }
 // These drop 0 to 2 more of their item
-const EXTRA_SOUL_DROPS = ['husk', 'drowned', 'bogged', 'mooshroom']
+const EXTRA_SOUL_DROPS = ['husk', 'drowned', 'bogged', 'mooshroom', 'parched', 'camel_husk', 'zombie_horse', 'zombie_nautilus', 'creaking', 'sulfur_cube']
 
 LootJS.modifiers(event => {
   EXTRA_SOUL_DROPS.forEach(mob => {

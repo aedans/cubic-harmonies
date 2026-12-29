@@ -143,6 +143,18 @@ global.duplicates = [
   'minecraft:trapped_chest',
   'minecraft:barrel',
   'minecraft:chest_minecart',
+  // The same chests, for Vanilla Backport's copper ones. Copper Golems, which sort them, are off in its config, since
+  // they move items for free.
+  'minecraft:copper_chest',
+  'minecraft:exposed_copper_chest',
+  'minecraft:weathered_copper_chest',
+  'minecraft:oxidized_copper_chest',
+  'minecraft:waxed_copper_chest',
+  'minecraft:waxed_exposed_copper_chest',
+  'minecraft:waxed_weathered_copper_chest',
+  'minecraft:waxed_oxidized_copper_chest',
+  // Vanilla Backport's Copper Nugget, which newer versions of the game have too
+  'oritech:copper_nugget',
   // Iron Ladders' Iron to Netherite Ladders, which take Just Dire Things' goo materials
   // (server_scripts/ladders.js). These would be cheap ways around them.
   'ironladders:tin_ladder',

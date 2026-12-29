@@ -364,6 +364,20 @@ so a catalyst rebuilds it.
 - Crafting the second Cube is the win, since it ends the FE limit. No quest hands out Cubes; the repeatable free one is
   a placeholder.
 
+## Vanilla Backport
+
+It adds the features of newer Minecraft versions, for their biomes, blocks and mobs. What broke a rule here is off, mostly in
+`config/vanillabackport-common.toml`:
+
+- Copper Golems move items between chests for free, so they can't be built. Copper chests go with them, since Sophisticated
+  Storage has its own.
+- Bundles, since backpacks do their job.
+- The new Lodestone recipe, and the Lodestones in ruined portals. One is worth 57,352 EMC, and the new recipe took it to 264.
+- Happy Ghasts stay. They fly for free, before the jetpack, but one is a slow mount rather than flight.
+- Hybrid Beta gives the overworld a fixed list of biomes, so the Pale Garden, Dappled Forest and Sulfur Caves need
+  TerraBlender. It leaves the other biomes where they were: under 1% of a sampled world changed. Orests don't use it.
+- Its mobs have drops for the Soul Infuser, and Parched carry gear like Strays. Spears and copper gear are processed like the rest.
+
 ## Adding a mod
 
 Check it for FE generators, tick accelerators, wireless FE (cables, poles, FE carried as items) and fake players that
@@ -374,7 +388,8 @@ mixins in ultracube-tweaks.
 
 ## Settled
 
-- Creative flight is the Eclipse Chestplate or ProjectE's Red Matter tier. The jetpack is the early option.
+- Creative flight is the Eclipse Chestplate or ProjectE's Red Matter tier. The jetpack is the early option, or a Happy Ghast
+  to ride.
 - Dark and Red Matter tools keep their area abilities for free, as the reward for making them. Just Dire Things' block
   abilities cost 2 durability when unpowered.
 - The Time Wand doesn't work on The Cube.

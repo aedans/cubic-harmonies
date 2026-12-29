@@ -7,7 +7,7 @@
 // Oritech's own recycling takes any gear for one dust, worn or not, so gear leaves its tags.
 
 const ARMOR_SLOTS = { helmet: 5, chestplate: 8, leggings: 7, boots: 4 }
-const TOOLS = { sword: 2, axe: 3, pickaxe: 3, shovel: 1, hoe: 2 }
+const TOOLS = { sword: 2, axe: 3, pickaxe: 3, shovel: 1, hoe: 2, spear: 1 }
 
 // Each mob: how often its gear drops, how often each armor slot is filled and with what (by weight), and what it holds
 const ZOMBIE_TOOLS = { wooden_sword: 4, stone_sword: 4, iron_sword: 1, wooden_shovel: 4, stone_shovel: 4, iron_shovel: 1, stone_axe: 2 }
@@ -18,6 +18,7 @@ const MOB_GEAR = {
   skeleton: { drops: 0.3, armor: { chainmail: 4, leather: 4, iron: 1 }, fills: 0.1, holds: { bow: 1 }, holding: 1 },
   stray: { drops: 0.3, armor: { leather: 1 }, fills: 0.2, holds: { bow: 1 }, holding: 1 },
   bogged: { drops: 0.3, armor: { leather: 1 }, fills: 0.1, holds: { bow: 1 }, holding: 1 },
+  parched: { drops: 0.3, armor: { leather: 1 }, fills: 0.1, holds: { bow: 1 }, holding: 1 },
   creeper: { drops: 0.2, holds: { 'kubejs:blast_charm': 1 }, holding: 1 },
   spider: { drops: 0.2, holds: { 'kubejs:silk_charm': 1 }, holding: 1 },
   cave_spider: { drops: 0.2, holds: { 'kubejs:silk_charm': 1 }, holding: 1 },
@@ -28,6 +29,7 @@ const MOB_GEAR = {
 const GEAR_MATERIALS = {
   leather: { whole: 'minecraft:leather', worn: 'minecraft:leather', tools: false },
   chainmail: { whole: 'oritech:iron_dust', worn: 'oritech:small_iron_dust', tools: false },
+  copper: { whole: 'oritech:copper_dust', worn: 'oritech:small_copper_dust', tools: true },
   iron: { whole: 'oritech:iron_dust', worn: 'oritech:small_iron_dust', tools: true },
   golden: { whole: 'oritech:gold_dust', worn: 'oritech:small_gold_dust', tools: true },
   diamond: { whole: 'minecraft:diamond', worn: 'minecraft:diamond', tools: true },

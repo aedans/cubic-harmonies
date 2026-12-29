@@ -250,6 +250,7 @@ worth more.
 | Item | From | EMC |
 |---|---|---|
 | Wither Skeleton Skull | 120 kills: 120 Bones and 40 Coal for 3 skulls | 7,466 |
+| Resin Clump | two hits on a Creaking, for about 5 clumps that are each broken off a log | 35 |
 | Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
 | Ore Sapling, Nether Ore Sapling | breaking 20 Ore Leaves, which drop one 1 time in 20 | 500 |
 | Filtered Nova Catalyst | a Nova Catalyst; the sample blocks come back | its catalyst |
@@ -327,6 +328,7 @@ Bred, with the 5 minutes a pair waits before breeding again; feeding and scoopin
 | Item | From | EMC |
 |---|---|---|
 | Bucket of Axolotl | a Water Bucket, 2 Tropical Fish and 3 clicks | 1,971 |
+| Bucket of Sulfur Cube | a killed cube, worth a common mob's drop, splits into two small ones that are each scooped into a Bucket | 889 |
 | Bucket of Tadpole | 7 Water Buckets, 4 Slimeballs and 11 clicks, for the 7 tadpoles two breedings make | 1,111 |
 
 ### Fixed values
@@ -335,6 +337,10 @@ Bred, with the 5 minutes a pair waits before breeding again; feeding and scoopin
 |---|---|---|
 | Stone, Smooth Stone, Cobblestone, Stone Brick and End Stone Brick Slabs, Glass and Pink Stained Glass Panes | A fraction of a 1 EMC block, which ProjectE rounds to nothing. Set after it maps recipes, so nothing made from them changes | 1 |
 | Quarried and Abyssal Stone | Railcraft's stones, found in forests and under deep oceans, priced like Andesite. Their bricks and pavers follow | 16 |
+| Sulfur, Cinnabar | Sulfur Caves' stones, priced like Andesite. Four Sulfur Spikes make a Sulfur | 16 |
+| Vanilla Backport's plants | The vanilla plants like them: Pale Moss as Moss, flowers as a Dandelion, the Shelf Mushroom as a mushroom, dry grass and bushes as grass | 1 to 32 |
+| Copper, Iron, Golden and Diamond Nautilus Armor, Copper Horse Armor | The same metal's Horse Armor, and copper half of iron | 1,024, 2,048, 16,384, 65,536; 1,024 |
+| Tears, Lava Chicken and Bounce discs | The older discs | 2,048 |
 | Banana | From jungle leaves, priced like an Apple | 128 |
 | Ruby, Sapphire, Topaz, Moonstone, Peridot, Onyx, Garnet | ProjectE's value for ruby, sapphire and peridot, given to all seven | 2,048 |
 | Blast Charm, Silk Charm | The 4 gunpowder or 8 string a repaired one gives | 768, 96 |
