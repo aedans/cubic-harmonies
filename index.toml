@@ -74,7 +74,7 @@ hash = "3d4ae947166c6e9fff2f2a3e23e955559b8c2733cb3fbf33cee3bfdcaa8b1a3a"
 
 [[files]]
 file = "config/neiaddon/collapsibleitems.cfg"
-hash = "280ceef91aed58bfd369cc15a4b7910891b8fa7c210c39a0f1af613e609d0e45"
+hash = "6369832f5f994427e33ec95091469ca035082aced0144ef166cca247373dfd05"
 
 [[files]]
 file = "config/oritech-common.toml"
@@ -1169,6 +1169,10 @@ file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring_desert.json"
 hash = "2586c65ebd9192e51e0cb66343bb109d3eba75dbc1d32524c0a218c59d2ea46d"
 
 [[files]]
+file = "kubejs/data/projecte/pe_world_transmutations/wood.json"
+hash = "0a7062c01c48b913e56920a5c43de3f43ca1c8f39caf5c15ae366f3b169633de"
+
+[[files]]
 file = "kubejs/data/railcraft/neoforge/biome_modifier/add_firestone.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -1482,7 +1486,7 @@ hash = "52d4fe3784e8ec5e9b4b7be166a39b3e7f6823eb0262540319fd1bde18f39520"
 
 [[files]]
 file = "kubejs/server_scripts/pipes.js"
-hash = "8bc7a345f50fc1db16eb95bd30955e31d51a2e50bc2cf0ef407f6fc0a9bc929b"
+hash = "0a7225df357ea4196395b77e5a42885b8915cb31cb4ae69359e1a82823e463ad"
 
 [[files]]
 file = "kubejs/server_scripts/projecte_tiers.js"
@@ -1562,7 +1566,7 @@ hash = "91bbec2d7715016a863c4c99aef0c81aee907e68b0ac54135d96e30ba30c1825"
 
 [[files]]
 file = "kubejs/server_scripts/wooden_chests.js"
-hash = "0ff18a26cde55ec82ddec7da6a9d17cb122473b3fa977c4d4f9145d6c25236cc"
+hash = "f02211b1d9d9f80ab77574e93bbf7e88d9d4ff023123b1b0cb515d46104286d2"
 
 [[files]]
 file = "kubejs/server_scripts/wool_to_string.js"
@@ -1729,7 +1733,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "69a428cd7d2e53ef6384c03802e6ebeff4ae70cf828e9582f6342d03c6019a8a"
+hash = "68014a65f5bf05a2ddcd744bae0ffefbc521ecf5bb5feecf077b63c6396eb475"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

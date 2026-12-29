@@ -4,7 +4,9 @@
 // Backpacks' aren't. This runs after the scripts that add chest recipes, since they load in
 // name order.
 
-const WOODEN_CHEST_TYPES = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo', 'crimson', 'warped']
+const WOODEN_CHEST_TYPES = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo', 'crimson', 'warped',
+  // Vanilla Backport's, which Sophisticated Storage tints the color of their planks
+  'minecraft:pale_oak', 'minecraft:poplar']
 
 ServerEvents.recipes(event => {
   const chests = Ingredient.of(WOODEN_CHEST_TYPES.map(wood => Item.of(`sophisticatedstorage:chest[sophisticatedstorage:wood_type="${wood}"]`)))

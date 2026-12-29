@@ -23,9 +23,12 @@ const PIPE_GLASS = '#railcraft:strengthened_glass'
 const BASIC_TABLE_TIER = 1
 const HONEYCOMB = 'minecraft:honeycomb'
 const WOODS = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo', 'crimson', 'warped']
+// Vanilla Backport's woods, whose pipes are Cube Tweaks'
+const ADDED_WOODS = ['pale_oak', 'poplar']
+const woodenPipe = (mod, wood) => ({ id: `${mod}:${wood}_pipe`, block: `minecraft:${wood}_planks`, byHand: 2 })
 
 // Each base pipe, by the recipe that makes it, and its block
-const BASE_PIPES = WOODS.map(wood => ({ id: `classicpipes:${wood}_pipe`, block: `minecraft:${wood}_planks`, byHand: 2 })).concat([
+const BASE_PIPES = WOODS.map(wood => woodenPipe('classicpipes', wood)).concat(ADDED_WOODS.map(wood => woodenPipe('cube_tweaks', wood)), [
   { id: 'classicpipes:bone_pipe', block: 'minecraft:bone_block' },
   { id: 'classicpipes:brick_pipe', block: 'minecraft:bricks' },
   { id: 'classicpipes:nether_brick_pipe', block: 'minecraft:nether_bricks' },
@@ -68,6 +71,12 @@ ServerEvents.recipes(event => {
     event.shaped(Item.of(upgrade.id, 8), ['OOO', 'OPO', 'OOO'], { O: '#classicpipes:pipes/networked', P: upgrade.part })
       .id(`cube:pipes/${upgrade.id.split(':')[1]}`)
   })
+
+  // As Classic Pipes makes its other fluid pipes
+  ADDED_WOODS.forEach(wood => event.shaped(Item.of(`cube_tweaks:${wood}_fluid_pipe`, 8), ['PPP', 'PHP', 'PPP'], {
+    P: `cube_tweaks:${wood}_pipe`,
+    H: HONEYCOMB,
+  }).id(`cube:pipes/${wood}_fluid_pipe`))
 
   event.remove({ id: 'classicpipes:pipe_slicer' })
   event.shaped('classicpipes:pipe_slicer', ['QEQ', ' P ', ' S '], {

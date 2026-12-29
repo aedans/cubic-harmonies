@@ -1,8 +1,8 @@
-// Draws the still textures: the pack's harmonics and storage blocks, and Cube Tweaks' pipe, Orest
+// Draws the still textures: the pack's harmonics and storage blocks, and Cube Tweaks' pipes, Orest
 // plants, Rangefinders, uncrafters, Soul Infuser, compressors and gear labels, whose repo sits next to this one. Run from the pack with: nix develop -c node tools/textures/main.ts
 // The flake pins Node, since its zlib decides the PNGs' bytes.
 // Then run `packwiz refresh`, since the pack's index holds a hash of every file.
-import { writeFileSync } from 'node:fs'
+import { mkdirSync, writeFileSync } from 'node:fs'
 import { COLOURS, rgb } from '../cube-texture/index.ts'
 import { png } from '../png/index.ts'
 import { coils } from './coils.ts'
@@ -19,6 +19,7 @@ import { blazePowder, cutGem, enderPearls, gunpowder, rottenFlesh, shulkerShells
 import { SIZE } from './texture.ts'
 import type { Texture } from './texture.ts'
 import { precisionUncrafter, uncraftingTable } from './uncrafters.ts'
+import { woodPalettes } from './woods.ts'
 
 const PACK = new URL('../../kubejs/assets/kubejs/textures/', import.meta.url)
 const TWEAKS = new URL('../../../ultracube-tweaks/src/main/resources/assets/cube_tweaks/textures/', import.meta.url)
@@ -111,3 +112,6 @@ const write = (folder: URL, textures: Record<string, Texture>) =>
 
 write(PACK, pack)
 write(TWEAKS, tweaks)
+mkdirSync(new URL('palettes/', TWEAKS), { recursive: true })
+Object.entries(woodPalettes).forEach(([name, row]) =>
+  writeFileSync(new URL(`palettes/${name}.png`, TWEAKS), png({ width: row.length, height: 1, at: x => row[x] })))
