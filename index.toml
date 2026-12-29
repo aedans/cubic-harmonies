@@ -1426,7 +1426,7 @@ hash = "875cd70aafe3a2c3bf3c3655a0cfdb0b1ddfb7abd8e731a41afddd524f72becc"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
-hash = "9455e8fd95e8c52f8d103c236461a905f35c1ef8b764ab75ff936c5b21e09630"
+hash = "2a7e7df07e3fdfce8bb62e96ff6aeaba304351efe8f4147932ae78ada7f1466c"
 
 [[files]]
 file = "kubejs/server_scripts/no_experience.js"
@@ -1701,7 +1701,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "700b9e0e571dee229e440e9ad4258eefc719102c1433f5d773780e47d5f59978"
+hash = "561645287571256a4949da346130fbbe291dfec2845f268545cf4f9c12600de1"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

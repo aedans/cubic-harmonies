@@ -12,6 +12,10 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'sophisticatedstorage:backpack_pickup_upgrade_from_storage_pickup_upgrade' })
   event.remove({ id: 'sophisticatedstorage:backpack_advanced_pickup_upgrade_from_storage_advanced_pickup_upgrade' })
 
+  // Storage in Motion makes a storage minecart from a chest minecart, which nothing gives. With the recipe there,
+  // cube-tweaks takes the storage minecart for something made before minecarts and leaves it without EMC
+  event.remove({ id: 'sophisticatedstorageinmotion:chest_minecart_to_storage_minecart' })
+
   // Oritech's Jetpack has a second recipe with blaze powder and a redstone block, which goes.
   // The other is built around an Advanced Battery, which takes Electrum (Blazegold), so it
   // takes Just A Battery's Battery instead, and the Jetpack comes before the Nether.
