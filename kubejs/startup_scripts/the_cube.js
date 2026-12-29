@@ -25,7 +25,6 @@ StartupEvents.registry('block', event => {
     .mapColor('color_cyan')
     .hardness(5)
     .resistance(1200)
-    .lightLevel(1)
     .requiresTool(true)
     .tagBlock('minecraft:mineable/pickaxe')
     .tagBlock('projecte:blacklist/time_watch')

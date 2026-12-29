@@ -1,5 +1,21 @@
 # TODO
 
+## Mob gear
+
+It's built (`DESIGN.md`, `PRICING.md`). What's left:
+
+- Play it. How often gear drops, the uncrafters' FE and the jewelry rates are worked out from EMC, not from playing.
+- Oritech has no way to process jewelry of its own. The Precision Uncrafter, made with one of its Processing Units, is
+  the later, cheaper step for now.
+- Finished pieces could make something the other levels can't, like a full matching set or fully repaired diamond armor.
+- Uncrafting doesn't show in JEI.
+
+### Emeralds from jewelry
+
+Emerald pieces used to have a chance to make emeralds when their wearer attacked. It's off, because it paid players to
+stand and hit things. It could be an automation challenge: a Clicker that wears a piece from its own slot, which wears
+out, so a line of emerald jewelry has to keep it supplied. That takes a mixin, since only players have Curios slots.
+
 ## Time Fluid for The Cube
 
 An idea for later. The Cube is tagged off the Time Wand for now (`justdirethings:tick_speed_deny`).
@@ -81,11 +97,11 @@ had no other source, or no other renewable one.
 ## Enchanting without XP
 
 There's no XP (No Experience), so Mending does nothing and the enchanting table and anvils are removed. Oritech's
-Enchanter, which spends souls, is the only way to enchant, and it comes late.
+Enchanter, which spends souls, is the only way to make most enchantments, and it comes late.
 
 - Craftable enchanted books for the enchantments that matter early, like Fortune, Silk Touch and Efficiency, maybe
-  in an Extended Crafting table, priced in EMC. Anvils need levels, so books go on through Oritech's Arcane Catalyst,
-  which applies books for souls. If that's too late too, make applying a book free some other way.
+  in an Extended Crafting table, priced in EMC. Soul Stealer's are done (`soul_shards.js`). Books go on gear in a
+  crafting grid (cube-tweaks), but only up to the book's own level, so raising one still takes souls.
 - Budding Amethyst lost its EMC with Cognition's Molecular Metamorpher. Oritech's Assembler still makes it (two
   amethyst, an Enderic Compound and an Overcharged Crystal), but ProjectE may not map that; check
   `dump_missing_emc.js` and price it there if not.

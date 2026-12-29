@@ -246,6 +246,48 @@ structures, burned in resonators. New degrees need bigger structures and more co
 - Coil and resonator recipes belong to the table tiers (`server_scripts/table_tiers.js`).
 - Looking at The Cube, a coil or a resonator shows what it's doing, through Jade.
 
+## Mob gear
+
+Mobs drop gear, and players choose how far to process it, as with ore. Plain drops still pay, so all of it is optional,
+and gates take bulk drops, never gear. The number and variety of unstackable items is the challenge, and each dimension
+asks for a different kind of automation, like goo's tiers.
+
+- **Overworld: repair, then process** (`server_scripts/mob_gear.js`). Worn gear gives scraps, and repaired gear
+  everything it was made of. It's mostly things that aren't ore, since ore has its own automation. Repair Talismans mend
+  for free.
+- **Nether: uncraft what's worth it** (`nether_jewelry.js`). The Uncrafting Table takes the same FE for any piece, so
+  players sort by material or quality. It takes only vanilla gear and jewelry, since taking apart anything the Assembler
+  makes cheaply would be free materials. Each mob has its own metals and gems, and the Precision Uncrafter takes a block
+  of every gem, so it needs every farm.
+- **End: balance 16 colors** (`end_colors.js`). A full set makes about four times as much. The world's seed sets how
+  often each color drops, so no guide can give the ratio. Changing a color loses half and takes FE, so dyeing and
+  washing shulker boxes are gone and colors have no EMC, the one exception to giving everything a value.
+- Gear comes from what a mob holds as it spawns (cube-tweaks), so wild and caged mobs are the same. Only kills by a
+  player or a Clicker drop it.
+- The Cube gives no light. It powers what it touches, and lit up a cage beside it enough to stop every monster.
+- Soul Cages take FE like a machine with a home climate: an eighth of it, at twice the speed, in the mob's own
+  dimension. Every nether counts as the Nether. Going far stays a bonus.
+- The Soul Infuser makes shards from a mob's own drops and FE. Each tier takes many more drops, about 20 minutes of the
+  cage before it and an hour for tier 5, so a farm's output grows it. Every mob has a drop of its own there, and
+  rarer ones count as several (`soul_shards.js`). Combining shards is cheaper than filling one, for more blanks and handling, but starts at tier 2: sixteen tier 1 shards
+  would skip almost all the drops.
+- Copper Pipes can leave what's in their filter, so one can empty a repair chest of what's finished.
+- No enchanted gear: mob farms come long before enchanting.
+
+## Jewelry
+
+Iron's Gems 'n Jewelry is here for mob farms to drop and factories to take apart (Mob gear, above), so what matters is how many
+different pieces there are. Each stores its pattern and materials, and all of them are one Ring or Necklace item.
+
+- The pack's metals and crystals are materials too (`data/cube/irons_jewelry/material`), each with a bonus of its own.
+  Materials nothing here makes (silver, Allthemodium, Vibranium, Unobtainium) are off.
+- Random jewelry takes common materials 19 times in 20 (the `cube:common_metal` and `common_gem` tags). Any material was
+  as likely as its quality, so 8% of pieces had netherite.
+- Gems have no ore, so farms are their source.
+- What needed villagers or XP has another use. The Ring of Haggling is the Ring of Reach, which gives emeralds one, and
+  lapis helps with moving in water. Artisan Scrolls craft, since Jewelers sold them.
+- Emerald jewelry doesn't make emeralds when its wearer attacks. That paid players to stand and hit things.
+
 ## Rare biomes
 
 A rare biome is millions of blocks away: one site per 4,096-chunk cell, 1 in 10,000. Rarity from biome noise, about 1,000

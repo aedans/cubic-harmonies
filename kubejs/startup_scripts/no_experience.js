@@ -1,7 +1,7 @@
 // Items that store, move, make or spend XP. There's no XP in the pack: No Experience keeps
 // every player at 0, so nothing drops orbs, Mending never repairs, and the enchanting table
-// and anvils do nothing. Enchanting goes through Oritech's Enchanter and Arcane Catalyst,
-// which spend souls. Their recipes are removed in server_scripts/no_experience.js, which
+// and anvils do nothing. Books go on gear in a crafting grid (cube-tweaks), and enchanting goes through
+// Oritech's Enchanter and Arcane Catalyst, which spend souls. Their recipes are removed in server_scripts/no_experience.js, which
 // also takes them out of recipes that used them and out of loot, and they're hidden from
 // JEI in client_scripts/no_experience.js.
 

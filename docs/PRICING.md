@@ -100,6 +100,19 @@ The amounts players see are in tooltips; these are where they're set.
   Nothing moves without FE. Jade shows the FE a Quartz Pipe's group holds and its FE/t over
   the last minute.
   `cube_tweaks-logistics-server.toml`.
+- Soul Shards' cages: 400 FE a mob, about what a common mob's drops are worth, or 50 in its home dimension, a click's
+  price, at twice the speed. That's 7.5 FE/t for a top cage at home and 30 away. `cube_tweaks-mobs-server.toml`; the
+  `cube_tweaks:nether_mobs` and `end_mobs` tags set the homes.
+- The Soul Infuser: 250 FE a soul to tier 1 and twice as much each tier after, so 4,000 FE fills a shard to tier 1,
+  68,000 to tier 3 and 580,000 to tier 5, at up to 100 FE/t. Nether mobs cost twice as much and End mobs four times. It
+  takes 1 drop a soul to tier 1, then 4, 8, 16 and 32: 16, 144, 528, 1,552 and 4,624 drops in all. Shards combine from tier
+  2, and with a blank at 14,330 EMC and 2 FE an EMC, a tier 5 zombie shard is about 350,000 FE from six tier 2 shards (864
+  drops), 390,000 from three tier 3 (1,584) and 900,000 filled in one go. `cube_tweaks-mobs-server.toml`.
+- The Uncrafting Table: 20,000 FE a piece at up to 100 FE/t, and the Precision Uncrafter 5,000, whatever the piece is
+  worth. Burning a piece and condensing its materials costs about 1 FE an EMC, so the table wins on pieces worth more
+  than 20,000 EMC. `cube_tweaks-mobs-server.toml`.
+- Processing mob gear in the Pulverizer or Centrifuge: 20 ticks in place of 100 (`server_scripts/mob_gear.js`), 640 FE.
+  At 3,200 almost no gear would be worth it.
 - PackagedAuto: 1 FE a package in the Packager and again in the Unpackager, about what moving four stacks through a
   plain pipe costs. The packaging itself is free, and pipes bill a package for every stack in it (cube-tweaks), so
   packing items to move them saves nothing. A volume package counts as a stack for each bucket in it, rounded up.
@@ -143,6 +156,8 @@ resonators split their FE evenly between the blocks beside them that still take 
 | Just Dire Things' Tier 2 Dropper, Sensor | 50, 20 | a use, 25 or 10 FE | cube-tweaks |
 | Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | cube-tweaks |
 | Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | cube-tweaks |
+| Soul Cages | two waves of their mob | a wave, up to 300 FE at home or 2,400 away | cube-tweaks, following the shard |
+| Uncrafting Table, Precision Uncrafter, Soul Infuser | 200 | 100 FE | cube-tweaks |
 | Quartz Pipes, for a whole group | a second of what it last spent, at least 10 | its pipes' work | cube-tweaks |
 | PackagedAuto's Packager and Fluid Package Filler | 2 | a package, 1 FE | `config/packagedauto-server.toml` |
 | PackagedAuto's Unpackager | 18 | 9 packages, 1 FE each | `config/packagedauto-server.toml` |
@@ -209,6 +224,18 @@ worth more.
 | Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
 | Ore Sapling, Nether Ore Sapling | breaking 20 Ore Leaves, which drop one 1 time in 20 | 500 |
 | Filtered Nova Catalyst | a Nova Catalyst; the sample blocks come back | its catalyst |
+
+### Mob gear and jewelry
+
+What a kill's extra drops are worth, measured over 300 to 1,000 kills each. A common mob's plain drops are worth 150 to 200.
+
+- Overworld mobs drop a piece of worn gear 2 to 5 kills in 10, with about 23% of its durability left. ProjectE values it by that,
+  so repairing it is worth about four times as much.
+- Nether mobs drop jewelry 2 kills in 100, 3 from nether 4 and 5 from nether 7; ghasts three times as often and magma
+  cubes, which split, a quarter. Each metal is rarer the more its pieces are worth, so jewelry adds 40 to 130 EMC a kill
+  in the first nethers and 750 to 1,300 in the deepest, and 1,000 to 3,500 for ghasts. The rates are in
+  `server_scripts/nether_jewelry.js`; its copy of each metal's EMC needs updating when one changes a lot.
+- Endermen and shulkers drop a color 1 kill in 4. A full set of 16 makes 63 pearls or shells, about four each.
 
 ### Rejuvenation Catalyst
 
@@ -280,6 +307,9 @@ Bred, with the 5 minutes a pair waits before breeding again; feeding and scoopin
 | Stone, Smooth Stone, Cobblestone, Stone Brick and End Stone Brick Slabs, Glass and Pink Stained Glass Panes | A fraction of a 1 EMC block, which ProjectE rounds to nothing. Set after it maps recipes, so nothing made from them changes | 1 |
 | Quarried and Abyssal Stone | Railcraft's stones, found in forests and under deep oceans, priced like Andesite. Their bricks and pavers follow | 16 |
 | Banana | From jungle leaves, priced like an Apple | 128 |
+| Ruby, Sapphire, Topaz, Moonstone, Peridot, Onyx, Garnet | ProjectE's value for ruby, sapphire and peridot, given to all seven | 2,048 |
+| Blast Charm, Silk Charm | The 4 gunpowder or 8 string a repaired one gives | 768, 96 |
+| Ring, Necklace | Each piece is worth the metal and gems its pattern takes (cube-tweaks). The bare items have 1 so ProjectE asks | 1 |
 
 ### Ores and processing
 
@@ -311,6 +341,8 @@ they're off in `config/ProjectE/mapping.toml`.
 
 - The Cube, harmonics, and the Octupole Resonator, which is made from one. Resonators burn harmonics for FE.
 - The Black Hole, so it has to be made in a particle accelerator.
+- The End's colors: ender pearls and shulker boxes in 16 of them (`server_scripts/end_colors.js`). A set is worth about
+  four times its pearls, so condensing the rare colors would skip balancing them, and make EMC.
 - Items a player can't get, which JEI hides (`startup_scripts/unobtainable.js`).
 - Empty potions and packages; potions have a value by their effect, and packages none.
 
@@ -321,7 +353,6 @@ Everything else has a value. `server_scripts/dump_missing_emc.js` logs anything 
 - ProjectE's matter tools keep their free area abilities: the reward for making them. Likewise the Ring of Arcana's
   flight.
 - Nova catalysts are the bulk quarry tool, paid for in what they're made of.
-- Soul Shards cages spawn without FE; each shard is filled by hand.
 - Obsidian crafts from a lava bucket and a water bucket (`data/cube/recipe/obsidian_from_buckets.json`), so the
   first condenser doesn't need a diamond pickaxe. Lava limits it, and obsidian keeps ProjectE's 64 EMC. Oritech's
   Industrial Chiller is the FE-priced upgrade, at 2 obsidian per lava.

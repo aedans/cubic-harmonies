@@ -3,6 +3,6 @@
 #a mod id ("@chipped", that mod's plain blocks) or a block id ("minecraft:crafting_table", even if not plain).
 #A plain block is opaque and has no behaviour beyond falling or giving redstone power: no menus, ticks or reactions to its neighbours.
 #These blocks are compressed.
-whitelist = ["*", "kubejs:blaze_powder_block", "kubejs:ender_pearl_block", "kubejs:wooden_tie_block", "oritech:silicon_block"]
+whitelist = ["*", "kubejs:blaze_powder_block", "kubejs:ender_pearl_block", "kubejs:wooden_tie_block", "kubejs:rotten_flesh_block", "kubejs:gunpowder_block", "kubejs:shulker_shell_block", "kubejs:ruby_block", "kubejs:sapphire_block", "kubejs:topaz_block", "kubejs:moonstone_block", "kubejs:peridot_block", "kubejs:onyx_block", "kubejs:garnet_block", "oritech:silicon_block"]
 #These blocks aren't, even if the whitelist takes them.
 blacklist = []

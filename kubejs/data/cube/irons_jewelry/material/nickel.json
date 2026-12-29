@@ -1,0 +1,31 @@
+{
+  "descriptionId": "material.cube.nickel",
+  "ingredient": {
+    "item": "oritech:nickel_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/nickel",
+  "quality": 1.0,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.attack_knockback",
+      "amount": 0.25,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:knockback",
+        "strength": {
+          "base": 2.0,
+          "scalar": 1.0
+        }
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:weakness"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:resistance"
+    }
+  }
+}

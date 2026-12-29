@@ -1,0 +1,32 @@
+{
+  "descriptionId": "material.cube.fluxite",
+  "ingredient": {
+    "item": "oritech:fluxite"
+  },
+  "paletteLocation": "kubejs:palettes/fluxite",
+  "quality": 2.25,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.1,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_damage",
+        "amount": {
+          "base": 3.0,
+          "scalar": 1.0
+        },
+        "damageType": "minecraft:lightning_bolt"
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:glowing"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:speed"
+    }
+  }
+}

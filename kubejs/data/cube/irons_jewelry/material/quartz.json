@@ -1,0 +1,32 @@
+{
+  "descriptionId": "material.cube.quartz",
+  "ingredient": {
+    "item": "minecraft:quartz"
+  },
+  "paletteLocation": "kubejs:palettes/quartz",
+  "quality": 0.75,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:player.sweeping_damage_ratio",
+      "amount": 0.1,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_damage",
+        "amount": {
+          "base": 3.0,
+          "scalar": 1.0
+        },
+        "damageType": "minecraft:thorns"
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:weakness"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:haste"
+    }
+  }
+}

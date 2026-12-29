@@ -1,0 +1,31 @@
+{
+  "descriptionId": "material.cube.steel",
+  "ingredient": {
+    "item": "oritech:steel_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/steel",
+  "quality": 1.0,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 1.0,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:knockback",
+        "strength": {
+          "base": 2.0,
+          "scalar": 1.0
+        }
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:slowness"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:resistance"
+    }
+  }
+}

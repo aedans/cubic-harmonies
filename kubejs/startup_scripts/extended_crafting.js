@@ -1,6 +1,6 @@
 // Extended Crafting's items the pack has no use for. Only its tables, auto tables and the
 // materials they're built from stay (black iron, luminessence, redstone and ender ingots, and
-// the components and catalysts for each tier). Combination Crafting, Quantum Compression,
+// the components for each tier, and the Elite and Ultimate Catalysts). Combination Crafting, Quantum Compression,
 // Singularities and the Ender and Flux Crafters are off in config/extendedcrafting-common.toml;
 // nothing else in the pack takes what they made, crystaltine and the ultimate ingot included.
 // These items' recipes are removed in server_scripts/extended_crafting.js, and they're hidden
@@ -50,7 +50,9 @@ global.extendedCraftingUnused = [
   'extendedcrafting:the_ultimate_nugget',
   'extendedcrafting:the_ultimate_component',
   'extendedcrafting:the_ultimate_catalyst',
-  // Nothing takes these two
+  // Nothing takes these four
+  'extendedcrafting:basic_catalyst',
+  'extendedcrafting:advanced_catalyst',
   'extendedcrafting:redstone_catalyst',
   'extendedcrafting:ender_catalyst',
   // A tool for writing recipes

@@ -1,0 +1,31 @@
+{
+  "descriptionId": "material.cube.prometheum",
+  "ingredient": {
+    "item": "oritech:prometheum_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/prometheum",
+  "quality": 3.0,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.movement_efficiency",
+      "amount": 0.2,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:ignite",
+        "tickDuration": {
+          "base": 80.0,
+          "scalar": 0.0
+        }
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:strength"
+    }
+  }
+}

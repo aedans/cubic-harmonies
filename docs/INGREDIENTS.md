@@ -24,6 +24,7 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Centrifuges (in the Assembler) | steel, bronze |
 | Assemblers (in the Assembler) | Redstone Ingots, Basic Auto Tables |
 | Soul Cages | soul sand, bones |
+| Precision Uncrafters | jewelry from every Nether mob farm (a block of each gem) |
 | Efficiency Addons | crops (Biosteel), coal |
 | Energy Condenser Mk2 | obsidian, and one Red Matter |
 | Orest Rangefinders | steel, lapis |
@@ -58,13 +59,14 @@ and level 2 is 729.
 | Assembler | level-2 Redstone Ingot, Adamant, 2 Basic Auto Tables | level-1 Redstone Ingot, a Basic Auto Table |
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
-| Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, a Fluxite Block | |
+| Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, level-2 rotten flesh, level-2 gunpowder, a Fluxite Block | |
 | Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, a Honeycomb Block, level-3 soul sand, level-2 Biosteel | |
 | Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone | |
 
 Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, comes after it.
 
-Blaze powder, ender pearls and Wooden Ties have storage blocks of their own (`storage_blocks.js`), so they compress too.
+Blaze powder, ender pearls, rotten flesh, gunpowder, shulker shells, Wooden Ties and the seven gems of Iron's Gems 'n Jewelry have storage blocks of their own
+(`storage_blocks.js`), so they compress too.
 
 ## Just Dire Things
 
@@ -190,6 +192,9 @@ steel replace Railcraft's.
 | Vile Dust | 2 double compressed soul sand or soul soil by hand; Pulverizer or Fragmentor: one double compressed soul sand or soul soil (Compress), or more compressed for more dust |
 | Corrupted Essence | 4 bone blocks and 2 obsidian; Centrifuge: one bone block in 250 mB of Polymorphic Fluid |
 | Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence; Assembler: one of each |
+| Soul Shard | Structure: 4 obsidian, 4 quartz blocks, glowstone and a diamond; Assembler: one of each |
+| Soul Stealer book, I to V | A book or the level below, and 2, 2, 3, 4 or 5 Corrupted Ingots |
+| Soul Infuser | A Soul Cage, 4 Corrupted Ingots, 2 motors, 2 compressed soul sand |
 
 ## Classic Pipes
 
@@ -227,6 +232,16 @@ metal, a quartz and a water bucket for 6 by hand; the Assembler makes 6 from 2 g
 | Backpack Upgrade Base | 4 string, 4 iron, leather |
 | Chest | 8 planks, without the lever |
 | Storage Upgrade Base | 4 iron, 5 planks |
+
+## Iron's Gems 'n Jewelry
+
+Its seven gems, ruby, sapphire, topaz, moonstone, peridot, onyx and garnet, have no ore. They come from
+taking apart the jewelry Nether mobs drop (`nether_jewelry.js`). Only the Precision Uncrafter takes blocks of them.
+
+| Item | Made from |
+| --- | --- |
+| Rings and necklaces | 4 to 8 of a metal and up to 4 gems, by pattern, at a Jewelcrafting Station |
+| Artisan Scrolls, which teach a pattern | Paper and what the pattern is about (`jewelry_patterns.js`) |
 
 ## Consumers only
 

@@ -1,0 +1,31 @@
+{
+  "descriptionId": "material.cube.biosteel",
+  "ingredient": {
+    "item": "oritech:biosteel_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/biosteel",
+  "quality": 1.75,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:heal",
+        "amount": {
+          "base": 4.0,
+          "scalar": 2.0
+        }
+      },
+      "targetSelf": true
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:poison"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:regeneration"
+    }
+  }
+}

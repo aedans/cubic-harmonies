@@ -1,0 +1,37 @@
+{
+  "descriptionId": "material.cube.invar",
+  "ingredient": {
+    "item": "railcraft:invar_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/invar",
+  "quality": 1.25,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_effect",
+        "effect": "minecraft:resistance",
+        "amplifier": {
+          "base": 0.0,
+          "scalar": 1.0,
+          "max": 2.0
+        },
+        "duration": {
+          "base": 80.0,
+          "scalar": 0.0
+        }
+      },
+      "targetSelf": true
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:slowness"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:fire_resistance"
+    }
+  }
+}

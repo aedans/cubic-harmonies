@@ -1,0 +1,31 @@
+{
+  "descriptionId": "material.cube.blazegold",
+  "ingredient": {
+    "item": "justdirethings:blazegold_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/blazegold",
+  "quality": 1.75,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.06,
+      "operation": "add_multiplied_total"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:ignite",
+        "tickDuration": {
+          "base": 80.0,
+          "scalar": 0.0
+        }
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:fire_resistance"
+    }
+  }
+}

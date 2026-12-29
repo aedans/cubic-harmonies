@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    "irons_jewelry:brass",
+    "irons_jewelry:bronze",
+    "irons_jewelry:copper",
+    "irons_jewelry:gold",
+    "irons_jewelry:iron",
+    "irons_jewelry:netherite",
+    "irons_jewelry:platinum",
+    "cube:steel",
+    "cube:tin",
+    "cube:zinc",
+    "cube:nickel",
+    "cube:invar",
+    "cube:black_iron",
+    "cube:redstone",
+    "cube:ender",
+    "cube:ferricore",
+    "cube:blazegold",
+    "cube:eclipse_alloy",
+    "cube:electrum",
+    "cube:energite",
+    "cube:biosteel",
+    "cube:adamant",
+    "cube:duratium",
+    "cube:prometheum"
+  ]
+}

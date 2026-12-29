@@ -1,0 +1,61 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "irons_jewelry:ring",
+          "weight": 57,
+          "functions": [
+            {
+              "function": "irons_jewelry:generate_jewelry",
+              "patterns": "#irons_jewelry:all_lootable",
+              "materials": {
+                "irons_jewelry:metal": "#cube:common_metal",
+                "irons_jewelry:gem": "#cube:common_gem"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "irons_jewelry:necklace",
+          "weight": 19,
+          "functions": [
+            {
+              "function": "irons_jewelry:generate_jewelry",
+              "patterns": "#irons_jewelry:all_lootable",
+              "materials": {
+                "irons_jewelry:metal": "#cube:common_metal",
+                "irons_jewelry:gem": "#cube:common_gem"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "irons_jewelry:ring",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "irons_jewelry:generate_jewelry",
+              "patterns": "#irons_jewelry:all_lootable"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "irons_jewelry:necklace",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "irons_jewelry:generate_jewelry",
+              "patterns": "#irons_jewelry:all_lootable"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

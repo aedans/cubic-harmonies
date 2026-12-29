@@ -1,0 +1,16 @@
+{
+  "pattern.irons_jewelry.improved_gemset_ring.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.superior_gemset_ring.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.tearstone_ring.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.piglin_signet_ring.guide": "This pattern is in Nether Fortress and Bastion loot, or can be crafted.",
+  "pattern.irons_jewelry.sharpshooter_loop.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.stalwart_ring.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.amulet_of_protection.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.barbed_band.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.haggler_ring.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.bane_ring.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.rhinestone_amulet.guide": "This pattern is in chest loot, or can be crafted.",
+  "pattern.irons_jewelry.haggler_ring": "Ring of Reach",
+  "pattern.irons_jewelry.haggler_ring.item": "%2$s Ring of Reach",
+  "part.irons_jewelry.haggler_stone": "Reaching Stone"
+}

@@ -1,0 +1,31 @@
+{
+  "descriptionId": "material.cube.time_crystal",
+  "ingredient": {
+    "item": "justdirethings:time_crystal"
+  },
+  "paletteLocation": "kubejs:palettes/time_crystal",
+  "quality": 2.25,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.1,
+      "operation": "add_multiplied_total"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_freeze",
+        "amount": {
+          "base": 40.0,
+          "scalar": 0.0
+        }
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:mining_fatigue"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:haste"
+    }
+  }
+}

@@ -53,7 +53,7 @@ Requirements: The Cube
 Item: Repair Talisman
 
 XP has been removed.
-This means repairing items must be done with a repair talisman, while enchanting must be done with an arcane catalyst or stabilized enchanter.
+This means repairing items must be done with a repair talisman, while enchanting takes enchanted books, an arcane catalyst or a stabilized enchanter.
 
 ### Enchanting
 
@@ -62,7 +62,8 @@ Items: Arcane Catalyst, Stabilized Enchanter
 
 Arcane catalysts collect souls from mobs that die near them.
 The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, and higher levels need more catalysts.
-A catalyst can also apply an enchanted book to an item, raising that enchantment by one level.
+Craft an enchanted book with gear to put it on.
+A catalyst can also apply one, raising that enchantment by one level.
 Past its max level, that uses up the book and many more souls.
 An unstable catalyst can explode, so stabilize it with an enderic laser first.
 
@@ -300,11 +301,49 @@ Creative flight comes later: an eclipse alloy chestplate with the flight upgrade
 ### Soul Shards
 
 Requirements: Easy Obsidian
-Items: Soul Shard, Soul Cage, (Optional) Vile Sword, (Optional) Enchanted Book - Soul Stealer
+Items: Soul Shard, Soul Cage, (Optional) Soul Infuser, (Optional) Vile Sword, (Optional) Enchanted Book - Soul Stealer
 
 Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls.
-A filled shard in a soul cage spawns that mob without any FE.
+A soul infuser turns a mob's drops into souls for FE instead, like rotten flesh into zombies, and they bind a blank shard to it.
+Each tier takes more FE and many more drops, so the cage you have farms the next one.
+Shards of one mob craft together from tier 2 up, which fills one for less.
+A filled shard in a soul cage spawns that mob for 50 FE each in its home dimension.
+Anywhere else a mob costs 400 FE and the cage is half as fast.
 Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
+
+### Mob Gear
+
+Requirements: Soul Shards
+Items: Repair Talisman, Alchemical Chest, (Optional) Undamaged Label
+
+Overworld mobs wear and carry gear, and drop some of it worn when you or a clicker kill them.
+Worn gear gives scraps in the pulverizer, or the centrifuge for charms.
+Repaired gear gives everything it was made of.
+Each repair talisman in an alchemical chest mends everything in it by 1 durability a second, for free.
+An advanced copper pipe can pull all but what's in its filter, so it can leave the talismans and damaged gear behind.
+Processing gear is optional: gates only ever take plain drops.
+
+### Uncrafting
+
+Requirements: Mob Gear
+Items: Uncrafting Table, (Optional) Precision Uncrafter
+
+Nether mobs drop jewelry, each mob with metals and gems of its own.
+Deeper nethers drop more of it, and add better metals.
+An uncrafting table takes any piece apart for 20,000 FE, so only some are worth it.
+A precision uncrafter takes 5,000.
+Material, pattern and quality labels sort jewelry in pipe filters.
+Hold a piece in your other hand and use the label to set it.
+
+### Sixteen Colors
+
+Requirements: Mob Gear
+Items: Block of Ender Pearls, (Optional) Block of Shulker Shells
+
+Endermen drop ender pearls and shulkers drop shulker boxes in 16 colors.
+One of each color makes about four times what they're worth alone.
+How often each color drops is different in every world.
+The assembler turns any two into one of a color you choose.
 
 ### ProjectFE
 

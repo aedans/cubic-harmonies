@@ -1,0 +1,37 @@
+{
+  "descriptionId": "material.cube.tin",
+  "ingredient": {
+    "item": "railcraft:tin_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/tin",
+  "quality": 0.75,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 1.0,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_effect",
+        "effect": "minecraft:slowness",
+        "amplifier": {
+          "base": 0.0,
+          "scalar": 1.0,
+          "max": 2.0
+        },
+        "duration": {
+          "base": 80.0,
+          "scalar": 0.0
+        }
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:slowness"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:water_breathing"
+    }
+  }
+}

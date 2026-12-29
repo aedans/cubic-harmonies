@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ProjectE/mapping.toml"
-hash = "5e2ead4cc821b4b11946f189b5075ecc836befa518a0056fefe74341b71b64b1"
+hash = "6dd04fd4c9d88607c698727a972a3c4650443f3a6a0db3857d19f8c47b430936"
 
 [[files]]
 file = "config/buildinggadgets2-common.toml"
@@ -10,7 +10,7 @@ hash = "de0db9d9c1c5db6603beb3de5fb228e51a1875b6ea883b85936174c8539f5b96"
 
 [[files]]
 file = "config/compress-startup.toml"
-hash = "f9c21780fea764eda94afe31a79024fca7fb1e88ecbda4703ead35ad4539a9d6"
+hash = "8525da3668ac38325d097c99240d39645b2ab862b0cbd67fdcf8dd53ad2d0de8"
 
 [[files]]
 file = "config/explorerscompass-common.toml"
@@ -26,7 +26,7 @@ hash = "c3e17d5a4d6e78a493647b07fe268663eb4080bcdbaa6a33f24803e2d10ca91d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "9d5b39b6c824b5017986d45fe8f23245f2e1fbdf3b08ce5431c34079db6aa966"
+hash = "f2a8033946e613c90f15c1960242fcb871b97472532109de023b84f1967f2092"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "70f67a2d978a8275e66d9454f5566bf03753b2f09f30184f0ae73e8509c1b5f9"
+hash = "f4d4c52dde9bc340f0c12a0554403c61486a53d05fcb580b5b9b80cc1ec15c26"
 
 [[files]]
 file = "config/iris.properties"
@@ -101,6 +101,10 @@ file = "kubejs/assets/batterybox/lang/en_us.json"
 hash = "c148f126d1ec02f092017a33b42dea5fdb38afe818a69d8b817ef75de79f7282"
 
 [[files]]
+file = "kubejs/assets/irons_jewelry/lang/en_us.json"
+hash = "abe0e151c0f93d40cb2bbcf041fba81cf3807b368e08f484cddfb87a0b677bb2"
+
+[[files]]
 file = "kubejs/assets/kubejs/blockstates/dipole_coil.json"
 hash = "0277936d72c0041672bdde72696186d2451b2b42cd8c3ed77725d19bd191aecd"
 
@@ -111,6 +115,10 @@ hash = "2c5e222dca9571727d435ca4d2d74ba9f9071a375721fc708e51eb1ee8275da9"
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/quadrupole_coil.json"
 hash = "166a9d76e3c1aef3cf0ae54a941db9bb528dc22a32d1a9dc8edec0d9eb45a22b"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "9a8bcfd3877af3adf3d429efec38776311f153518c4f48f2be6e5992b3511aad"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/dipole_coil_out_of_range.json"
@@ -225,6 +233,14 @@ file = "kubejs/assets/kubejs/textures/block/ender_pearl_block.png"
 hash = "e949631c18e717e91be7c7c11b30ec3823d588757dc719833c0688df5b26f998"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/garnet_block.png"
+hash = "665bb86412d693db5eeaff97da8a06f4a7ffe38fca3ca15ba5d9571665ef5b10"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gunpowder_block.png"
+hash = "af8a26047e93e2395b94066b654c3db7c5ef30df2dbd55aeaad3fb18619071f4"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/harmonic_resonator_x.png"
 hash = "319da3e7a2388518eb387d00de3d2f5043c59c2d72bfee0b0244523d3949ec3d"
 
@@ -235,6 +251,10 @@ hash = "c7c471260e7fb8cbb6f15344a9f7a75e8c426caa9f3b6949850a765079253f3d"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/harmonic_resonator_z.png"
 hash = "7bbec3768f924a52b66ce7260416bd19d5eed3b2c48ed3ea0a6a1b1aeca3382c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/moonstone_block.png"
+hash = "892cf88d27c41c65be784341c226acfc07b46629d5b90b19e9d6f3a8750b2a90"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/octupole_coil_out_of_range.png"
@@ -263,6 +283,14 @@ hash = "9ac2c6c1fc4488ac746f266478059316af59207d565abcfb56f086cedca05c06"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/octupole_resonator_z.png"
 hash = "7d9bc684037a61122030938dff09c1917e5bd327870c914902261bdb86cadc4e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/onyx_block.png"
+hash = "5b30e06d47f5162305eda98032c8894884e0f87b1a668d82b13b0ea5640d9c42"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/peridot_block.png"
+hash = "7e2135536cda631a61448e31205c37fe7b31bd7b3f73f9013d08fbe8a8ffe0d4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_coil_out_of_range.png"
@@ -299,6 +327,22 @@ hash = "469f12f364b84e96006dc4ed7cc4d9a8577d098396140d29abf9ce11ead4211a"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/quadrupole_resonator_z.png"
 hash = "e66ec906097d0da4ae0fbf15e7c87bbe59e180ad3cb4766d59caa79ef69ba3ab"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rotten_flesh_block.png"
+hash = "75bbb66b265e09f00e26f4d352bf4bfa4fbff18c41a1eef7245b6101024c9156"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ruby_block.png"
+hash = "fdb3c7906c733cc179bbe71646ac4a408e801c493fc0a4bfcfd7ed62f09e4e1e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/sapphire_block.png"
+hash = "a23bf9929f0b09704341d42306839ae9a23bc45524f52c39782e73d8e0b2fc76"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shulker_shell_block.png"
+hash = "0809df6e331f3df790c690bac7ce79a6b603e9481fc5afc21acb466184432dc3"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/the_cube_down.png"
@@ -349,12 +393,60 @@ file = "kubejs/assets/kubejs/textures/block/the_cube_west.png.mcmeta"
 hash = "3db38e9b44bff4ca07f82839063bbdd550248788fdb83f0e17b9f32834b44b5d"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/topaz_block.png"
+hash = "5d2328e196cfd5b77fc1f6cf295ee285b4ff611e8683e0a23cf2af7353411bcf"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/wooden_tie_block.png"
 hash = "49e7e4adf5fa08ba2f1fc2a872959c86293bcb36bddf827fdba4cfd0322c9eca"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/black_ender_pearl.png"
+hash = "0989a0147e8da1eb19e1d8e7f624d3ea831bd146c73d0d1a2571deec4abf31e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/blast_charm.png"
+hash = "a9e2711b92e366fb88de5f07f0d2f157b851a585516da780bc9153398a8d7e35"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/blue_ender_pearl.png"
+hash = "131076a786ef3b173488062529c8966dff6a0b68c4521ab894c6f66bfa4273e0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/brown_ender_pearl.png"
+hash = "5e3b55d3362d6ac06fb566fcca816534b09b4f10c56fdcb68e990909d8922055"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/cyan_ender_pearl.png"
+hash = "3366ee38992cfe8cd90ca804ea50c9e2a8ac5f1647704234e46cc653d53e7334"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gray_ender_pearl.png"
+hash = "c1824d8031391f3e095e845cf7061f1b426b2b336bbc9a0bb9de705297cad2de"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/green_ender_pearl.png"
+hash = "ff7e89149c99c90e6459dc7de5ea0e6f0cc4e969625c9a512f6bf3ebe912c80e"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/harmonic_noise.png"
 hash = "ea413f98e32d59a85d92b0382950dc7086190ab2f8141517a8d4a0f6d2fb305b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/light_blue_ender_pearl.png"
+hash = "3870828b800dbd961bd890ad9e1c9af2725d6b8f4b9dece29cb595af3ed2edf6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/light_gray_ender_pearl.png"
+hash = "1eabc6bb05420d1088ee2db874c2da8c844027947a02c48c2fb1052b9761d580"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lime_ender_pearl.png"
+hash = "18b915b007f4c65eabf949302f570c40175a423efe387745aac64d9b14eb4765"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/magenta_ender_pearl.png"
+hash = "497c70d2dff6e6fd43a7a15a6f6f6f3c09b90565d5e0ba9c18d61e8517d2c993"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/molten_adamant.png"
@@ -409,6 +501,30 @@ file = "kubejs/assets/kubejs/textures/item/molten_steel.png"
 hash = "0ece6455ef4d6bc05e2dcf435274cce4fb17ddcee45de67d1575f8d31eec3f39"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/orange_ender_pearl.png"
+hash = "8d2023d2a9d78449a8d0d90bd54596cf6ee18dede0cd98929c2078ceb760c660"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pink_ender_pearl.png"
+hash = "d5d9cd5cd1c3259e4e5bd441e24471cd00915897bc25909b410b8e24f820a017"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/purple_ender_pearl.png"
+hash = "aa131d07e49f298de27dc58c3eab3d072c0fdd78a438495703f8aff18da7c767"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/red_ender_pearl.png"
+hash = "a447406a3c0841e38fa2e233ad3c68102192157f40a20c12703006d7c8a04f6c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/silk_charm.png"
+hash = "f0e12d6f9fa5cea4690d2a824fbc6751ddc72c6856547b006657f0852e4b6c92"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/white_ender_pearl.png"
+hash = "5203efad63f1492d50598775f3e1fa41ea6a0cb206ac2254b12e61a1208c632a"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/x2_y2_quadrupole.png"
 hash = "1561062c346bc0d999d4afc3f96cdb96964e4130abe3a0f813738ca07b122431"
 
@@ -453,6 +569,10 @@ file = "kubejs/assets/kubejs/textures/item/y_z2_x2_octupole.png"
 hash = "dbf3534dce6670c935d56076ac75cf101627b9aae7df075510e273c163c495b0"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/yellow_ender_pearl.png"
+hash = "a0729204f5dd6e7fa925a2e4825e7c403c03a253fbb6f5c24f20fd50f976197b"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/yz_quadrupole.png"
 hash = "4920756deca56a1cc5f7167c730e203e8adb12ffcc62f98d6d906333d0ef40b3"
 
@@ -479,6 +599,90 @@ hash = "1de02725501214f209d38bc0f2ab8d1f9689ade0877c6845b01506c056c16e70"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/zx_quadrupole.png"
 hash = "62dfc9ac320fbac6580e231923a05c423573b642fff734b7689ccac001dea2d9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/adamant.png"
+hash = "f335479fb17dc6a586cf4dadf18cb565e6d11709f19dbc6a3b0eb44360d29072"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/biosteel.png"
+hash = "38093405472fa9c8248ed49683cb9e5820d40df5f64e32bf43f45f7d794b234b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/black_iron.png"
+hash = "e3cae17cc83aa580a47ff3b65289703d1f9a5132323bdece0d9ce756033c517f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/blazegold.png"
+hash = "9c3f2c9b3981e4cddee5419c33668649cef91d3442a25c1df44e4cfeed8eafc5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/celestigem.png"
+hash = "bc212702069a67505eb1d53167ba77500ab82b324f561fbde66d3949dee6294a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/duratium.png"
+hash = "9f0c04d745005dd1c5cf0cc58acd92ce8b4854ef3bdf415c1295a0efd1cbd2b3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/eclipse_alloy.png"
+hash = "8fda94ff27db130c4d7f7ad8aabf0447e7ffb69702ec7f0080371f40325bec25"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/electrum.png"
+hash = "f098ac9a68fb7df9e69ca7cfd477451131b2e63850e5b78fc1fb478fc0c36322"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/ender.png"
+hash = "bfb5ecbd5049863d630711f9ac0efb3b3557b88a5402424e544288fb360bd6ed"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/energite.png"
+hash = "e120a9617c899434ef0c2d07738d8692b87f00d5efe000297c9a3f7b1dc3fc33"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/ferricore.png"
+hash = "de0026fda98911e5c97d36592466f3f878db226bc3fac3b89d11d402b683e56d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/fluxite.png"
+hash = "07a70387702d1a0a9f6bf8ead90e88d42fa7c715b428a5e228f6fee0a1f48b8d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/invar.png"
+hash = "0a5273e78a7aff424715f595eaf735758a955bc0a4503a62cf4c067d7e94386e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/nickel.png"
+hash = "952e9c1f4d0b9811fefd234064b24d07caf51ba4ff06b1449b319d282008f501"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/prometheum.png"
+hash = "6d66ef9e3cde37dafdb3c3f72a8c41c19231c8d8edb939efe4162ba8bb09c9b9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/quartz.png"
+hash = "c7025cf22cda05153dd939a5af20e7670180a0a2014c7696a7f6f0eaa530698c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/redstone.png"
+hash = "8a74cc2439f4e0c0ef08a0aa9fce1121398196701bd7567449f96675dad563ac"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/steel.png"
+hash = "ca01e7cb5dd34c3c9e71ee9527d1ccd5fc163eac9a1fbffda6c14f52c5db2668"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/time_crystal.png"
+hash = "6517584b41e4a32d216e908c8b397de49941d8086c0dbb339ec99596e2d53e49"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/tin.png"
+hash = "74a9429daa86faf5cc4844e1a1c9d2df6b486c3189e6cb196bc238bc10e43f4a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/palettes/zinc.png"
+hash = "e2ddd67a075a5d7acf818ebbbdf1d57b68d4d22475c4aaf6ee36c9982134b1d2"
 
 [[files]]
 file = "kubejs/assets/oritech/lang/en_us.json"
@@ -541,6 +745,62 @@ file = "kubejs/client_scripts/world_info.js"
 hash = "09b18249e9aaf5b7720d16bdb61133297df79901d4a97033b905a2eaefc215bd"
 
 [[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/garnet.json"
+hash = "408bbdb567ba1085c08ea0a145365b6f0a63b54f88ca4a6caad174d398bf7888"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/moonstone.json"
+hash = "0c49b8abd3489d6048c9a2008f8c445eb295ac3e487541aad1b7960df30b72ff"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/onyx.json"
+hash = "17378bb291f259f9f120636894cd7c4f032b0404740568cb081530e483cb330a"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/peridot.json"
+hash = "fa6f8e47cf3e669dd47222514028563d8abb09310927ca4ea9a36715502659a8"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/ruby.json"
+hash = "027b2aa1e4ea639a386f7aca99e262c8e3580c9d169506c6d8aae39251ecb88b"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/sapphire.json"
+hash = "2e4405259c29bf34105c45419ba55ec8131415b9d10e67e5e1199bfc63b22c5c"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/topaz.json"
+hash = "5a0d25c2807634d2530367b4ab970d0d185726b45011c1d378bdfb70c496afcd"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/garnet.json"
+hash = "408bbdb567ba1085c08ea0a145365b6f0a63b54f88ca4a6caad174d398bf7888"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/moonstone.json"
+hash = "0c49b8abd3489d6048c9a2008f8c445eb295ac3e487541aad1b7960df30b72ff"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/onyx.json"
+hash = "17378bb291f259f9f120636894cd7c4f032b0404740568cb081530e483cb330a"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/peridot.json"
+hash = "fa6f8e47cf3e669dd47222514028563d8abb09310927ca4ea9a36715502659a8"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/ruby.json"
+hash = "027b2aa1e4ea639a386f7aca99e262c8e3580c9d169506c6d8aae39251ecb88b"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/sapphire.json"
+hash = "2e4405259c29bf34105c45419ba55ec8131415b9d10e67e5e1199bfc63b22c5c"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/topaz.json"
+hash = "5a0d25c2807634d2530367b4ab970d0d185726b45011c1d378bdfb70c496afcd"
+
+[[files]]
 file = "kubejs/data/cube/advancement/quests/soul_stealer_book.json"
 hash = "090a926ca9903a8b6daabf1e6668476f741e1b5648eda6f7f1d90f60599d12ec"
 
@@ -549,8 +809,96 @@ file = "kubejs/data/cube/advancement/quests/stack_upgrade_tier_1.json"
 hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
 
 [[files]]
+file = "kubejs/data/cube/curios/entities/player.json"
+hash = "4cf9197c5c20802117500bf5796c2a2ef8c9eec17205b15b5d7ef26a08482489"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/adamant.json"
+hash = "519dfdb392230a04f4a127d25bb7f59c72794044d11c7039448917839e1ea5c9"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/biosteel.json"
+hash = "5db3b6f5b6a787ab72c5466ce72cedf1159a8f30fbf1f46a182da267923dae01"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/black_iron.json"
+hash = "b53320c6176abdebac5554e9d93e5f97fa11c6f627f352de356c4ab1581222a4"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/blazegold.json"
+hash = "3704fe601eb9f5c8d1ebb717af4b0e8b70753f6f38655fbc53338bc4b5a69595"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/celestigem.json"
+hash = "a057a65e65ef0801b2701524b0eeb0479ee1c55a31ffeb93a36fd98cc498fad6"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/duratium.json"
+hash = "b0a184a50b700729be274095bf50477a554d1201f1ab0cea78ee15b6f711af89"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/eclipse_alloy.json"
+hash = "134e8a427203deae9c05ce9499f368587b670654abee2456b1966c9a8b6ebda1"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/electrum.json"
+hash = "7a5a2363d5f19d98e08cc0507cc67ae7d2a8684459e70d3cc7ea2eb59a6bc48e"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/ender.json"
+hash = "d14542671c33e2074757874ec5fbbf712cb30f91d244ea1300aa32928410d41d"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/energite.json"
+hash = "001a4f995285b7b626b2f283037e21ac278bf41f6867519c492da9fea836a38c"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/ferricore.json"
+hash = "e771f8f3e72d85f5a6189d51ff8ad06e7aa427ba20189558b27c223a5ac98251"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/fluxite.json"
+hash = "466c333bdd45b1e700973dd078816de2c1ffeee41ec0ec38cf77f893c9ff8387"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/invar.json"
+hash = "9acfb3ef5b00def8fd2d968cc83a05001d55c2bbad5e6f4d54eff5b840e822ae"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/nickel.json"
+hash = "08f454f19a37e37eb5661bbc86e310230cc5996eefa34b047128b00d106ca057"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/prometheum.json"
+hash = "b5f1b7a34f983d23086338b907c9935672b084561534722e9c06c7ac6fe9f339"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/quartz.json"
+hash = "f812229fb4ee691773172ecc76a0a3e508859b265e506ba8d87d1d976906a736"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/redstone.json"
+hash = "77ab26e5d622fce0969deca1d07dea530953eb2b8ae8e1d4e8c3bd10cf8e4a71"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/steel.json"
+hash = "8443d6f0fa4fa350232b2ab98d3b0f5266d872b6ab07038cc9a55d9236e1293a"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/time_crystal.json"
+hash = "5071161cc990dfafb4171b98360372e5c6c13d5da31e449e2d4d813f9c138688"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/tin.json"
+hash = "1349beb0b156ea9a8b99f3993785b893cf9a837a56592dcd7246677b0237bfc9"
+
+[[files]]
+file = "kubejs/data/cube/irons_jewelry/material/zinc.json"
+hash = "3abd259b3b349c20c402136b0fbf5557d24c940304ff20c5ae3948ab9880aa8e"
+
+[[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "927fe315f0073fae04968e13cf286e044bd3e1c84958d62729d43eb1cc82070a"
+hash = "c685695a441b16d44dfeedd3cbee3ad2cfabd6c3a6a4ad06cf5892f9d734ad50"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"
@@ -595,6 +943,62 @@ hash = "7e14e5af7b39f00d85cd275f23b65536f9144b376609f48e1cf723228c78a690"
 [[files]]
 file = "kubejs/data/cube/recipe/water_bucket_from_ice.json"
 hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
+
+[[files]]
+file = "kubejs/data/cube/tags/irons_jewelry/material/common_gem.json"
+hash = "185f4ce2ffc07e2b6e796a3a241e0ed2b2d1d42848d580d84ec7442a22d07769"
+
+[[files]]
+file = "kubejs/data/cube/tags/irons_jewelry/material/common_metal.json"
+hash = "9a3d8432c92d9cdc8d57173f1be60c07b9ac8acccc6555f5cd34aea30b4e9f2e"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/irons_jewelry/material/allthemodium.json"
+hash = "2fd52c46b6f7fd37dd010f0b75b2bfd5b3163130ba3b09bf6e692f5bea64914e"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/irons_jewelry/material/emerald.json"
+hash = "246b694a9397e956dd98961a3add865b742f439dd8612f132b1ecbb860440a17"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/irons_jewelry/material/lapis.json"
+hash = "cb2a53bccae764c6d53a9a1573a3a7e7e16f45093e779d7fc713420daad1a8aa"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/irons_jewelry/material/silver.json"
+hash = "3378eceabe0537648ebfbe07c45ecb4dd3ce82253377d632ee7344319afce119"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/irons_jewelry/material/unobtainium.json"
+hash = "4190de4d78fde3eda5d7cf3721cea6fb10fc12036f4289f0f6e38927345e12c1"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/irons_jewelry/material/vibranium.json"
+hash = "cb635fc19e6da0921bf488ace46b3a55d8861e6f59354aa3c7830a204284d55e"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/irons_jewelry/pattern/haggler_ring.json"
+hash = "a29ba183ecf66f6aa1fb98f69d4e89a12c827898a9b0826deeb56082a2c661eb"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/loot_table/chests/village/village_jeweler.json"
+hash = "913d459aac972562777ebcfbb7ca74d8ee68aa6ad111d0f9ae1e1b369a67f508"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/loot_table/modifiers/inject_jewelry.json"
+hash = "92c0024eadd0d8ed213413d1aac48cb68b1ffcdb0439091930ed4cc6def5811d"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/tags/irons_jewelry/material/gem.json"
+hash = "703b334d9e4ec30c631484a1b41f55bba53d76f604a163b36957047a9db8331c"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/tags/irons_jewelry/material/metal.json"
+hash = "83dfa3a8a65f90ebf71f5fabcc889b215406871a0d312bd73c25fa5e18fa0ad4"
+
+[[files]]
+file = "kubejs/data/irons_jewelry/tags/irons_jewelry/pattern/generic_lootable.json"
+hash = "1693fb0890c572696c957ac975333a9078d0a55bf04f5174b0763bba810c39ce"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/blocks/barrel.json"
@@ -970,11 +1374,15 @@ hash = "2569e264f846afb2b934212201cdd1e8ea9b82d87f50de3997f757e63f9b2ae7"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"
-hash = "6b397dff926132f189a180b7f6e32542ea63a8771fb9ca38c0cd975613df6a12"
+hash = "b01f475d8a826c16fa4103738e37326409660590596821de7c334fe336b46815"
 
 [[files]]
 file = "kubejs/server_scripts/efficiency_addon.js"
 hash = "223345aa326db95ab966b04eaf16dd3087977cd10301d5acc51aaae4234430cc"
+
+[[files]]
+file = "kubejs/server_scripts/end_colors.js"
+hash = "923858620deb3536ab300f2dd66c97ea02b75f690177118a87b9b54c2c75a11c"
 
 [[files]]
 file = "kubejs/server_scripts/explorers_compass_string.js"
@@ -993,6 +1401,10 @@ file = "kubejs/server_scripts/goo.js"
 hash = "498229151c5b54f022a5dbe7d78322b6fb1d0bfafafe315fcf609d2deb025eb0"
 
 [[files]]
+file = "kubejs/server_scripts/jewelry_patterns.js"
+hash = "0d91e86eba007c8ee50283fcafe2b06adb3200456e8efcd8171b7b66a137b046"
+
+[[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
 hash = "8e7338680c142d2c90fdda980de3d2ce3f635da9bb2001a8a97c213a578ec908"
 
@@ -1003,6 +1415,14 @@ hash = "eebb53ad7f9c7618cbaad7c7f8757d53065618bb8be44fb9b83fe428c10aed1c"
 [[files]]
 file = "kubejs/server_scripts/matter.js"
 hash = "526ff75aa859c160a8f03ee83bdef82c1dafd9eb432d51e1f24a61c614de6d50"
+
+[[files]]
+file = "kubejs/server_scripts/mob_gear.js"
+hash = "5b52d730baea06a0842886df58f58f049e6c20d248fcfd662783ca7a99cc2640"
+
+[[files]]
+file = "kubejs/server_scripts/nether_jewelry.js"
+hash = "875cd70aafe3a2c3bf3c3655a0cfdb0b1ddfb7abd8e731a41afddd524f72becc"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
@@ -1070,7 +1490,7 @@ hash = "ea5ce781dc278e8695e75c6ada42ca540bef36242604ac6978537b607f83b296"
 
 [[files]]
 file = "kubejs/server_scripts/soul_shards.js"
-hash = "fb0645792c448c33f9895af6c46762d85d71d08c51c7e272c778bfddc1926395"
+hash = "6bdedc09b34102c78c4a3301cb70338f2227199498ada7afac039aea831914ff"
 
 [[files]]
 file = "kubejs/server_scripts/storage_blocks.js"
@@ -1078,7 +1498,7 @@ hash = "8ad191a9c5a8301af6135e5529c9e5dea56e8ec2c22aab2a00875bdfc2d685e1"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
-hash = "8ea0b25222bfc8a6e303dae85cdb26a6da3319040eafd6e6769f9f57f56f2ac4"
+hash = "2df09bae81e12b5dd6a744979fd561c2eb4cca15d2549955d715abb236c84387"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -1122,7 +1542,7 @@ hash = "765916cf26d074365d9230dd53eb09536befe0e1b18b8a861968b908eff7aee2"
 
 [[files]]
 file = "kubejs/startup_scripts/extended_crafting.js"
-hash = "c6445125e7dded21044e7b9c1fdfeb5a47702e1d9c4793beb744422bd89dae8c"
+hash = "4d1518cbbe00d9d669b96225ab8517d967dd4051c66b6d6567f2835c9282bcb2"
 
 [[files]]
 file = "kubejs/startup_scripts/liquid_glowstone.js"
@@ -1131,6 +1551,10 @@ hash = "2a049b18a6e28f755b2ee626d76d443448c037bd483dc4238e802754d6ae6abb"
 [[files]]
 file = "kubejs/startup_scripts/max_stack_size.js"
 hash = "f759a7ab1f677b2c59ded86909136268e3655bf5ef2a6d5d88a1ad3df9f51c59"
+
+[[files]]
+file = "kubejs/startup_scripts/mob_drops.js"
+hash = "1ad06c08e44971655cdacb18d8a4f32331d8c0b7b09972ad9f289826de679dd4"
 
 [[files]]
 file = "kubejs/startup_scripts/molten_metals.js"
@@ -1142,7 +1566,7 @@ hash = "7ee62b70a0c66533be06d141dfc1a4b188dcc3b6b725bed2522d7104bbe065ea"
 
 [[files]]
 file = "kubejs/startup_scripts/no_experience.js"
-hash = "288c463cbdfa79ad3a2bae552e3e903923cf6ddb200f087a0af98d2b5d15541e"
+hash = "caeeb5f673d76051c3f4228313d905b65189bf4365601eb5ed97ea01ce0472b6"
 
 [[files]]
 file = "kubejs/startup_scripts/no_generators.js"
@@ -1170,11 +1594,11 @@ hash = "bc007b7dd3a74d49f6dff82c1355a0461d4958868b1d7d1bb3b53377567a333d"
 
 [[files]]
 file = "kubejs/startup_scripts/storage_blocks.js"
-hash = "5e4cf6aa5c4228dbe723f9ab3942a96e006c981fc44c757bc56d70f3bd4c1eed"
+hash = "26aaa8ac32583a3cc0240a0dcc5259c37674e0223da98701cb3f3e2fe12c3e3d"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
-hash = "7762751671e144aa9eb10c5e184fa26dd18cf630629df0712e1767bd7bbd8e61"
+hash = "3017f4c6b49be746e4ef659435c184c5ec6b4028ac819f826916ca68f01d073a"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics.js"
@@ -1227,6 +1651,11 @@ hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
+file = "mods/atlas-api.pw.toml"
+hash = "4d611e688a4c09c69c90b5070e54e9dc13510d26e156b8bd12907ccd10048537"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
@@ -1272,7 +1701,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "f6bcb22fd9780356899427fc8abda18572231483c0b56c29fc1127d0a72178c6"
+hash = "7efa8cd1c6f5a4637e9db910f33d36f4fa1c50f3f574d667e5c876fe454f1803"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
@@ -1282,6 +1711,11 @@ metafile = true
 [[files]]
 file = "mods/cupboard.pw.toml"
 hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -1372,6 +1806,16 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/irons-jewelry.pw.toml"
+hash = "e4254dd92fb8ff5fcd63990268a890b4c359f6116719e17f9d70630c1f34c654"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "df73c75604891c191a3ff94525f6aac9d99e306b12c318eaa1bf38cd74c7ed5d"
 metafile = true
 
 [[files]]

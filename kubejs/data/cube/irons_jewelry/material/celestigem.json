@@ -1,0 +1,37 @@
+{
+  "descriptionId": "material.cube.celestigem",
+  "ingredient": {
+    "item": "justdirethings:celestigem"
+  },
+  "paletteLocation": "kubejs:palettes/celestigem",
+  "quality": 2.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.jump_strength",
+      "amount": 0.1,
+      "operation": "add_multiplied_total"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_effect",
+        "effect": "minecraft:levitation",
+        "amplifier": {
+          "base": 0.0,
+          "scalar": 1.0,
+          "max": 2.0
+        },
+        "duration": {
+          "base": 40.0,
+          "scalar": 0.0
+        }
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:levitation"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:jump_boost"
+    }
+  }
+}

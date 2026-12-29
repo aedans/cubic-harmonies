@@ -51,7 +51,7 @@ logFoundExploits = true
 		#Propagates shulker box values to colored variants.
 		[mappers.Crafting-Mapper.Shulker-Recoloring-Mapper]
 			#Determines whether this Recipe Type Mapper is enabled.
-			enabled = true
+			enabled = false
 
 		#Add conversions for all lingering potions to arrow recipes.
 		[mappers.Crafting-Mapper.Tipped-Arrow-Mapper]

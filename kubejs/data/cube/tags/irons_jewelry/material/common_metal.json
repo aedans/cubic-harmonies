@@ -1,0 +1,16 @@
+{
+  "values": [
+    "irons_jewelry:copper",
+    "irons_jewelry:iron",
+    "irons_jewelry:gold",
+    "irons_jewelry:brass",
+    "irons_jewelry:bronze",
+    "cube:steel",
+    "cube:tin",
+    "cube:zinc",
+    "cube:nickel",
+    "cube:invar",
+    "cube:black_iron",
+    "cube:redstone"
+  ]
+}

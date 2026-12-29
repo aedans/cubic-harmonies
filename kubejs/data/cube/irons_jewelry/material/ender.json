@@ -1,0 +1,32 @@
+{
+  "descriptionId": "material.cube.ender",
+  "ingredient": {
+    "item": "extendedcrafting:ender_ingot"
+  },
+  "paletteLocation": "kubejs:palettes/ender",
+  "quality": 1.25,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.25,
+      "operation": "add_value"
+    },
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_damage",
+        "amount": {
+          "base": 1.0,
+          "scalar": 1.0
+        },
+        "damageType": "minecraft:magic"
+      },
+      "targetSelf": false
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:levitation"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:slow_falling"
+    }
+  }
+}

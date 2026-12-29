@@ -1,0 +1,23 @@
+{
+  "material.cube.steel": "Steel",
+  "material.cube.tin": "Tin",
+  "material.cube.zinc": "Zinc",
+  "material.cube.nickel": "Nickel",
+  "material.cube.invar": "Invar",
+  "material.cube.black_iron": "Black Iron",
+  "material.cube.redstone": "Redstone",
+  "material.cube.ender": "Ender",
+  "material.cube.ferricore": "Ferricore",
+  "material.cube.blazegold": "Blazegold",
+  "material.cube.eclipse_alloy": "Eclipse Alloy",
+  "material.cube.electrum": "Electrum",
+  "material.cube.energite": "Energite",
+  "material.cube.biosteel": "Biosteel",
+  "material.cube.adamant": "Adamant",
+  "material.cube.duratium": "Duratium",
+  "material.cube.prometheum": "Prometheum",
+  "material.cube.quartz": "Quartz",
+  "material.cube.celestigem": "Celestigem",
+  "material.cube.fluxite": "Fluxite",
+  "material.cube.time_crystal": "Time Crystal"
+}

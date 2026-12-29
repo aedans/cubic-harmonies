@@ -322,11 +322,43 @@
 			tasks: [
 				{ id: "1CBE000000002701", item: { count: 1, id: "soulshards:soul_shard" }, type: "item" }
 				{ id: "1CBE000000002702", item: { count: 1, id: "soulshards:soul_cage" }, type: "item" }
+				{ id: "1CBE000000002705", item: { count: 1, id: "cube_tweaks:soul_infuser" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000002703", item: { count: 1, id: "soulshards:vile_sword" }, optional_task: true, type: "item" }
 				{ advancement: "cube:quests/soul_stealer_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000002704", optional_task: true, type: "advancement" }
 			]
 			x: 4.0d
 			y: -1.25d
+		}
+		{
+			dependencies: ["1CBE000000000027"]
+			id: "1CBE000000000045"
+			tasks: [
+				{ id: "1CBE000000004501", item: { count: 1, id: "projecte:repair_talisman" }, type: "item" }
+				{ id: "1CBE000000004502", item: { count: 1, id: "projecte:alchemical_chest" }, type: "item" }
+				{ id: "1CBE000000004503", item: { count: 1, id: "cube_tweaks:undamaged_label" }, optional_task: true, type: "item" }
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CBE000000000045"]
+			id: "1CBE000000000046"
+			tasks: [
+				{ id: "1CBE000000004601", item: { count: 1, id: "cube_tweaks:uncrafting_table" }, type: "item" }
+				{ id: "1CBE000000004602", item: { count: 1, id: "cube_tweaks:precision_uncrafter" }, optional_task: true, type: "item" }
+			]
+			x: 8.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1CBE000000000045"]
+			id: "1CBE000000000047"
+			tasks: [
+				{ id: "1CBE000000004701", item: { count: 1, id: "kubejs:ender_pearl_block" }, type: "item" }
+				{ id: "1CBE000000004702", item: { count: 1, id: "kubejs:shulker_shell_block" }, optional_task: true, type: "item" }
+			]
+			x: 8.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1CBE000000000002"]
