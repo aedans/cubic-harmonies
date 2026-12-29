@@ -45,6 +45,9 @@ behind a stage. The order below comes only from what things are made of, and the
 5. **The second Cube.** It takes one of everything the pack's challenges make, around a Black Hole, and ends the FE
    limit. That's the win. The recipe is still a temporary one (`TODO.md`).
 
+Each big step costs about four to seven times the last, up to the end: the Advanced, Elite and Ultimate Tables, the octupole
+coils, then the second Cube, which costs about as much as the coils. Tier 4 Goo comes after the Advanced Table and is for the Ultimate.
+
 Harmonics are the only way to raise The Cube's output, from 50 FE/t to about 2,000 with every degree, so each table
 raises the budget for the next.
 

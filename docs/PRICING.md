@@ -236,11 +236,11 @@ it, breaking the ore, and the goo's wait. Goo dies half the times it makes an or
 | Ferricore Ingot | Iron Block | 2 min | ~792 |
 | Blazegold Ingot | Gold Block | 2 min | ~5,401 |
 | Celestigem | Diamond Block | 4 min | ~21,339 |
-| Eclipse Alloy Ingot | Netherite Block | 4 min | ~147,704, from Netherite's crafting recipe of 4 Gold and 4 Scrap |
+| Eclipse Alloy Ingot | Netherite Block | 4 min | ~147,848, from Netherite's crafting recipe of 4 Gold and 4 Scrap |
 | Coal T1 | Coal Block | 2 min | ~463 |
 | Coal T2 | Coal Block T1 | 2 min | ~1,326 |
 | Coal T3 | Coal Block T2 | 4 min | ~3,683 |
-| Coal T4 | Coal Block T3 | 4 min | ~9,719 |
+| Coal T4 | Coal Block T3 | 4 min | ~9,896 |
 
 ### Drops
 
@@ -416,8 +416,17 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 8.1M, the Elite 34.4M and the Ultimate 92.5M, and The Cube makes
+  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 8.1M, the Elite 34.4M and the Ultimate 102M, and The Cube makes
   3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
+
+- **The end follows the same curve.** Eight Octupole Coils and their resonator are about 760M EMC, seven Ultimate Tables, and
+  the second Cube another 1,000M on top. A compression level higher, the coils alone were 6,600M and the Cube 8,100M, about
+  90 Ultimate Tables, more than the rest of the pack together. Harmonics pay for them: 500 FE/t while making the
+  coils and about 2,100 for the Cube. These are worked out from EMC, not played.
+
+- **Sculk is worth an Ender Pearl**, 1,024, since either makes an Enderic Compound. At ProjectE's 16, Tier 4 Goo was 70,000 EMC more
+  than Tier 3. Kills within 8 blocks of a Sculk Catalyst spread it, so any mob farm makes it. The Ultimate Table takes 8
+  Eclipse Alloy blocks, about 10.6M EMC, so building Tier 4 Goo (3.1M past Tier 3) is cheaper than condensing them.
 
 - **Parts are priced by hand too.** A cheaper recipe in an Extended Crafting table counts as a machine's when a crafting
   grid makes the same thing (cube-tweaks), so pipes keep their hand price. By hand, a Battery is about 49,000 EMC, a Battery Box

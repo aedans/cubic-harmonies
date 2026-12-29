@@ -114,6 +114,7 @@ Tiers past the first are crafted from compressed blocks, so farm their ingredien
 
 Goo dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1, nether wart or blaze powder for tier 2, chorus fruit or ender pearls for tier 3, and sculk for tier 4.
 A clicker can revive it.
+Sculk spreads when mobs die within 8 blocks of a sculk catalyst, and needs silk touch to pick up.
 
 ### Bedrock Extractor
 

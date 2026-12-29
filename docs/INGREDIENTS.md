@@ -54,7 +54,7 @@ and level 2 is 729.
 | --- | --- | --- |
 | Tier 2 Goo (`goo.js`) | 2 level-2 and 2 level-1 blaze powder, 2 level-1 nether wart, 2 level-1 redstone | one of each, all level 1 |
 | Tier 3 Goo | 4 level-2 ender pearl and 2 level-2 end stone, 2 dragon's breath | one of each |
-| Tier 4 Goo | 4 level-2 sculk, 2 echo shards, 2 shriekers | one of each |
+| Tier 4 Goo | 4 level-3 sculk, 2 echo shards, 2 shriekers | one of each |
 | Deep Drill (`oritech_machines.js`) | level-1 Ferricore, a steel block, a Pulverizer | a Ferricore and a steel block, a Pulverizer |
 | Foundry | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel block |
 | Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
@@ -64,7 +64,7 @@ and level 2 is 729.
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
 | Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, level-2 rotten flesh, level-2 gunpowder, a Fluxite Block | |
 | Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, a Honeycomb Block, level-3 soul sand, level-2 Biosteel | |
-| Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone | |
+| Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone, 8 Eclipse Alloy blocks | |
 
 Parts have a wider gap between the two, so a factory that uses many needs the machine:
 

@@ -14,17 +14,18 @@
 //   3. Oritech's endgame parts and the other mods' rarest crafted items.
 //   4. Compressed blocks, each at the level that stands for automating it at endgame scale.
 //      The endgame budget is one Cube with every harmonic degree, about 2,000 FE/t:
-//      - Luminessence, level 5 (531,441): crafting takes about 130 FE each in Basic Auto
-//        Tables, so about half an hour of that budget on some 150 tables. The Chiller's 3,200
-//        FE each in a cold biome would take about 12 hours.
+//      - Luminessence, level 4 (59,049): crafting takes about 130 FE each in Basic Auto Tables, a few
+//        minutes of that budget on some 150 tables.
 //      - Metals, gems and alloys with an ample source (the Orest, deep nethers, Goo on
-//        abundant blocks), level 4 (59,049 ingots); Goo on diamonds and netherite, and the
-//        matters, levels 2 to 3.
+//        abundant blocks), level 3 (6,561 ingots); Goo on diamonds and netherite, and the
+//        matters, levels 1 to 2.
 //      - Fluxite and what's alloyed from it, level 1 (81): amethyst clusters grow at their own
 //        pace, so it can't scale like the rest.
 //      - What everyday tech is made from (INGREDIENTS.md): silicon, soul sand and obsidian at
-//        59,049, bones at 6,561 blocks, and plastic, Wooden Ties and Biosteel, which take slower
-//        farms, at level 3.
+//        6,561, bones at 729 blocks, and plastic, Wooden Ties and Biosteel, which take slower
+//        farms, at level 2.
+//      Each was a level higher, which came to about 90 Ultimate Tables on top of the octupole coils: a long
+//      wait with nothing new to build.
 //      Materials another block here already takes are left out: iron, gold and diamonds, which the
 //      Philosopher's Stone makes from emeralds; coal, in steel and Red Matter; redstone, in
 //      Redstone Ingots; invar, which is iron and nickel; and Dark Matter, in Red Matter.
@@ -67,38 +68,38 @@ const CUBE_RINGS = [
     'projecte:red_matter',
   ],
   [
-    'compress:extendedcrafting/luminessence_block/5',
-    'compress:extendedcrafting/redstone_ingot_block/4',
-    'compress:extendedcrafting/ender_ingot_block/4',
-    'compress:extendedcrafting/black_iron_block/4',
-    'compress:justdirethings/ferricore_block/4',
-    'compress:justdirethings/blazegold_block/3',
-    'compress:justdirethings/celestigem_block/3',
-    'compress:justdirethings/eclipsealloy_block/2',
-    'compress:justdirethings/coalblock_t4/2',
-    'compress:oritech/steel_block/4',
-    'compress:oritech/electrum_block/3',
-    'compress:oritech/duratium_block/2',
+    'compress:extendedcrafting/luminessence_block/4',
+    'compress:extendedcrafting/redstone_ingot_block/3',
+    'compress:extendedcrafting/ender_ingot_block/3',
+    'compress:extendedcrafting/black_iron_block/3',
+    'compress:justdirethings/ferricore_block/3',
+    'compress:justdirethings/blazegold_block/2',
+    'compress:justdirethings/celestigem_block/2',
+    'compress:justdirethings/eclipsealloy_block/1',
+    'compress:justdirethings/coalblock_t4/1',
+    'compress:oritech/steel_block/3',
+    'compress:oritech/electrum_block/2',
+    'compress:oritech/duratium_block/1',
     'compress:oritech/fluxite_block/1',
     'compress:oritech/energite_block/1',
     'compress:oritech/adamant_block/1',
-    'compress:projecte/red_matter_block/2',
-    'compress:minecraft/lapis_block/4',
-    'compress:minecraft/emerald_block/4',
-    'compress:minecraft/quartz_block/4',
-    'compress:minecraft/netherite_block/3',
-    'compress:oritech/nickel_block/4',
-    'compress:oritech/platinum_block/4',
-    'compress:railcraft/brass_block/4',
-    'compress:railcraft/bronze_block/4',
+    'compress:projecte/red_matter_block/1',
+    'compress:minecraft/lapis_block/3',
+    'compress:minecraft/emerald_block/3',
+    'compress:minecraft/quartz_block/3',
+    'compress:minecraft/netherite_block/2',
+    'compress:oritech/nickel_block/3',
+    'compress:oritech/platinum_block/3',
+    'compress:railcraft/brass_block/3',
+    'compress:railcraft/bronze_block/3',
     'compress:extendedcrafting/nether_star_block/1',
-    'compress:oritech/silicon_block/4',
-    'compress:oritech/plastic_block/3',
-    'compress:kubejs/wooden_tie_block/3',
-    'compress:oritech/biosteel_block/3',
-    'compress:minecraft/bone_block/4',
-    'compress:minecraft/soul_sand/5',
-    'compress:minecraft/obsidian/5',
+    'compress:oritech/silicon_block/3',
+    'compress:oritech/plastic_block/2',
+    'compress:kubejs/wooden_tie_block/2',
+    'compress:oritech/biosteel_block/2',
+    'compress:minecraft/bone_block/3',
+    'compress:minecraft/soul_sand/4',
+    'compress:minecraft/obsidian/4',
   ],
 ]
 

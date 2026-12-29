@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2b3455585139bccf73e2227d5482787ce84937ee7eb38ca7840e2f2aa65232d5"
+hash = "89afc2cc98c654fff85e7952025b02142431eb5ab847cf54e18f17cc5e171894"
 
 [[files]]
 file = "config/iris.properties"
@@ -898,7 +898,7 @@ hash = "3abd259b3b349c20c402136b0fbf5557d24c940304ff20c5ae3948ab9880aa8e"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "438d5a5365fff496f88d3ba6d346fd9e583d32bbdc58bd6f307a90d91c32b99f"
+hash = "6a3f9eaca022b9eacbf96c580efb6d107e03cb7923da3258fa8fca3d58d2f8ed"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/colors.json"
@@ -1398,7 +1398,7 @@ hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
 
 [[files]]
 file = "kubejs/server_scripts/goo.js"
-hash = "c375062dd2a1998e026c9922ec825b586ee6dc3b47183736e352841c2230f124"
+hash = "8c8d1ef01b6c9faf258fea88e7e29b46821961f360bf7ec3050b38dc5a4a126a"
 
 [[files]]
 file = "kubejs/server_scripts/jdt_machines.js"
@@ -1510,7 +1510,7 @@ hash = "8ad191a9c5a8301af6135e5529c9e5dea56e8ec2c22aab2a00875bdfc2d685e1"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
-hash = "2df09bae81e12b5dd6a744979fd561c2eb4cca15d2549955d715abb236c84387"
+hash = "136f62da45eaa4cda30947baa2ea80b239173402b75bf6cece39ce9fed0d8f6d"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -1526,7 +1526,7 @@ hash = "1e2985a268c45f1f84ccac985cff6dcc71392eaad08a9d062c4302b58eb92ee7"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_octupoles.js"
-hash = "46d454f4c80e62abb325e0fbc668e3b4bcbfbedc8878465c8e344fd54bdfbfa3"
+hash = "91f168228206328b39248fe30fdb1369a2d0ec6a50021bc83aace039a06298a2"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_quadrupoles.js"
@@ -1534,7 +1534,7 @@ hash = "243ee35cd8d07cbc4884dc0a63b3fcd4bbe8194b74e625f752b319fdd0fcef07"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_recipe.js"
-hash = "256e82423df5e4558ae23dcd91a10165313d6747c6d98d0b787ee0addb8385e7"
+hash = "821f2f7a43e2aa1225017bd0ddb0fdf4a677b31458462d5dde58fb866e3ef8fc"
 
 [[files]]
 file = "kubejs/server_scripts/tiered_furnaces.js"

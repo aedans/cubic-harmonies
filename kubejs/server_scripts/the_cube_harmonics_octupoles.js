@@ -3,15 +3,16 @@
 // Resonator itself runs in the_cube_harmonics.js. At eight per craft, one burn a second takes an
 // eighth of a craft of each.
 //
-// The Octupole Coil and Resonator are post-game, crafted in the Ultimate Table (table_tiers.js)
-// from what the post-game makes rather than around the quadrupole parts:
-//   - The coil takes a level-3 compressed storage block of eight metals and gems, one for each
+// The Octupole Coil and Resonator are the last step before the second Cube, crafted in the Ultimate Table
+// (table_tiers.js) from what that tier makes rather than around the quadrupole parts. A level higher, the eight coils
+// cost about 70 times the Ultimate Table, where each step before is about four:
+//   - The coil takes a level-2 compressed storage block of eight metals and gems, one for each
 //     corner (one of iron, gold, diamond and emerald, since the Philosopher's Stone makes each from
 //     the others, and bronze, brass and Fluxite, which take farms of their own; Fluxite
-//     only at level 1, since amethyst clusters grow at their own pace), a level-3 netherite block, and level-2 Redstone and Ender Ingot blocks. Eight coils make the cube of corners, one
+//     only at level 1, since amethyst clusters grow at their own pace), a level-1 netherite block, and level-2 Redstone and Ender Ingot blocks. Eight coils make the cube of corners, one
 //     a craft.
 //   - The resonator is built around an XYZ Octupole, which only a full cube of eight coils makes,
-//     so the coils have to be placed and running before it's crafted. It also takes level-3
+//     so the coils have to be placed and running before it's crafted. It also takes level-1
 //     netherite blocks, eight level-2 Luminessence blocks (the quadrupole tier takes two) and
 //     level-1 Dark Matter blocks.
 // They take storage blocks, not ores, though an Orest's trees and the deep nethers give compressed
@@ -43,15 +44,15 @@ ServerEvents.recipes(event => {
       '3SSS8SSS4',
     ],
     key: octupoleTableKey({
-      1: 'compress:minecraft/coal_block/3',
-      2: 'compress:oritech/platinum_block/3',
-      3: 'compress:railcraft/bronze_block/3',
-      4: 'compress:railcraft/brass_block/3',
-      5: 'compress:minecraft/lapis_block/3',
+      1: 'compress:minecraft/coal_block/2',
+      2: 'compress:oritech/platinum_block/2',
+      3: 'compress:railcraft/bronze_block/2',
+      4: 'compress:railcraft/brass_block/2',
+      5: 'compress:minecraft/lapis_block/2',
       6: 'compress:oritech/fluxite_block/1',
-      7: 'compress:minecraft/emerald_block/3',
-      8: 'compress:oritech/nickel_block/3',
-      C: 'compress:minecraft/netherite_block/3',
+      7: 'compress:minecraft/emerald_block/2',
+      8: 'compress:oritech/nickel_block/2',
+      C: 'compress:minecraft/netherite_block/1',
       W: 'compress:extendedcrafting/redstone_ingot_block/2',
       V: 'compress:extendedcrafting/ender_ingot_block/2',
       S: 'railcraft:steel_plate',
@@ -82,7 +83,7 @@ ServerEvents.recipes(event => {
     ],
     key: octupoleTableKey({
       O: global.cubeHarmonics.octupoles.xyzId,
-      B: 'compress:minecraft/netherite_block/3',
+      B: 'compress:minecraft/netherite_block/1',
       Q: 'compress:extendedcrafting/luminessence_block/2',
       G: 'compress:projecte/dark_matter_block/1',
       K: 'extendedcrafting:ultimate_catalyst',

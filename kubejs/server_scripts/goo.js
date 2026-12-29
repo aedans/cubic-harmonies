@@ -4,7 +4,8 @@
 // (Compress) one level more each time where they can be farmed: blaze powder, nether wart and
 // redstone, then ender pearls and end stone, then sculk. Tier 2 takes two levels of blaze powder, 1,620 in all: at level 1
 // alone, 324 were cheaper to condense than to farm, and at level 2 alone it would cost more than the Foundry after it. Dragon's breath, echo shards and shriekers
-// don't scale, so they stay single. Oritech's Assembler makes each from one of everything, about a
+// don't scale, so they stay single. Level-3 sculk takes the Advanced Table, so Tier 4 comes after it, and a mob farm around a
+// Sculk Catalyst makes sculk. Oritech's Assembler makes each from one of everything, about a
 // quarter of what crafting takes, for scaling a goo line up later.
 //
 // Goo also dies half the times it makes an ore (goo_death_chance, config/justdirethings-server.toml),
@@ -26,7 +27,7 @@ const GOO_TIERS = [
   },
   {
     tier: 4,
-    corner: 'compress:minecraft/sculk/2',
+    corner: 'compress:minecraft/sculk/3',
     side: 'minecraft:echo_shard',
     top: 'minecraft:sculk_shrieker',
   },

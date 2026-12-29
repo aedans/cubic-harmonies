@@ -7,7 +7,8 @@
 //     crafts the dipole tier (the_cube_harmonics_dipoles.js).
 //   - Elite (in the Advanced Table): Dark Matter, Energite from the Foundry, Flux Gates,
 //     Celestigem and the Atomic Forge's Advanced Computing Engines. It crafts the quadrupole tier (the_cube_harmonics_quadrupoles.js).
-//   - Ultimate (in the Elite Table): Red Matter, Eclipse Alloy, Adamant, Nether Stars, and the
+//   - Ultimate (in the Elite Table): Red Matter, Eclipse Alloy blocks (enough that Tier 4 Goo is cheaper than
+//     condensing them), Adamant, Nether Stars, and the
 //     Atomic Forge's Super AI Chips and Heisenberg Compensators. It
 //     crafts the post-game octupole tier (the_cube_harmonics_octupoles.js).
 // Each also takes level-2 compressed blocks (729 ingots each) of something the player should be
@@ -70,7 +71,7 @@ const TABLE_RECIPES = [
       Z: 'compress:minecraft/bone_block/3',
       K: 'extendedcrafting:ultimate_catalyst',
       R: 'projecte:red_matter',
-      E: 'justdirethings:eclipsealloy_ingot',
+      E: 'justdirethings:eclipsealloy_block',
       A: 'oritech:adamant_ingot',
       S: 'oritech:reinforced_carbon_sheet',
       N: 'minecraft:nether_star',
