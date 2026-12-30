@@ -2,8 +2,8 @@
 // levels past an enchantment's usual highest.
 
 const SOUL_LEVELS = [
-  'Books craft up to an enchantment\'s usual highest level.',
-  'Past that, Oritech\'s Stabilized Enchanter adds a level at a time for FE and souls. It needs an Arcane Catalyst around it for each level, and 1 to 8 more by enchantment.',
+  'Books craft up to an enchantment\'s usual highest level. Each level takes a block compressed once more than the last.',
+  'Past that, Oritech\'s Stabilized Enchanter adds a level at a time for FE and souls. It only raises an enchantment that\'s already at that level. It needs an Arcane Catalyst around it for each level, and 1 to 8 more by enchantment.',
   'An Arcane Catalyst can also add a level, using up a book of the usual highest level and more souls.',
 ]
 

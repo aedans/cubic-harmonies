@@ -397,8 +397,12 @@ asks for a different kind of automation, like goo's tiers.
 ## Enchanting
 
 - **Books craft up to each enchantment's usual highest level** (`server_scripts/enchanted_books.js`), each from the level below and
-  something that suits it, and go on gear in a crafting grid. Levels past that take souls, which is what Oritech's Enchanter and
-  Arcane Catalyst are for. The Enchanter has no highest level (cube-tweaks), but needs another catalyst around it for each one.
+  one block that suits it, and go on gear in a crafting grid. The block is compressed once more each level, so a level costs nine times the
+  last: III is early, IV waits for the Advanced Table and V for the Elite. A few loose items a level were seconds of condensing.
+  Pick a block that's cheap to farm and slow to condense.
+- **Levels past that take souls**, which is what Oritech's Enchanter and Arcane Catalyst are for. The Enchanter has no highest level
+  (cube-tweaks), but needs another catalyst around it for each one. It only starts from the usual highest, or 155 souls would make
+  a Smite V from nothing.
 - **An enchantment should save FE or change what a farm makes.** A Clicker pays by the hit, so damage matters when it takes a hit off
   a kill, and nothing in between does.
 - **Each farm wants its own sword.** Smite, Bane of Arthropods and the pack's Frostbite (blazes, striders and magma cubes, the mobs

@@ -111,7 +111,7 @@ Requirements: Where is my XP
 Items: Any enchanted book
 
 Craft an enchanted book with gear to put it on.
-Books craft up to an enchantment's usual highest level.
+Books craft up to an enchantment's usual highest level. Each level takes nine times as much as the last.
 
 ### Past the Limit
 
@@ -119,7 +119,7 @@ Requirements: Enchanting
 Items: Arcane Catalyst, Stabilized Enchanter
 
 Arcane catalysts collect souls from mobs that die near them.
-The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, with no highest level. Higher levels need more catalysts.
+The stabilized enchanter spends FE and souls from catalysts around it to add one level to an enchantment that's already at its usual highest, as many times as you like. Higher levels need more catalysts.
 A catalyst can also apply a book by itself, raising that enchantment by one level. Past its max level, that uses up the book and many more souls.
 An unstable catalyst can explode, so stabilize it with an enderic laser first.
 

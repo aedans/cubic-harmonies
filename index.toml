@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "c0c62d9eb890dcd0e02f56b80ceb8a7a1cb0f6bd2f367f04ba6bc658b89558f4"
+hash = "e62d44ef368a9511564353cbb0f96078d9b3458d815fdb0e48d60b30f41d2ea1"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "17e6fdfe2c391b920d3e9943dbbc7ef4e0f52c57a0801315e4b0c5a95ef61ea3"
+hash = "8a97e5685ea51b8c375417caa727a3a963ad0127cfdb3c014adc4ce2959af6a0"
 
 [[files]]
 file = "config/iris.properties"
@@ -742,7 +742,7 @@ hash = "0d288e072c0bfc1a2ec24ef2c8861ae5544f906be77335917554104bd3c6c025"
 
 [[files]]
 file = "kubejs/client_scripts/enchanting_info.js"
-hash = "2e9247fb80f6395946d38a4ca4b201023253a9e9a546f8f26483d5bfa1e54a81"
+hash = "f9a03f9a59e91f7a6c368ce1ab4ee18f06728150ebb7156edfabdc8a12b3e423"
 
 [[files]]
 file = "kubejs/client_scripts/extended_crafting.js"
@@ -1514,7 +1514,7 @@ hash = "0d297d19f9b0c405e1e906875415909792404aaedae4cf58e323ebd566af4c86"
 
 [[files]]
 file = "kubejs/server_scripts/enchanted_books.js"
-hash = "84c3e7e6733fcb06ad109b6d6f02be0e3d4749a130ebde1d2ec0d19f6c49a0de"
+hash = "02f3d0249043c4c3a8e79b0b023aef59ecb9de0180594231a3f1ba9f29cf482e"
 
 [[files]]
 file = "kubejs/server_scripts/end_colors.js"
@@ -1887,7 +1887,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "f07f03631c18bbd54179d4e02d53ba92d1381af60366607d9cf9047e53664311"
+hash = "7ccec5c6fd2c3ef224e3a13953f3ee495bb09f5c81c30eae3af5733de3581ea7"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

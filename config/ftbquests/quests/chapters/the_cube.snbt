@@ -296,7 +296,7 @@
 				{ id: "1CBE000000002701", item: { count: 1, id: "soulshards:soul_shard" }, type: "item" }
 				{ id: "1CBE000000002702", item: { count: 1, id: "soulshards:soul_cage" }, type: "item" }
 				{ id: "1CBE000000002703", item: { count: 1, id: "soulshards:vile_sword" }, optional_task: true, type: "item" }
-				{ advancement: "cube:quests/soul_stealer_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000002704", optional_task: true, type: "advancement" }
+				{ advancement: "cube:quests/soul_stealer_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "soulshards:soul_stealer": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000002704", optional_task: true, type: "advancement" }
 			]
 			x: -5.25d
 			y: -2.9d
@@ -389,7 +389,7 @@
 		{
 			dependencies: ["1CBE000000000067"]
 			id: "1CBE000000000068"
-			tasks: [{ advancement: "cube:quests/fortune_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006801", type: "advancement" }]
+			tasks: [{ advancement: "cube:quests/fortune_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:fortune": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006801", type: "advancement" }]
 			x: -1.2d
 			y: -5.9d
 		}
@@ -397,8 +397,8 @@
 			dependencies: ["1CBE000000000067"]
 			id: "1CBE000000000069"
 			tasks: [
-				{ advancement: "cube:quests/efficiency_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006901", type: "advancement" }
-				{ advancement: "cube:quests/unbreaking_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006902", optional_task: true, type: "advancement" }
+				{ advancement: "cube:quests/efficiency_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:efficiency": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006901", type: "advancement" }
+				{ advancement: "cube:quests/unbreaking_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:unbreaking": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006902", optional_task: true, type: "advancement" }
 			]
 			x: -2.6d
 			y: -6.3d
@@ -409,7 +409,7 @@
 				"1CBE000000000067"
 			]
 			id: "1CBE000000000070"
-			tasks: [{ advancement: "cube:quests/slaying_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007001", type: "advancement" }]
+			tasks: [{ advancement: "cube:quests/slaying_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:smite": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007001", type: "advancement" }]
 			x: -5.25d
 			y: -5.3d
 		}
@@ -419,7 +419,7 @@
 				"1CBE000000000067"
 			]
 			id: "1CBE000000000071"
-			tasks: [{ advancement: "cube:quests/looting_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007101", type: "advancement" }]
+			tasks: [{ advancement: "cube:quests/looting_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:looting": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007101", type: "advancement" }]
 			x: -5.25d
 			y: -6.5d
 		}
@@ -429,7 +429,7 @@
 				"1CBE000000000067"
 			]
 			id: "1CBE000000000072"
-			tasks: [{ advancement: "cube:quests/fire_aspect_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007201", type: "advancement" }]
+			tasks: [{ advancement: "cube:quests/fire_aspect_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:fire_aspect": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007201", type: "advancement" }]
 			x: -5.25d
 			y: -7.8d
 		}
@@ -439,7 +439,7 @@
 				"1CBE000000000067"
 			]
 			id: "1CBE000000000073"
-			tasks: [{ advancement: "cube:quests/sweeping_edge_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007301", type: "advancement" }]
+			tasks: [{ advancement: "cube:quests/sweeping_edge_book", criterion: "", icon: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:sweeping_edge": 1 } } }, count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007301", type: "advancement" }]
 			x: -5.25d
 			y: -9.2d
 		}
