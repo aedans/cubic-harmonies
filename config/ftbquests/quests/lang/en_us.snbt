@@ -590,6 +590,8 @@
 		"Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network."
 		""
 		"Routing, requests and crafts all cost FE from the group's quartz pipes."
+		""
+		"Networked pipes take honeycomb. An oak, birch or cherry sapling grown next to a flower always has a bee nest, and breaking the nest drops some."
 	]
 	"quest.1CBE000000000089.title": "Pipe Storage"
 	"quest.1CBE000000000089.quest_desc": [

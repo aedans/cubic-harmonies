@@ -334,6 +334,7 @@ Networked pipes send items only where they're needed, instead of filling everyth
 Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them.
 Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network.
 Routing, requests and crafts all cost FE from the group's quartz pipes.
+Networked pipes take honeycomb. An oak, birch or cherry sapling grown next to a flower always has a bee nest, and breaking the nest drops some.
 
 ### Pipe Storage
 

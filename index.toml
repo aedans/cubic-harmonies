@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8a97e5685ea51b8c375417caa727a3a963ad0127cfdb3c014adc4ce2959af6a0"
+hash = "ca9c332bc93b1a12dffecdf00dcb20d8d7172e993221e35c4cfaba64997fd617"
 
 [[files]]
 file = "config/iris.properties"
@@ -794,7 +794,7 @@ hash = "f73183117efae33e8f64506d2e1471d7696e5d121d15ea5aea0461400102df85"
 
 [[files]]
 file = "kubejs/client_scripts/world_info.js"
-hash = "09b18249e9aaf5b7720d16bdb61133297df79901d4a97033b905a2eaefc215bd"
+hash = "e164cb64025c8c55f93441ec8c838c8a25f1ef69d920476c97f35eb96527631d"
 
 [[files]]
 file = "kubejs/data/c/tags/block/storage_blocks/garnet.json"
@@ -1887,7 +1887,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "7ccec5c6fd2c3ef224e3a13953f3ee495bb09f5c81c30eae3af5733de3581ea7"
+hash = "7a86925e371cb0e9b77e04b15eaaf6f3701033c5d8ea5756012d2ef7cc8fb4ef"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

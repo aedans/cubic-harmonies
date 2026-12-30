@@ -173,7 +173,8 @@ only meant to last until the condenser. That route shouldn't need the Nether or 
 - **Redstone** needs no route of its own, since it has surface boulders.
 - **Honeycomb**, which the first networked pipes take, drops from a bee nest broken without Silk Touch: one, two from
   half full and three from full (`data/minecraft/loot_table/blocks/bee_nest.json`), so the first needs no shears or
-  waiting. Nothing takes honeycomb in bulk, and the condenser makes the rest.
+  waiting. A sapling by a flower always grows with a nest (cube-tweaks), so finding one isn't luck. Trees in new terrain keep
+  vanilla's chances. Nothing takes honeycomb in bulk, and the condenser makes the rest.
 
 Rejuvenation Catalysts regrow ore later, and platinum is what they're for. It has no resource node, a few ore in rare boulders and
 no copy in the nethers, so a catalyst at bedrock is the efficient way to it from the Elite Table on. For other ore a drill takes far
