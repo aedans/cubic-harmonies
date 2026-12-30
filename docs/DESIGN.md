@@ -238,7 +238,11 @@ hot, since a portal would put one beside any base.
 ### Rail
 
 Railcraft Reborn and Sophisticated Storage in Motion carts are the long-haul tier. Loaders and unloaders use only their
-own buffers, so pipes pay at both ends while carts travel free. Free chunk loading with World Spikes is fine.
+own buffers, so pipes pay at both ends while carts travel free.
+
+Railcraft's Worldspikes, both the blocks and the cart, are the pack's only dedicated chunkloaders, and they're free to
+run. The cart loads the chunks around it as it moves, for trains crossing unloaded land. FTB Chunks is removed: Worldspikes
+cover rail, and we don't want to encourage AFKing with a chunkloader. That also gives up land claims.
 
 Railcraft's steam engines, charge network, Tunnel Bore, Feed Station and Crusher are removed. The Coke Oven and Blast
 Furnace stay, run on fuel like a vanilla furnace. The Rolling Machines are gone too: Extended Crafting's Basic Table makes
