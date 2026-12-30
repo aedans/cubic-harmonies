@@ -1,8 +1,8 @@
 {
   "enchantment.cube.downpour": "Downpour",
-  "enchantment.cube.downpour.desc": "Increases damage against endermen, endermites, shulkers and the Ender Dragon.",
+  "enchantment.cube.downpour.desc": "Increases damage against endermen.",
   "enchantment.cube.frostbite": "Frostbite",
-  "enchantment.cube.frostbite.desc": "Increases damage against blazes, ghasts, hoglins, piglins and striders. Zombified piglins and wither skeletons take Smite.",
+  "enchantment.cube.frostbite.desc": "Increases damage against blazes, striders and magma cubes.",
   "enchantment.cube.rounding": "Rounding",
-  "enchantment.cube.rounding.desc": "Increases damage against creepers, slimes, magma cubes and sulfur cubes."
+  "enchantment.cube.rounding.desc": "Increases damage against creepers, slimes and sulfur cubes."
 }

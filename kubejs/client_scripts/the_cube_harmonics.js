@@ -12,6 +12,11 @@ ItemEvents.modifyTooltips(event => {
     Text.gray(`Carried, makes ${global.theCube.fePerTick} FE/t into your FE items and holds 5,000 for the Philosopher's Stone`),
   ])
 
+  event.add(global.harmonicCrown.id, [
+    Text.gray('Every harmonic of The Cube, all at once'),
+    Text.gray('This is a good place to stop'),
+  ])
+
   event.add(dipoles.coilId, [
     Text.gray(`Collects The Cube's dipoles within ${harmonics.coilRange} blocks, on its axes`),
     Text.gray('Makes dipoles when matched by a coil at the same distance on the opposite side'),

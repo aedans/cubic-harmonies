@@ -1,0 +1,13 @@
+name = "Beautiful Enchanted Books [MOD EDITION]"
+filename = "BEB-NeoForge-1.21-7.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pcqEicMM/versions/baiBBDWd/BEB-NeoForge-1.21-7.0.0.jar"
+hash-format = "sha512"
+hash = "280bb00aaa61769d174805cdd1956c58e34e8b2434790e5451158ab5e21e6b6c5baadfa4205a821c4d397b4567850903a2263911984a8725704e290cae6fcc1a"
+
+[update]
+[update.modrinth]
+mod-id = "pcqEicMM"
+version = "baiBBDWd"

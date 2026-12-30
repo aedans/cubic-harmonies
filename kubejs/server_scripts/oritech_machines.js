@@ -109,7 +109,14 @@ const ORITECH_MACHINES = [
 ]
 const MACHINE_ASSEMBLER_TICKS = 96
 
+// Platinum comes from Rejuvenation Catalysts, not a drill (rejuvenation_catalyst.js). Boulders have some of its ore but no longer its
+// node (data/oritech/worldgen/configured_feature/resource_node_rare.json). Worlds made before that may still have one,
+// which the drill ignores without the tag.
+const PLATINUM_NODE = 'oritech:resource_node_platinum'
+ServerEvents.tags('block', event => event.removeAllTagsFrom(PLATINUM_NODE))
+
 ServerEvents.recipes(event => {
+  event.remove({ id: 'oritech:deepdrill/platinum' })
   ORITECH_MACHINES.forEach(machine => {
     const name = machine.id.split(':')[1]
     const recipeId = machine.replaces[0]

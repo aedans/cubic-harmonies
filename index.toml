@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "1887eab8c0e1cc12ea9aafb945c4165b94429c7ae131ec508d89205bb8483f74"
+hash = "9b3cf3279fa47edb77d8d357d345a6c5e9eae85e15929b5a2cc6360ab9d842c0"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7134138504b5a6a115adb54af154dcc2b8cfe0456abdab6909c88a172787ba98"
+hash = "b57037415d08048cff2bbcf526122096719d434e2c551f66d26d7cdc8687cd1c"
 
 [[files]]
 file = "config/iris.properties"
@@ -106,7 +106,19 @@ hash = "c148f126d1ec02f092017a33b42dea5fdb38afe818a69d8b817ef75de79f7282"
 
 [[files]]
 file = "kubejs/assets/cube/lang/en_us.json"
-hash = "e1cc4aec366a02d4aa937f214699e7518734c2348faa5b34cbe84514e7adde2c"
+hash = "16c65ff9464984dfdc12b618dd086f5e9b93aa04acec428eb025d9b601c7de5c"
+
+[[files]]
+file = "kubejs/assets/cube/models/item/enchanted_book/downpour.json"
+hash = "d308c49e20b7876f26847a391ddb27f51994963ab63d998832562a5f26b735c1"
+
+[[files]]
+file = "kubejs/assets/cube/models/item/enchanted_book/frostbite.json"
+hash = "fde7ec926068783e70379bfcf627c63f40cd7306aedfa06d91ee4fad4c9a5162"
+
+[[files]]
+file = "kubejs/assets/cube/models/item/enchanted_book/rounding.json"
+hash = "9bc10a97bfd925dea25ab9045c8a6198e52a1e592a19af8a08d1e4b5ced5bbb5"
 
 [[files]]
 file = "kubejs/assets/irons_jewelry/lang/en_us.json"
@@ -429,12 +441,32 @@ file = "kubejs/assets/kubejs/textures/item/cyan_ender_pearl.png"
 hash = "3366ee38992cfe8cd90ca804ea50c9e2a8ac5f1647704234e46cc653d53e7334"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/enchanted_book_downpour.png"
+hash = "2a55f20230c64deafd8ce8a5874be1ddd47f1fc2a778ba5abd0b889c5c6befc8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/enchanted_book_frostbite.png"
+hash = "6b47e4216156617fba0af19cdf5e604f45abd0756b65f67ed183609582ec2e87"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/enchanted_book_rounding.png"
+hash = "51ddfe77784325c850df85380195bb14b3b02567831600ab360adf30c14007e7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/enchanted_book_soul_stealer.png"
+hash = "86ae673373c9b32ac1bb4b20b125097f63cdd54a10a5cae71145b3c231640e00"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/gray_ender_pearl.png"
 hash = "c1824d8031391f3e095e845cf7061f1b426b2b336bbc9a0bb9de705297cad2de"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/green_ender_pearl.png"
 hash = "ff7e89149c99c90e6459dc7de5ea0e6f0cc4e969625c9a512f6bf3ebe912c80e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/harmonic_crown.png"
+hash = "22b0ff9f47a87264660de46b12877ea73487016a265b5c832e6d84cdcaee1904"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/harmonic_noise.png"
@@ -701,6 +733,10 @@ file = "kubejs/assets/oritech/lang/en_us.json"
 hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
 
 [[files]]
+file = "kubejs/assets/soulshards/models/item/enchanted_book/soul_stealer.json"
+hash = "c0ff81d9a469eaf2c3a317363436ac6b958f27fd0e037be5657475ee7510578b"
+
+[[files]]
 file = "kubejs/client_scripts/black_hole_band.js"
 hash = "0d288e072c0bfc1a2ec24ef2c8861ae5544f906be77335917554104bd3c6c025"
 
@@ -750,7 +786,7 @@ hash = "cf66a74deb80700c908851f68730ad50549149805f9cd39b33f238305385c885"
 
 [[files]]
 file = "kubejs/client_scripts/the_cube_harmonics.js"
-hash = "85fc86e2f2076a5748c8ac5a66d7f1786209ecdb2f136d58cb518f7c875794b3"
+hash = "9d5a1576cf80dc229ce8ab0859acbd35813e7bdc0289032f397b05935fce498a"
 
 [[files]]
 file = "kubejs/client_scripts/unobtainable.js"
@@ -817,12 +853,40 @@ file = "kubejs/data/c/tags/item/storage_blocks/topaz.json"
 hash = "5a0d25c2807634d2530367b4ab970d0d185726b45011c1d378bdfb70c496afcd"
 
 [[files]]
+file = "kubejs/data/cube/advancement/quests/efficiency_book.json"
+hash = "c4779c1639c013b4af39372c7edf690c0852ebe57794c4deab80193269a04f85"
+
+[[files]]
+file = "kubejs/data/cube/advancement/quests/fire_aspect_book.json"
+hash = "c6e1575903dfe3e1945134125dc3c0e4db276e8330771194a7849abb9f5a3fbf"
+
+[[files]]
+file = "kubejs/data/cube/advancement/quests/fortune_book.json"
+hash = "f4e1445f0aac76c1dbcf82a27f36bb394c11b11375dc0494d12cc95592651d0e"
+
+[[files]]
+file = "kubejs/data/cube/advancement/quests/looting_book.json"
+hash = "35ef39f86792edfee245b06e4a16cc9f2c06549d97f990d023475fddba962f6d"
+
+[[files]]
+file = "kubejs/data/cube/advancement/quests/slaying_book.json"
+hash = "eebefd018d08330b4e08b6ca7069311ef9b158c60de26d266a55767145178aa9"
+
+[[files]]
 file = "kubejs/data/cube/advancement/quests/soul_stealer_book.json"
 hash = "090a926ca9903a8b6daabf1e6668476f741e1b5648eda6f7f1d90f60599d12ec"
 
 [[files]]
 file = "kubejs/data/cube/advancement/quests/stack_upgrade_tier_1.json"
 hash = "448bea0a67a03dd108eea9d14b51b6a100f37e8c5b2de154bf889956b0f4961d"
+
+[[files]]
+file = "kubejs/data/cube/advancement/quests/sweeping_edge_book.json"
+hash = "15dabc7ef735fc8d5fa6ada5e16cae1753cda51fb7c04dfda3a27f6883636b74"
+
+[[files]]
+file = "kubejs/data/cube/advancement/quests/unbreaking_book.json"
+hash = "13727c15f5958236c22480e600cfe76c319bdcd1c13fe0742c2afbb339682b04"
 
 [[files]]
 file = "kubejs/data/cube/curios/entities/player.json"
@@ -978,15 +1042,15 @@ hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
 
 [[files]]
 file = "kubejs/data/cube/tags/entity_type/sensitive_to_downpour.json"
-hash = "4b19af424173b791839e9899e7ed46427cd3b6bff372bfee602de128a72f0013"
+hash = "0891849748052efff738339a10466b73da9c6390ee7b1f8cfe7dbc42cf0c5970"
 
 [[files]]
 file = "kubejs/data/cube/tags/entity_type/sensitive_to_frostbite.json"
-hash = "663a58f770654a703433eadb42f4569d4465ce057fc8ab778e15f828fd48420a"
+hash = "434031cb2b440be70bb9ba35ea817c3dcc4687344db620915660da6dcce2f3a5"
 
 [[files]]
 file = "kubejs/data/cube/tags/entity_type/sensitive_to_rounding.json"
-hash = "4b319120d40dd9e1cdd3177d57e615d897a29c3af6fd9b68c0a9ae3c9a38cc6a"
+hash = "95e632ecd781ef0b7b66a84ae7082d90acc557f1f6c79af4d73ee4eb4d734348"
 
 [[files]]
 file = "kubejs/data/cube/tags/irons_jewelry/material/common_gem.json"
@@ -1199,6 +1263,10 @@ hash = "b120bcb675c0cb4a7940a46a5b4990241b1e98c643b940d07a8188da3932ac0d"
 [[files]]
 file = "kubejs/data/oritech/recipe/pulverizer/raw/gold.json"
 hash = "a2b1f2eadd1250c02976253a114b6c8b59d84d68b9c5dc16a2af1daa44ad5511"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
+hash = "d808e3ff100108cabafd70bc4c68a8da68d2a5c4b801244b5536b7a098520ce1"
 
 [[files]]
 file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring.json"
@@ -1438,7 +1506,7 @@ hash = "2569e264f846afb2b934212201cdd1e8ea9b82d87f50de3997f757e63f9b2ae7"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"
-hash = "b01f475d8a826c16fa4103738e37326409660590596821de7c334fe336b46815"
+hash = "995885a3be555544e885e6d7586ffa23428e7c843a998052c29d9790a52fb4f8"
 
 [[files]]
 file = "kubejs/server_scripts/efficiency_addon.js"
@@ -1446,11 +1514,15 @@ hash = "0d297d19f9b0c405e1e906875415909792404aaedae4cf58e323ebd566af4c86"
 
 [[files]]
 file = "kubejs/server_scripts/enchanted_books.js"
-hash = "e851b455ca4e0966cdfefa1400fb8d23c379da3680ccdbf4d05e3997743d212e"
+hash = "84c3e7e6733fcb06ad109b6d6f02be0e3d4749a130ebde1d2ec0d19f6c49a0de"
 
 [[files]]
 file = "kubejs/server_scripts/end_colors.js"
 hash = "923858620deb3536ab300f2dd66c97ea02b75f690177118a87b9b54c2c75a11c"
+
+[[files]]
+file = "kubejs/server_scripts/energy_pipe.js"
+hash = "5c5f094a36cdd11b8d77d7fcdfb7fa8ce772c7f771a47111ce39fdfa3cbc226a"
 
 [[files]]
 file = "kubejs/server_scripts/explorers_compass_string.js"
@@ -1530,11 +1602,11 @@ hash = "9c794fc564ea94666cea4ff158f6f0cf93d9cb18852cbee754b7e6c56bc3d42a"
 
 [[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
-hash = "8e6c641f02de1b39be765b283331e68068242dec04c10c89b619819fad103e51"
+hash = "1036f6127b108312cb05aad042df6ff349ab0b1d9ad2153e1ea07f7cfc8a96da"
 
 [[files]]
 file = "kubejs/server_scripts/oritech_machines.js"
-hash = "feac14e708dee4fcf1637fb2cfd27c80d427d68f4f73534ca415f3fdcdfdde3a"
+hash = "5f5c18505ca5d72d281c75968939984380551cec4fe40c13a72208d6d4663109"
 
 [[files]]
 file = "kubejs/server_scripts/packaging.js"
@@ -1558,7 +1630,7 @@ hash = "6219886327fbb43a9b5d420a048d10f95527ec76fb2eda10408e46a836d422d9"
 
 [[files]]
 file = "kubejs/server_scripts/rangefinders.js"
-hash = "c7a8fb0e0e49ce366b92c99e3296279afecc60f9caf7c50c6c1890db304bb7eb"
+hash = "82693a02b28241cfd9627ae8ab1253973c481a44cb4cb3823eec84d520baf7c5"
 
 [[files]]
 file = "kubejs/server_scripts/redstone_booster.js"
@@ -1566,7 +1638,7 @@ hash = "3764b11e9034a57e5ada084ce268a95998f94196552b61cbbe98dc60498f5f29"
 
 [[files]]
 file = "kubejs/server_scripts/rejuvenation_catalyst.js"
-hash = "ecc1a353cd4c35f163c5dac05c3e580967d2d154a61a791ddd6a8d06584e728b"
+hash = "7671b41b2a586934689b54725479194ad4dda17a3975f9f6961f121aeb8d3642"
 
 [[files]]
 file = "kubejs/server_scripts/rolling.js"
@@ -1590,7 +1662,7 @@ hash = "8ad191a9c5a8301af6135e5529c9e5dea56e8ec2c22aab2a00875bdfc2d685e1"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
-hash = "136f62da45eaa4cda30947baa2ea80b239173402b75bf6cece39ce9fed0d8f6d"
+hash = "acecc43d61db1382ac8614997461a12465f0e35607f70c6c33b3a7881d282775"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -1601,20 +1673,24 @@ file = "kubejs/server_scripts/the_cube_harmonics.js"
 hash = "822c771098598cc6104b1a83800d71070915ab27f093f51385a26666673c5561"
 
 [[files]]
+file = "kubejs/server_scripts/the_cube_harmonics_crown.js"
+hash = "9dd8bc5185b118f2d7609f9d08692f4734ac3b15733fe3420b9396708044cbc6"
+
+[[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_dipoles.js"
 hash = "1e2985a268c45f1f84ccac985cff6dcc71392eaad08a9d062c4302b58eb92ee7"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_octupoles.js"
-hash = "91f168228206328b39248fe30fdb1369a2d0ec6a50021bc83aace039a06298a2"
+hash = "643c4abfca56d6228afc6093a347b8929e9f4e7917fc47372b9e99c820239efe"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_quadrupoles.js"
-hash = "243ee35cd8d07cbc4884dc0a63b3fcd4bbe8194b74e625f752b319fdd0fcef07"
+hash = "5761de95d98a697bd4b8e5939d3c316a940f9429b11347b8b277af35c24e8df4"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_recipe.js"
-hash = "821f2f7a43e2aa1225017bd0ddb0fdf4a677b31458462d5dde58fb866e3ef8fc"
+hash = "722096549bb0b4f09684813ac07f5f7b4d1497691514235f9b4788a803d39dbb"
 
 [[files]]
 file = "kubejs/server_scripts/tiered_furnaces.js"
@@ -1678,7 +1754,7 @@ hash = "51005757709897d04d6fd3779565d3829cf6af464f24d5de1f00be91581cea9d"
 
 [[files]]
 file = "kubejs/startup_scripts/no_wireless_energy.js"
-hash = "0512010b05eca0741923be8fac11e50bfcde05e06f1a314a99edc24be2cbb71e"
+hash = "068a534548666124c7caef661763148ef8343f719fe0aee774fef55dbda32ad4"
 
 [[files]]
 file = "kubejs/startup_scripts/railcraft_materials.js"
@@ -1695,6 +1771,10 @@ hash = "3017f4c6b49be746e4ef659435c184c5ec6b4028ac819f826916ca68f01d073a"
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics.js"
 hash = "81d90d97a26f2d5579a11ef186be7ee7d72445530858da4a650d03555cfec990"
+
+[[files]]
+file = "kubejs/startup_scripts/the_cube_harmonics_crown.js"
+hash = "73d8c990ad573c95dcd2adc5e46039fd1be88a4d762d03221532a7e09773c1ab"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_dipoles.js"
@@ -1758,6 +1838,11 @@ hash = "3ef136a287ec1945b84238fa9ca3419c6e70c202622a6508943fac2abd1fae1e"
 metafile = true
 
 [[files]]
+file = "mods/beautiful-enchanted-books-mod-edition.pw.toml"
+hash = "4612442774cc518eb1896c54de8aaf1845ff4a08bcc1f1af367b76c85f48070d"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
@@ -1798,7 +1883,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "cb9a86bfc2161d2ddc52d648d1ddc4275bf39670decd25b17fbf9bc41df7e340"
+hash = "70ec0e28aa8adc44be5bb8dcb4f1e44b5c9c7109b97f392e78b4a87771127740"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

@@ -1,21 +1,67 @@
 # The Cube
 
+## Goals
+
 ### The Cube
 
-Item: The Cube
+Requirements: Energy Condenser
+Items: The Cube
 
-An impossible artifact, emanating power from nothing.
+An impossible artifact from another world, emanating power from nothing.
+It asks for nothing in return.
+
+### A Generous Gift
+
+Requirements: The Cube
+Items: Advanced Table
+
+The more you build, the more there is to power, and The Cube never runs dry.
+You've mostly stopped wondering where it came from.
+
+### No Way Back
+
+Requirements: A Generous Gift
+Items: Elite Table
+
+Nothing you own would run for a minute without The Cube.
+Whoever had it before you must have built a place a lot like this one.
+
+### Borrowed Ideas
+
+Requirements: No Way Back
+Items: Ultimate Table
+
+Nobody on this world could have designed this.
+The plans come to you easily, and you're almost sure they're yours.
+
+### Perfect Harmony
+
+Requirements: Borrowed Ideas, Octupoles
+Items: Harmonic Crown
+
+The Cube sings on every harmonic, and you have all the power you could ever need.
+This is a good place to stop.
+It would rather you kept going.
+
+### What It Wanted
+
+Requirements: Perfect Harmony
+Items: 2 Cubes
+
+Nobody gives power away for nothing.
+The Cube gave you enough to build another one, and it knew you would.
+There are so many worlds without one.
+
+## Techniques
 
 ### Easy Obsidian
 
-Requirements: The Cube
 Item: Obsidian
 
 Making obsidian is easy: just combine a lava bucket and water bucket in a crafting table.
 
 ### Where are the villagers?
 
-Requirements: The Cube
 Item: Emerald, (Optional) Explorer's Compass, (Optional) Nature's Compass
 
 Villages and illages have been abandoned, making emeralds much harder to come by.
@@ -23,7 +69,6 @@ Use an explorer's compass to find a village and loot their chests, or use a natu
 
 ### I need more inventory space!
 
-Requirements: The Cube
 Item: Backpack
 
 The stack size has been reduced to 9 for most items, so get a backpack early.
@@ -49,7 +94,6 @@ The compacting upgrade packs nine items into a block, but only up to compression
 
 ### Where is my XP
 
-Requirements: The Cube
 Item: Repair Talisman
 
 XP has been removed.
@@ -58,19 +102,27 @@ This means repairing items must be done with a repair talisman, while enchanting
 ### Enchanting
 
 Requirements: Where is my XP
+Items: Any enchanted book
+
+Craft an enchanted book with gear to put it on.
+Books craft up to an enchantment's usual highest level.
+
+### Past the Limit
+
+Requirements: Enchanting
 Items: Arcane Catalyst, Stabilized Enchanter
 
 Arcane catalysts collect souls from mobs that die near them.
-The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, and higher levels need more catalysts.
-Craft an enchanted book with gear to put it on.
-Books craft up to an enchantment's usual highest level, and the enchanter goes past it.
-A clicker pays for each hit, so a sword that kills in one saves FE: smite for undead, frostbite for the nether's other mobs, downpour for the end's, and rounding for creepers and slimes.
-Sweeping edge hits up to 5 more mobs beside the one clicked for 25 FE each.
-Fire aspect can burn bones into coal dust and rotten flesh into solid biofuel.
-Efficiency saves a breaker FE, and unbreaking saves it on powered tools and armor.
-A catalyst can also apply one, raising that enchantment by one level.
-Past its max level, that uses up the book and many more souls.
+The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, with no highest level. Higher levels need more catalysts.
+A catalyst can also apply a book by itself, raising that enchantment by one level. Past its max level, that uses up the book and many more souls.
 An unstable catalyst can explode, so stabilize it with an enderic laser first.
+
+### Fortune
+
+Requirements: Enchanting
+Items: Enchanted Book - Fortune
+
+A breaker uses its tool's enchantments.
 
 Average raw iron from one iron ore:
 
@@ -78,6 +130,14 @@ Average raw iron from one iron ore:
 - Fortune III: 2.2
 - Fortune V: 3.14
 - Fortune X: 5.58
+
+### Quick Work
+
+Requirements: Enchanting
+Items: Enchanted Book - Efficiency, (Optional) Enchanted Book - Unbreaking
+
+A breaker pays for how long a block takes, so efficiency saves FE.
+Powered tools and armor pay FE for wear, and unbreaking saves that, in a machine or in your hands.
 
 ### Nether 2
 
@@ -97,73 +157,114 @@ Items: Compressed Coal Block
 Nine blocks of almost anything compress into one, and compressed blocks compress again, up to level 8.
 Level 1 takes a crafting table, and levels 2 to 5 take extended crafting's basic, advanced, elite and ultimate tables.
 Levels 6 to 8 need the ultimate table and the compressor.
-
-### Bigger Tables
-
-Requirements: Compression, Enderic Laser
-Items: Advanced Table, (Optional) Elite Table, (Optional) Ultimate Table
-
-Extended crafting's tables are crafting tables with bigger grids: 3x3 for the basic table, then 5x5, 7x7 and 9x9 for the ultimate table.
-Each table is crafted in the grid of the one below it.
-A table's recipes only work in a table of that tier, not a bigger one.
-Bigger tables enable further compression and craft the coils that collect The Cube's harmonics.
+A recipe only works in a table of its own tier, not a bigger one.
 
 ### Goo
 
 Requirements: The Cube
-Items: Ferricore Ingot, (Optional) Blazegold Ingot, (Optional) Celestigem, (Optional) Eclipse Alloy Ingot
+Items: Ferricore Ingot
 
-Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw ore.
-Iron blocks on tier 1 goo make ferricore, gold blocks on tier 2 make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy.
-Tiers past the first are crafted from compressed blocks, so farm their ingredients first.
-
-Goo dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1, nether wart or blaze powder for tier 2, chorus fruit or ender pearls for tier 3, and sculk for tier 4.
+Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw ore. Iron blocks on tier 1 goo make ferricore.
+It dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1.
 A clicker can revive it.
-Sculk spreads when mobs die within 8 blocks of a sculk catalyst, and needs silk touch to pick up.
+
+### Better Goo
+
+Requirements: Goo
+Items: Blazegold Ingot, (Optional) Celestigem, (Optional) Eclipse Alloy Ingot
+
+Gold blocks on tier 2 goo make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy.
+Tier 2 is revived with nether wart or blaze powder, tier 3 with chorus fruit or ender pearls, and tier 4 with sculk.
+
+### Sculk
+
+Requirements: Automatic Slaughter
+Items: Sculk
+
+Sculk spreads when mobs die within 8 blocks of a sculk catalyst, so any mob farm can grow it.
+It needs silk touch to pick up.
 
 ### Bedrock Extractor
 
 Requirements: Goo, Tin and Zinc, Enderic Laser
 Items: Bedrock Extractor
 
-The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out.
+The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out. There's one for every ore but platinum.
 Place it on the node.
-Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to bring it power and carry the ore back.
+Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to bring it power and carry the ore back. An enderic laser is the easy way, for 100 FE an ore.
 
-### Processing Machines
+### Assembler
 
 Requirements: Bedrock Extractor
-Items: Foundry, (Optional) Centrifuge, (Optional) Assembler, (Optional) Atomic Forge
+Items: Assembler
 
-These machines take bulk materials, so automate goo, tin, zinc and steel before building them.
+The assembler makes batteries, battery boxes and most other parts for a fraction of what crafting takes, and more goo and machines for about a quarter.
+
+### Foundry
+
+Requirements: Bedrock Extractor
+Items: Foundry
+
 The foundry makes alloys from one of each ingredient instead of four.
-The assembler makes batteries, battery boxes, just dire things' machines and most other parts for a fraction of what crafting takes, and more goo and machines for about a quarter.
-Neither needs the other, so start with whichever you'll use more.
-The foundry runs twice as fast on an eighth of the FE in deserts, badlands and savannas, and the industrial chiller does in cold biomes.
-The foundry pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft with a water bucket into one ingot, which an auto table can automate. The industrial chiller quenches it in creosote without losing any, for less FE than the foundry took.
+It pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft with a water bucket into one ingot, which an auto table can automate.
+It runs twice as fast on an eighth of the FE in deserts, badlands and savannas.
+
+### Quenching
+
+Requirements: Foundry
+Items: Industrial Chiller
+
+The industrial chiller quenches molten metal in creosote without losing any, for less FE than the foundry took.
+It runs twice as fast on an eighth of the FE in cold biomes.
+
+### Centrifuge
+
+Requirements: Bedrock Extractor
+Items: Centrifuge, (Optional) Fluid Addon
+
+The centrifuge makes carbon fibre and plastic, and with a fluid addon it works with fluids too.
 
 ### Just Dire Things Machines
 
 Requirements: Goo
-Items: Advanced Block Breaker, Advanced Block Placer, Advanced Clicker, (Optional) Advanced Sensor, (Optional) Advanced Dropper, (Optional) Advanced Swapper, (Optional) Advanced Fluid Placer
+Items: Advanced Block Breaker, Advanced Block Placer, Advanced Clicker, (Optional) Advanced Dropper, (Optional) Advanced Swapper, (Optional) Advanced Fluid Placer
 
-Just dire things' advanced machines do a player's work for FE: breaking, placing or swapping a block costs 50 FE, a click 50 FE, dropping an item 25 FE, and a scan 10 FE.
-Those prices are for the block right in front. Each block farther away costs the same again, so 3 blocks past it a break is 200 FE. One machine with a big area is easy to set up, but machines placed right beside their work use much less FE.
-A sensor pays for the farthest block it scans.
+Just dire things' advanced machines do a player's work for FE: breaking, placing or swapping a block costs 50 FE, a click 50 FE, and dropping an item 25 FE.
+Those prices are for the block right in front. Each block farther away costs the same again, so 3 blocks past it a break is 200 FE.
+One machine with a big area is easy to set up, but machines placed right beside their work use much less FE.
 The clicker can use items, attack mobs, and feed and breed animals.
-The sensor sends a redstone signal when it sees a block or entity it's set to, which can trigger the others.
-By hand each takes four blocks of metal. The assembler needs only one ingot.
+
+### Sensors
+
+Requirements: Just Dire Things Machines
+Items: Advanced Sensor
+
+The sensor sends a redstone signal when it sees a block or entity it's set to, so other machines only work when there's something to do.
+A scan costs 10 FE, for the farthest block it looks at.
 
 ### Farming
 
-Requirements: Goo
-Items: Blazegold Hoe, (Optional) Celestigem Hoe, (Optional) Harvest Goddess Band
+Requirements: Better Goo
+Items: Blazegold Hoe
 
 Just dire things' hoes till soil that makes crops grow faster, as long as there's water nearby.
 Soil from a blazegold hoe or better also harvests and replants crops, without any FE.
 Harvested crops disappear after 2 seconds on the ground, so pick them up quickly.
+
+### Straight to the Chest
+
+Requirements: Farming
+Items: Celestigem Hoe
+
 A celestigem hoe with the drop teleport upgrade can be bound to a chest, and soil it tills sends crops there.
-A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.32 FE a tick. On normal farmland it also harvests them, but doesn't replant.
+
+### Harvest Goddess
+
+Requirements: Farming
+Items: Harvest Goddess Band, Dark Matter Pedestal
+
+A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.32 FE a tick.
+On normal farmland it also harvests them, but doesn't replant.
 
 ### Tool Abilities
 
@@ -198,39 +299,58 @@ Items: Quartz Pipe
 Like most things, pipes require FE.
 FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or The Cube next to it.
 Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes.
-Items wait in the pipes until there's room for them, and a copper pipe stops pulling once its line is backed up.
-An item with nowhere to go blocks the ones behind it, so keep different items apart or sort them.
-Extended crafting's basic table makes eight pipes from what a crafting table makes one from, and an auto table automates it.
+Items wait in the pipes until there's room for them. One with nowhere to go blocks the ones behind it, so keep different items apart or sort them.
+
+### Silicon
+
+Requirements: Pipes
+Items: Silicon
+
+A pulverizer makes four quartz dust from a block of quartz for the FE of one from a loose quartz, so craft quartz into blocks first.
+Networked pipes take a lot of it.
 
 ### Logistic Pipes
 
-Requirements: Pipes
-Items: Networked Provider Pipe, Networked Stocking Pipe, (Optional) Networked Storage Pipe, (Optional) Networked Request Pipe
+Requirements: Silicon
+Items: Networked Provider Pipe, Networked Stocking Pipe
 
 Networked pipes send items only where they're needed, instead of filling everything they lead to.
-They take a lot of silicon. A pulverizer makes four quartz dust from a block of quartz for the FE of one from a loose quartz, so craft quartz into blocks first.
 Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them.
 Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network.
+Routing, requests and crafts all cost FE from the group's quartz pipes.
+
+### Pipe Storage
+
+Requirements: Logistic Pipes
+Items: Networked Storage Pipe, Networked Request Pipe
+
 Storage pipes turn chests into a storage system, and request pipes let you take items out of it by hand.
 Items with nowhere to go wait where they join the network. Set a storage or routing pipe as the default route to take anything left over.
-Routing, requests and crafts all cost FE from the group's quartz pipes.
+
+### Auto Tables
+
+Requirements: Pipes
+Items: Basic Table, Basic Auto Table
+
+The crafter has been removed, so extended crafting's auto tables craft for you, and cost FE for every craft.
+An auto table pulls ingredients from a chest on top of it, once you save the recipe in one of its recipe slots.
+Start with pipes: a basic table makes eight from what a crafting table makes one from.
+With active stocking pipes to fill the chest, one table keeps a part in stock.
 
 ### Autocrafting
 
-Requirements: Logistic Pipes
-Items: Basic Auto Table, Networked Recipe Pipe
+Requirements: Auto Tables, Logistic Pipes
+Items: Networked Recipe Pipe
 
-The crafter has been removed, so autocrafting is done with Extended Crafting's auto tables, which cost FE for every craft.
-An auto table pulls ingredients from a chest on top of it, once you save the recipe in one of its recipe slots.
+A recipe pipe has a table craft what the network asks for.
 Put a double chest on the table and the recipe pipe beside the table, under the other half of the chest.
 Send the ingredients up into the chest, and take the result from the table.
-Recipe pipes are expensive by hand, and the assembler makes two from one auto table. Until then, an auto table with active stocking keeps parts in stock without one.
-Requests give up after 10 minutes without a delivery.
-For slow crafts, or ones with many steps, keep the parts in stock with active stocking pipes instead of crafting everything on demand.
+Recipe pipes are expensive by hand, and the assembler makes two from one auto table.
+Requests give up after 10 minutes without a delivery. For slow crafts, or ones with many steps, keep the parts in stock instead of crafting everything on demand.
 
 ### Packaging
 
-Requirements: Autocrafting, Processing Machines
+Requirements: Autocrafting
 Items: Packager, Unpackager, Package Recipe Holder, (Optional) Package Recipe Encoder
 
 A packager bundles all the ingredients of one craft into a package.
@@ -250,22 +370,34 @@ For moving lots of items long distances, it's significantly more efficient to us
 You can put sophisticated storage containers in a minecart.
 Extended crafting's basic table makes rails, and an auto table automates it.
 
+### Energy Pipes
+
+Requirements: The Cube
+Items: Energy Pipe
+
+Energy pipes carry FE from The Cube or a battery box to the machines around it, and split it evenly between them.
+The first 2 blocks are free. Each one after that loses 25% of the FE, so 5 blocks is as far as it goes.
+They only power machines, and never charge a battery box.
+
 ### Batteries
 
 Requirements: Tin and Zinc
 Items: Battery, Battery Box
 
-The only way to carry FE around is with batteries.
-Use a battery box next to The Cube to charge it, or a battery box next to a machine to power it.
+Energy pipes and enderic lasers can carry FE, but both lose some. Batteries don't.
+Use a battery box next to The Cube to charge a battery, or next to a machine to power it.
 Battery boxes don't share charge with each other, so to move FE, move the batteries.
+Machines hold only a couple of ticks of FE. Put two battery boxes on one and it never stops: one drains while the other waits.
 Both are expensive by hand, and the assembler makes them for about an eighth as much.
-Machines hold only a couple of ticks of FE, far less than they used to, so one stops as soon as nothing feeds it. 
-A battery box next to it keeps it running at full speed.
-Put two battery boxes on a machine and one drains while the other waits, as long as one battery's FE/t covers the machine by itself.
-A battery box splits its FE evenly between the machines next to it. Right-click it to choose which sides get FE first, or last, and to set the most FE/t it gives.
-With a limit on its FE/t, a battery box keeps a machine going on a little: the machine saves up and works in bursts. A transmutation table pays all at once, so on a box with a limit it can't buy anything that costs more than that.
+
+### Portable Power
+
+Requirements: Batteries
+Items: Oritech's Charger
+
 Battery boxes only take batteries.
-To charge anything else that holds FE, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory, or put the item in oritech's charger with a battery box next to it.
+To charge anything else, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory.
+Or put the item in oritech's charger with a battery box next to it.
 
 ### Charge Labels
 
@@ -276,25 +408,48 @@ Put a charge label in a pipe's filter to match only full, empty, or partially ch
 
 ### Redstone Control
 
-Requirements: Logistic Pipes, Batteries
-Items: Networked Stock Sensor Pipe
+Requirements: Batteries
+Items: Comparator
 
 A redstone signal stops a battery box giving FE, but it still charges. A comparator reads how charged it is.
+Right-click a box to choose which sides get FE first, or last, and to set the most FE/t it gives.
+With a limit, a machine saves up and works in bursts. A transmutation table pays all at once, so it can't buy anything that costs more than the limit.
+
+### Enough Is Enough
+
+Requirements: Redstone Control, Logistic Pipes
+Items: Networked Stock Sensor Pipe
+
 A stock sensor pipe gives a signal when there's enough of an item in its network, or in the container it faces.
 Put one next to the battery box powering an energy condenser to stop it once you have enough. A comparator reads how close it is to that amount.
 Counting costs no FE, and works without any for a container. A network without FE keeps the total it had, so don't let its sensor switch off the battery box powering it.
-A redstone signal stops stocking, provider, matching and storage pipes too, and lights red bands on them. When FE runs low, stop the stocking pipes filling machines with full batteries, so they go where they matter. A stopped provider pipe keeps its container in reserve. A stock sensor pipe doesn't stop the pipes right next to it.
-Analog redstone gates compare and remember signal strengths, so a battery box's charge can decide what runs. Set an analog lever to a charge level, and a comparator can stop one battery box while another is at or below it. An analog cell can hold that signal until the charge reaches a higher level, so nothing flickers.
+A signal also stops stocking, provider, matching and storage pipes, and lights red bands on them. When FE runs low, stop the ones filling machines that can wait.
+
+### Analog Logic
+
+Requirements: Redstone Control
+Items: Analog Lever, (Optional) Analog Cell
+
+Analog redstone gates compare and remember signal strengths, so a battery box's charge can decide what runs.
+Set an analog lever to a charge level, and a comparator can stop one battery box while another is at or below it.
+An analog cell can hold that signal until the charge reaches a higher level, so nothing flickers.
 
 ### Enderic Laser
 
-Requirements: Batteries
+Requirements: Energy Pipes
 Items: Enderic Laser
 
-An enderic laser beams FE into the one block it's aimed at, so a machine can run far from The Cube.
+An enderic laser beams FE into the one block it's aimed at, up to 128 blocks away, so a machine can run far from The Cube.
+Only half the FE arrives. Aim it at a battery box to power several machines, and once you can move batteries there instead, the same FE does twice as much.
 Aimed at anything else, it breaks the block, which costs more FE the harder the block is.
-An amethyst cluster costs 1,254 FE, and turns into fluxite.
-It grows budding amethyst instead of breaking it: about 2,560 FE a cluster, with every side open.
+
+### Growing Amethyst
+
+Requirements: Enderic Laser
+Items: Budding Amethyst, Fluxite
+
+An enderic laser grows budding amethyst instead of breaking it: about 2,560 FE a cluster, with every side open.
+Aimed at a cluster, it breaks it into fluxite for 1,254 FE.
 Budding amethyst breaks without dropping, so place it where it'll stay.
 
 ### Building Gadgets
@@ -318,27 +473,79 @@ Creative flight comes later: an eclipse alloy chestplate with the flight upgrade
 ### Soul Shards
 
 Requirements: Easy Obsidian
-Items: Soul Shard, Soul Cage, (Optional) Soul Infuser, (Optional) Vile Sword, (Optional) Enchanted Book - Soul Stealer
+Items: Soul Shard, Soul Cage, (Optional) Vile Sword, (Optional) Enchanted Book - Soul Stealer
 
 Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls.
-A soul infuser turns a mob's drops into souls for FE instead, like rotten flesh into zombies, and they bind a blank shard to it.
+A filled shard in a soul cage spawns that mob for 50 FE in its home dimension. Anywhere else it costs 400 FE, and the cage is half as fast.
+Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
+
+### Soul Infuser
+
+Requirements: Soul Shards
+Items: Soul Infuser
+
+A soul infuser turns a mob's drops into souls for FE, like rotten flesh into zombies, and they bind a blank shard to it.
 Each tier takes more FE and many more drops, so the cage you have farms the next one.
 Shards of one mob craft together from tier 2 up, which fills one for less.
-A filled shard in a soul cage spawns that mob for 50 FE each in its home dimension.
-Anywhere else a mob costs 400 FE and the cage is half as fast.
-Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
-A clicker pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so give it a sword that kills in few hits. Smite II on an iron one kills zombies in two, and a dark matter sword kills most mobs in two and never wears out.
-An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can herd them to the clicker where water can't, like in the Nether or with endermen.
+
+### Automatic Slaughter
+
+Requirements: Soul Shards, Just Dire Things Machines
+Items: Checkmark
+
+A clicker with a sword kills mobs, and what they drop counts as if you killed them.
+It pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so use a sword that kills in few hits.
+A dark matter sword kills most mobs in two and never wears out.
+
+### Herding
+
+Requirements: Automatic Slaughter
+Items: Interdiction Torch
+
+Mobs right in front of a clicker are the cheapest to hit.
+An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can move them where water can't, like in the Nether or with endermen.
 Put it behind a wall, since its light can stop mobs spawning.
+
+### The Right Sword
+
+Requirements: Automatic Slaughter, Enchanting
+Items: Any of Enchanted Book - Smite, Bane of Arthropods, Frostbite, Downpour or Rounding
+
+Every hit costs FE, so a sword that kills in one saves half of them.
+Smite is for undead, bane of arthropods for spiders, frostbite for blazes, striders and magma cubes, downpour for endermen, and rounding for creepers and slimes.
+On a dark matter sword, level III kills most mobs in one hit.
+Only one of these fits on a sword, so each farm wants its own.
+
+### A Clean Sweep
+
+Requirements: Herding, Enchanting
+Items: Enchanted Book - Sweeping Edge
+
+Sweeping edge hits up to 5 more mobs beside the one clicked, for 25 FE each instead of 50.
+The closer together they stand, the more it saves.
+
+### Looting
+
+Requirements: Automatic Slaughter, Enchanting
+Items: Enchanted Book - Looting
+
+More drops from each kill cost no more FE.
+
+### Well Done
+
+Requirements: Automatic Slaughter, Enchanting
+Items: Enchanted Book - Fire Aspect
+
+Fire aspect does a machine's job on the kill.
+Meat drops cooked, bones can burn into coal dust, and rotten flesh into solid biofuel.
 
 ### Mob Gear
 
-Requirements: Soul Shards
+Requirements: Automatic Slaughter
 Items: Repair Talisman, Alchemical Chest, (Optional) Undamaged Label
 
 Overworld mobs wear and carry gear, and drop some of it worn when you or a clicker kill them.
-Worn gear gives scraps in the pulverizer, or the centrifuge for charms.
-Repaired gear gives everything it was made of.
+Worn gear gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of.
 Each repair talisman in an alchemical chest mends everything in it by 1 durability a second, for free.
 An advanced copper pipe can pull all but what's in its filter, so it can leave the talismans and damaged gear behind.
 Processing gear is optional: gates only ever take plain drops.
@@ -366,19 +573,20 @@ One of each color makes about four times what they're worth alone.
 How often each color drops is different in every world.
 The assembler turns any two into one of a color you choose.
 
-### ProjectFE
+### Energy Condenser
 
 Requirements: Easy Obsidian
-Item: Philosopher's Stone, Energy Condenser
+Items: Philosopher's Stone, Energy Condenser
 
-ProjectE has been modified to use FE for most things that consume or produce EMC.
-Blocks like the Energy Condenser take FE from blocks next to it.
-Items like the philosopher's stone take FE from items in your inventory.
-Crafting with the philosophers stone doesn't take any FE.
+Make this before anything else, and The Cube is yours.
+Give an energy condenser one of an item and it makes more of it out of whatever else you put in.
+That gets you past almost anything you run short of early on, before you have a farm for it.
+It costs 100 FE an item and 1 FE per EMC, so farms win once you need a lot. It takes FE from blocks next to it, so start it right beside The Cube.
+The philosopher's stone takes FE from items in your inventory, but crafting with it is free.
 
 ### Energy Mass Constant
 
-Requirements: ProjectFE
+Requirements: Energy Condenser
 Items: Energy Collector
 
 EMC loops are easy but inefficient: take some items, process them into something worth more, turn that into EMC, and turn the EMC back into the original items.
@@ -388,7 +596,7 @@ Energy collectors cost more to set up but generate EMC for free, so you only pay
 
 ### Dark and Red Matter
 
-Requirements: ProjectFE, Compression
+Requirements: Energy Condenser, Compression
 Items: Dark Matter, (Optional) Red Matter
 
 Dark matter is made from diamonds and compressed coal blocks.
@@ -397,7 +605,7 @@ Oritech's foundry makes either from one of each ingredient instead of two, and t
 
 ### Item magnet
 
-Requirements: ProjectFE
+Requirements: Energy Condenser
 Items: Black Hole Band, (Optional) Alchemical Chest, (Optional) Dark Matter Pedestal
 
 The black hole band is the only item magnet.
@@ -421,7 +629,7 @@ It takes FE from items in your inventory, all at once: 100 FE per item plus 1 FE
 
 ### Nova Catalyst
 
-Requirements: ProjectFE
+Requirements: Energy Condenser
 Items: Nova Catalyst
 
 A nova catalyst blows up everything around it and drops it all in one pile.
@@ -429,37 +637,55 @@ Craft one with sample blocks to filter to only those blocks.
 
 ### Rejuvenation Catalyst
 
-Requirements: Soul Shards, Nova Catalyst, Bigger Tables
+Requirements: Nova Catalyst, A Generous Gift
 Items: Rejuvenation Catalyst
 
 A rejuvenation catalyst regrows the world around it, including ores.
+Platinum has no resource node to drill, so catalysts are the best way to it. Its ore is most common at bedrock.
 Craft it with sample blocks to filter to only those blocks.
 Structures are not regenerated.
 
 ### The Orest
 
-Requirements: Nether 2, Batteries
-Items: Rangefinder Tuner, Orest Rangefinder, Ore Sapling, (Optional) Nether Orest Rangefinder, (Optional) Nether Ore Sapling
+Requirements: Nether 2
+Items: Rangefinder Tuner, Orest Rangefinder, Ore Sapling
 
-Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore.
+Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore. It can replace every drill you have, but you'll need them to find it.
 A rangefinder tuner finds the nearest one for 500 FE/t over 20 minutes, and starts over on any tick it runs short, so it needs a big battery.
 A tuned rangefinder tells you how far, never which way, and its tooltip keeps the last three readings, so take readings from three places to work out where it is.
 In a nether it reads in that nether's blocks, so the deeper nethers make the trip short.
 Ore leaves drop ore saplings, which grow a tree of the first ore below them, compressed ore included.
 
+### The Nether Orest
+
+Requirements: The Orest
+Items: Nether Orest Rangefinder, Nether Ore Sapling
+
 The Nether has Nether Orests: huge fungi of nether gold, quartz and ancient debris.
 A nether orest rangefinder tuned in a nether finds the nearest one in that nether, and nether ore saplings grow the same huge fungus of the first ore below them.
 
-### Harmonics
+### Dipoles
 
-Requirements: Pipes, Bigger Tables
-Items: Dipole Coil, Harmonic Resonator, (Optional) Quadrupole Coil, (Optional) Quadrupole Resonator, (Optional) Octupole Coil, (Optional) Octupole Resonator
+Requirements: A Generous Gift
+Items: Dipole Coil, Harmonic Resonator
 
 The Cube gives off more than FE: harmonics, which coils within 8 blocks of it collect.
-Coils only work in full sets at the same distance from The Cube: dipole coils in pairs on opposite sides of an axis, quadrupole coils in squares towards its edges, and octupole coils at all eight corners.
-A coil missing part of its set makes a monopole or harmonic noise instead, and a coil in no set makes noise and takes a share from the rest.
+Dipole coils work in pairs, on opposite sides of The Cube and at the same distance. One without its pair makes a monopole instead, and one out of line makes harmonic noise and takes a share from the rest.
+A resonator destroys whatever doesn't fit in its buffer, and anything that goes in through the wrong side, so its inputs need to be balanced.
 Look at The Cube, a coil or a resonator to see what it's doing.
 
-Each tier crafts some of its inputs from the tiers below, so feeding the higher ones means leaving dipole coils unpaired on purpose.
-Dipoles alone make 100 FE/t, quadrupoles bring the total to 500 FE/t, and octupoles to about 2,000 FE/t, with five unpaired dipole coils per axis besides the pair.
-Resonators destroy whatever doesn't fit in their buffers, so their inputs need to be balanced. They also destroy harmonics they don't use, and any that go in through the wrong side.
+### Quadrupoles
+
+Requirements: Dipoles, No Way Back
+Items: Quadrupole Coil, Quadrupole Resonator
+
+Quadrupole coils work in squares, towards the edges of The Cube.
+Some of what their resonator takes is crafted from monopoles, so leave some dipole coils unpaired on purpose.
+
+### Octupoles
+
+Requirements: Quadrupoles, Borrowed Ideas
+Items: Octupole Coil, Octupole Resonator
+
+Octupole coils work at all eight corners of The Cube.
+Their resonator takes crafted harmonics from both tiers below, so everything has to be balanced again. Five unpaired dipole coils per axis, besides the pair, are enough.

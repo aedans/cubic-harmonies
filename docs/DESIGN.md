@@ -7,8 +7,8 @@ What the pack is going for, and the decisions behind it. Prices are in `PRICING.
 
 - **One Cube.** The pack is about spending one Cube's FE well, in a factory the player designs. The Cube is the only FE
   source, and only its own harmonics add to it, so FE scarcity is the main balance lever. Anything that makes FE, moves
-  it freely or skips an FE cost undercuts the pack. FE reaches machines only from an adjacent Cube, a battery or
-  Oritech's Enderic Laser. A carried Cube powers the items in its player's inventory at the same 50 FE/t, holding 5,000
+  it freely or skips an FE cost undercuts the pack. FE reaches machines only from an adjacent Cube or Battery
+  Box, or with a loss through Energy Pipes or Oritech's Enderic Laser (Moving FE, below). A carried Cube powers the items in its player's inventory at the same 50 FE/t, holding 5,000
   FE so the Philosopher's Stone can pay for a mob randomize or a batch of world transmutations at once. It's still the
   one Cube, and carried it emits no harmonics.
 - **Challenges, not scarcity.** The pack is already broken on purpose, so a challenge has to stay hard for a player
@@ -28,28 +28,60 @@ What the pack is going for, and the decisions behind it. Prices are in `PRICING.
 
 ## Progression
 
-The Cube makes 50 FE/t from the first minute, and nothing raises that before the Advanced Table. So progress is getting
-more out of it: cheaper ways to make things, more farms, and more choice of what to spend FE on. Nothing is locked
-behind a stage. The order below comes only from what things are made of, and the player picks the route through it.
+The pack is short and free-form: a few goals everyone works toward, and any route between them. Bottlenecks and rewards
+guide the player from one thing to the next. New content makes the pack wider, not longer, so someone who never builds a
+wolf farm finishes in about the same time as before it was added. Recipes that don't follow this yet are in `TODO.md`.
 
-1. **Getting started.** Vanilla tools, backpacks, ore boulders and mob farms. Soul Cages and the first Energy Condenser
-   need only easy obsidian and the Nether at most, so both can come this early.
-2. **The automation toolkit.** Tier 1 Goo and Ferricore, Just Dire Things' machines, the Pulverizer, pipes, batteries
-   and the Basic Auto Table. The first few of each are cheap enough to craft by hand. A factory's worth takes a part gate
-   (Recipes, below).
-3. **Bulk.** The Deep Drill ends hand mining, and Tier 2 Goo, the Foundry, the Centrifuge and the Assembler take
-   compressed blocks. The Assembler then makes more of them for about a quarter as much.
-4. **The tables.** The Advanced, Elite and Ultimate Tables are the main gates, and each asks for everything its tier can
-   automate. They open deeper compression, and so deeper nethers, and the coils for one degree of harmonics each. The
-   Advanced Table arrives about when The Cube's FE starts limiting builds, and also makes Rejuvenation Catalysts.
-5. **The second Cube.** It takes one of everything the pack's challenges make, around a Black Hole, and ends the FE
-   limit. That's the win. The recipe is still a temporary one (`TODO.md`).
+### Goals
 
-Each big step costs about four to seven times the last, up to the end: the Advanced, Elite and Ultimate Tables, the octupole
-coils, then the second Cube, which costs about as much as the coils. Tier 4 Goo comes after the Advanced Table and is for the Ultimate.
+1. **The Advanced, Elite and Ultimate Tables.** Each takes every resource in its tier, in amounts that need automation but not
+   a perfect factory. That list of resources is fixed. New content adds ways to make them, never another one to
+   automate, and a gate doesn't get dearer because something new made it easier.
+2. **Every harmonic at once.** This finishes the pack, and its cost never goes up. Its reward is a trophy that tells players
+   they can stop here, as absurd and showy as Avaritia's infinity gear without being a set of tools or armor. It
+   makes the player powerful and does nothing for a factory, so the second Cube is as hard with it. The FE every harmonic
+   brings pays for the second Cube, so it can't make the rest of the pack trivial.
+3. **The second Cube.** For players who want to keep going. It takes everything, at a scale only a factory with every
+   optimization reaches in reasonable time, so it gets harder whenever one is added.
 
-Harmonics are the only way to raise The Cube's output, from 50 FE/t to about 2,000 with every degree, so each table
-raises the budget for the next.
+Size a goal by the hours of FE it takes at what a player makes by then, for an ordinary factory and for the best one
+(`PRICING.md`, Goals), not by its EMC.
+
+### Between the goals
+
+- **Getting a resource is easy, and scaling it takes the work.** No resource should be automated once and forgotten.
+- **Optimizations stack.** Each improves a step of a line that already works and stays worth having later on, as wolves
+  replace a farm's Clicker but not its cage. Players can skip any of them until the second Cube.
+- **What replaces an automation needs it first.** If a new one does the whole job of an older, slower one, unlocking it takes
+  what the older one makes, in bulk. An Orest does everything Deep Drills and catalysts do, so its Rangefinder takes their raw ore.
+- **Rejuvenation Catalysts regrow anything, but cost more FE than a line built for the job.** Some of what the gates take
+  should come well only from catalysts, so they're needed without replacing the rest.
+- **More FE is one optimization among many.** Harmonics open a little before the best possible factory would need more
+  than The Cube makes, so players choose between making FE and saving it. Much earlier and nobody would bother saving
+  it. Later and there'd be no choice.
+
+### Mechanics
+
+- **Introduce them by how hard they are to understand**, not by table. The ones that stand alone can be learned in any order, and the
+  rest come after what they build on: networked pipes after plain ones, and moving batteries around a factory after
+  networked pipes, since it's very hard without them. Energy Pipes and Enderic Lasers cover the time before that, at a loss.
+- **Nothing is locked behind a stage.** Hold a mechanic back softly, with a recipe that gets much cheaper later. Networked pipes
+  especially: they're more complex than plain pipes, but make a complex factory simpler.
+
+### What comes when
+
+This order comes only from what things are made of.
+
+- **First:** vanilla tools, backpacks, ore boulders, and an Energy Condenser, which needs no FE to make and gets the player The
+  Cube. Mob farms and Soul Cages can come right after, with the Nether at most.
+- **Then the automation toolkit:** Tier 1 Goo and Ferricore, Just Dire Things' machines, the Pulverizer, pipes, batteries and the
+  Basic Auto Table. The first few of each are cheap enough to craft by hand. A factory's worth takes a part gate (Recipes, below).
+- **Then bulk:** the Deep Drill ends hand mining, and Tier 2 Goo, the Foundry, the Centrifuge and the Assembler take
+  compressed blocks. The Assembler then makes more of them for about a quarter as much.
+- **The tables** open deeper compression, and so deeper nethers, and the coils for one degree of harmonics each. The Advanced
+  Table also makes Rejuvenation Catalysts. Tier 4 Goo comes after it and is for the Ultimate.
+
+The Cube comes with the first Energy Condenser, so everyone starts with one, and makes 50 FE/t from then on. Harmonics are the only way to raise that, to about 2,000 with every degree.
 
 ProjectE runs alongside all of this and is core, never optional: a feature isn't justified by being "the non-ProjectE
 route". The first condenser fills gaps early, and Dark and Red Matter are ingredients of the later tables.
@@ -76,7 +108,8 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
 - **Individual tech takes a couple of materials**, different ones from the next thing, so a player can decide "I want
   more X, so I should automate Y and Z". When recipes ask for everything, automating the whole set unlocks lots of tech
   at once. Farmable materials with no use, as wood was, should get one.
-- **Gates take everything in their tier.** Those are only the Advanced, Elite and Ultimate Tables and the harmonics.
+- **Gates take everything in their tier.** Those are only the Advanced, Elite and Ultimate Tables and the harmonics. No resource is
+  more than about a third of a table's FE, so each is worth improving, and none is there only for show.
 - **Gates need automation.** Follow Oritech's pattern: a wasteful hand recipe, a machine recipe about four times cheaper,
   and bulk that grows with the tier. Pick compression levels rather than exact amounts, and mix sources (ore, goo, mob
   drops) in one gate. Don't strip EMC to force automation: it's meant to leave some choice of what to automate.
@@ -118,7 +151,7 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
 Every early bottleneck up to the first Energy Condenser has a route besides the vanilla one, about as easy as mining and
 only meant to last until the condenser. That route shouldn't need the Nether or a diamond pickaxe.
 
-- **Ore** comes from Oritech's resource node boulders on the surface. A player should never have to find more than one
+- **Ore**, except platinum, comes from Oritech's resource node boulders on the surface. A player should never have to find more than one
   boulder of each ore, so size early costs to fit one boulder, then its node through the Deep Drill. If boulders are too
   rare, raise their placed features' frequency rather than adding another system.
 - **Gold** matters most after the first diamond, since the Philosopher's Stone turns iron, gold, diamonds and emeralds
@@ -133,7 +166,10 @@ only meant to last until the condenser. That route shouldn't need the Nether or 
   half full and three from full (`data/minecraft/loot_table/blocks/bee_nest.json`), so the first needs no shears or
   waiting. Nothing takes honeycomb in bulk, and the condenser makes the rest.
 
-Rejuvenation Catalysts automate ore later. They restore worldgen features, never structures or block entities. Large Ore
+Rejuvenation Catalysts regrow ore later, and platinum is what they're for. It has no resource node, a few ore in rare boulders and
+no copy in the nethers, so a catalyst at bedrock is the efficient way to it from the Elite Table on. For other ore a drill takes far
+less FE. Sand, soul sand and glowstone were tried on paper: one block from a deep nether is already compressed, and
+compressed sand costs almost nothing to condense. Catalysts restore worldgen features, never structures or block entities. Large Ore
 Deposits and Advanced Finders were removed; a better scanner, such as Scannable, may come later.
 
 ## Moving items
@@ -149,7 +185,7 @@ package), and fork it only if the patches start fighting its design.
 - Connected pipes form a group, powered by any Quartz Pipe touching it. Quartz Pipes carry power and never items, and
   join each other, so one line of them can power several groups. Fluid pipes form their own groups.
 - A group's Quartz Pipes share one small FE buffer, about a second of what it spends however many there are, so a line
-  is neither a battery nor an FE cable. Battery Boxes and The Cube fill it like a machine, so it gets its even share and
+  is neither a battery nor a lossless FE cable. Battery Boxes and The Cube fill it like a machine, so it gets its even share and
   a box's side priority works on it. Drawing straight from the box left pipes with whatever machines didn't take.
 - The group pays for travel, extraction, routing, requests and crafts. Without FE it stops. Hoppers and machines may
   push into pipes, since the group pays. Billing individual payers per item was too complex.
@@ -209,7 +245,7 @@ feeds nearly all of them. A machine beside The Cube needs a box between them to 
   Pipes' textures, which are CC BY-NC-SA, rather than copying them.
 - A Stock Sensor Pipe's signal doesn't stop the pipes beside it. It sits in the network among them, so it stopped the
   Provider Pipe it counted through as soon as it turned on.
-- Rejected: a power switch block, since a row of them would be an FE cable.
+- Rejected: a power switch block, since a row of them would be an FE cable with no loss.
 
 ### Packaging
 
@@ -253,6 +289,26 @@ raw without Silk Touch, and tin is on gold so that bronze isn't copper and coppe
 rejected. Oritech's machines have few output slots (Pulverizer 2, Centrifuge 2, Fragment Forge 3), which limits
 byproducts per recipe.
 
+## Moving FE
+
+Each way to move FE has its own job, and batteries are the efficient one. So FE can be spread around before networked
+pipes, without making them pointless.
+
+| | Reaches | Arrives |
+| --- | --- | --- |
+| Touching a Battery Box or The Cube | | 100% |
+| Energy Pipe | 1 or 2 blocks | 100% |
+| | 3, 4, 5 | 75%, 50%, 25% |
+| Enderic Laser | 128 blocks, one target | 50% |
+| Batteries by pipe or cart | anywhere | about 100% |
+
+- **Energy Pipes spread a Battery Box's FE over the machines around it.** They're Oritech's, with the loss added. The free
+  blocks are room to breathe, so machines needn't all touch a box. Any more and one box would cover a whole room.
+- **They never feed Battery Boxes**, or other battery blocks. A box would push FE back into the cable, and boxes and cables in
+  turns would carry it any distance for free.
+- **Enderic Lasers power a remote site early**, for amethyst and ender pearls. Replacing one with batteries later doubles what
+  arrives. The Atomic Forge takes FE only from a laser, so it loses none.
+
 ## Machine reach
 
 Just Dire Things' machines pay their price again for each block they reach past the one in front of them (`PRICING.md`,
@@ -261,7 +317,9 @@ is the efficient one. Without it, one Breaker with an 11-wide box did the work o
 could work through walls a dozen blocks away, which was close to wireless FE.
 
 - The build to aim for is a goo block with a Breaker and a Placer on each side and a Clicker on top. No Battery Box touches
-  them all, so placing the boxes is part of the puzzle. Machines don't pass FE to each other, since that would be a cable.
+  them all, so placing the boxes is part of the puzzle. Two blocks of
+  Energy Pipe are free, which makes it easier, but machines still pay to reach, so the machines themselves stay packed around the goo. Machines don't
+  pass FE to each other, since that would be a cable with no loss.
 - Distance counts in steps along the axes, and the price is linear. Squared, mining a patch of regrown ore with one
   Breaker would cost about 2,000 FE a block, which is as good as a ban.
 - A Clicker's hits on mobs cost only a tenth as much for distance. Mobs wander where blocks don't, and a farm that doesn't
@@ -332,8 +390,12 @@ asks for a different kind of automation, like goo's tiers.
   Arcane Catalyst are for. The Enchanter has no highest level (cube-tweaks), but needs another catalyst around it for each one.
 - **An enchantment should save FE or change what a farm makes.** A Clicker pays by the hit, so damage matters when it takes a hit off
   a kill, and nothing in between does.
-- **Each farm wants its own sword.** Smite, Bane of Arthropods and the pack's Frostbite (the Nether), Downpour (the End) and Rounding
-  (creepers and slimes) add 2.5 damage a level against their mobs, and only one goes on a sword. At level III they save a hit that Sharpness needs XIV for.
+- **Each farm wants its own sword.** Smite, Bane of Arthropods and the pack's Frostbite (blazes, striders and magma cubes, the mobs
+  vanilla's freezing hurts more), Downpour (endermen) and Rounding (creepers and slimes) add 2.5 damage a level against their mobs, and only
+  one goes on a sword. At level III they save a hit that Sharpness needs XIV for. Each is for a few mobs, not a dimension, so the rest,
+  like piglins, ghasts and shulkers, only take Sharpness.
+- **Each enchantment's book looks different** (Beautiful Enchanted Books). The pack draws the four it lacks, on that mod's book
+  (`tools/textures/books.ts`). An enchantment added to the pack needs one too.
 - **Sweeping Edge rewards herding.** It hits up to 5 more mobs beside the one clicked, for half a click each. Free, it would make
   every other damage enchantment pointless, since hits would cost almost nothing beside the spawns.
 - **Fire Aspect does a machine's job on the kill** (`fire_aspect.js`), so a sword picks what a farm makes. Besides cooking meat, bones
@@ -379,17 +441,22 @@ so a catalyst rebuilds it.
 
 ## Questbook
 
-- The book guides through milestones and mechanics, and the player finds the path. Write milestones as outcomes (items or
-  rates), not "craft machine X".
-- No acts or stages. Making things more efficiently is the loop, so organize by the jobs a factory does and let progress
-  mean doing them better. It's one quest screen, so requirements can point anywhere.
+- **Goals carry the story.** They're the three tables, every harmonic at once and the second Cube, in a line down the middle. Their text is
+  only theme: the recipe shows what a goal takes and what it opens, and players feel how hard it is.
+- **The Cube is a grey goo from another world.** It spreads by giving free and easy power, so any intelligent life is
+  compelled to harness it, and in the end to make another. Hint at that and never explain it. Running every harmonic is the place
+  to stop, and the second Cube is what it wanted all along.
+- **Everything else teaches one technique a quest**: running a Soul Cage, then herding with Interdiction Torches, then the right sword. Don't
+  make a quest for each resource, since the tables already say which ones to make. New content adds a quest, never a goal.
+- No acts or stages. Making things more efficiently is the loop, so let progress mean doing a factory's jobs better. It's one
+  quest screen, so requirements can point anywhere, and only to what a player has to understand first.
 - Text explains mechanics JEI can't show: pack rules, FE costs, behaviour, yields. Leave out recipes, layouts and
   troubleshooting, and keep it short.
 - Ore processing is a choice with tradeoffs (Oritech's machines, Fortune in a Breaker, matter furnaces). Show the
   routes, never one right answer. Don't present EMC as a main production route.
 - Side progression belongs in the book too: compressed nethers, stack upgrades, upgraded furnaces.
-- Crafting the second Cube is the win, since it ends the FE limit. No quest hands out Cubes; the repeatable free one is
-  a placeholder.
+- Running every harmonic finishes the pack, and the second Cube is for players who keep going (Progression, above). No
+  quest hands out Cubes; the repeatable free one is a placeholder.
 
 ## Vanilla Backport
 

@@ -3,6 +3,10 @@
 // table. A catalyst regrows ore, wood and sand for little work, so the table makes players
 // automate ore with Oritech's machines first, and each catalyst takes farmed sand and gunpowder.
 //
+// Platinum is what they're for. Its ore generates deep down and its resource node is gone (oritech_machines.js), so after the first few
+// ingots a catalyst at bedrock is the efficient way to it, about 25 ore each time, and the Elite Table is the first thing to take it in
+// bulk. For every other ore a catalyst costs far more FE than a Deep Drill.
+//
 // Late on, oil makes them in bulk: Oritech's Centrifuge, with a Fluid Addon, turns one talisman into a
 // catalyst in turbofuel, which is diesel and fluxite and stands in for all the TNT. That skips the
 // table, but the Centrifuge, its addon and the Refinery take automated ore just the same. Its EMC

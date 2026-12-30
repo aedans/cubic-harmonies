@@ -7,78 +7,104 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["1CBE000000000028"]
 			id: "1CBE000000000001"
 			rewards: [{ id: "1CBE00000000FF01", item: { count: 1, id: "kubejs:the_cube" }, type: "item" }]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.75d
 			tasks: [{ id: "1CBE000000000101", type: "checkmark" }]
 			x: 0.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1CBE000000000001"]
+			id: "1CBE000000000013"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{ id: "1CBE000000001301", item: { count: 1, id: "extendedcrafting:advanced_table" }, type: "item" }]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CBE000000000013"]
+			id: "1CBE000000000050"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{ id: "1CBE000000005001", item: { count: 1, id: "extendedcrafting:elite_table" }, type: "item" }]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CBE000000000050"]
+			id: "1CBE000000000051"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{ id: "1CBE000000005101", item: { count: 1, id: "extendedcrafting:ultimate_table" }, type: "item" }]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1CBE000000000051"
+				"1CBE000000000055"
+			]
+			id: "1CBE000000000052"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{ id: "1CBE000000005201", item: { count: 1, id: "kubejs:harmonic_crown" }, type: "item" }]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CBE000000000052"]
+			id: "1CBE000000000053"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{ count: 2L, id: "1CBE000000005301", item: { count: 1, id: "kubejs:the_cube" }, type: "item" }]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CBE000000000013"]
+			id: "1CBE000000000037"
+			tasks: [
+				{ id: "1CBE000000003701", item: { count: 1, id: "kubejs:dipole_coil" }, type: "item" }
+				{ id: "1CBE000000003702", item: { count: 1, id: "kubejs:harmonic_resonator" }, type: "item" }
+			]
+			x: 11.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"1CBE000000000050"
+				"1CBE000000000037"
+			]
+			id: "1CBE000000000054"
+			tasks: [
+				{ id: "1CBE000000005401", item: { count: 1, id: "kubejs:quadrupole_coil" }, type: "item" }
+				{ id: "1CBE000000005402", item: { count: 1, id: "kubejs:quadrupole_resonator" }, type: "item" }
+			]
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"1CBE000000000051"
+				"1CBE000000000054"
+			]
+			id: "1CBE000000000055"
+			tasks: [
+				{ id: "1CBE000000005501", item: { count: 1, id: "kubejs:octupole_coil" }, type: "item" }
+				{ id: "1CBE000000005502", item: { count: 1, id: "kubejs:octupole_resonator" }, type: "item" }
+			]
+			x: 19.0d
+			y: 1.75d
+		}
+		{
 			id: "1CBE000000000002"
 			tasks: [{ id: "1CBE000000000201", item: { count: 1, id: "minecraft:obsidian" }, type: "item" }]
-			x: 2.0d
-			y: -1.25d
-		}
-		{
-			dependencies: ["1CBE000000000001"]
-			id: "1CBE000000000003"
-			tasks: [
-				{ id: "1CBE000000000301", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
-				{ id: "1CBE000000000302", item: { count: 1, id: "explorerscompass:explorerscompass" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000000303", item: { count: 1, id: "naturescompass:naturescompass" }, optional_task: true, type: "item" }
-			]
-			x: 2.0d
-			y: -7.0d
-		}
-		{
-			dependencies: ["1CBE000000000001"]
-			id: "1CBE000000000004"
-			tasks: [{ id: "1CBE000000000401", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
-			x: 2.0d
-			y: -5.5d
-		}
-		{
-			dependencies: ["1CBE000000000004"]
-			id: "1CBE000000000005"
-			tasks: [
-				{ advancement: "cube:quests/stack_upgrade_tier_1", criterion: "", icon: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }, id: "1CBE000000000501", type: "advancement" }
-				{ id: "1CBE000000000502", item: { count: 1, id: "sophisticatedstorage:copper_chest" }, optional_task: true, type: "item" }
-			]
-			x: 4.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["1CBE000000000004"]
-			id: "1CBE000000000006"
-			tasks: [
-				{ id: "1CBE000000000601", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000000602", item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000000603", item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000000604", item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000000605", item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }, optional_task: true, type: "item" }
-			]
-			x: 4.0d
-			y: -5.0d
-		}
-		{
-			dependencies: ["1CBE000000000001"]
-			id: "1CBE000000000007"
-			tasks: [{ id: "1CBE000000000701", item: { count: 1, id: "projecte:repair_talisman" }, type: "item" }]
-			x: 2.0d
-			y: -3.75d
-		}
-		{
-			dependencies: ["1CBE000000000007"]
-			id: "1CBE000000000008"
-			tasks: [
-				{ id: "1CBE000000000801", item: { count: 1, id: "oritech:enchantment_catalyst_block" }, type: "item" }
-				{ id: "1CBE000000000802", item: { count: 1, id: "oritech:enchanter_block" }, type: "item" }
-			]
-			x: 4.0d
-			y: -3.75d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["1CBE000000000002"]
@@ -87,288 +113,93 @@
 				{ id: "1CBE000000001001", item: { count: 1, id: "compress:minecraft/obsidian/1" }, type: "item" }
 				{ dimension: "nether_cubed:nether_2", id: "1CBE000000001002", type: "dimension" }
 			]
-			x: 4.0d
-			y: -2.5d
+			x: 1.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["1CBE000000000010"]
+			id: "1CBE000000000034"
+			tasks: [
+				{ id: "1CBE000000003405", item: { count: 1, id: "cube_tweaks:rangefinder_tuner" }, type: "item" }
+				{ id: "1CBE000000003401", item: { count: 1, id: "cube_tweaks:orest_rangefinder" }, type: "item" }
+				{ id: "1CBE000000003402", item: { count: 1, id: "cube_tweaks:ore_sapling" }, type: "item" }
+			]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1CBE000000000034"]
+			id: "1CBE000000000056"
+			tasks: [
+				{ id: "1CBE000000005601", item: { count: 1, id: "cube_tweaks:nether_orest_rangefinder" }, type: "item" }
+				{ id: "1CBE000000005602", item: { count: 1, id: "cube_tweaks:nether_ore_sapling" }, type: "item" }
+			]
+			x: 3.25d
+			y: -6.0d
+		}
+		{
+			id: "1CBE000000000003"
+			tasks: [
+				{ id: "1CBE000000000301", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
+				{ id: "1CBE000000000302", item: { count: 1, id: "explorerscompass:explorerscompass" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000303", item: { count: 1, id: "naturescompass:naturescompass" }, optional_task: true, type: "item" }
+			]
+			x: 1.75d
+			y: 1.85d
+		}
+		{
+			dependencies: ["1CBE000000000002"]
+			id: "1CBE000000000028"
+			shape: "gear"
+			size: 1.35d
+			tasks: [
+				{ id: "1CBE000000002801", item: { count: 1, id: "projecte:philosophers_stone" }, type: "item" }
+				{ id: "1CBE000000002802", item: { count: 1, id: "projecte:condenser_mk1" }, type: "item" }
+			]
+			x: 3.25d
+			y: -2.6d
 		}
 		{
 			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000011"
 			tasks: [{ id: "1CBE000000001101", item: { count: 1, id: "compress:minecraft/coal_block/1" }, type: "item" }]
-			x: 2.0d
-			y: 2.5d
+			x: 3.25d
+			y: -1.1d
+		}
+		{
+			dependencies: ["1CBE000000000028"]
+			id: "1CBE000000000030"
+			tasks: [
+				{ id: "1CBE000000003001", item: { count: 1, id: "projecte:black_hole_band" }, type: "item" }
+				{ id: "1CBE000000003002", item: { count: 1, id: "projecte:alchemical_chest" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000003003", item: { count: 1, id: "projecte:dm_pedestal" }, optional_task: true, type: "item" }
+			]
+			x: 3.5d
+			y: -4.4d
+		}
+		{
+			dependencies: ["1CBE000000000028"]
+			id: "1CBE000000000039"
+			tasks: [{ id: "1CBE000000003901", item: { count: 1, id: "projecte:collector_mk1" }, type: "item" }]
+			x: 5.25d
+			y: -4.4d
+		}
+		{
+			dependencies: ["1CBE000000000028"]
+			id: "1CBE000000000032"
+			tasks: [{ id: "1CBE000000003201", item: { count: 1, id: "projecte:nova_catalyst" }, type: "item" }]
+			x: 7.0d
+			y: -3.4d
 		}
 		{
 			dependencies: [
-				"1CBE000000000011"
-				"1CBE000000000025"
+				"1CBE000000000013"
+				"1CBE000000000032"
 			]
-			id: "1CBE000000000013"
-			tasks: [
-				{ id: "1CBE000000001301", item: { count: 1, id: "extendedcrafting:advanced_table" }, type: "item" }
-				{ id: "1CBE000000001302", item: { count: 1, id: "extendedcrafting:elite_table" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000001303", item: { count: 1, id: "extendedcrafting:ultimate_table" }, optional_task: true, type: "item" }
-			]
-			x: 8.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["1CBE000000000001"]
-			id: "1CBE000000000014"
-			tasks: [
-				{ id: "1CBE000000001401", item: { count: 1, id: "justdirethings:ferricore_ingot" }, type: "item" }
-				{ id: "1CBE000000001402", item: { count: 1, id: "justdirethings:blazegold_ingot" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000001403", item: { count: 1, id: "justdirethings:celestigem" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000001404", item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }, optional_task: true, type: "item" }
-			]
-			x: 2.0d
-			y: 4.5d
-		}
-		{
-			dependencies: ["1CBE000000000014"]
-			id: "1CBE000000000015"
-			tasks: [
-				{ id: "1CBE000000001501", item: { count: 1, id: "justdirethings:blockbreakert2" }, type: "item" }
-				{ id: "1CBE000000001502", item: { count: 1, id: "justdirethings:blockplacert2" }, type: "item" }
-				{ id: "1CBE000000001503", item: { count: 1, id: "justdirethings:clickert2" }, type: "item" }
-				{ id: "1CBE000000001504", item: { count: 1, id: "justdirethings:sensort2" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000001505", item: { count: 1, id: "justdirethings:droppert2" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000001506", item: { count: 1, id: "justdirethings:blockswappert2" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000001507", item: { count: 1, id: "justdirethings:fluidplacert2" }, optional_task: true, type: "item" }
-			]
-			x: 4.0d
-			y: 4.25d
-		}
-		{
-			dependencies: ["1CBE000000000014"]
-			id: "1CBE000000000043"
-			tasks: [
-				{ id: "1CBE000000004301", item: { count: 1, id: "justdirethings:blazegold_hoe" }, type: "item" }
-				{ id: "1CBE000000004302", item: { count: 1, id: "justdirethings:celestigem_hoe" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000004303", item: { count: 1, id: "projecte:harvest_goddess_band" }, optional_task: true, type: "item" }
-			]
-			x: 4.0d
-			y: 6.5d
-		}
-		{
-			dependencies: ["1CBE000000000014"]
-			id: "1CBE000000000016"
-			tasks: [{ id: "1CBE000000001601", item: { count: 1, id: "justdirethings:ferricore_pickaxe" }, type: "item" }]
-			x: 4.0d
-			y: 5.5d
-		}
-		{
-			dependencies: [
-				"1CBE000000000014"
-				"1CBE000000000017"
-				"1CBE000000000025"
-			]
-			id: "1CBE000000000041"
-			tasks: [{ id: "1CBE000000004101", item: { count: 1, id: "oritech:deep_drill_block" }, type: "item" }]
-			x: 6.0d
-			y: 5.4d
-		}
-		{
-			dependencies: ["1CBE000000000041"]
-			id: "1CBE000000000040"
-			tasks: [
-				{ id: "1CBE000000004001", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }
-				{ id: "1CBE000000004002", item: { count: 1, id: "oritech:centrifuge_block" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000004003", item: { count: 1, id: "oritech:assembler_block" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000004004", item: { count: 1, id: "oritech:atomic_forge_block" }, optional_task: true, type: "item" }
-			]
-			x: 6.0d
-			y: 4.25d
-		}
-		{
-			dependencies: ["1CBE000000000001"]
-			id: "1CBE000000000017"
-			tasks: [
-				{ id: "1CBE000000001701", item: { count: 1, id: "railcraft:tin_nugget" }, type: "item" }
-				{ id: "1CBE000000001702", item: { count: 1, id: "railcraft:zinc_nugget" }, type: "item" }
-			]
-			x: 2.0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["1CBE000000000001"]
-			id: "1CBE000000000018"
-			tasks: [
-				{ id: "1CBE000000001801", item: { count: 1, id: "tieredfurnaces:peltier_element" }, type: "item" }
-				{ id: "1CBE000000001802", item: { count: 1, id: "tieredfurnaces:copper_furnace" }, optional_task: true, type: "item" }
-			]
-			x: 2.0d
-			y: 6.0d
-		}
-		{
-			dependencies: ["1CBE000000000001"]
-			id: "1CBE000000000019"
-			tasks: [{ id: "1CBE000000001901", item: { count: 1, id: "cube_tweaks:quartz_pipe" }, type: "item" }]
-			x: 2.0d
-			y: 10.0d
-		}
-		{
-			dependencies: ["1CBE000000000019"]
-			id: "1CBE000000000020"
-			tasks: [
-				{ id: "1CBE000000002003", item: { count: 1, id: "classicpipes:provider_pipe" }, type: "item" }
-				{ id: "1CBE000000002004", item: { count: 1, id: "classicpipes:stocking_pipe" }, type: "item" }
-				{ id: "1CBE000000002001", item: { count: 1, id: "classicpipes:storage_pipe" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000002002", item: { count: 1, id: "classicpipes:request_pipe" }, optional_task: true, type: "item" }
-			]
-			x: 4.0d
-			y: 11.0d
-		}
-		{
-			dependencies: ["1CBE000000000020"]
-			id: "1CBE000000000021"
-			tasks: [
-				{ id: "1CBE000000002101", item: { count: 1, id: "extendedcrafting:basic_auto_table" }, type: "item" }
-				{ id: "1CBE000000002102", item: { count: 1, id: "classicpipes:recipe_pipe" }, type: "item" }
-			]
-			x: 6.0d
-			y: 11.0d
-		}
-		{
-			dependencies: ["1CBE000000000021", "1CBE000000000040"]
-			id: "1CBE000000000042"
-			tasks: [
-				{ id: "1CBE000000004201", item: { count: 1, id: "packagedauto:packager" }, type: "item" }
-				{ id: "1CBE000000004202", item: { count: 1, id: "packagedauto:unpackager" }, type: "item" }
-				{ id: "1CBE000000004203", item: { count: 1, id: "packagedauto:recipe_holder" }, type: "item" }
-				{ id: "1CBE000000004204", item: { count: 1, id: "packagedauto:encoder" }, optional_task: true, type: "item" }
-			]
-			x: 8.0d
-			y: 11.0d
-		}
-		{
-			dependencies: ["1CBE000000000019"]
-			id: "1CBE000000000022"
-			tasks: [
-				{ id: "1CBE000000002201", item: { count: 1, id: "railcraft:item_loader" }, type: "item" }
-				{ id: "1CBE000000002202", item: { count: 1, id: "railcraft:item_unloader" }, type: "item" }
-			]
-			x: 4.0d
-			y: 12.25d
-		}
-		{
-			dependencies: ["1CBE000000000017"]
-			id: "1CBE000000000023"
-			tasks: [
-				{ id: "1CBE000000002301", item: { count: 1, id: "justabattery:battery" }, type: "item" }
-				{ id: "1CBE000000002302", item: { count: 1, id: "batterybox:battery_box" }, type: "item" }
-			]
-			x: 4.0d
-			y: 7.5d
-		}
-		{
-			dependencies: [
-				"1CBE000000000019"
-				"1CBE000000000023"
-			]
-			id: "1CBE000000000024"
-			tasks: [
-				{ id: "1CBE000000002401", item: { count: 1, id: "cube_tweaks:full_charge_label" }, type: "item" }
-				{ id: "1CBE000000002402", item: { count: 1, id: "cube_tweaks:partial_charge_label" }, type: "item" }
-				{ id: "1CBE000000002403", item: { count: 1, id: "cube_tweaks:empty_charge_label" }, type: "item" }
-				{ id: "1CBE000000002404", item: { count: 1, id: "cube_tweaks:not_empty_charge_label" }, type: "item" }
-				{ id: "1CBE000000002405", item: { count: 1, id: "cube_tweaks:not_full_charge_label" }, type: "item" }
-			]
-			x: 6.0d
-			y: 8.5d
-		}
-		{
-			dependencies: [
-				"1CBE000000000020"
-				"1CBE000000000023"
-			]
-			id: "1CBE000000000044"
-			tasks: [{ id: "1CBE000000004401", item: { count: 1, id: "cube_tweaks:stock_sensor_pipe" }, type: "item" }]
-			x: 8.0d
-			y: 9.5d
-		}
-		{
-			dependencies: ["1CBE000000000023"]
-			id: "1CBE000000000025"
-			tasks: [{ id: "1CBE000000002501", item: { count: 1, id: "oritech:laser_arm_block" }, type: "item" }]
-			x: 6.0d
-			y: 6.5d
-		}
-		{
-			dependencies: ["1CBE000000000023"]
-			id: "1CBE000000000026"
-			tasks: [
-				{ id: "1CBE000000002601", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }
-				{ id: "1CBE000000002602", item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000002603", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000002604", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, optional_task: true, type: "item" }
-			]
-			x: 6.0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["1CBE000000000023"]
-			id: "1CBE000000000038"
-			tasks: [
-				{ id: "1CBE000000003801", item: { count: 1, id: "oritech:jetpack" }, type: "item" }
-				{ id: "1CBE000000003802", item: { count: 1, id: "justdirethings:eclipsealloy_chestplate" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000003803", item: { count: 1, id: "projecte:swiftwolf_rending_gale" }, optional_task: true, type: "item" }
-			]
-			x: 6.0d
-			y: 9.5d
-		}
-		{
-			dependencies: ["1CBE000000000002"]
-			id: "1CBE000000000027"
-			tasks: [
-				{ id: "1CBE000000002701", item: { count: 1, id: "soulshards:soul_shard" }, type: "item" }
-				{ id: "1CBE000000002702", item: { count: 1, id: "soulshards:soul_cage" }, type: "item" }
-				{ id: "1CBE000000002705", item: { count: 1, id: "cube_tweaks:soul_infuser" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000002703", item: { count: 1, id: "soulshards:vile_sword" }, optional_task: true, type: "item" }
-				{ advancement: "cube:quests/soul_stealer_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000002704", optional_task: true, type: "advancement" }
-			]
-			x: 4.0d
-			y: -1.25d
-		}
-		{
-			dependencies: ["1CBE000000000027"]
-			id: "1CBE000000000045"
-			tasks: [
-				{ id: "1CBE000000004501", item: { count: 1, id: "projecte:repair_talisman" }, type: "item" }
-				{ id: "1CBE000000004502", item: { count: 1, id: "projecte:alchemical_chest" }, type: "item" }
-				{ id: "1CBE000000004503", item: { count: 1, id: "cube_tweaks:undamaged_label" }, optional_task: true, type: "item" }
-			]
-			x: 6.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["1CBE000000000045"]
-			id: "1CBE000000000046"
-			tasks: [
-				{ id: "1CBE000000004601", item: { count: 1, id: "cube_tweaks:uncrafting_table" }, type: "item" }
-				{ id: "1CBE000000004602", item: { count: 1, id: "cube_tweaks:precision_uncrafter" }, optional_task: true, type: "item" }
-			]
-			x: 8.0d
+			id: "1CBE000000000033"
+			tasks: [{ id: "1CBE000000003301", item: { count: 1, id: "cube_tweaks:rejuvenation_catalyst" }, type: "item" }]
+			x: 10.5d
 			y: -2.75d
-		}
-		{
-			dependencies: ["1CBE000000000045"]
-			id: "1CBE000000000047"
-			tasks: [
-				{ id: "1CBE000000004701", item: { count: 1, id: "kubejs:ender_pearl_block" }, type: "item" }
-				{ id: "1CBE000000004702", item: { count: 1, id: "kubejs:shulker_shell_block" }, optional_task: true, type: "item" }
-			]
-			x: 8.0d
-			y: -4.0d
-		}
-		{
-			dependencies: ["1CBE000000000002"]
-			id: "1CBE000000000028"
-			tasks: [
-				{ id: "1CBE000000002801", item: { count: 1, id: "projecte:philosophers_stone" }, type: "item" }
-				{ id: "1CBE000000002802", item: { count: 1, id: "projecte:condenser_mk1" }, type: "item" }
-			]
-			x: 4.0d
-			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -380,28 +211,8 @@
 				{ id: "1CBE000000002901", item: { count: 1, id: "projecte:dark_matter" }, type: "item" }
 				{ id: "1CBE000000002902", item: { count: 1, id: "projecte:red_matter" }, optional_task: true, type: "item" }
 			]
-			x: 6.0d
-			y: 1.75d
-		}
-		{
-			dependencies: ["1CBE000000000028"]
-			id: "1CBE000000000039"
-			tasks: [
-				{ id: "1CBE000000003901", item: { count: 1, id: "projecte:collector_mk1" }, type: "item" }
-			]
-			x: 6.0d
-			y: 2.9d
-		}
-		{
-			dependencies: ["1CBE000000000028"]
-			id: "1CBE000000000030"
-			tasks: [
-				{ id: "1CBE000000003001", item: { count: 1, id: "projecte:black_hole_band" }, type: "item" }
-				{ id: "1CBE000000003002", item: { count: 1, id: "projecte:alchemical_chest" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000003003", item: { count: 1, id: "projecte:dm_pedestal" }, optional_task: true, type: "item" }
-			]
-			x: 6.0d
-			y: 0.6d
+			x: 5.75d
+			y: -1.75d
 		}
 		{
 			dependencies: ["1CBE000000000029"]
@@ -410,66 +221,513 @@
 				{ id: "1CBE000000003101", item: { count: 1, id: "projecte:dm_furnace" }, type: "item" }
 				{ id: "1CBE000000003102", item: { count: 1, id: "projecte:rm_furnace" }, optional_task: true, type: "item" }
 			]
-			x: 8.0d
-			y: 1.75d
+			x: 7.75d
+			y: -1.1d
 		}
 		{
 			dependencies: ["1CBE000000000029"]
 			id: "1CBE000000000048"
 			tasks: [{ id: "1CBE000000004801", item: { count: 1, id: "projecte:transmutation_tablet" }, type: "item" }]
-			x: 8.0d
-			y: 2.9d
+			x: 7.75d
+			y: -2.25d
 		}
 		{
-			dependencies: ["1CBE000000000028"]
-			id: "1CBE000000000032"
-			tasks: [{ id: "1CBE000000003201", item: { count: 1, id: "projecte:nova_catalyst" }, type: "item" }]
-			x: 6.0d
-			y: -0.5d
+			dependencies: ["1CBE000000000001"]
+			id: "1CBE000000000014"
+			tasks: [{ id: "1CBE000000001401", item: { count: 1, id: "justdirethings:ferricore_ingot" }, type: "item" }]
+			x: -3.0d
+			y: -0.8d
 		}
 		{
-			dependencies: [
-				"1CBE000000000027"
-				"1CBE000000000032"
-				"1CBE000000000013"
+			dependencies: ["1CBE000000000014"]
+			id: "1CBE000000000016"
+			tasks: [{ id: "1CBE000000001601", item: { count: 1, id: "justdirethings:ferricore_pickaxe" }, type: "item" }]
+			x: -3.6d
+			y: -1.95d
+		}
+		{
+			dependencies: ["1CBE000000000014"]
+			id: "1CBE000000000015"
+			tasks: [
+				{ id: "1CBE000000001501", item: { count: 1, id: "justdirethings:blockbreakert2" }, type: "item" }
+				{ id: "1CBE000000001502", item: { count: 1, id: "justdirethings:blockplacert2" }, type: "item" }
+				{ id: "1CBE000000001503", item: { count: 1, id: "justdirethings:clickert2" }, type: "item" }
+				{ id: "1CBE000000001505", item: { count: 1, id: "justdirethings:droppert2" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000001506", item: { count: 1, id: "justdirethings:blockswappert2" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000001507", item: { count: 1, id: "justdirethings:fluidplacert2" }, optional_task: true, type: "item" }
 			]
-			id: "1CBE000000000033"
-			tasks: [{ id: "1CBE000000003301", item: { count: 1, id: "cube_tweaks:rejuvenation_catalyst" }, type: "item" }]
-			x: 8.0d
+			x: -5.5d
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"1CBE000000000010"
-				"1CBE000000000023"
-			]
-			id: "1CBE000000000034"
+			dependencies: ["1CBE000000000015"]
+			id: "1CBE000000000057"
+			tasks: [{ id: "1CBE000000005701", item: { count: 1, id: "justdirethings:sensort2" }, type: "item" }]
+			x: -7.75d
+			y: -1.9d
+		}
+		{
+			dependencies: ["1CBE000000000014"]
+			id: "1CBE000000000058"
 			tasks: [
-				{ id: "1CBE000000003405", item: { count: 1, id: "cube_tweaks:rangefinder_tuner" }, type: "item" }
-				{ id: "1CBE000000003401", item: { count: 1, id: "cube_tweaks:orest_rangefinder" }, type: "item" }
-				{ id: "1CBE000000003402", item: { count: 1, id: "cube_tweaks:ore_sapling" }, type: "item" }
-				{ id: "1CBE000000003403", item: { count: 1, id: "cube_tweaks:nether_orest_rangefinder" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000003404", item: { count: 1, id: "cube_tweaks:nether_ore_sapling" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000005801", item: { count: 1, id: "justdirethings:blazegold_ingot" }, type: "item" }
+				{ id: "1CBE000000005802", item: { count: 1, id: "justdirethings:celestigem" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000005803", item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }, optional_task: true, type: "item" }
 			]
-			x: 10.0d
-			y: -3.0d
+			x: -5.5d
+			y: -0.3d
+		}
+		{
+			dependencies: ["1CBE000000000058"]
+			id: "1CBE000000000043"
+			tasks: [{ id: "1CBE000000004301", item: { count: 1, id: "justdirethings:blazegold_hoe" }, type: "item" }]
+			x: -7.75d
+			y: -0.7d
+		}
+		{
+			dependencies: ["1CBE000000000043"]
+			id: "1CBE000000000059"
+			tasks: [{ id: "1CBE000000005901", item: { count: 1, id: "justdirethings:celestigem_hoe" }, type: "item" }]
+			x: -9.75d
+			y: -1.3d
+		}
+		{
+			dependencies: ["1CBE000000000043"]
+			id: "1CBE000000000060"
+			tasks: [
+				{ id: "1CBE000000006001", item: { count: 1, id: "projecte:harvest_goddess_band" }, type: "item" }
+				{ id: "1CBE000000006002", item: { count: 1, id: "projecte:dm_pedestal" }, type: "item" }
+			]
+			x: -9.75d
+			y: -0.2d
+		}
+		{
+			dependencies: ["1CBE000000000002"]
+			id: "1CBE000000000027"
+			tasks: [
+				{ id: "1CBE000000002701", item: { count: 1, id: "soulshards:soul_shard" }, type: "item" }
+				{ id: "1CBE000000002702", item: { count: 1, id: "soulshards:soul_cage" }, type: "item" }
+				{ id: "1CBE000000002703", item: { count: 1, id: "soulshards:vile_sword" }, optional_task: true, type: "item" }
+				{ advancement: "cube:quests/soul_stealer_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000002704", optional_task: true, type: "advancement" }
+			]
+			x: -5.25d
+			y: -2.9d
+		}
+		{
+			dependencies: ["1CBE000000000027"]
+			id: "1CBE000000000062"
+			tasks: [{ id: "1CBE000000006201", item: { count: 1, id: "cube_tweaks:soul_infuser" }, type: "item" }]
+			x: -5.25d
+			y: -4.1d
 		}
 		{
 			dependencies: [
-				"1CBE000000000019"
-				"1CBE000000000013"
+				"1CBE000000000015"
+				"1CBE000000000027"
 			]
-			id: "1CBE000000000037"
+			id: "1CBE000000000063"
+			tasks: [{ icon: { count: 1, id: "justdirethings:clickert2" }, id: "1CBE000000006301", type: "checkmark" }]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1CBE000000000063"]
+			id: "1CBE000000000064"
+			tasks: [{ id: "1CBE000000006401", item: { count: 1, id: "projecte:interdiction_torch" }, type: "item" }]
+			x: -9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1CBE000000000063"]
+			id: "1CBE000000000065"
+			tasks: [{ id: "1CBE000000006501", item: { count: 1, id: "minecraft:sculk" }, type: "item" }]
+			x: -10.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1CBE000000000063"]
+			id: "1CBE000000000045"
 			tasks: [
-				{ id: "1CBE000000003701", item: { count: 1, id: "kubejs:dipole_coil" }, type: "item" }
-				{ id: "1CBE000000003702", item: { count: 1, id: "kubejs:harmonic_resonator" }, type: "item" }
-				{ id: "1CBE000000003703", item: { count: 1, id: "kubejs:quadrupole_coil" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000003704", item: { count: 1, id: "kubejs:quadrupole_resonator" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000003705", item: { count: 1, id: "kubejs:octupole_coil" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000003706", item: { count: 1, id: "kubejs:octupole_resonator" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004501", item: { count: 1, id: "projecte:repair_talisman" }, type: "item" }
+				{ id: "1CBE000000004502", item: { count: 1, id: "projecte:alchemical_chest" }, type: "item" }
+				{ id: "1CBE000000004503", item: { count: 1, id: "cube_tweaks:undamaged_label" }, optional_task: true, type: "item" }
 			]
-			x: 10.0d
-			y: 9.0d
+			x: -10.25d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1CBE000000000045"]
+			id: "1CBE000000000046"
+			tasks: [
+				{ id: "1CBE000000004601", item: { count: 1, id: "cube_tweaks:uncrafting_table" }, type: "item" }
+				{ id: "1CBE000000004602", item: { count: 1, id: "cube_tweaks:precision_uncrafter" }, optional_task: true, type: "item" }
+			]
+			x: -12.25d
+			y: -4.6d
+		}
+		{
+			dependencies: ["1CBE000000000045"]
+			id: "1CBE000000000047"
+			tasks: [
+				{ id: "1CBE000000004701", item: { count: 1, id: "kubejs:ender_pearl_block" }, type: "item" }
+				{ id: "1CBE000000004702", item: { count: 1, id: "kubejs:shulker_shell_block" }, optional_task: true, type: "item" }
+			]
+			x: -12.25d
+			y: -3.4d
+		}
+		{
+			id: "1CBE000000000007"
+			tasks: [{ id: "1CBE000000000701", item: { count: 1, id: "projecte:repair_talisman" }, type: "item" }]
+			x: -1.5d
+			y: -1.9d
+		}
+		{
+			dependencies: ["1CBE000000000007"]
+			id: "1CBE000000000067"
+			tasks: [{ id: "1CBE000000006701", item: { count: 1, id: "minecraft:enchanted_book" }, type: "item" }]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1CBE000000000067"]
+			id: "1CBE000000000008"
+			tasks: [
+				{ id: "1CBE000000000801", item: { count: 1, id: "oritech:enchantment_catalyst_block" }, type: "item" }
+				{ id: "1CBE000000000802", item: { count: 1, id: "oritech:enchanter_block" }, type: "item" }
+			]
+			x: -0.6d
+			y: -4.7d
+		}
+		{
+			dependencies: ["1CBE000000000067"]
+			id: "1CBE000000000068"
+			tasks: [{ advancement: "cube:quests/fortune_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006801", type: "advancement" }]
+			x: -1.2d
+			y: -5.9d
+		}
+		{
+			dependencies: ["1CBE000000000067"]
+			id: "1CBE000000000069"
+			tasks: [
+				{ advancement: "cube:quests/efficiency_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006901", type: "advancement" }
+				{ advancement: "cube:quests/unbreaking_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000006902", optional_task: true, type: "advancement" }
+			]
+			x: -2.6d
+			y: -6.3d
+		}
+		{
+			dependencies: [
+				"1CBE000000000063"
+				"1CBE000000000067"
+			]
+			id: "1CBE000000000070"
+			tasks: [{ advancement: "cube:quests/slaying_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007001", type: "advancement" }]
+			x: -5.25d
+			y: -5.3d
+		}
+		{
+			dependencies: [
+				"1CBE000000000063"
+				"1CBE000000000067"
+			]
+			id: "1CBE000000000071"
+			tasks: [{ advancement: "cube:quests/looting_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007101", type: "advancement" }]
+			x: -5.25d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"1CBE000000000063"
+				"1CBE000000000067"
+			]
+			id: "1CBE000000000072"
+			tasks: [{ advancement: "cube:quests/fire_aspect_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007201", type: "advancement" }]
+			x: -5.25d
+			y: -7.8d
+		}
+		{
+			dependencies: [
+				"1CBE000000000064"
+				"1CBE000000000067"
+			]
+			id: "1CBE000000000073"
+			tasks: [{ advancement: "cube:quests/sweeping_edge_book", criterion: "", icon: { count: 1, id: "minecraft:enchanted_book" }, id: "1CBE000000007301", type: "advancement" }]
+			x: -5.25d
+			y: -9.2d
+		}
+		{
+			dependencies: ["1CBE000000000001"]
+			id: "1CBE000000000049"
+			tasks: [{ id: "1CBE000000004901", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }]
+			x: -3.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["1CBE000000000049"]
+			id: "1CBE000000000025"
+			tasks: [{ id: "1CBE000000002501", item: { count: 1, id: "oritech:laser_arm_block" }, type: "item" }]
+			x: -5.5d
+			y: 1.7d
+		}
+		{
+			dependencies: ["1CBE000000000025"]
+			id: "1CBE000000000074"
+			tasks: [
+				{ id: "1CBE000000007401", item: { count: 1, id: "minecraft:budding_amethyst" }, type: "item" }
+				{ id: "1CBE000000007402", item: { count: 1, id: "oritech:fluxite" }, type: "item" }
+			]
+			x: -7.4d
+			y: 0.6d
+		}
+		{
+			dependencies: ["1CBE000000000001"]
+			id: "1CBE000000000017"
+			tasks: [
+				{ id: "1CBE000000001701", item: { count: 1, id: "railcraft:tin_nugget" }, type: "item" }
+				{ id: "1CBE000000001702", item: { count: 1, id: "railcraft:zinc_nugget" }, type: "item" }
+			]
+			x: -2.6d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1CBE000000000014"
+				"1CBE000000000025"
+				"1CBE000000000017"
+			]
+			id: "1CBE000000000041"
+			tasks: [{ id: "1CBE000000004101", item: { count: 1, id: "oritech:deep_drill_block" }, type: "item" }]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1CBE000000000041"]
+			id: "1CBE000000000075"
+			tasks: [
+				{ id: "1CBE000000007501", item: { count: 1, id: "oritech:centrifuge_block" }, type: "item" }
+				{ id: "1CBE000000007502", item: { count: 1, id: "oritech:machine_fluid_addon" }, optional_task: true, type: "item" }
+			]
+			x: -10.25d
+			y: 0.9d
+		}
+		{
+			dependencies: ["1CBE000000000041"]
+			id: "1CBE000000000040"
+			tasks: [{ id: "1CBE000000004001", item: { count: 1, id: "oritech:foundry_block" }, type: "item" }]
+			x: -10.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1CBE000000000041"]
+			id: "1CBE000000000076"
+			tasks: [{ id: "1CBE000000007601", item: { count: 1, id: "oritech:assembler_block" }, type: "item" }]
+			x: -10.25d
+			y: 3.1d
+		}
+		{
+			dependencies: ["1CBE000000000040"]
+			id: "1CBE000000000077"
+			tasks: [{ id: "1CBE000000007701", item: { count: 1, id: "oritech:cooler_block" }, type: "item" }]
+			x: -12.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1CBE000000000017"]
+			id: "1CBE000000000023"
+			tasks: [
+				{ id: "1CBE000000002301", item: { count: 1, id: "justabattery:battery" }, type: "item" }
+				{ id: "1CBE000000002302", item: { count: 1, id: "batterybox:battery_box" }, type: "item" }
+			]
+			x: -4.0d
+			y: 4.7d
+		}
+		{
+			dependencies: ["1CBE000000000023"]
+			id: "1CBE000000000081"
+			tasks: [{ id: "1CBE000000008101", item: { count: 1, id: "oritech:charger_block" }, type: "item" }]
+			x: -6.1d
+			y: 4.9d
+		}
+		{
+			dependencies: ["1CBE000000000023"]
+			id: "1CBE000000000038"
+			tasks: [
+				{ id: "1CBE000000003801", item: { count: 1, id: "oritech:jetpack" }, type: "item" }
+				{ id: "1CBE000000003802", item: { count: 1, id: "justdirethings:eclipsealloy_chestplate" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000003803", item: { count: 1, id: "projecte:swiftwolf_rending_gale" }, optional_task: true, type: "item" }
+			]
+			x: -5.2d
+			y: 6.9d
+		}
+		{
+			dependencies: ["1CBE000000000023"]
+			id: "1CBE000000000026"
+			tasks: [
+				{ id: "1CBE000000002601", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }
+				{ id: "1CBE000000002602", item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002603", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002604", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, optional_task: true, type: "item" }
+			]
+			x: -4.0d
+			y: 6.9d
+		}
+		{
+			dependencies: [
+				"1CBE000000000023"
+				"1CBE000000000019"
+			]
+			id: "1CBE000000000024"
+			tasks: [
+				{ id: "1CBE000000002401", item: { count: 1, id: "cube_tweaks:full_charge_label" }, type: "item" }
+				{ id: "1CBE000000002402", item: { count: 1, id: "cube_tweaks:partial_charge_label" }, type: "item" }
+				{ id: "1CBE000000002403", item: { count: 1, id: "cube_tweaks:empty_charge_label" }, type: "item" }
+				{ id: "1CBE000000002404", item: { count: 1, id: "cube_tweaks:not_empty_charge_label" }, type: "item" }
+				{ id: "1CBE000000002405", item: { count: 1, id: "cube_tweaks:not_full_charge_label" }, type: "item" }
+			]
+			x: -1.1d
+			y: 3.8d
+		}
+		{
+			dependencies: ["1CBE000000000023"]
+			id: "1CBE000000000082"
+			tasks: [{ id: "1CBE000000008201", item: { count: 1, id: "minecraft:comparator" }, type: "item" }]
+			x: -2.6d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"1CBE000000000082"
+				"1CBE000000000020"
+			]
+			id: "1CBE000000000044"
+			tasks: [{ id: "1CBE000000004401", item: { count: 1, id: "cube_tweaks:stock_sensor_pipe" }, type: "item" }]
+			x: -0.8d
+			y: 6.6d
+		}
+		{
+			dependencies: ["1CBE000000000082"]
+			id: "1CBE000000000084"
+			tasks: [
+				{ id: "1CBE000000008401", item: { count: 1, id: "arss:analog_lever" }, type: "item" }
+				{ id: "1CBE000000008402", item: { count: 1, id: "arss:analog_cell" }, optional_task: true, type: "item" }
+			]
+			x: -2.6d
+			y: 8.1d
+		}
+		{
+			dependencies: ["1CBE000000000001"]
+			id: "1CBE000000000018"
+			tasks: [
+				{ id: "1CBE000000001801", item: { count: 1, id: "tieredfurnaces:peltier_element" }, type: "item" }
+				{ id: "1CBE000000001802", item: { count: 1, id: "tieredfurnaces:copper_furnace" }, optional_task: true, type: "item" }
+			]
+			x: -0.5d
+			y: 2.1d
+		}
+		{
+			id: "1CBE000000000004"
+			tasks: [{ id: "1CBE000000000401", item: { count: 1, id: "sophisticatedbackpacks:backpack" }, type: "item" }]
+			x: 2.5d
+			y: 0.95d
+		}
+		{
+			dependencies: ["1CBE000000000004"]
+			id: "1CBE000000000005"
+			tasks: [
+				{ advancement: "cube:quests/stack_upgrade_tier_1", criterion: "", icon: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }, id: "1CBE000000000501", type: "advancement" }
+				{ id: "1CBE000000000502", item: { count: 1, id: "sophisticatedstorage:copper_chest" }, optional_task: true, type: "item" }
+			]
+			x: 4.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1CBE000000000004"]
+			id: "1CBE000000000006"
+			tasks: [
+				{ id: "1CBE000000000601", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000602", item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000603", item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000604", item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000605", item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }, optional_task: true, type: "item" }
+			]
+			x: 4.5d
+			y: 1.8d
+		}
+		{
+			dependencies: ["1CBE000000000001"]
+			id: "1CBE000000000019"
+			tasks: [{ id: "1CBE000000001901", item: { count: 1, id: "cube_tweaks:quartz_pipe" }, type: "item" }]
+			x: 1.0d
+			y: 2.8d
+		}
+		{
+			dependencies: ["1CBE000000000019"]
+			id: "1CBE000000000022"
+			tasks: [
+				{ id: "1CBE000000002201", item: { count: 1, id: "railcraft:item_loader" }, type: "item" }
+				{ id: "1CBE000000002202", item: { count: 1, id: "railcraft:item_unloader" }, type: "item" }
+			]
+			x: 3.1d
+			y: 2.9d
+		}
+		{
+			dependencies: ["1CBE000000000019"]
+			id: "1CBE000000000087"
+			tasks: [{ id: "1CBE000000008701", item: { count: 1, id: "oritech:silicon" }, type: "item" }]
+			x: 1.0d
+			y: 4.8d
+		}
+		{
+			dependencies: ["1CBE000000000019"]
+			id: "1CBE000000000088"
+			tasks: [
+				{ id: "1CBE000000008801", item: { count: 1, id: "extendedcrafting:basic_table" }, type: "item" }
+				{ id: "1CBE000000008802", item: { count: 1, id: "extendedcrafting:basic_auto_table" }, type: "item" }
+			]
+			x: 3.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["1CBE000000000087"]
+			id: "1CBE000000000020"
+			tasks: [
+				{ id: "1CBE000000002003", item: { count: 1, id: "classicpipes:provider_pipe" }, type: "item" }
+				{ id: "1CBE000000002004", item: { count: 1, id: "classicpipes:stocking_pipe" }, type: "item" }
+			]
+			x: 1.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["1CBE000000000020"]
+			id: "1CBE000000000089"
+			tasks: [
+				{ id: "1CBE000000008901", item: { count: 1, id: "classicpipes:storage_pipe" }, type: "item" }
+				{ id: "1CBE000000008902", item: { count: 1, id: "classicpipes:request_pipe" }, type: "item" }
+			]
+			x: 3.0d
+			y: 7.7d
+		}
+		{
+			dependencies: [
+				"1CBE000000000088"
+				"1CBE000000000020"
+			]
+			id: "1CBE000000000021"
+			tasks: [{ id: "1CBE000000002102", item: { count: 1, id: "classicpipes:recipe_pipe" }, type: "item" }]
+			x: 5.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["1CBE000000000021"]
+			id: "1CBE000000000042"
+			tasks: [
+				{ id: "1CBE000000004201", item: { count: 1, id: "packagedauto:packager" }, type: "item" }
+				{ id: "1CBE000000004202", item: { count: 1, id: "packagedauto:unpackager" }, type: "item" }
+				{ id: "1CBE000000004203", item: { count: 1, id: "packagedauto:recipe_holder" }, type: "item" }
+				{ id: "1CBE000000004204", item: { count: 1, id: "packagedauto:encoder" }, optional_task: true, type: "item" }
+			]
+			x: 7.0d
+			y: 6.6d
 		}
 	]
 }

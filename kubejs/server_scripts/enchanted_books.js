@@ -1,8 +1,8 @@
 // Every enchantment's books craft up to its usual highest level, each from the level below and something that suits it.
 // They go on gear in a crafting grid (cube-tweaks). Past that level takes souls, in Oritech's Enchanter or Arcane Catalyst.
 //
-// Three of the enchantments are the pack's (data/cube/enchantment): like Smite, they add 2.5 damage a level against some
-// mobs: Frostbite against the Nether's that aren't undead, Downpour against the End's, and Rounding against creepers and slimes. A Dark Matter Sword kills most mobs in two hits, and in one with the right one of these at level III, where
+// Three of the enchantments are the pack's (data/cube/enchantment): like Smite, they add 2.5 damage a level against a few
+// mobs: Frostbite against blazes, striders and magma cubes, Downpour against endermen, and Rounding against creepers and slimes. A Dark Matter Sword kills most mobs in two hits, and in one with the right one of these at level III, where
 // Sharpness would take level XIV. So each farm wants a sword of its own.
 //
 // Left out: Mending, which takes XP, the curses, and Soul Stealer, which soul_shards.js makes.

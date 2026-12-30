@@ -17,8 +17,8 @@ ServerEvents.recipes(event => {
     'nickel_electrode', 'silver_electrode', 'steel_electrode', 'tin_electrode', 'zinc_electrode']
   RAILCRAFT_ROLLED.forEach(name => event.remove({ id: `railcraft:rolling/${name}` }))
 
-  // Oritech's Charger is made with an Energy Pipe. It takes the Electrum Ingot the pipe
-  // is made from instead.
+  // Oritech's Charger is made with an Energy Pipe. It takes an Electrum Ingot instead, since
+  // Energy Pipes are cheap here (energy_pipe.js).
   event.replaceInput({ output: 'oritech:charger_block' }, 'oritech:energy_pipe', '#c:ingots/electrum')
 
   // The Superconductor is also in the Overcharged Crystal, Machine Core 7, Drone Port,

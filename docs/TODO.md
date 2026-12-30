@@ -1,5 +1,14 @@
 # TODO
 
+## Progression
+
+What doesn't follow `DESIGN.md`'s Progression yet.
+
+- Play the new gates. Their FE is worked out from recipes (`PRICING.md`, Goals), and how long building takes isn't.
+- Give the Harmonic Crown its powers. The item and its recipe are there, but it doesn't do anything. An idea: it's worn on the
+  head, with all fifteen harmonics turning around it as they do in The Cube. Its wearer flies, can't die and breaks any
+  block by hand at once, for no FE, and no machine can use it.
+
 ## Mob gear
 
 It's built (`DESIGN.md`, `PRICING.md`). What's left:
@@ -8,8 +17,6 @@ It's built (`DESIGN.md`, `PRICING.md`). What's left:
 - Oritech has no way to process jewelry of its own. The Precision Uncrafter, made with one of its Processing Units, is
   the later, cheaper step for now.
 - Finished pieces could make something the other levels can't, like a full matching set or fully repaired diamond armor.
-- Nothing takes Blocks of Shulker Shells, so a full set of shulker box colors only makes shells. Put them in a late
-  recipe, like the Elite or Ultimate Table.
 
 ### Emeralds from jewelry
 
@@ -105,9 +112,15 @@ An idea for later. The Cube is tagged off the Time Wand for now (`justdirethings
 
 The dipole, quadrupole and octupole layers work (kubejs the_cube_harmonics*.js), but aren't finished.
 
-- A use for Harmonic Noise, which has none.
-- The Cube's recipe (the_cube_recipe.js) is a temporary endgame one around a Black Hole, which keeps it
-  unpriceable in EMC. Replace it once the second Cube has a real place in progression.
+- A use for Harmonic Noise. Only the Harmonic Crown and the second Cube take it, one each.
+
+## Custom batteries
+
+Batteries players design themselves, with three stats:
+
+- **Size:** how much FE it holds. Just A Battery has this already, as levels, up to 1M FE.
+- **Speed:** the most FE/t it moves. Just A Battery has this too, as trace width, up to 1,000 FE/t.
+- **Loss:** the share of the FE moved through it that it wastes. This one is new.
 
 ## A reason for a huge Oritech battery
 

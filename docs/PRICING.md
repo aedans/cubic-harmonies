@@ -62,8 +62,9 @@ The amounts players see are in tooltips; these are where they're set.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
   is 20,480). A Rejuvenation and Filtered Nova Catalyst cycle, about 92,000 FE, gets roughly 60 iron or 5 diamonds
   from ordinary terrain, where a drill gets 1,830 ores for the same FE. With catalysts from turbofuel a cycle is about
-  29,000 FE, or 580 ores' worth of drilling. A drill makes at most one ore a tick, which one
-  Cube through an Enderic Laser just feeds. `config/oritech-common.toml`.
+  29,000 FE, or 580 ores' worth of drilling. At bedrock the same cycle gets about 25 platinum, counted over 256 chunks, so 3,700 FE each
+  or 1,200, against 8,192 to condense one. Platinum has no drill node, to give catalysts that job. A drill makes at most one ore a tick, which one
+  Cube just feeds with batteries. An Enderic Laser loses half, so an ore is 100 FE through one. `config/oritech-common.toml`.
 - Oritech's particle accelerator: 1 FE per point of speed each time a particle passes a motor (`accelerationRFCost`,
   default 10), and each recipe's speed is 9 × the square root of Oritech's, rounded to 10
   (`server_scripts/accelerator_speeds.js`). A craft then costs about 20 × Oritech's speed in FE: 10,000 for a diamond
@@ -191,6 +192,9 @@ The amounts players see are in tooltips; these are where they're set.
 - The Rangefinder Tuner (cube-tweaks): 500 FE/t for 20 minutes, 12M FE a tuning, and it starts over on any tick
   short of FE. Ten times The Cube's rate, so it takes a buffer of about 10.8M FE, about 3 hours of Cube output.
   `cube_tweaks-rangefinder-server.toml`.
+- Energy Pipes (cube-tweaks): free for 2 blocks, then 25% lost for each block, along the shortest path to each machine, so
+  nothing arrives past 5. The Enderic Laser delivers 64 FE of each 128 FE shot, and pays only for what its target had room for.
+  The Atomic Forge gets all of it.
 - Just A Battery: up to 1M FE (1,000 a level, 1,000 levels) and 1,000 FE/t (5 a trace width, 200 widths),
   `config/justabattery.json`. That's 20 times The Cube's rate, but a tenth of a bare Large Energy Storage's 10k FE/t,
   so delivering power fast takes Oritech's storage and its addons. Transfer rates don't limit ProjectFE: it draws a
@@ -222,6 +226,7 @@ resonators split their FE evenly between the blocks beside them that still take 
 | Extended Crafting's Auto Tables | 30 | 10 FE crafting and 5 FE pulling an item in | cube-tweaks |
 | Soul Cages | two waves of their mob | a wave, up to 300 FE at home or 2,400 away | cube-tweaks, following the shard |
 | Uncrafting Table, Precision Uncrafter, Soul Infuser | 200 | 100 FE | cube-tweaks |
+| Oritech's Energy Pipes | none | they pass FE straight on | cube-tweaks |
 | Quartz Pipes, for a whole group | a second of what it last spent, at least 10 | its pipes' work | cube-tweaks |
 | PackagedAuto's Packager and Fluid Package Filler | 2 | a package, 1 FE | `config/packagedauto-server.toml` |
 | PackagedAuto's Unpackager | 18 | 9 packages, 1 FE each | `config/packagedauto-server.toml` |
@@ -245,6 +250,36 @@ Battery Box gives, so they take Oritech's storage or the wait to fill. Other blo
 Augmentation Center (cube-tweaks `MachineOnlyEnergy`), and the Charger only charges items. ProjectFE's blocks hold
 only the pending job's price, and Oritech's Arcane Catalyst turns all its FE into soul capacity each tick. Oritech's
 Capacitor addons still add to any machine's buffer.
+
+## Goals
+
+What each goal costs in FE, everything in it included, and how long that takes with all the FE a player makes by then.
+
+| Goal | FE/t by then | Ordinary factory | Best factory | Condensed |
+|---|---|---|---|---|
+| Advanced Table | 50 | 1.6M, 0.4 h | 0.6M, 0.2 h | 6.6M, 1.8 h |
+| Dipoles | 50 | 1.5M, 0.4 h | 0.3M, 0.1 h | 8.7M, 2.4 h |
+| Elite Table | 150 | 9.0M, 0.8 h | 3.0M, 0.3 h | 47.6M, 4.4 h |
+| Quadrupoles | 150 | 9.1M, 0.8 h | 3.5M, 0.3 h | 56.7M, 5.3 h |
+| Ultimate Table | 500 | 35.4M, 1.0 h | 11.9M, 0.3 h | 306M, 8.5 h |
+| Every harmonic | 500 | 63.8M, 1.8 h | 20.8M, 0.6 h |  |
+| The second Cube | 2,070 | 683M, 4.6 h | 216M, 1.5 h |  |
+
+- The ordinary factory is automated and nothing more: a drill fed by a laser, unherded mobs in front of an unenchanted Dark
+  Matter Sword, water for molten metal, Peltier Elements, and platinum from catalysts made in the Advanced Table.
+- The best one has batteries at its drills, Fortune, herding and enchanted swords, the Foundry and Chiller at home, matter
+  furnaces on plain fuel, Efficiency Addons (taken as half off) and catalysts from turbofuel.
+- Optimizing everything saves about three times the FE, and so does each degree of harmonics. A player can do either to reach
+  the next table in about the same time.
+- At 50 FE/t the best factory would take 0.8 hours for the Elite Table and 3.3 for the Ultimate, so that's where even it needs
+  harmonics. Dipoles come a table before.
+- These hours are only FE. Goo is the slowest part of every table: the Advanced takes about 7 hours of one block face,
+  the Elite 21 and the Ultimate 80, so players build many.
+- Every harmonic includes the Harmonic Crown, whose Octupole Coil is a ninth.
+- Worked out from every recipe on a running server, not played.
+
+`tools/progression` makes this table, and shows what's in any item. When new content makes something cheaper, change what it
+costs the best factory (`factories.ts`), run it again and raise the second Cube. Leave the others alone.
 
 ## Derived EMC values
 
@@ -461,17 +496,12 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 8.1M, the Elite 34.4M and the Ultimate 102M, and The Cube makes
-  3.6M FE an hour, for 1 to 2 FE an EMC. If one is too easy, raise its block a level. Amounts are in `INGREDIENTS.md`.
-
-- **The end follows the same curve.** Eight Octupole Coils and their resonator are about 760M EMC, seven Ultimate Tables, and
-  the second Cube another 1,000M on top. A compression level higher, the coils alone were 6,600M and the Cube 8,100M, about
-  90 Ultimate Tables, more than the rest of the pack together. Harmonics pay for them: 500 FE/t while making the
-  coils and about 2,100 for the Cube. These are worked out from EMC, not played.
+  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 3.3M, the Elite
+  23.8M and the Ultimate 153M. The Cube makes 3.6M FE an hour, and an EMC takes 2 FE. Amounts are in `INGREDIENTS.md`.
 
 - **Sculk is worth an Ender Pearl**, 1,024, since either makes an Enderic Compound. At ProjectE's 16, Tier 4 Goo was 70,000 EMC more
-  than Tier 3. Kills within 8 blocks of a Sculk Catalyst spread it, so any mob farm makes it. The Ultimate Table takes 8
-  Eclipse Alloy blocks, about 10.6M EMC, so building Tier 4 Goo (3.1M past Tier 3) is cheaper than condensing them.
+  than Tier 3. Kills within 8 blocks of a Sculk Catalyst spread it, so any mob farm makes it. The Ultimate Table takes 2
+  level-1 Eclipse Alloy blocks, about 24M EMC, so building Tier 4 Goo (3.1M past Tier 3) is cheaper than condensing them.
 
 - **Parts are priced by hand too.** A cheaper recipe in an Extended Crafting table counts as a machine's when a crafting
   grid makes the same thing (cube-tweaks), so pipes keep their hand price. By hand, a Battery is about 49,000 EMC, a Battery Box

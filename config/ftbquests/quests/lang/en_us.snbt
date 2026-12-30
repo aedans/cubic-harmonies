@@ -2,11 +2,98 @@
 	"chapter.1CBE000000000000.title": "The Cube"
 	"quest.1CBE000000000001.title": "The Cube"
 	"quest.1CBE000000000001.quest_desc": [
-		"An impossible artifact, emanating power from nothing."
+		"An impossible artifact from another world, emanating power from nothing."
+		""
+		"It asks for nothing in return."
+	]
+	"quest.1CBE000000000013.title": "A Generous Gift"
+	"quest.1CBE000000000013.quest_desc": [
+		"The more you build, the more there is to power, and The Cube never runs dry."
+		""
+		"You've mostly stopped wondering where it came from."
+	]
+	"quest.1CBE000000000050.title": "No Way Back"
+	"quest.1CBE000000000050.quest_desc": [
+		"Nothing you own would run for a minute without The Cube."
+		""
+		"Whoever had it before you must have built a place a lot like this one."
+	]
+	"quest.1CBE000000000051.title": "Borrowed Ideas"
+	"quest.1CBE000000000051.quest_desc": [
+		"Nobody on this world could have designed this."
+		""
+		"The plans come to you easily, and you're almost sure they're yours."
+	]
+	"quest.1CBE000000000052.title": "Perfect Harmony"
+	"quest.1CBE000000000052.quest_desc": [
+		"The Cube sings on every harmonic, and you have all the power you could ever need."
+		""
+		"This is a good place to stop."
+		""
+		"It would rather you kept going."
+	]
+	"quest.1CBE000000000053.title": "What It Wanted"
+	"quest.1CBE000000000053.quest_desc": [
+		"Nobody gives power away for nothing."
+		""
+		"The Cube gave you enough to build another one, and it knew you would."
+		""
+		"There are so many worlds without one."
+	]
+	"quest.1CBE000000000037.title": "Dipoles"
+	"quest.1CBE000000000037.quest_desc": [
+		"The Cube gives off more than FE: harmonics, which coils within 8 blocks of it collect."
+		""
+		"Dipole coils work in pairs, on opposite sides of The Cube and at the same distance. One without its pair makes a monopole instead, and one out of line makes harmonic noise and takes a share from the rest."
+		""
+		"A resonator destroys whatever doesn't fit in its buffer, and anything that goes in through the wrong side, so its inputs need to be balanced."
+		""
+		"Look at The Cube, a coil or a resonator to see what it's doing."
+	]
+	"quest.1CBE000000000054.title": "Quadrupoles"
+	"quest.1CBE000000000054.quest_desc": [
+		"Quadrupole coils work in squares, towards the edges of The Cube."
+		""
+		"Some of what their resonator takes is crafted from monopoles, so leave some dipole coils unpaired on purpose."
+	]
+	"quest.1CBE000000000055.title": "Octupoles"
+	"quest.1CBE000000000055.quest_desc": [
+		"Octupole coils work at all eight corners of The Cube."
+		""
+		"Their resonator takes crafted harmonics from both tiers below, so everything has to be balanced again. Five unpaired dipole coils per axis, besides the pair, are enough."
 	]
 	"quest.1CBE000000000002.title": "Easy Obsidian"
 	"quest.1CBE000000000002.quest_desc": [
 		"Making obsidian is easy: just combine a lava bucket and water bucket in a crafting table."
+	]
+	"quest.1CBE000000000010.title": "Nether 2"
+	"quest.1CBE000000000010.quest_desc": [
+		"If the Nether is so great, why isn't there a Nether 2?"
+		""
+		"Now there is."
+		""
+		"Make a nether portal with compressed obsidian."
+		""
+		"Every block is compressed, and travel is 64x faster."
+	]
+	"task.1CBE000000001002.title": "Visit Nether 2"
+	"quest.1CBE000000000034.title": "The Orest"
+	"quest.1CBE000000000034.quest_desc": [
+		"Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore. It can replace every drill you have, but you'll need them to find it."
+		""
+		"A rangefinder tuner finds the nearest one for 500 FE/t over 20 minutes, and starts over on any tick it runs short, so it needs a big battery."
+		""
+		"A tuned rangefinder tells you how far, never which way, and its tooltip keeps the last three readings, so take readings from three places to work out where it is."
+		""
+		"In a nether it reads in that nether's blocks, so the deeper nethers make the trip short."
+		""
+		"Ore leaves drop ore saplings, which grow a tree of the first ore below them, compressed ore included."
+	]
+	"quest.1CBE000000000056.title": "The Nether Orest"
+	"quest.1CBE000000000056.quest_desc": [
+		"The Nether has Nether Orests: huge fungi of nether gold, quartz and ancient debris."
+		""
+		"A nether orest rangefinder tuned in a nether finds the nearest one in that nether, and nether ore saplings grow the same huge fungus of the first ore below them."
 	]
 	"quest.1CBE000000000003.title": "Where are the villagers?"
 	"quest.1CBE000000000003.quest_desc": [
@@ -14,285 +101,67 @@
 		""
 		"Use an explorer's compass to find a village and loot their chests, or use a nature's compass to find a mountain biome."
 	]
-	"quest.1CBE000000000004.title": "I need more inventory space!"
-	"quest.1CBE000000000004.quest_desc": [
-		"The stack size has been reduced to 9 for most items, so get a backpack early."
+	"quest.1CBE000000000028.title": "Energy Condenser"
+	"quest.1CBE000000000028.quest_desc": [
+		"Make this before anything else, and The Cube is yours."
 		""
-		"Backpacks can be placed in world with shift+click for automation."
+		"Give an energy condenser one of an item and it makes more of it out of whatever else you put in."
+		""
+		"That gets you past almost anything you run short of early on, before you have a farm for it."
+		""
+		"It costs 100 FE an item and 1 FE per EMC, so farms win once you need a lot. It takes FE from blocks next to it, so start it right beside The Cube."
+		""
+		"The philosopher's stone takes FE from items in your inventory, but crafting with it is free."
 	]
-	"quest.1CBE000000000005.title": "Stack Upgrades"
-	"quest.1CBE000000000005.quest_desc": [
-		"Stack upgrades multiply how many items each slot of a backpack, chest, barrel or shulker box holds. Chests, barrels and shulker boxes take two stack upgrades, and backpacks take three."
-		""
-		"Past copper, each tier takes an alloy in place of its metal: steel for iron, electrum for gold, adamant for diamond, and duratium for netherite."
-	]
-	"task.1CBE000000000501.title": "Stack Upgrade Tier 1"
-	"quest.1CBE000000000006.title": "Backpack Upgrades"
-	"quest.1CBE000000000006.quest_desc": [
-		"Backpack upgrades work while you wear it."
-		""
-		"The feeding upgrade feeds you, the tool swapper picks the right tool for the block you're mining, the refill upgrade keeps your hotbar stocked, and the pickup upgrade puts what you pick up straight into the backpack."
-		""
-		"The compacting upgrade packs nine items into a block, but only up to compression level 1."
-	]
-	"quest.1CBE000000000007.title": "Where is my XP"
-	"quest.1CBE000000000007.quest_desc": [
-		"XP has been removed."
-		""
-		"This means repairing items must be done with a repair talisman, while enchanting takes enchanted books, an arcane catalyst or a stabilized enchanter."
-	]
-	"quest.1CBE000000000008.title": "Enchanting"
-	"quest.1CBE000000000008.quest_desc": [
-		"Arcane catalysts collect souls from mobs that die near them."
-		""
-		"The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, and higher levels need more catalysts."
-		""
-		"Books craft up to an enchantment's usual highest level, and the enchanter goes past it. A clicker pays for each hit, so a sword that kills in one saves FE: smite for undead, frostbite for the nether's other mobs, downpour for the end's, and rounding for creepers and slimes. Sweeping edge hits up to 5 more mobs beside the one clicked for 25 FE each. Fire aspect can burn bones into coal dust and rotten flesh into solid biofuel. Efficiency saves a breaker FE, and unbreaking saves it on powered tools and armor."
-		""
-		"Craft an enchanted book with gear to put it on. A catalyst can also apply one, raising that enchantment by one level. Past its max level, that uses up the book and many more souls. An unstable catalyst can explode, so stabilize it with an enderic laser first."
-		""
-		"Average raw iron from one iron ore:"
-		"- No enchantment: 1"
-		"- Fortune III: 2.2"
-		"- Fortune V: 3.14"
-		"- Fortune X: 5.58"
-	]
-	"quest.1CBE000000000010.title": "Nether 2"
-	"quest.1CBE000000000010.quest_desc": [
-		"If the Nether is so great, why isn't there a Nether 2? Now there is."
-		""
-		"Make a nether portal with compressed obsidian. Every block is compressed, and travel is 64x faster."
-	]
-	"task.1CBE000000001002.title": "Visit Nether 2"
 	"quest.1CBE000000000011.title": "Compression"
 	"quest.1CBE000000000011.quest_desc": [
 		"Nine blocks of almost anything compress into one, and compressed blocks compress again, up to level 8."
 		""
-		"Level 1 takes a crafting table, and levels 2 to 5 take extended crafting's basic, advanced, elite and ultimate tables. Levels 6 to 8 need the ultimate table and the compressor."
-	]
-	"quest.1CBE000000000013.title": "Bigger Tables"
-	"quest.1CBE000000000013.quest_desc": [
-		"Extended crafting's tables are crafting tables with bigger grids: 3x3 for the basic table, then 5x5, 7x7 and 9x9 for the ultimate table. Each table is crafted in the grid of the one below it."
+		"Level 1 takes a crafting table, and levels 2 to 5 take extended crafting's basic, advanced, elite and ultimate tables."
 		""
-		"A table's recipes only work in a table of that tier, not a bigger one."
+		"Levels 6 to 8 need the ultimate table and the compressor."
 		""
-		"Bigger tables enable further compression and craft the coils that collect The Cube's harmonics."
-	]
-	"quest.1CBE000000000014.title": "Goo"
-	"quest.1CBE000000000014.quest_desc": [
-		"Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw ore."
-		""
-		"Iron blocks on tier 1 goo make ferricore, gold blocks on tier 2 make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy. Tiers past the first are crafted from compressed blocks, so farm their ingredients first."
-		""
-		"Goo dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1, nether wart or blaze powder for tier 2, chorus fruit or ender pearls for tier 3, and sculk for tier 4. A clicker can revive it."
-		""
-		"Sculk spreads when mobs die within 8 blocks of a sculk catalyst, and needs silk touch to pick up."
-	]
-	"quest.1CBE000000000041.title": "Bedrock Extractor"
-	"quest.1CBE000000000041.quest_desc": [
-		"The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out. Place it on the node."
-		""
-		"Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to bring it power and carry the ore back."
-	]
-	"quest.1CBE000000000040.title": "Processing Machines"
-	"quest.1CBE000000000040.quest_desc": [
-		"These machines take bulk materials, so automate goo, tin, zinc and steel before building them."
-		""
-		"The foundry makes alloys from one of each ingredient instead of four. The assembler makes batteries, battery boxes, just dire things' machines and most other parts for a fraction of what crafting takes, and more goo and machines for about a quarter. Neither needs the other, so start with whichever you'll use more."
-		""
-		"The foundry runs twice as fast on an eighth of the FE in deserts, badlands and savannas, and the industrial chiller does in cold biomes. The foundry pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft with a water bucket into one ingot, which an auto table can automate. The industrial chiller quenches it in creosote without losing any, for less FE than the foundry took."
-	]
-	"quest.1CBE000000000015.title": "Just Dire Things Machines"
-	"quest.1CBE000000000015.quest_desc": [
-		"Just dire things' advanced machines do a player's work for FE: breaking, placing or swapping a block costs 50 FE, a click 50 FE, dropping an item 25 FE, and a scan 10 FE."
-		""
-		"Those prices are for the block right in front. Each block farther away costs the same again, so 3 blocks past it a break is 200 FE. One machine with a big area is easy to set up, but machines placed right beside their work use much less FE. A sensor pays for the farthest block it scans."
-		""
-		"The clicker can use items, attack mobs, and feed and breed animals."
-		""
-		"The sensor sends a redstone signal when it sees a block or entity it's set to, which can trigger the others. By hand each takes four blocks of metal. The assembler needs only one ingot."
-	]
-	"quest.1CBE000000000043.title": "Farming"
-	"quest.1CBE000000000043.quest_desc": [
-		"Just dire things' hoes till soil that makes crops grow faster, as long as there's water nearby. Soil from a blazegold hoe or better also harvests and replants crops, without any FE."
-		""
-		"Harvested crops disappear after 2 seconds on the ground, so pick them up quickly. A celestigem hoe with the drop teleport upgrade can be bound to a chest, and soil it tills sends crops there."
-		""
-		"A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.32 FE a tick. On normal farmland it also harvests them, but doesn't replant."
-	]
-	"quest.1CBE000000000016.title": "Tool Abilities"
-	"quest.1CBE000000000016.quest_desc": [
-		"Just dire things' tools have abilities like hammer, ore miner and treefeller, which you turn on from the tool's settings. Tool abilities can be used in JDT machines, and are charged from them."
-		""
-		"On tools that don't hold FE, each block or item costs 2 durability. Tools that hold FE pay FE instead, 50 FE a block for area mining."
-	]
-	"quest.1CBE000000000017.title": "Tin and Zinc"
-	"quest.1CBE000000000017.quest_desc": [
-		"Tin and zinc are byproducts of pulverizing raw gold and raw copper respectively."
-	]
-	"quest.1CBE000000000018.title": "Smelting with FE"
-	"quest.1CBE000000000018.quest_desc": [
-		"Put a peltier element in a furnace's fuel slot to run it on FE."
-		""
-		"Every item costs 200 FE, whatever the furnace's tier, so higher tiers only smelt faster."
-	]
-	"quest.1CBE000000000019.title": "Pipes"
-	"quest.1CBE000000000019.quest_desc": [
-		"Like most things, pipes require FE. FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or The Cube next to it."
-		""
-		"Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes."
-		"Items wait in the pipes until there's room for them, and a copper pipe stops pulling once its line is backed up."
-		"An item with nowhere to go blocks the ones behind it, so keep different items apart or sort them."
-		"Extended crafting's basic table makes eight pipes from what a crafting table makes one from, and an auto table automates it."
-	]
-	"quest.1CBE000000000020.title": "Logistic Pipes"
-	"quest.1CBE000000000020.quest_desc": [
-		"Networked pipes send items only where they're needed, instead of filling everything they lead to."
-		""
-		"They take a lot of silicon. A pulverizer makes four quartz dust from a block of quartz for the FE of one from a loose quartz, so craft quartz into blocks first."
-		""
-		"Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them. Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network."
-		""
-		"Storage pipes turn chests into a storage system, and request pipes let you take items out of it by hand."
-		""
-		"Items with nowhere to go wait where they join the network. Set a storage or routing pipe as the default route to take anything left over."
-		""
-		"Routing, requests and crafts all cost FE from the group's quartz pipes."
-	]
-	"quest.1CBE000000000021.title": "Autocrafting"
-	"quest.1CBE000000000021.quest_desc": [
-		"The crafter has been removed, so autocrafting is done with Extended Crafting's auto tables, which cost FE for every craft. An auto table pulls ingredients from a chest on top of it, once you save the recipe in one of its recipe slots."
-		""
-		"Put a double chest on the table and the recipe pipe beside the table, under the other half of the chest. Send the ingredients up into the chest, and take the result from the table."
-		""
-		"Recipe pipes are expensive by hand, and the assembler makes two from one auto table. Until then, an auto table with active stocking keeps parts in stock without one."
-		""
-		"Requests give up after 10 minutes without a delivery. For slow crafts, or ones with many steps, keep the parts in stock with active stocking pipes instead of crafting everything on demand."
-	]
-	"quest.1CBE000000000042.title": "Packaging"
-	"quest.1CBE000000000042.quest_desc": [
-		"A packager bundles all the ingredients of one craft into a package. An unpackager takes packages and puts their contents into the machine next to it, one whole craft at a time."
-		""
-		"Both read their recipes from a package recipe holder, which you write in the package recipe encoder. In blocking mode, an unpackager waits until the machine is empty before sending the next craft."
-		""
-		"Packing and unpacking cost 1 FE a package each. Pipes charge for every stack inside a package."
-	]
-	"quest.1CBE000000000022.title": "Long-distance Pipes"
-	"quest.1CBE000000000022.quest_desc": [
-		"Pipes cost FE for every block an item moves. For moving lots of items long distances, it's significantly more efficient to use rails."
-		""
-		"You can put sophisticated storage containers in a minecart."
-		""
-		"Extended crafting's basic table makes rails, and an auto table automates it."
-	]
-	"quest.1CBE000000000023.title": "Batteries"
-	"quest.1CBE000000000023.quest_desc": [
-		"The only way to carry FE around is with batteries."
-		""
-		"Use a battery box next to The Cube to charge it, or a battery box next to a machine to power it. Battery boxes don't share charge with each other, so to move FE, move the batteries. Both are expensive by hand, and the assembler makes them for about an eighth as much."
-		""
-		"Machines hold only a couple of ticks of FE, far less than they used to, so one stops as soon as nothing feeds it. A battery box next to it keeps it running at full speed."
-		""
-		"Put two battery boxes on a machine and one drains while the other waits, as long as one battery's FE/t covers the machine by itself."
-		""
-		"A battery box splits its FE evenly between the machines next to it. Right-click it to choose which sides get FE first, or last, and to set the most FE/t it gives."
-		""
-		"With a limit on its FE/t, a battery box keeps a machine going on a little: the machine saves up and works in bursts. A transmutation table pays all at once, so on a box with a limit it can't buy anything that costs more than that."
-		""
-		"Battery boxes only take batteries. To charge anything else that holds FE, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory, or put the item in oritech's charger with a battery box next to it."
-	]
-	"quest.1CBE000000000024.title": "Charge Labels"
-	"quest.1CBE000000000024.quest_desc": [
-		"Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries."
-	]
-	"quest.1CBE000000000044.title": "Redstone Control"
-	"quest.1CBE000000000044.quest_desc": [
-		"A redstone signal stops a battery box giving FE, but it still charges. A comparator reads how charged it is."
-		""
-		"A stock sensor pipe gives a signal when there's enough of an item in its network, or in the container it faces. Put one next to the battery box powering an energy condenser to stop it once you have enough. A comparator reads how close it is to that amount."
-		""
-		"Counting costs no FE, and works without any for a container. A network without FE keeps the total it had, so don't let its sensor switch off the battery box powering it."
-		""
-		"A redstone signal stops stocking, provider, matching and storage pipes too, and lights red bands on them. When FE runs low, stop the stocking pipes filling machines with full batteries, so they go where they matter. A stopped provider pipe keeps its container in reserve. A stock sensor pipe doesn't stop the pipes right next to it."
-		""
-		"Analog redstone gates compare and remember signal strengths, so a battery box's charge can decide what runs. Set an analog lever to a charge level, and a comparator can stop one battery box while another is at or below it. An analog cell can hold that signal until the charge reaches a higher level, so nothing flickers."
-	]
-	"quest.1CBE000000000025.title": "Enderic Laser"
-	"quest.1CBE000000000025.quest_desc": [
-		"An enderic laser beams FE into the one block it's aimed at, so a machine can run far from The Cube."
-		""
-		"Aimed at anything else, it breaks the block, which costs more FE the harder the block is. An amethyst cluster costs 1,254 FE, and turns into fluxite."
-		""
-		"It grows budding amethyst instead of breaking it: about 2,560 FE a cluster, with every side open. Budding amethyst breaks without dropping, so place it where it'll stay."
-	]
-	"quest.1CBE000000000026.title": "Building Gadgets"
-	"quest.1CBE000000000026.quest_desc": [
-		"Gadgets build, swap, paste or destroy many blocks at once, for 50 FE a block. Copying is free, and cutting is charged when you paste."
-		""
-		"Charge them in oritech's charger."
-	]
-	"quest.1CBE000000000038.title": "Flight"
-	"quest.1CBE000000000038.quest_desc": [
-		"The jetpack burns 5 FE a tick while thrusting and holds 10,000 FE, about 100 seconds of flight. Carry batteries to keep it charged: sneak and right-click with a battery to choose how it charges the FE items in your inventory."
-		""
-		"Creative flight comes later: an eclipse alloy chestplate with the flight upgrade costs 10 FE a tick, and swiftwolf's rending gale costs 5 EMC a tick."
-	]
-	"quest.1CBE000000000027.title": "Soul Shards"
-	"quest.1CBE000000000027.quest_desc": [
-		"Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls."
-		""
-		"A soul infuser turns a mob's drops into souls for FE instead, like rotten flesh into zombies, and they bind a blank shard to it. Each tier takes more FE and many more drops, so the cage you have farms the next one. Shards of one mob craft together from tier 2 up, which fills one for less."
-		""
-		"A filled shard in a soul cage spawns that mob for 50 FE each in its home dimension. Anywhere else a mob costs 400 FE and the cage is half as fast. Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo. A clicker pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so give it a sword that kills in few hits. Smite II on an iron one kills zombies in two, and a dark matter sword kills most mobs in two and never wears out."
-		""
-		"An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can herd them to the clicker where water can't, like in the Nether or with endermen. Put it behind a wall, since its light can stop mobs spawning."
-	]
-	"task.1CBE000000002704.title": "Soul Stealer Book"
-	"quest.1CBE000000000045.title": "Mob Gear"
-	"quest.1CBE000000000045.quest_desc": [
-		"Overworld mobs wear and carry gear, and drop some of it worn when you or a clicker kill them. Worn gear gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of."
-		""
-		"Each repair talisman in an alchemical chest mends everything in it by 1 durability a second, for free. An advanced copper pipe can pull all but what's in its filter, so it can leave the talismans and damaged gear behind."
-		""
-		"Processing gear is optional: gates only ever take plain drops."
-	]
-	"quest.1CBE000000000046.title": "Uncrafting"
-	"quest.1CBE000000000046.quest_desc": [
-		"Nether mobs drop jewelry, each mob with metals and gems of its own. Deeper nethers drop more of it, and add better metals. Piglins' has amethyst, so an enderic laser doesn't need a geode."
-		""
-		"An uncrafting table takes any piece apart for 20,000 FE, so only some are worth it. A precision uncrafter takes 5,000."
-		""
-		"Material, pattern and quality labels sort jewelry in pipe filters. Hold a piece in your other hand and use the label to set it."
-	]
-	"quest.1CBE000000000047.title": "Sixteen Colors"
-	"quest.1CBE000000000047.quest_desc": [
-		"Endermen drop ender pearls and shulkers drop shulker boxes in 16 colors. One of each color makes about four times what they're worth alone."
-		""
-		"How often each color drops is different in every world. The assembler turns any two into one of a color you choose."
-	]
-	"quest.1CBE000000000028.title": "ProjectFE"
-	"quest.1CBE000000000028.quest_desc": [
-		"ProjectE has been modified to use FE for most things that consume or produce EMC."
-		""
-		"Blocks like the Energy Condenser take FE from blocks next to it. Items like the philosopher's stone take FE from items in your inventory. Crafting with the philosopher's stone doesn't take any FE."
-	]
-	"quest.1CBE000000000039.title": "Energy Mass Constant"
-	"quest.1CBE000000000039.quest_desc": [
-		"EMC loops are easy but inefficient: take some items, process them into something worth more, turn that into EMC, and turn the EMC back into the original items. You pay FE both ways: 100 FE per item plus 1 FE per EMC, when selling the processed items and again when making the originals. Pricier items spread out the 100 FE flat fee, but the per-EMC fee means a loop that doubles value makes at most 1 EMC per 3 FE."
-		""
-		"Energy collectors cost more to set up but generate EMC for free, so you only pay FE when you spend it."
-	]
-	"quest.1CBE000000000029.title": "Dark and Red Matter"
-	"quest.1CBE000000000029.quest_desc": [
-		"Dark matter is made from diamonds and compressed coal blocks. Red matter is made from dark matter and level 2 compressed alchemical coal blocks, which take extended crafting's basic table."
-		""
-		"Oritech's foundry makes either from one of each ingredient instead of two, and the particle accelerator makes two from one of each, for a lot of FE."
+		"A recipe only works in a table of its own tier, not a bigger one."
 	]
 	"quest.1CBE000000000030.title": "Item magnet"
 	"quest.1CBE000000000030.quest_desc": [
 		"The black hole band is the only item magnet."
 		""
 		"Put it in an alchemical chest and the chest pulls in items around it, or on a dark matter pedestal to collect items into a chest next to it."
+	]
+	"quest.1CBE000000000039.title": "Energy Mass Constant"
+	"quest.1CBE000000000039.quest_desc": [
+		"EMC loops are easy but inefficient: take some items, process them into something worth more, turn that into EMC, and turn the EMC back into the original items."
+		""
+		"You pay FE both ways: 100 FE per item plus 1 FE per EMC, when selling the processed items and again when making the originals."
+		""
+		"Pricier items spread out the 100 FE flat fee, but the per-EMC fee means a loop that doubles value makes at most 1 EMC per 3 FE."
+		""
+		"Energy collectors cost more to set up but generate EMC for free, so you only pay FE when you spend it."
+	]
+	"quest.1CBE000000000032.title": "Nova Catalyst"
+	"quest.1CBE000000000032.quest_desc": [
+		"A nova catalyst blows up everything around it and drops it all in one pile."
+		""
+		"Craft one with sample blocks to filter to only those blocks."
+	]
+	"quest.1CBE000000000033.title": "Rejuvenation Catalyst"
+	"quest.1CBE000000000033.quest_desc": [
+		"A rejuvenation catalyst regrows the world around it, including ores."
+		""
+		"Platinum has no resource node to drill, so catalysts are the best way to it. Its ore is most common at bedrock."
+		""
+		"Craft it with sample blocks to filter to only those blocks."
+		""
+		"Structures are not regenerated."
+	]
+	"quest.1CBE000000000029.title": "Dark and Red Matter"
+	"quest.1CBE000000000029.quest_desc": [
+		"Dark matter is made from diamonds and compressed coal blocks."
+		""
+		"Red matter is made from dark matter and level 2 compressed alchemical coal blocks, which take extended crafting's basic table."
+		""
+		"Oritech's foundry makes either from one of each ingredient instead of two, and the particle accelerator makes two from one of each, for a lot of FE."
 	]
 	"quest.1CBE000000000031.title": "Matter Furnaces"
 	"quest.1CBE000000000031.quest_desc": [
@@ -306,40 +175,442 @@
 		""
 		"It takes FE from items in your inventory, all at once: 100 FE per item plus 1 FE per EMC, both ways."
 	]
-	"quest.1CBE000000000032.title": "Nova Catalyst"
-	"quest.1CBE000000000032.quest_desc": [
-		"A nova catalyst blows up everything around it and drops it all in one pile."
+	"quest.1CBE000000000014.title": "Goo"
+	"quest.1CBE000000000014.quest_desc": [
+		"Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw ore. Iron blocks on tier 1 goo make ferricore."
 		""
-		"Craft one with sample blocks to filter to only those blocks."
+		"It dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1."
+		""
+		"A clicker can revive it."
 	]
-	"quest.1CBE000000000033.title": "Rejuvenation Catalyst"
-	"quest.1CBE000000000033.quest_desc": [
-		"A rejuvenation catalyst regrows the world around it, including ores. Structures are not regenerated."
+	"quest.1CBE000000000016.title": "Tool Abilities"
+	"quest.1CBE000000000016.quest_desc": [
+		"Just dire things' tools have abilities like hammer, ore miner and treefeller, which you turn on from the tool's settings."
 		""
-		"Craft it with sample blocks to filter to only those blocks."
+		"Tool abilities can be used in JDT machines, and are charged from them."
+		""
+		"On tools that don't hold FE, each block or item costs 2 durability."
+		""
+		"Tools that hold FE pay FE instead, 50 FE a block for area mining."
 	]
-	"quest.1CBE000000000034.title": "The Orest"
-	"quest.1CBE000000000034.quest_desc": [
-		"Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore."
+	"quest.1CBE000000000015.title": "Just Dire Things Machines"
+	"quest.1CBE000000000015.quest_desc": [
+		"Just dire things' advanced machines do a player's work for FE: breaking, placing or swapping a block costs 50 FE, a click 50 FE, and dropping an item 25 FE."
 		""
-		"A rangefinder tuner finds the nearest one for 500 FE/t over 20 minutes, and starts over on any tick it runs short, so it needs a big battery."
+		"Those prices are for the block right in front. Each block farther away costs the same again, so 3 blocks past it a break is 200 FE."
 		""
-		"A tuned rangefinder tells you how far, never which way, and its tooltip keeps the last three readings, so take readings from three places to work out where it is. In a nether it reads in that nether's blocks, so the deeper nethers make the trip short."
+		"One machine with a big area is easy to set up, but machines placed right beside their work use much less FE."
 		""
-		"Ore leaves drop ore saplings, which grow a tree of the first ore below them, compressed ore included."
-		""
-		"The Nether has Nether Orests: huge fungi of nether gold, quartz and ancient debris. A nether orest rangefinder tuned in a nether finds the nearest one in that nether, and nether ore saplings grow the same huge fungus of the first ore below them."
+		"The clicker can use items, attack mobs, and feed and breed animals."
 	]
-	"quest.1CBE000000000037.title": "Harmonics"
-	"quest.1CBE000000000037.quest_desc": [
-		"The Cube gives off more than FE: harmonics, which coils within 8 blocks of it collect."
+	"quest.1CBE000000000057.title": "Sensors"
+	"quest.1CBE000000000057.quest_desc": [
+		"The sensor sends a redstone signal when it sees a block or entity it's set to, so other machines only work when there's something to do."
 		""
-		"Coils only work in full sets at the same distance from The Cube: dipole coils in pairs on opposite sides of an axis, quadrupole coils in squares towards its edges, and octupole coils at all eight corners. A coil missing part of its set makes a monopole or harmonic noise instead, and a coil in no set makes noise and takes a share from the rest."
+		"A scan costs 10 FE, for the farthest block it looks at."
+	]
+	"quest.1CBE000000000058.title": "Better Goo"
+	"quest.1CBE000000000058.quest_desc": [
+		"Gold blocks on tier 2 goo make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy."
 		""
-		"Look at The Cube, a coil or a resonator to see what it's doing."
+		"Tier 2 is revived with nether wart or blaze powder, tier 3 with chorus fruit or ender pearls, and tier 4 with sculk."
+	]
+	"quest.1CBE000000000043.title": "Farming"
+	"quest.1CBE000000000043.quest_desc": [
+		"Just dire things' hoes till soil that makes crops grow faster, as long as there's water nearby."
 		""
-		"Each tier crafts some of its inputs from the tiers below, so feeding the higher ones means leaving dipole coils unpaired on purpose. Dipoles alone make 100 FE/t, quadrupoles bring the total to 500 FE/t, and octupoles to about 2,000 FE/t, with five unpaired dipole coils per axis besides the pair."
+		"Soil from a blazegold hoe or better also harvests and replants crops, without any FE."
 		""
-		"Resonators destroy whatever doesn't fit in their buffers, so their inputs need to be balanced. They also destroy harmonics they don't use, and any that go in through the wrong side."
+		"Harvested crops disappear after 2 seconds on the ground, so pick them up quickly."
+	]
+	"quest.1CBE000000000059.title": "Straight to the Chest"
+	"quest.1CBE000000000059.quest_desc": [
+		"A celestigem hoe with the drop teleport upgrade can be bound to a chest, and soil it tills sends crops there."
+	]
+	"quest.1CBE000000000060.title": "Harvest Goddess"
+	"quest.1CBE000000000060.quest_desc": [
+		"A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.32 FE a tick."
+		""
+		"On normal farmland it also harvests them, but doesn't replant."
+	]
+	"quest.1CBE000000000027.title": "Soul Shards"
+	"quest.1CBE000000000027.quest_desc": [
+		"Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls."
+		""
+		"A filled shard in a soul cage spawns that mob for 50 FE in its home dimension. Anywhere else it costs 400 FE, and the cage is half as fast."
+		""
+		"Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo."
+	]
+	"task.1CBE000000002704.title": "Enchanted Book - Soul Stealer"
+	"quest.1CBE000000000062.title": "Soul Infuser"
+	"quest.1CBE000000000062.quest_desc": [
+		"A soul infuser turns a mob's drops into souls for FE, like rotten flesh into zombies, and they bind a blank shard to it."
+		""
+		"Each tier takes more FE and many more drops, so the cage you have farms the next one."
+		""
+		"Shards of one mob craft together from tier 2 up, which fills one for less."
+	]
+	"quest.1CBE000000000063.title": "Automatic Slaughter"
+	"quest.1CBE000000000063.quest_desc": [
+		"A clicker with a sword kills mobs, and what they drop counts as if you killed them."
+		""
+		"It pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so use a sword that kills in few hits."
+		""
+		"A dark matter sword kills most mobs in two and never wears out."
+	]
+	"task.1CBE000000006301.title": "Kill mobs with a clicker"
+	"quest.1CBE000000000064.title": "Herding"
+	"quest.1CBE000000000064.quest_desc": [
+		"Mobs right in front of a clicker are the cheapest to hit."
+		""
+		"An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can move them where water can't, like in the Nether or with endermen."
+		""
+		"Put it behind a wall, since its light can stop mobs spawning."
+	]
+	"quest.1CBE000000000065.title": "Sculk"
+	"quest.1CBE000000000065.quest_desc": [
+		"Sculk spreads when mobs die within 8 blocks of a sculk catalyst, so any mob farm can grow it."
+		""
+		"It needs silk touch to pick up."
+	]
+	"quest.1CBE000000000045.title": "Mob Gear"
+	"quest.1CBE000000000045.quest_desc": [
+		"Overworld mobs wear and carry gear, and drop some of it worn when you or a clicker kill them."
+		""
+		"Worn gear gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of."
+		""
+		"Each repair talisman in an alchemical chest mends everything in it by 1 durability a second, for free."
+		""
+		"An advanced copper pipe can pull all but what's in its filter, so it can leave the talismans and damaged gear behind."
+		""
+		"Processing gear is optional: gates only ever take plain drops."
+	]
+	"quest.1CBE000000000046.title": "Uncrafting"
+	"quest.1CBE000000000046.quest_desc": [
+		"Nether mobs drop jewelry, each mob with metals and gems of its own."
+		""
+		"Deeper nethers drop more of it, and add better metals."
+		""
+		"Piglins' has amethyst, so an enderic laser doesn't need a geode."
+		""
+		"An uncrafting table takes any piece apart for 20,000 FE, so only some are worth it."
+		""
+		"A precision uncrafter takes 5,000."
+		""
+		"Material, pattern and quality labels sort jewelry in pipe filters."
+		""
+		"Hold a piece in your other hand and use the label to set it."
+	]
+	"quest.1CBE000000000047.title": "Sixteen Colors"
+	"quest.1CBE000000000047.quest_desc": [
+		"Endermen drop ender pearls and shulkers drop shulker boxes in 16 colors."
+		""
+		"One of each color makes about four times what they're worth alone."
+		""
+		"How often each color drops is different in every world."
+		""
+		"The assembler turns any two into one of a color you choose."
+	]
+	"quest.1CBE000000000007.title": "Where is my XP"
+	"quest.1CBE000000000007.quest_desc": [
+		"XP has been removed."
+		""
+		"This means repairing items must be done with a repair talisman, while enchanting takes enchanted books, an arcane catalyst or a stabilized enchanter."
+	]
+	"quest.1CBE000000000067.title": "Enchanting"
+	"quest.1CBE000000000067.quest_desc": [
+		"Craft an enchanted book with gear to put it on."
+		""
+		"Books craft up to an enchantment's usual highest level."
+	]
+	"quest.1CBE000000000008.title": "Past the Limit"
+	"quest.1CBE000000000008.quest_desc": [
+		"Arcane catalysts collect souls from mobs that die near them."
+		""
+		"The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, with no highest level. Higher levels need more catalysts."
+		""
+		"A catalyst can also apply a book by itself, raising that enchantment by one level. Past its max level, that uses up the book and many more souls."
+		""
+		"An unstable catalyst can explode, so stabilize it with an enderic laser first."
+	]
+	"quest.1CBE000000000068.title": "Fortune"
+	"quest.1CBE000000000068.quest_desc": [
+		"A breaker uses its tool's enchantments."
+		""
+		"Average raw iron from one iron ore:"
+		"- No enchantment: 1"
+		"- Fortune III: 2.2"
+		"- Fortune V: 3.14"
+		"- Fortune X: 5.58"
+	]
+	"task.1CBE000000006801.title": "Enchanted Book - Fortune"
+	"quest.1CBE000000000069.title": "Quick Work"
+	"quest.1CBE000000000069.quest_desc": [
+		"A breaker pays for how long a block takes, so efficiency saves FE."
+		""
+		"Powered tools and armor pay FE for wear, and unbreaking saves that, in a machine or in your hands."
+	]
+	"task.1CBE000000006901.title": "Enchanted Book - Efficiency"
+	"task.1CBE000000006902.title": "Enchanted Book - Unbreaking"
+	"quest.1CBE000000000070.title": "The Right Sword"
+	"quest.1CBE000000000070.quest_desc": [
+		"Every hit costs FE, so a sword that kills in one saves half of them."
+		""
+		"Smite is for undead, bane of arthropods for spiders, frostbite for blazes, striders and magma cubes, downpour for endermen, and rounding for creepers and slimes."
+		""
+		"On a dark matter sword, level III kills most mobs in one hit."
+		""
+		"Only one of these fits on a sword, so each farm wants its own."
+	]
+	"task.1CBE000000007001.title": "Smite, Bane of Arthropods, Frostbite, Downpour or Rounding"
+	"quest.1CBE000000000071.title": "Looting"
+	"quest.1CBE000000000071.quest_desc": [
+		"More drops from each kill cost no more FE."
+	]
+	"task.1CBE000000007101.title": "Enchanted Book - Looting"
+	"quest.1CBE000000000072.title": "Well Done"
+	"quest.1CBE000000000072.quest_desc": [
+		"Fire aspect does a machine's job on the kill."
+		""
+		"Meat drops cooked, bones can burn into coal dust, and rotten flesh into solid biofuel."
+	]
+	"task.1CBE000000007201.title": "Enchanted Book - Fire Aspect"
+	"quest.1CBE000000000073.title": "A Clean Sweep"
+	"quest.1CBE000000000073.quest_desc": [
+		"Sweeping edge hits up to 5 more mobs beside the one clicked, for 25 FE each instead of 50."
+		""
+		"The closer together they stand, the more it saves."
+	]
+	"task.1CBE000000007301.title": "Enchanted Book - Sweeping Edge"
+	"quest.1CBE000000000049.title": "Energy Pipes"
+	"quest.1CBE000000000049.quest_desc": [
+		"Energy pipes carry FE from The Cube or a battery box to the machines around it, and split it evenly between them."
+		""
+		"The first 2 blocks are free. Each one after that loses 25% of the FE, so 5 blocks is as far as it goes."
+		""
+		"They only power machines, and never charge a battery box."
+	]
+	"quest.1CBE000000000025.title": "Enderic Laser"
+	"quest.1CBE000000000025.quest_desc": [
+		"An enderic laser beams FE into the one block it's aimed at, up to 128 blocks away, so a machine can run far from The Cube."
+		""
+		"Only half the FE arrives. Aim it at a battery box to power several machines, and once you can move batteries there instead, the same FE does twice as much."
+		""
+		"Aimed at anything else, it breaks the block, which costs more FE the harder the block is."
+	]
+	"quest.1CBE000000000074.title": "Growing Amethyst"
+	"quest.1CBE000000000074.quest_desc": [
+		"An enderic laser grows budding amethyst instead of breaking it: about 2,560 FE a cluster, with every side open."
+		""
+		"Aimed at a cluster, it breaks it into fluxite for 1,254 FE."
+		""
+		"Budding amethyst breaks without dropping, so place it where it'll stay."
+	]
+	"quest.1CBE000000000017.title": "Tin and Zinc"
+	"quest.1CBE000000000017.quest_desc": [
+		"Tin and zinc are byproducts of pulverizing raw gold and raw copper respectively."
+	]
+	"quest.1CBE000000000041.title": "Bedrock Extractor"
+	"quest.1CBE000000000041.quest_desc": [
+		"The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out. There's one for every ore but platinum."
+		""
+		"Place it on the node."
+		""
+		"Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to bring it power and carry the ore back. An enderic laser is the easy way, for 100 FE an ore."
+	]
+	"quest.1CBE000000000075.title": "Centrifuge"
+	"quest.1CBE000000000075.quest_desc": [
+		"The centrifuge makes carbon fibre and plastic, and with a fluid addon it works with fluids too."
+	]
+	"quest.1CBE000000000040.title": "Foundry"
+	"quest.1CBE000000000040.quest_desc": [
+		"The foundry makes alloys from one of each ingredient instead of four."
+		""
+		"It pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft with a water bucket into one ingot, which an auto table can automate."
+		""
+		"It runs twice as fast on an eighth of the FE in deserts, badlands and savannas."
+	]
+	"quest.1CBE000000000076.title": "Assembler"
+	"quest.1CBE000000000076.quest_desc": [
+		"The assembler makes batteries, battery boxes and most other parts for a fraction of what crafting takes, and more goo and machines for about a quarter."
+	]
+	"quest.1CBE000000000077.title": "Quenching"
+	"quest.1CBE000000000077.quest_desc": [
+		"The industrial chiller quenches molten metal in creosote without losing any, for less FE than the foundry took."
+		""
+		"It runs twice as fast on an eighth of the FE in cold biomes."
+	]
+	"quest.1CBE000000000023.title": "Batteries"
+	"quest.1CBE000000000023.quest_desc": [
+		"Energy pipes and enderic lasers can carry FE, but both lose some. Batteries don't."
+		""
+		"Use a battery box next to The Cube to charge a battery, or next to a machine to power it."
+		""
+		"Battery boxes don't share charge with each other, so to move FE, move the batteries."
+		""
+		"Machines hold only a couple of ticks of FE. Put two battery boxes on one and it never stops: one drains while the other waits."
+		""
+		"Both are expensive by hand, and the assembler makes them for about an eighth as much."
+	]
+	"quest.1CBE000000000081.title": "Portable Power"
+	"quest.1CBE000000000081.quest_desc": [
+		"Battery boxes only take batteries."
+		""
+		"To charge anything else, carry a charged battery and sneak and right-click with it to choose how it charges the items in your inventory."
+		""
+		"Or put the item in oritech's charger with a battery box next to it."
+	]
+	"quest.1CBE000000000038.title": "Flight"
+	"quest.1CBE000000000038.quest_desc": [
+		"The jetpack burns 5 FE a tick while thrusting and holds 10,000 FE, about 100 seconds of flight."
+		""
+		"Carry batteries to keep it charged: sneak and right-click with a battery to choose how it charges the FE items in your inventory."
+		""
+		"Creative flight comes later: an eclipse alloy chestplate with the flight upgrade costs 10 FE a tick, and swiftwolf's rending gale costs 5 EMC a tick."
+	]
+	"quest.1CBE000000000026.title": "Building Gadgets"
+	"quest.1CBE000000000026.quest_desc": [
+		"Gadgets build, swap, paste or destroy many blocks at once, for 50 FE a block."
+		""
+		"Copying is free, and cutting is charged when you paste."
+		""
+		"Charge them in oritech's charger."
+	]
+	"quest.1CBE000000000024.title": "Charge Labels"
+	"quest.1CBE000000000024.quest_desc": [
+		"Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries."
+	]
+	"quest.1CBE000000000082.title": "Redstone Control"
+	"quest.1CBE000000000082.quest_desc": [
+		"A redstone signal stops a battery box giving FE, but it still charges. A comparator reads how charged it is."
+		""
+		"Right-click a box to choose which sides get FE first, or last, and to set the most FE/t it gives."
+		""
+		"With a limit, a machine saves up and works in bursts. A transmutation table pays all at once, so it can't buy anything that costs more than the limit."
+	]
+	"quest.1CBE000000000044.title": "Enough Is Enough"
+	"quest.1CBE000000000044.quest_desc": [
+		"A stock sensor pipe gives a signal when there's enough of an item in its network, or in the container it faces."
+		""
+		"Put one next to the battery box powering an energy condenser to stop it once you have enough. A comparator reads how close it is to that amount."
+		""
+		"Counting costs no FE, and works without any for a container. A network without FE keeps the total it had, so don't let its sensor switch off the battery box powering it."
+		""
+		"A signal also stops stocking, provider, matching and storage pipes, and lights red bands on them. When FE runs low, stop the ones filling machines that can wait."
+	]
+	"quest.1CBE000000000084.title": "Analog Logic"
+	"quest.1CBE000000000084.quest_desc": [
+		"Analog redstone gates compare and remember signal strengths, so a battery box's charge can decide what runs."
+		""
+		"Set an analog lever to a charge level, and a comparator can stop one battery box while another is at or below it."
+		""
+		"An analog cell can hold that signal until the charge reaches a higher level, so nothing flickers."
+	]
+	"quest.1CBE000000000018.title": "Smelting with FE"
+	"quest.1CBE000000000018.quest_desc": [
+		"Put a peltier element in a furnace's fuel slot to run it on FE."
+		""
+		"Every item costs 200 FE, whatever the furnace's tier, so higher tiers only smelt faster."
+	]
+	"quest.1CBE000000000004.title": "I need more inventory space!"
+	"quest.1CBE000000000004.quest_desc": [
+		"The stack size has been reduced to 9 for most items, so get a backpack early."
+		""
+		"Backpacks can be placed in world with shift+click for automation."
+	]
+	"quest.1CBE000000000005.title": "Stack Upgrades"
+	"quest.1CBE000000000005.quest_desc": [
+		"Stack upgrades multiply how many items each slot of a backpack, chest, barrel or shulker box holds."
+		""
+		"Chests, barrels and shulker boxes take two stack upgrades, and backpacks take three."
+		""
+		"Past copper, each tier takes an alloy in place of its metal: steel for iron, electrum for gold, adamant for diamond, and duratium for netherite."
+	]
+	"task.1CBE000000000501.title": "Stack Upgrade Tier 1"
+	"quest.1CBE000000000006.title": "Backpack Upgrades"
+	"quest.1CBE000000000006.quest_desc": [
+		"Backpack upgrades work while you wear it."
+		""
+		"The feeding upgrade feeds you, the tool swapper picks the right tool for the block you're mining, the refill upgrade keeps your hotbar stocked, and the pickup upgrade puts what you pick up straight into the backpack."
+		""
+		"The compacting upgrade packs nine items into a block, but only up to compression level 1."
+	]
+	"quest.1CBE000000000019.title": "Pipes"
+	"quest.1CBE000000000019.quest_desc": [
+		"Like most things, pipes require FE."
+		""
+		"FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or The Cube next to it."
+		""
+		"Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes."
+		""
+		"Items wait in the pipes until there's room for them. One with nowhere to go blocks the ones behind it, so keep different items apart or sort them."
+	]
+	"quest.1CBE000000000022.title": "Long-distance Pipes"
+	"quest.1CBE000000000022.quest_desc": [
+		"Pipes cost FE for every block an item moves."
+		""
+		"For moving lots of items long distances, it's significantly more efficient to use rails."
+		""
+		"You can put sophisticated storage containers in a minecart."
+		""
+		"Extended crafting's basic table makes rails, and an auto table automates it."
+	]
+	"quest.1CBE000000000087.title": "Silicon"
+	"quest.1CBE000000000087.quest_desc": [
+		"A pulverizer makes four quartz dust from a block of quartz for the FE of one from a loose quartz, so craft quartz into blocks first."
+		""
+		"Networked pipes take a lot of it."
+	]
+	"quest.1CBE000000000088.title": "Auto Tables"
+	"quest.1CBE000000000088.quest_desc": [
+		"The crafter has been removed, so extended crafting's auto tables craft for you, and cost FE for every craft."
+		""
+		"An auto table pulls ingredients from a chest on top of it, once you save the recipe in one of its recipe slots."
+		""
+		"Start with pipes: a basic table makes eight from what a crafting table makes one from."
+		""
+		"With active stocking pipes to fill the chest, one table keeps a part in stock."
+	]
+	"quest.1CBE000000000020.title": "Logistic Pipes"
+	"quest.1CBE000000000020.quest_desc": [
+		"Networked pipes send items only where they're needed, instead of filling everything they lead to."
+		""
+		"Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them."
+		""
+		"Set the items to keep stocked in the stocking pipe, and check active stocking to have it pull them from the network."
+		""
+		"Routing, requests and crafts all cost FE from the group's quartz pipes."
+	]
+	"quest.1CBE000000000089.title": "Pipe Storage"
+	"quest.1CBE000000000089.quest_desc": [
+		"Storage pipes turn chests into a storage system, and request pipes let you take items out of it by hand."
+		""
+		"Items with nowhere to go wait where they join the network. Set a storage or routing pipe as the default route to take anything left over."
+	]
+	"quest.1CBE000000000021.title": "Autocrafting"
+	"quest.1CBE000000000021.quest_desc": [
+		"A recipe pipe has a table craft what the network asks for."
+		""
+		"Put a double chest on the table and the recipe pipe beside the table, under the other half of the chest."
+		""
+		"Send the ingredients up into the chest, and take the result from the table."
+		""
+		"Recipe pipes are expensive by hand, and the assembler makes two from one auto table."
+		""
+		"Requests give up after 10 minutes without a delivery. For slow crafts, or ones with many steps, keep the parts in stock instead of crafting everything on demand."
+	]
+	"quest.1CBE000000000042.title": "Packaging"
+	"quest.1CBE000000000042.quest_desc": [
+		"A packager bundles all the ingredients of one craft into a package."
+		""
+		"An unpackager takes packages and puts their contents into the machine next to it, one whole craft at a time."
+		""
+		"Both read their recipes from a package recipe holder, which you write in the package recipe encoder."
+		""
+		"In blocking mode, an unpackager waits until the machine is empty before sending the next craft."
+		""
+		"Packing and unpacking cost 1 FE a package each."
+		""
+		"Pipes charge for every stack inside a package."
 	]
 }

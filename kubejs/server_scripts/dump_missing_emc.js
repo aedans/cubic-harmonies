@@ -10,7 +10,7 @@ const ItemRegistry = Java.loadClass('net.minecraft.core.registries.BuiltInRegist
 // be made. Condensing the End's colors would skip balancing them (end_colors.js). Potions and packages are
 // worth what's in them, and these are the empty ones.
 const isUnpricedOnPurpose = id => id === global.theCube.id || id === global.cubeHarmonics.noiseId
-  || id === global.cubeHarmonics.octupoles.resonator.id || /^kubejs:.*_(monopole|dipole|quadrupole|octupole)$/.test(id)
+  || id === global.harmonicCrown.id || id === global.cubeHarmonics.octupoles.resonator.id || /^kubejs:.*_(monopole|dipole|quadrupole|octupole)$/.test(id)
   || /^minecraft:(potion|splash_potion|lingering_potion|tipped_arrow)$/.test(id)
   || id === 'oritech:black_hole_block'
   || /^kubejs:\w+_ender_pearl$/.test(id) || /^minecraft:\w+_shulker_box$/.test(id)

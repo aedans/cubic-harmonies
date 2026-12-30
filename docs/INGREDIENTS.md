@@ -15,6 +15,7 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | --- | --- |
 | Batteries | nickel, zinc |
 | Battery Boxes | copper, tin |
+| Energy Pipes | copper, redstone |
 | Networked pipes (in a Basic Auto Table) | silicon, and a honeycomb to find or condense |
 | Request Pipes | networked pipes, ender pearls |
 | Basic Auto Tables | wood (Wooden Ties), redstone |
@@ -29,13 +30,25 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Efficiency Addons | crops (Biosteel), coal |
 | Speed Addons | blaze powder |
 | Energy Condenser Mk2 | obsidian, and one Red Matter |
-| Orest Rangefinders | steel, lapis |
+| Orest Rangefinders | raw iron, copper, gold and nickel from Deep Drills, raw platinum from catalysts |
 | Nether Orest Rangefinders | gold, quartz |
 | Rangefinder Tuners | obsidian, nickel |
 
 Rejuvenation Catalysts regrow anything worldgen places, and mob farms cover mob drops. The late gates also take what
-neither gives: tin, zinc, steel, Wooden Ties, plastic, Biosteel and Fluxite. Between them, the tables and The Cube take
-everything in this table.
+neither gives: tin, zinc, steel, Wooden Ties, plastic, Biosteel and Fluxite.
+
+## Which gate takes what
+
+Each table takes every resource that arrives in its tier. This list is fixed: new content adds ways to make these, never
+another row (`DESIGN.md`, Progression).
+
+| Table | Resources it brings in |
+| --- | --- |
+| Advanced | iron, copper, tin, Ferricore, ender pearls, rotten flesh, gunpowder, wood, amethyst (Fluxite), and a Processing Unit for plastic, coal, Blazegold and glowstone |
+| Elite | zinc, nickel, platinum, silicon, Blazegold, crops (Biosteel), plastic, glowstone (Luminessence), soul sand, Dark Matter |
+| Ultimate | Celestigem, Eclipse Alloy, Red Matter, steel, blaze powder, bones, sculk, oil (carbon sheets), Nether Stars, and more zinc, platinum, silicon, Biosteel, plastic and Fluxite |
+
+The second Cube takes all of them, and what each optional challenge makes: jewelry, shulker colors, an Orest's saplings.
 
 Alloys are made from one of each metal in Oritech's Foundry, or from four of each in a crafting grid
 (`server_scripts/alloys.js`), except Energite, Biosteel and Duratium, which only the Foundry makes. Their rows name the two
@@ -63,9 +76,9 @@ and level 2 is 729.
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
 | Speed Addon (`speed_addon.js`) | 8 Blocks of Blaze Powder, a Magnetic Coil | 2 Blocks of Blaze Powder, a Magnetic Coil |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
-| Advanced Table (`table_tiers.js`) | level-2 Black Iron, level-2 Ender Ingot, level-1 bronze, level-1 Wooden Tie, level-2 rotten flesh, level-2 gunpowder, a Fluxite Block | |
-| Elite Table | 2 level-2 Blazegold, level-2 brass, level-1 plastic, a Honeycomb Block, level-3 soul sand, level-2 Biosteel | |
-| Ultimate Table | 2 level-2 Celestigem, level-1 Fluxite, level-3 steel, obsidian and bone, 8 Eclipse Alloy blocks | |
+| Advanced Table (`table_tiers.js`) | level-2 Ferricore, ender pearl, rotten flesh and gunpowder, level-1 bronze and Wooden Tie, a Fluxite Block, a Processing Unit | |
+| Elite Table | 3 level-1 brass, 2 level-1 Biosteel and plastic, 2 level-2 Blazegold and silicon, level-2 nickel and Luminessence, level-1 platinum and Dark Matter, level-3 soul sand, a Honeycomb Block | |
+| Ultimate Table | 4 level-2 Celestigem, 2 level-1 Eclipse Alloy, level-2 brass, Biosteel, platinum and steel, 2 level-2 silicon, 4 level-1 plastic, level-1 Fluxite, level-3 blaze powder, bone and sculk | |
 
 Parts have a wider gap between the two, so a factory that uses many needs the machine:
 
@@ -73,6 +86,7 @@ Parts have a wider gap between the two, so a factory that uses many needs the ma
 | --- | --- | --- |
 | Pipes, except wooden (`pipes.js`) | 1 | Basic Table: 8 from the same |
 | Battery (`just_a_battery.js`) | a zinc block, 6 nickel | Assembler: a zinc, a nickel |
+| Energy Pipe (`energy_pipe.js`) | 6 from 6 copper and 3 redstone | |
 | Battery Box (`battery_box.js`) | 2 tin blocks, 6 copper, a repeater | Assembler: 2 tin, a copper, a repeater |
 | Just Dire Things' machines (`jdt_machines.js`) | 4 Ferricore blocks and their parts | Assembler: a Ferricore and their parts |
 

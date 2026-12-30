@@ -1,11 +1,13 @@
-// Draws the still textures: the pack's harmonics and storage blocks, and Cube Tweaks' pipes, Orest
+// Draws the still textures: the pack's harmonics, storage blocks and enchanted books, and Cube Tweaks' pipes, Orest
 // plants, Rangefinders, uncrafters, Soul Infuser, compressors and gear labels, whose repo sits next to this one. Run from the pack with: nix develop -c node tools/textures/main.ts
 // The flake pins Node, since its zlib decides the PNGs' bytes.
 // Then run `packwiz refresh`, since the pack's index holds a hash of every file.
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { COLOURS, rgb } from '../cube-texture/index.ts'
 import { png } from '../png/index.ts'
+import { books } from './books.ts'
 import { coils } from './coils.ts'
+import { harmonicCrown } from './crown.ts'
 import { blastCharm, colouredPearls, silkCharm } from './drops.ts'
 import { soulInfuser } from './infuser.ts'
 import { damagedLabel, materialLabel, patternLabel, qualityLabel, undamagedLabel } from './labels.ts'
@@ -49,6 +51,8 @@ const pack: Record<string, Texture> = {
   'item/y_monopole': monopole(green),
   'item/z_monopole': monopole(blue),
   'item/harmonic_noise': noise(4),
+  'item/harmonic_crown': harmonicCrown,
+  ...named('item/enchanted_book', books),
   ...named('block/dipole_coil', coils('dipole', { x: red, y: green, z: blue })),
   ...named('block/quadrupole_coil', coils('quadrupole', { xy: yellow, yz: cyan, zx: pink })),
   ...named('block/octupole_coil', coils('octupole', { xyz: orange })),
