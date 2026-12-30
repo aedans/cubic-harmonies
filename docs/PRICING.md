@@ -139,6 +139,11 @@ The amounts players see are in tooltips; these are where they're set.
 - The Uncrafting Table: 20,000 FE a piece at up to 100 FE/t, and the Precision Uncrafter 5,000, whatever the piece is
   worth. Burning a piece and condensing its materials costs about 1 FE an EMC, so the table wins on pieces worth more
   than 20,000 EMC. `cube_tweaks-mobs-server.toml`.
+- The Enderic Laser on Budding Amethyst: 128 FE a random tick, and 20 of them a cluster with every side open, so 2,560 FE, and
+  50 more for a Breaker with a pickaxe to break it into 4 shards. That's about 650 FE a shard before Fortune, against
+  2,288 to condense one. A piglin's piece with amethyst has 1.9 shards on average, so uncrafting costs 10,700 FE a shard in
+  the table and 2,700 in the Precision Uncrafter, before the kills. A third of their pieces have any in the first nethers,
+  about one in 150 kills.
 - Processing mob gear in the Pulverizer or Centrifuge: 20 ticks in place of 100 (`server_scripts/mob_gear.js`), 640 FE.
   At 3,200 almost no gear would be worth it.
 - PackagedAuto: 1 FE a package in the Packager and again in the Unpackager, about what moving four stacks through a
@@ -283,7 +288,8 @@ match the oil line.
 | Item | From | EMC |
 |---|---|---|
 | Time Crystal | A Budding Time Crystal's cluster: about 22¾ minutes of growth (1 in 5 random ticks grows a bud a step, 4 steps a cluster) and breaking it, for 1 crystal | 4,575 |
-| Amethyst Cluster | Budding Amethyst, grown and broken the same way. Priced as grown, not by its shards: Fortune III gets at most 16 (512 EMC), so condensing clusters to break makes no EMC | 4,575 |
+| Amethyst Cluster | Budding Amethyst, grown and broken the same way | 4,575 |
+| Amethyst Shard | A quarter of a cluster, in place of ProjectE's 32, so that the Enderic Laser grows them for less than a third of what condensing takes. Condensing clusters to break with Fortune makes EMC, 8.8 shards on average with Fortune III, and that's allowed | 1,144 |
 | Fluxite | An Amethyst Cluster through Oritech's Enderic Laser, which spends 1,024 FE × hardness^0.5 to break a block: 1,254 FE for a cluster, 629 EMC with its 10 ticks | ~5,200 |
 
 Priced so a player can buy crystals with the Cube's FE instead of running the farm: it's their call what to farm.
@@ -366,7 +372,7 @@ they're off in `config/ProjectE/mapping.toml`.
 |---|---|---|
 | Amethyst and Time Crystal buds | Their share of a cluster's growth, and breaking them | 1,165, 2,305, 3,435 |
 | Time Crystal Cluster | A Time Crystal | 4,575 |
-| Budding Time Crystal, Tainted Refinery | The Budding Amethyst or Refinery they're made from in the world; neither drops itself | 75,403, 34,379 |
+| Budding Time Crystal, Tainted Refinery | The Budding Amethyst or Refinery they're made from in the world; neither drops itself | 41,440, 34,379 |
 | Mushroom blocks and stems, Gilded Blackstone | About their average drops | 10, 83 |
 | Bee Nest, Seasons Crowbar, Template and Redprint | A Beehive, a Steel Crowbar, Paper | 96, 5,464, 32 |
 | Ominous Bottle, Trial Key, Ominous Trial Key, Dragon Head | How rare they are | 1,024, 2,048, 8,192, 8,192 |

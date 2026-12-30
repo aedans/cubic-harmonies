@@ -19,7 +19,7 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Request Pipes | networked pipes, ender pearls |
 | Basic Auto Tables | wood (Wooden Ties), redstone |
 | Deep Drills | Ferricore, steel |
-| Enderic Lasers | amethyst, ender pearls |
+| Enderic Lasers, Budding Amethyst | amethyst, ender pearls |
 | Foundries (in the Assembler) | Ferricore, steel |
 | Centrifuges (in the Assembler) | steel, bronze |
 | Assemblers (in the Assembler) | tin and zinc, Basic Auto Tables |
@@ -59,6 +59,7 @@ and level 2 is 729.
 | Foundry | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel block |
 | Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
 | Assembler | level-1 tin, zinc, nickel and Ferricore, level-2 redstone, 2 Basic Auto Tables | a tin and a zinc block, a Basic Auto Table |
+| Budding Amethyst (`budding_amethyst.js`) | 4 Blocks of Ender Pearls, an amethyst block | one of each |
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
 | Speed Addon (`speed_addon.js`) | 8 Blocks of Blaze Powder, a Magnetic Coil | 2 Blocks of Blaze Powder, a Magnetic Coil |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
@@ -123,6 +124,7 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Biosteel Ingot | Foundry: iron and Raw Biopolymer |
 | Machine Plating | Assembler: 2 steel, copper, plastic |
 | Processing Unit | Assembler: plastic, carbon fibre, electrum, redstone |
+| Amethyst Cluster | Enderic Laser on Budding Amethyst |
 | Fluxite | Enderic Laser on an amethyst cluster |
 | Turbofuel | Centrifuge: a fluxite, in 1,000 mB of Diesel, which the Refinery makes from crude or heavy oil, or biofuel |
 | Enderic Compound | Centrifuge: sculk; Pulverizer: ender pearls |

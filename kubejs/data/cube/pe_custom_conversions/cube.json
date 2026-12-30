@@ -1295,7 +1295,7 @@
       ]
     },
     "crystals": {
-      "comment": "Budding Amethyst, and a Budding Time Crystal once it's been through the Overworld, Nether and End: each random tick (about every 68 seconds) has a 1 in 5 chance to grow a bud a step, and a cluster takes 4 steps, so a fully exposed block makes one cluster every 20 random ticks, about 22\u00be minutes. A time crystal cluster drops one Time Crystal, with no Fortune bonus. An Amethyst Cluster is priced as grown, not by its shards, which Fortune multiplies: at most 16 shards are worth less than the wait, so condensing clusters to break makes no EMC. The budding block isn't used up, so only the wait and the break count.",
+      "comment": "Budding Amethyst, and a Budding Time Crystal once it's been through the Overworld, Nether and End: each random tick (about every 68 seconds) has a 1 in 5 chance to grow a bud a step, and a cluster takes 4 steps, so a fully exposed block makes one cluster every 20 random ticks, about 22\u00be minutes. A time crystal cluster drops one Time Crystal, with no Fortune bonus. An Amethyst Shard is a quarter of a cluster (data/projecte/pe_custom_conversions/metals.json), so the Enderic Laser makes them for well under what condensing costs. Fortune makes a cluster drop more than it's worth, which is fine. The budding block isn't used up, so only the wait and the break count.",
       "conversions": [
         {
           "ingredients": [

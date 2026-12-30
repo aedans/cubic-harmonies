@@ -220,6 +220,8 @@
 		"An enderic laser beams FE into the one block it's aimed at, so a machine can run far from The Cube."
 		""
 		"Aimed at anything else, it breaks the block, which costs more FE the harder the block is. An amethyst cluster costs 1,254 FE, and turns into fluxite."
+		""
+		"It grows budding amethyst instead of breaking it: about 2,560 FE a cluster, with every side open. Budding amethyst breaks without dropping, so place it where it'll stay."
 	]
 	"quest.1CBE000000000026.title": "Building Gadgets"
 	"quest.1CBE000000000026.quest_desc": [
@@ -254,7 +256,7 @@
 	]
 	"quest.1CBE000000000046.title": "Uncrafting"
 	"quest.1CBE000000000046.quest_desc": [
-		"Nether mobs drop jewelry, each mob with metals and gems of its own. Deeper nethers drop more of it, and add better metals."
+		"Nether mobs drop jewelry, each mob with metals and gems of its own. Deeper nethers drop more of it, and add better metals. Piglins' has amethyst, so an enderic laser doesn't need a geode."
 		""
 		"An uncrafting table takes any piece apart for 20,000 FE, so only some are worth it. A precision uncrafter takes 5,000."
 		""

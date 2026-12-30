@@ -303,6 +303,9 @@ asks for a different kind of automation, like goo's tiers.
   players sort by material or quality. It takes only vanilla gear and jewelry, since taking apart anything the Assembler
   makes cheaply would be free materials. Each mob has its own metals and gems, and the Precision Uncrafter takes a block
   of every gem, so it needs every farm.
+- **Nothing needs a geode.** Piglins' jewelry has the amethyst for the first Enderic Laser, and one shard is enough for the
+  condenser to copy. Budding Amethyst crafts from amethyst and ender pearls (`budding_amethyst.js`). Uncrafting is only for
+  the first amethyst: the laser grows it for a quarter of what the Precision Uncrafter takes (`PRICING.md`).
 - **End: balance 16 colors** (`end_colors.js`). A full set makes about four times as much. The world's seed sets how
   often each color drops, so no guide can give the ratio. Changing a color loses half and takes FE, so dyeing and
   washing shulker boxes are gone and colors have no EMC, the one exception to giving everything a value.

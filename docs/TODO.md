@@ -138,6 +138,3 @@ Enchanter, which spends souls, is the only way to make most enchantments, and it
 - Craftable enchanted books for the enchantments that matter early, like Fortune, Silk Touch and Efficiency, maybe
   in an Extended Crafting table, priced in EMC. Soul Stealer's are done (`soul_shards.js`). Books go on gear in a
   crafting grid (cube-tweaks), but only up to the book's own level, so raising one still takes souls.
-- Budding Amethyst lost its EMC with Cognition's Molecular Metamorpher. Oritech's Assembler still makes it (two
-  amethyst, an Enderic Compound and an Overcharged Crystal), but ProjectE may not map that; check
-  `dump_missing_emc.js` and price it there if not.

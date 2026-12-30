@@ -34,7 +34,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "89afc2cc98c654fff85e7952025b02142431eb5ab847cf54e18f17cc5e171894"
+hash = "a38dc1b8cbd5c83ab262bbb41b3d69135a73be029e63a4979696806b1a9bbfcc"
 
 [[files]]
 file = "config/iris.properties"
@@ -906,7 +906,7 @@ hash = "3abd259b3b349c20c402136b0fbf5557d24c940304ff20c5ae3948ab9880aa8e"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "4ac071f3b3bda45937803a237481ab7fba21e0243f589ed06dd8ffa94fd9a1e3"
+hash = "50baf26d6409a78d25ee43910d27a08008a3fe80f83ca9a1f1804cc1e53885ab"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/ladders.json"
@@ -1169,6 +1169,10 @@ file = "kubejs/data/oritech/worldgen/placed_feature/oil_spring_desert.json"
 hash = "2586c65ebd9192e51e0cb66343bb109d3eba75dbc1d32524c0a218c59d2ea46d"
 
 [[files]]
+file = "kubejs/data/projecte/pe_custom_conversions/metals.json"
+hash = "c2f5d0314cba7c5dd59bb39298de6ee8a88ea380f4d0067eb5ec20d2f845ef71"
+
+[[files]]
 file = "kubejs/data/projecte/pe_world_transmutations/wood.json"
 hash = "0a7062c01c48b913e56920a5c43de3f43ca1c8f39caf5c15ae366f3b169633de"
 
@@ -1377,6 +1381,10 @@ file = "kubejs/server_scripts/battery_box.js"
 hash = "39997455d8b154582ad80354d63e0df1634334f3c761f75097f582fc5ee36017"
 
 [[files]]
+file = "kubejs/server_scripts/budding_amethyst.js"
+hash = "2450b359438a4a1d34a9c2ecdce3fb7439901f6581a3e184d24fd9b93b1a5656"
+
+[[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "076746bef1a91e0c924ee671e99075034d10bb3fb93ee61b6042fe8750ae824b"
 
@@ -1446,7 +1454,7 @@ hash = "8e44b5b33bd73f4a0bb47abc59d141d7bade4d5ffc5b70c3772839047d7b90b9"
 
 [[files]]
 file = "kubejs/server_scripts/nether_jewelry.js"
-hash = "875cd70aafe3a2c3bf3c3655a0cfdb0b1ddfb7abd8e731a41afddd524f72becc"
+hash = "e76b15181812efaf8e6da5ade188b7ecd0896584987178a9d11dd9a9cd2c9bdb"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"

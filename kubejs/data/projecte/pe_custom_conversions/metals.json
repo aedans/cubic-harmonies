@@ -1,0 +1,12 @@
+{
+  "comment": "Merges over ProjectE's own metals.json, which prices amethyst at 32. Its value would win over one in cube.json, since ProjectE reads files in no set order. A shard is a quarter of an Amethyst Cluster (cube.json, crystals), rounded.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "tag": "c:gems/amethyst",
+        "emc_value": 1144
+      }
+    ]
+  }
+}
