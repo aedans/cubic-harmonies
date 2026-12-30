@@ -386,6 +386,8 @@ Pipes cost FE for every block an item moves.
 For moving lots of items long distances, it's significantly more efficient to use rails.
 You can put sophisticated storage containers in a minecart.
 Extended crafting's basic table makes rails, and an auto table automates it.
+A pipe into a nether portal sends its items to a copper pipe pulling from the portal on the other side, for 25 FE a stack.
+Both sides have to be loaded. Use advanced copper pipes, since a copper pipe sends one item at a time.
 
 ### Worldspikes
 
@@ -404,7 +406,7 @@ Items: Energy Pipe
 
 Energy pipes carry FE from The Cube or a battery box to the machines around it, and split it evenly between them.
 The first 2 blocks are free. Each one after that loses 25% of the FE, so 5 blocks is as far as it goes.
-They only power machines, and never charge a battery box.
+They only power machines, and never charge a battery box. A battery box can power them, but ones joined to The Cube won't connect to it. To charge batteries, put the box right against The Cube.
 
 ### Batteries
 

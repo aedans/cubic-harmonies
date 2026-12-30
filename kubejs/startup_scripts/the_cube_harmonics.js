@@ -99,6 +99,8 @@ global.cubeHarmonics.createResonator = (event, layer, name, displayName, mapColo
     .requiresTool(true)
     .tagBlock('minecraft:mineable/pickaxe')
     .tagBlock('cube_tweaks:powers_quartz_pipes')
+    // Energy Pipes joined to it stay off Battery Boxes, which they don't charge
+    .tagBlock('cube_tweaks:keeps_cables_off_boxes')
     .blockEntity(entity => {
       entity.serverTicking()
       // One slot per face, emptied into the buffer every tick.

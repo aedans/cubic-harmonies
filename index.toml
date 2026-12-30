@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "341d2e78831b1efc11a0888d56dc784d758ad7d822ba7ed4bf417ac7cb8b98b6"
+hash = "0dd9e6a9e4aa0011d1474794daf6f919e07732dd6004699a0dcf03c32c69b024"
 
 [[files]]
 file = "config/iris.properties"
@@ -1774,11 +1774,11 @@ hash = "26aaa8ac32583a3cc0240a0dcc5259c37674e0223da98701cb3f3e2fe12c3e3d"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
-hash = "3017f4c6b49be746e4ef659435c184c5ec6b4028ac819f826916ca68f01d073a"
+hash = "1d5af6be402d78b88725d9a15dfbc76f44bd250617e1889fce51977fdf688cb3"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics.js"
-hash = "81d90d97a26f2d5579a11ef186be7ee7d72445530858da4a650d03555cfec990"
+hash = "31f2910b43feb5c0f1e48c7cd84340870b596a9f8a21b138744081d0e0c15726"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube_harmonics_crown.js"
@@ -1891,7 +1891,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "6461496f62c6297da56d3ba2224dd2d494c212cce9f8fbe725413ad9e8679fd0"
+hash = "e473e43a9de853ad2a9eafcd59421eb6fc97b69bb7159c9af720ffff28130e6b"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

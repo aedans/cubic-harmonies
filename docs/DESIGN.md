@@ -312,13 +312,18 @@ pipes, without making them pointless.
 | | 3, 4, 5 | 75%, 50%, 25% |
 | Enderic Laser | 128 blocks, one target | 50% |
 | Batteries by pipe or cart | anywhere | about 100% |
+| Batteries by pipe through a portal | the next nether | all but 25 FE a battery |
 
+- **Energy Pipes joined to The Cube don't join Battery Boxes.** They never charge one, and the joint looked like they did.
 - **Energy Pipes spread a Battery Box's FE over the machines around it.** They're Oritech's, with the loss added. The free
   blocks are room to breathe, so machines needn't all touch a box. Any more and one box would cover a whole room.
 - **They never feed Battery Boxes**, or other battery blocks. A box would push FE back into the cable, and boxes and cables in
   turns would carry it any distance for free.
 - **Enderic Lasers power a remote site early**, for amethyst and ender pearls. Replacing one with batteries later doubles what
   arrives. The Atomic Forge takes FE only from a laser, so it loses none.
+- **Pipes go through nether portals** (cube-tweaks), so batteries can reach a nether without a track through the portal. Each stack pays 25 FE to
+  cross, so bigger batteries lose less and rail stays the cheap way to move bulk far, even with the nether's shortcut. Networks end at
+  the portal, so each side stays its own factory.
 
 ## Machine reach
 
