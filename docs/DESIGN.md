@@ -58,7 +58,7 @@ Size a goal by the hours of FE it takes at what a player makes by then, for an o
 - **Optimizations stack.** Each improves a step of a line that already works and stays worth having later on, as wolves
   replace a farm's Clicker but not its cage. Players can skip any of them until the second Cube.
 - **What replaces an automation needs it first.** If a new one does the whole job of an older, slower one, unlocking it takes
-  what the older one makes, in bulk. An Orest does everything Deep Drills and catalysts do, so its Rangefinder takes their raw ore,
+  what the older one makes, in bulk. An Orest does everything Deep Drills and catalysts do, so its Rangefinder takes their raw ore in the Elite Table, a table after catalysts,
   enough that drilling it beats waiting on a condenser.
 - **Rejuvenation Catalysts regrow anything, but cost more FE than a line built for the job.** Some of what the gates take
   should come well only from catalysts, so they're needed without replacing the rest.
@@ -130,6 +130,7 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
   them when they run out.
 - **Spread the part making out.** The Basic Auto Table makes pipes, and comes first. The Assembler makes batteries, boxes and
   machines, and the Foundry alloys. Those two are level, and neither needs the other, so a player picks which to have first.
+- **Conveniences stay cheap.** The Equipment Charger only saves carrying a battery, so it takes nothing past the parts for one.
 - **Each kind of pipe has its own step.** Wooden pipes are cheap by hand, the others take the Basic Table, networked pipes a
   silicon line (quartz blocks from an Auto Table into a Pulverizer), and Recipe Pipes the Assembler.
 - **Crafting on request comes after keeping stock.** Recipe Pipes are cheap only in the Assembler, so players first build
@@ -466,6 +467,7 @@ so a catalyst rebuilds it.
   to stop, and the second Cube is what it wanted all along.
 - **Everything else teaches one technique a quest**: running a Soul Cage, then herding with Interdiction Torches, then the right sword. Don't
   make a quest for each resource, since the tables already say which ones to make. New content adds a quest, never a goal.
+- **No checkmarks.** Every quest completes by itself, from having an item or going somewhere.
 - No acts or stages. Making things more efficiently is the loop, so let progress mean doing a factory's jobs better. It's one
   quest screen, so requirements can point anywhere, and only to what a player has to understand first.
 - Text explains mechanics JEI can't show: pack rules, FE costs, behaviour, yields. Leave out recipes, layouts and

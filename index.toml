@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "e62d44ef368a9511564353cbb0f96078d9b3458d815fdb0e48d60b30f41d2ea1"
+hash = "f44a5654f7dbf9d1edea884195e97f45805cab2c283991ed53246f14fc11ab8a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ca9c332bc93b1a12dffecdf00dcb20d8d7172e993221e35c4cfaba64997fd617"
+hash = "55243c08b2c69026834c87b1a6f24f0254a51f5d1343ce59b7defbf2734262c4"
 
 [[files]]
 file = "config/iris.properties"
@@ -1525,6 +1525,10 @@ file = "kubejs/server_scripts/energy_pipe.js"
 hash = "5c5f094a36cdd11b8d77d7fcdfb7fa8ce772c7f771a47111ce39fdfa3cbc226a"
 
 [[files]]
+file = "kubejs/server_scripts/equipment_charger.js"
+hash = "748d19bb58c1d38716dee18a7ce455a5a84f3441e60d95ef5e9ad9822e2efdac"
+
+[[files]]
 file = "kubejs/server_scripts/explorers_compass_string.js"
 hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 
@@ -1606,7 +1610,7 @@ hash = "9c794fc564ea94666cea4ff158f6f0cf93d9cb18852cbee754b7e6c56bc3d42a"
 
 [[files]]
 file = "kubejs/server_scripts/no_wireless_energy.js"
-hash = "1036f6127b108312cb05aad042df6ff349ab0b1d9ad2153e1ea07f7cfc8a96da"
+hash = "81519aa7f4ae43dcbb98fa6971a1707bd1bbb80b687eba41c63363e101cde00e"
 
 [[files]]
 file = "kubejs/server_scripts/oritech_machines.js"
@@ -1634,7 +1638,7 @@ hash = "6219886327fbb43a9b5d420a048d10f95527ec76fb2eda10408e46a836d422d9"
 
 [[files]]
 file = "kubejs/server_scripts/rangefinders.js"
-hash = "f524a5ffc411f452e5a730770effc9e4e20366ae1381d16e01465189a2034f0f"
+hash = "4cb21980cb37f851a03e1d3bfa58fa21809afbadc411f2df5fea0336d78c56ef"
 
 [[files]]
 file = "kubejs/server_scripts/redstone_booster.js"

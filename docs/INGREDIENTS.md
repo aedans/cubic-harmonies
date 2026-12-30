@@ -30,8 +30,8 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Efficiency Addons | crops (Biosteel), coal |
 | Speed Addons | blaze powder |
 | Energy Condenser Mk2 | obsidian, and one Red Matter |
-| Orest Rangefinders | raw iron, copper, gold and nickel from Deep Drills, raw platinum from catalysts |
-| Nether Orest Rangefinders | gold, quartz |
+| Orest Rangefinders (in an Elite Table) | raw iron, copper, gold and nickel from Deep Drills, raw platinum from catalysts |
+| Nether Orest Rangefinders (in an Elite Table) | gold, quartz |
 | Rangefinder Tuners | obsidian, nickel |
 
 Rejuvenation Catalysts regrow anything worldgen places, and mob farms cover mob drops. The late gates also take what

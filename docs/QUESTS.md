@@ -508,7 +508,7 @@ Shards of one mob craft together from tier 2 up, which fills one for less.
 ### Automatic Slaughter
 
 Requirements: Soul Shards, Just Dire Things Machines
-Items: Checkmark
+Items: Advanced Clicker
 
 A clicker with a sword kills mobs, and what they drop counts as if you killed them.
 It pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so use a sword that kills in few hits.
@@ -654,7 +654,7 @@ The centrifuge makes them from turbofuel for about a third of the FE.
 
 ### The Orest
 
-Requirements: Nether 2
+Requirements: No Way Back, Rejuvenation Catalyst
 Items: Rangefinder Tuner, Orest Rangefinder, Ore Sapling
 
 Somewhere, usually millions of blocks away, is an Orest: a forest of trees made of every ore. It can replace every drill you have, but you'll need them to find it.
