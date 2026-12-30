@@ -14,7 +14,7 @@
 //     it comes before the Assembler, without its Enderic Lens.
 //   - Atomic Forge (in the Advanced Table): Electrum and Processing Units from the Assembler.
 // The Pulverizer keeps Oritech's recipe, since it's the only source of tin and zinc. Level 1 of a
-// compressed block is 81 ingots, and level 2 is 729.
+// compressed block is 81 ingots, and level 2 is 729. Each recipe's are all one level, since the levels look alike.
 
 const PLATING = '#oritech:plating'
 const machineIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
@@ -53,10 +53,9 @@ const ORITECH_MACHINES = [
   {
     id: 'oritech:foundry_block',
     replaces: ['oritech:crafting/foundry'],
-    pattern: ['CSC', 'EFE', 'CBC'],
+    pattern: ['SSS', 'EFE', 'SBS'],
     key: {
-      C: '#c:ingots/copper',
-      S: 'compress:oritech/steel_block/1',
+      S: 'oritech:steel_block',
       E: 'oritech:electrum_block',
       F: 'compress:justdirethings/ferricore_block/2',
       B: 'minecraft:cauldron',
@@ -81,7 +80,7 @@ const ORITECH_MACHINES = [
     pattern: ['CRC', 'TFT', 'ZNB'],
     key: {
       C: '#c:ingots/copper',
-      R: 'compress:minecraft/redstone_block/2',
+      R: 'compress:minecraft/redstone_block/1',
       T: 'extendedcrafting:basic_auto_table',
       F: 'compress:justdirethings/ferricore_block/1',
       Z: 'compress:railcraft/zinc_block/1',

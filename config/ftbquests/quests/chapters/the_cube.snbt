@@ -7,12 +7,15 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["1CBE000000000028"]
+			dependencies: ["1CBE000000000002"]
 			id: "1CBE000000000001"
 			rewards: [{ id: "1CBE00000000FF01", item: { count: 1, id: "kubejs:the_cube" }, type: "item" }]
 			shape: "hexagon"
 			size: 1.75d
-			tasks: [{ id: "1CBE000000000101", type: "checkmark" }]
+			tasks: [
+				{ id: "1CBE000000002801", item: { count: 1, id: "projecte:philosophers_stone" }, type: "item" }
+				{ id: "1CBE000000002802", item: { count: 1, id: "projecte:condenser_mk1" }, type: "item" }
+			]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -148,26 +151,14 @@
 			y: 1.85d
 		}
 		{
-			dependencies: ["1CBE000000000002"]
-			id: "1CBE000000000028"
-			shape: "gear"
-			size: 1.35d
-			tasks: [
-				{ id: "1CBE000000002801", item: { count: 1, id: "projecte:philosophers_stone" }, type: "item" }
-				{ id: "1CBE000000002802", item: { count: 1, id: "projecte:condenser_mk1" }, type: "item" }
-			]
-			x: 3.25d
-			y: -2.6d
-		}
-		{
 			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000011"
 			tasks: [{ id: "1CBE000000001101", item: { count: 1, id: "compress:minecraft/coal_block/1" }, type: "item" }]
 			x: 3.25d
-			y: -1.1d
+			y: -0.9d
 		}
 		{
-			dependencies: ["1CBE000000000028"]
+			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000030"
 			tasks: [
 				{ id: "1CBE000000003001", item: { count: 1, id: "projecte:black_hole_band" }, type: "item" }
@@ -178,14 +169,14 @@
 			y: -4.4d
 		}
 		{
-			dependencies: ["1CBE000000000028"]
+			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000039"
 			tasks: [{ id: "1CBE000000003901", item: { count: 1, id: "projecte:collector_mk1" }, type: "item" }]
 			x: 5.25d
 			y: -4.4d
 		}
 		{
-			dependencies: ["1CBE000000000028"]
+			dependencies: ["1CBE000000000001"]
 			id: "1CBE000000000032"
 			tasks: [{ id: "1CBE000000003201", item: { count: 1, id: "projecte:nova_catalyst" }, type: "item" }]
 			x: 7.0d
@@ -202,10 +193,7 @@
 			y: -2.75d
 		}
 		{
-			dependencies: [
-				"1CBE000000000028"
-				"1CBE000000000011"
-			]
+			dependencies: ["1CBE000000000011"]
 			id: "1CBE000000000029"
 			tasks: [
 				{ id: "1CBE000000002901", item: { count: 1, id: "projecte:dark_matter" }, type: "item" }

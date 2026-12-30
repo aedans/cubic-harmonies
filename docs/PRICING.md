@@ -263,7 +263,7 @@ What each goal costs in FE, everything in it included, and how long that takes w
 | Quadrupoles | 150 | 26.1M, 2.4 h | 9.9M, 0.9 h | 6.9M, 0.6 h | 163M, 15.1 h |
 | Ultimate Table | 500 | 164M, 4.6 h | 78.0M, 2.2 h | 43.5M, 1.2 h | 792M, 22.0 h |
 | Every harmonic | 500 | 220M, 6.1 h | 117M, 3.3 h | 69.7M, 1.9 h |  |
-| The second Cube | 2,070 | 2528M, 17.0 h | 1125M, 7.5 h | 639M, 4.3 h |  |
+| The second Cube | 2,070 | 2796M, 18.8 h | 1144M, 7.7 h | 652M, 4.4 h |  |
 
 - The crown should take a player who knows the pack 20 to 40 hours. A playtest took 8 to reach Blazegold, so the Advanced Table comes at
   about 10 to 12. The goals after it are about 8 hours of FE for that player and 18 for an ordinary factory, and nobody
@@ -292,11 +292,11 @@ What there is to build in the meantime, and the hours each saves an ordinary fac
 | Efficiency on Breakers | Early |  |  |  |  |  |  | 0.1 |
 | Crops on goo soil | Early |  |  |  |  |  |  |  |
 | Advanced Compacting Upgrades | Early |  |  | 0.3 | 0.1 | 0.2 | 0.2 | 0.5 |
-| Quenching in the Chiller | Early | 0.3 | 0.2 | 0.8 | 0.4 | 0.8 | 1.2 | 4.6 |
-| The Foundry in a hot biome | Early | 0.4 | 0.2 | 0.5 | 0.6 | 0.4 | 0.5 | 1.8 |
+| Quenching in the Chiller | Early | 0.3 | 0.2 | 0.8 | 0.4 | 0.8 | 1.2 | 5.9 |
+| The Foundry in a hot biome | Early | 0.4 | 0.2 | 0.5 | 0.6 | 0.4 | 0.5 | 2.2 |
 | The Chiller in a cold biome | Early |  |  |  |  |  |  |  |
 | Matter furnaces | Early | 0.2 | 0.1 | 0.3 | 0.4 | 0.2 | 0.2 | 0.4 |
-| Efficiency Addons | Advanced Table | 0.3 | 0.2 | 1.0 | 0.5 | 1.3 | 1.8 | 5.7 |
+| Efficiency Addons | Advanced Table | 0.3 | 0.2 | 1.0 | 0.5 | 1.3 | 1.8 | 6.5 |
 | Catalysts from turbofuel | Advanced Table |  |  |  |  | 0.1 | 0.1 | 0.1 |
 | Fortune past III | Advanced Table |  |  |  |  |  |  |  |
 | An Orest | Elite Table | 0.1 |  | 0.3 | 0.3 | 0.3 | 0.2 | 0.5 |
@@ -361,8 +361,11 @@ Fire Aspect burns flesh into it, so a zombie farm would make EMC. Coal dust, at 
 
 What a kill's extra drops are worth, measured over 300 to 1,000 kills each. A common mob's plain drops are worth 150 to 200.
 
-- Overworld mobs drop a piece of worn gear 2 to 5 kills in 10, with about 23% of its durability left. ProjectE values it by that,
-  so repairing it is worth about four times as much.
+- Overworld mobs drop every piece of gear they have, so how many have any sets the rate. In 10 kills, zombies and skeletons drop
+  about 3 pieces of armor and tools, creepers and spiders 2 charms, and skeletons also 10 bows. Measured over
+  400 kills each, and set in `server_scripts/mob_gear.js`. A bow gives string worth less than the FE to process it, so
+  armor is what pays on a skeleton. A piece has about 23% of its durability left. ProjectE values it by that, so repairing it is
+  worth about four times as much.
 - Nether mobs drop jewelry 2 kills in 100, 3 from nether 4 and 5 from nether 7; ghasts three times as often and magma
   cubes, which split, a quarter. Each metal is rarer the more its pieces are worth, so jewelry adds 40 to 130 EMC a kill
   in the first nethers and 750 to 1,300 in the deepest, and 1,000 to 3,500 for ghasts. The rates are in
@@ -446,7 +449,7 @@ Bred, with the 5 minutes a pair waits before breeding again; feeding and scoopin
 | Tears, Lava Chicken and Bounce discs | The older discs | 2,048 |
 | Banana | From jungle leaves, priced like an Apple | 128 |
 | Ruby, Sapphire, Topaz, Moonstone, Peridot, Onyx, Garnet | ProjectE's value for ruby, sapphire and peridot, given to all seven | 2,048 |
-| Blast Charm, Silk Charm | The 4 gunpowder or 8 string a repaired one gives | 768, 96 |
+| Blast Charm, Silk Charm | The 4 gunpowder or 16 wool a repaired one gives | 768 |
 | Ring, Necklace | Each piece is worth the metal and gems its pattern takes (cube-tweaks). The bare items have 1 so ProjectE asks | 1 |
 
 ### Ores and processing
@@ -525,7 +528,7 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 11M, the Elite
+  the Assembler is about 1.0M EMC, the Foundry 1.1M, Tier 2 Goo 1.1M, Tier 3 Goo 4.1M, the Advanced Table 11M, the Elite
   120M and the Ultimate 396M. The Cube makes 3.6M FE an hour, and an EMC takes 2 FE. Amounts are in `INGREDIENTS.md`.
 
 - **Sculk is worth an Ender Pearl**, 1,024, since either makes an Enderic Compound. At ProjectE's 16, Tier 4 Goo was 70,000 EMC more

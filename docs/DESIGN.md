@@ -58,7 +58,8 @@ Size a goal by the hours of FE it takes at what a player makes by then, for an o
 - **Optimizations stack.** Each improves a step of a line that already works and stays worth having later on, as wolves
   replace a farm's Clicker but not its cage. Players can skip any of them until the second Cube.
 - **What replaces an automation needs it first.** If a new one does the whole job of an older, slower one, unlocking it takes
-  what the older one makes, in bulk. An Orest does everything Deep Drills and catalysts do, so its Rangefinder takes their raw ore.
+  what the older one makes, in bulk. An Orest does everything Deep Drills and catalysts do, so its Rangefinder takes their raw ore,
+  enough that drilling it beats waiting on a condenser.
 - **Rejuvenation Catalysts regrow anything, but cost more FE than a line built for the job.** Some of what the gates take
   should come well only from catalysts, so they're needed without replacing the rest.
 - **More FE is one optimization among many.** Harmonics open a little before the best possible factory would need more
@@ -118,6 +119,9 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
 - **Gates need automation.** Follow Oritech's pattern: a wasteful hand recipe, a machine recipe about four times cheaper,
   and bulk that grows with the tier. Pick compression levels rather than exact amounts, and mix sources (ore, goo, mob
   drops) in one gate. Don't strip EMC to force automation: it's meant to leave some choice of what to automate.
+- **Compressed blocks in a recipe are one level.** The levels look alike, and each is nine times the last, so a recipe never takes one
+  material at two levels, and a crafting grid's compressed blocks all match. Plain blocks beside them are fine. The tables and
+  harmonics mix levels between materials, to even out what each costs: level-1 bronze is more FE than level-2 rotten flesh.
 - **The tools to automate with stay cheap**: Tier 1 Goo, Ferricore, the Basic Auto Table and wooden pipes. Soul Cages and
   other mob farms stay early too.
 - **Parts have gates of their own.** Pipes, batteries, Battery Boxes and Just Dire Things' machines cost about eight times as
@@ -378,6 +382,8 @@ asks for a different kind of automation, like goo's tiers.
   washing shulker boxes are gone and colors have no EMC, the one exception to giving everything a value.
 - Gear comes from what a mob holds as it spawns (cube-tweaks), so wild and caged mobs are the same. Only kills by a
   player or a Clicker drop it.
+- Overworld mobs always drop the gear they have, and never get vanilla's, so what players see is what they get. Tune how many mobs have gear,
+  never its drop chance.
 - The Cube gives no light. It powers what it touches, and lit up a cage beside it enough to stop every monster.
 - Soul Cages take FE like a machine with a home climate: an eighth of it, at twice the speed, in the mob's own
   dimension. Every nether counts as the Nether. Going far stays a bonus.
@@ -446,8 +452,10 @@ so a catalyst rebuilds it.
 
 ## Questbook
 
-- **Goals carry the story.** They're the three tables, every harmonic at once and the second Cube, in a line down the middle. Their text is
-  only theme: the recipe shows what a goal takes and what it opens, and players feel how hard it is.
+- **Goals carry the story.** They're The Cube, the three tables, every harmonic at once and the second Cube, in a line down
+  the middle. Their text is only theme: the recipe shows what a goal takes and what it opens, and players feel how hard it is.
+- **The Cube's quest is making an Energy Condenser**, with The Cube as its reward, so nobody misses the condenser. It's the
+  one goal whose text also teaches, since players need the condenser right away.
 - **The Cube is a grey goo from another world.** It spreads by giving free and easy power, so any intelligent life is
   compelled to harness it, and in the end to make another. Hint at that and never explain it. Running every harmonic is the place
   to stop, and the second Cube is what it wanted all along.
@@ -460,8 +468,8 @@ so a catalyst rebuilds it.
 - Ore processing is a choice with tradeoffs (Oritech's machines, Fortune in a Breaker, matter furnaces). Show the
   routes, never one right answer. Don't present EMC as a main production route.
 - Side progression belongs in the book too: compressed nethers, stack upgrades, upgraded furnaces.
-- Running every harmonic finishes the pack, and the second Cube is for players who keep going (Progression, above). No
-  quest hands out Cubes; the repeatable free one is a placeholder.
+- Running every harmonic finishes the pack, and the second Cube is for players who keep going (Progression, above). The
+  first quest's reward is the only Cube the book hands out, once a player.
 
 ## Vanilla Backport
 

@@ -25,7 +25,7 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Centrifuges (in the Assembler) | steel, bronze |
 | Assemblers (in the Assembler) | tin and zinc, Basic Auto Tables |
 | Just Dire Things' machines (in the Assembler) | Ferricore |
-| Soul Cages | soul sand, bones |
+| Soul Cages | soul sand, lapis |
 | Precision Uncrafters | jewelry from every Nether mob farm (a block of each gem) |
 | Efficiency Addons | crops (Biosteel), coal |
 | Speed Addons | blaze powder |
@@ -65,13 +65,13 @@ and level 2 is 729.
 
 | Gate | Bulk by hand | Assembler |
 | --- | --- | --- |
-| Tier 2 Goo (`goo.js`) | 2 level-2 and 2 level-1 blaze powder, 2 level-1 nether wart, 2 level-1 redstone | one of each, all level 1 |
+| Tier 2 Goo (`goo.js`) | 2 level-2 blaze powder, 4 nether wart blocks, 2 redstone blocks | level-1 blaze powder, a block of each |
 | Tier 3 Goo | 4 level-2 ender pearl and 2 level-2 end stone, 2 dragon's breath | one of each |
 | Tier 4 Goo | 4 level-3 sculk, 2 echo shards, 2 shriekers | one of each |
 | Deep Drill (`oritech_machines.js`) | level-1 Ferricore, a steel block, a Pulverizer | a Ferricore and a steel block, a Pulverizer |
-| Foundry | level-2 Ferricore, level-1 steel, 2 electrum blocks | level-1 Ferricore, a steel block |
+| Foundry | level-2 Ferricore, 5 steel blocks, 2 electrum blocks | level-1 Ferricore, a steel block |
 | Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
-| Assembler | level-1 tin, zinc, nickel and Ferricore, level-2 redstone, 2 Basic Auto Tables | a tin and a zinc block, a Basic Auto Table |
+| Assembler | level-1 tin, zinc, nickel, Ferricore and redstone, 2 Basic Auto Tables | a tin and a zinc block, a Basic Auto Table |
 | Budding Amethyst (`budding_amethyst.js`) | 4 Blocks of Ender Pearls, an amethyst block | one of each |
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
 | Speed Addon (`speed_addon.js`) | 8 Blocks of Blaze Powder, a Magnetic Coil | 2 Blocks of Blaze Powder, a Magnetic Coil |
@@ -221,7 +221,7 @@ steel replace Railcraft's.
 | Item | Made from |
 | --- | --- |
 | Vile Dust | 2 double compressed soul sand or soul soil by hand; Pulverizer or Fragmentor: one double compressed soul sand or soul soil (Compress), or more compressed for more dust |
-| Corrupted Essence | 4 bone blocks and 2 obsidian; Centrifuge: one bone block in 250 mB of Polymorphic Fluid |
+| Corrupted Essence | 4 lapis and 2 obsidian; Centrifuge: one lapis in 250 mB of Polymorphic Fluid |
 | Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence; Assembler: one of each |
 | Soul Shard | Structure: 4 obsidian, 4 quartz blocks, glowstone and a diamond; Assembler: one of each |
 | Other enchanted books (`enchanted_books.js`) | A book or the level below, and more of one material each level: quartz for Sharpness, lapis for Fortune, emeralds for Looting |

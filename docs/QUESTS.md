@@ -4,11 +4,17 @@
 
 ### The Cube
 
-Requirements: Energy Condenser
-Items: The Cube
+Requirements: Easy Obsidian
+Items: Philosopher's Stone, Energy Condenser
+Reward: The Cube
 
 An impossible artifact from another world, emanating power from nothing.
 It asks for nothing in return.
+Make an energy condenser before anything else, and The Cube is yours.
+Give the condenser one of an item and it makes more of it out of whatever else you put in.
+That gets you past almost anything you run short of early on, before you have a farm for it.
+It costs 100 FE an item and 1 FE per EMC, so farms win once you need a lot. It takes FE from blocks next to it, so start it right beside The Cube.
+The philosopher's stone takes FE from items in your inventory, but crafting with it is free.
 
 ### A Generous Gift
 
@@ -554,7 +560,7 @@ Meat drops cooked, bones can burn into coal dust, and rotten flesh into solid bi
 Requirements: Automatic Slaughter
 Items: Repair Talisman, Alchemical Chest, (Optional) Undamaged Label
 
-Overworld mobs wear and carry gear, and drop some of it worn when you or a clicker kill them.
+Overworld mobs wear and carry gear, and drop it worn when you or a clicker kill them.
 Worn gear gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of.
 Each repair talisman in an alchemical chest mends everything in it by 1 durability a second, for free.
 An advanced copper pipe can pull all but what's in its filter, so it can leave the talismans and damaged gear behind.
@@ -583,20 +589,9 @@ One of each color makes about four times what they're worth alone.
 How often each color drops is different in every world.
 The assembler turns any two into one of a color you choose.
 
-### Energy Condenser
-
-Requirements: Easy Obsidian
-Items: Philosopher's Stone, Energy Condenser
-
-Make this before anything else, and The Cube is yours.
-Give an energy condenser one of an item and it makes more of it out of whatever else you put in.
-That gets you past almost anything you run short of early on, before you have a farm for it.
-It costs 100 FE an item and 1 FE per EMC, so farms win once you need a lot. It takes FE from blocks next to it, so start it right beside The Cube.
-The philosopher's stone takes FE from items in your inventory, but crafting with it is free.
-
 ### Energy Mass Constant
 
-Requirements: Energy Condenser
+Requirements: The Cube
 Items: Energy Collector
 
 EMC loops are easy but inefficient: take some items, process them into something worth more, turn that into EMC, and turn the EMC back into the original items.
@@ -606,7 +601,7 @@ Energy collectors cost more to set up but generate EMC for free, so you only pay
 
 ### Dark and Red Matter
 
-Requirements: Energy Condenser, Compression
+Requirements: Compression
 Items: Dark Matter, (Optional) Red Matter
 
 Dark matter is made from diamonds and compressed coal blocks.
@@ -615,7 +610,7 @@ Oritech's foundry makes either from one of each ingredient instead of two, and t
 
 ### Item magnet
 
-Requirements: Energy Condenser
+Requirements: The Cube
 Items: Black Hole Band, (Optional) Alchemical Chest, (Optional) Dark Matter Pedestal
 
 The black hole band is the only item magnet.
@@ -639,7 +634,7 @@ It takes FE from items in your inventory, all at once: 100 FE per item plus 1 FE
 
 ### Nova Catalyst
 
-Requirements: Energy Condenser
+Requirements: The Cube
 Items: Nova Catalyst
 
 A nova catalyst blows up everything around it and drops it all in one pile.

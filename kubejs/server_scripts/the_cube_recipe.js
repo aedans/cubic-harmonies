@@ -16,7 +16,7 @@
 //      from an Orest, a catalyst, all sixteen shulker colors, and the mob farms' drops.
 //   4. Every other resource, each at the level that stands for automating it at endgame scale. What takes the most
 //      FE and has the most to gain from optimizing (bronze, brass, biosteel, plastic, electrum, Duratium and Red
-//      Matter) fills two cells, four of them a level apart. Mob drops go up to level 5 for the same reason.
+//      Matter) fills two cells, both at one level so neither hides nine times the cost of the other. Mob drops go up to level 5 for the same reason.
 // Materials another block here already takes are left out: iron, gold and diamonds, which the Philosopher's Stone makes
 // from emeralds; coal, in steel and Red Matter; redstone, in Redstone Ingots; quartz, in silicon; invar, which is iron
 // and nickel; and Dark Matter, in Red Matter.
@@ -68,12 +68,12 @@ const CUBE_RINGS = [
   ],
   [
     'compress:railcraft/brass_block/4',
-    'compress:railcraft/brass_block/3',
-    'compress:railcraft/bronze_block/4',
+    'compress:railcraft/brass_block/4',
+    'compress:railcraft/bronze_block/3',
     'compress:railcraft/bronze_block/3',
     'compress:oritech/biosteel_block/4',
-    'compress:oritech/biosteel_block/3',
-    'compress:oritech/plastic_block/4',
+    'compress:oritech/biosteel_block/4',
+    'compress:oritech/plastic_block/3',
     'compress:oritech/plastic_block/3',
     'compress:oritech/electrum_block/3',
     'compress:oritech/electrum_block/3',

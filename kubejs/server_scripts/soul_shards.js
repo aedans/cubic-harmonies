@@ -1,8 +1,9 @@
 // Soul Shards' materials are crafted by hand at a poor rate, or made in Oritech's machines at a
 // better one. Nothing here needs Blazegold, so a Soul Cage can come before Tier 2 Goo
 // (goo.js) and help farm its Blaze Powder. Corrupted Essence, which every other Soul Shards item
-// is made from, is crafted from four bone blocks and two obsidian, or spun from one bone block in Just
-// Dire Things' Polymorphic Fluid in the Centrifuge, so Soul Shards is made from bones and soul sand. The Assembler makes a Corrupted Ingot from one
+// is made from, is crafted from four lapis and two obsidian, or spun from one lapis in Just Dire Things'
+// Polymorphic Fluid in the Centrifuge, so Soul Shards is made from lapis and soul sand, one from the overworld and one from the
+// Nether. It isn't bones, which would take a mob farm to build the first mob farm. The Assembler makes a Corrupted Ingot from one
 // iron, one Vile Dust and one Essence, a quarter of the dust and Essence crafting takes.
 // Vile Dust is crafted from two double compressed soul sand or soul soil (Compress), or ground from
 // one in the Pulverizer, or twice as much in the Fragmentor, in place of smelting them. Each level
@@ -60,13 +61,13 @@ const soulStealerBook = level => level === 0 ? 'minecraft:book'
 ServerEvents.recipes(event => {
   event.remove({ id: 'soulshards:corrupted_essence' })
   event.shapeless('soulshards:corrupted_essence', [
-    'minecraft:bone_block', 'minecraft:bone_block', 'minecraft:bone_block', 'minecraft:bone_block',
+    'minecraft:lapis_lazuli', 'minecraft:lapis_lazuli', 'minecraft:lapis_lazuli', 'minecraft:lapis_lazuli',
     'minecraft:obsidian', 'minecraft:obsidian',
   ]).id('cube:crafting/corrupted_essence')
   event.custom({
     type: 'oritech:centrifuge_fluid',
     fluidInput: { fluid: 'justdirethings:polymorphic_fluid_source', amount: 250 },
-    ingredients: [{ item: 'minecraft:bone_block' }],
+    ingredients: [{ item: 'minecraft:lapis_lazuli' }],
     results: [{ id: 'soulshards:corrupted_essence', count: 1 }],
     time: 100,
   }).id('soulshards:corrupted_essence')
