@@ -564,6 +564,16 @@
 		""
 		"Extended crafting's basic table makes rails, and an auto table automates it."
 	]
+	"quest.1CBE000000000091.title": "Worldspikes"
+	"quest.1CBE000000000091.quest_desc": [
+		"Machines, pipes and minecarts far away stop when you leave, because their chunks unload."
+		""
+		"A worldspike keeps the 3 by 3 chunks around it loaded, in any dimension, and costs nothing to run."
+		""
+		"One in a minecart loads the chunks around it as it moves, so trains can cross unloaded land."
+		""
+		"Crops still only grow while you're nearby."
+	]
 	"quest.1CBE000000000087.title": "Silicon"
 	"quest.1CBE000000000087.quest_desc": [
 		"A pulverizer makes four quartz dust from a block of quartz for the FE of one from a loose quartz, so craft quartz into blocks first."

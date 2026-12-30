@@ -676,6 +676,16 @@
 			y: 2.9d
 		}
 		{
+			dependencies: ["1CBE000000000022"]
+			id: "1CBE000000000091"
+			tasks: [
+				{ id: "1CBE000000009101", item: { count: 1, id: "railcraft:world_spike" }, type: "item" }
+				{ id: "1CBE000000009102", item: { count: 1, id: "railcraft:world_spike_minecart" }, optional_task: true, type: "item" }
+			]
+			x: 5.0d
+			y: 2.9d
+		}
+		{
 			dependencies: ["1CBE000000000019"]
 			id: "1CBE000000000087"
 			tasks: [{ id: "1CBE000000008701", item: { count: 1, id: "oritech:silicon" }, type: "item" }]

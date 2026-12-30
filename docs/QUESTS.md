@@ -387,6 +387,16 @@ For moving lots of items long distances, it's significantly more efficient to us
 You can put sophisticated storage containers in a minecart.
 Extended crafting's basic table makes rails, and an auto table automates it.
 
+### Worldspikes
+
+Requirements: Long-distance Pipes
+Items: Worldspike, (Optional) Minecart with Worldspike
+
+Machines, pipes and minecarts far away stop when you leave, because their chunks unload.
+A worldspike keeps the 3 by 3 chunks around it loaded, in any dimension, and costs nothing to run.
+One in a minecart loads the chunks around it as it moves, so trains can cross unloaded land.
+Crops still only grow while you're nearby.
+
 ### Energy Pipes
 
 Requirements: The Cube

@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "f44a5654f7dbf9d1edea884195e97f45805cab2c283991ed53246f14fc11ab8a"
+hash = "cdfcb3335f8e48e9f323245b0b34fb2ed95f6c1e81130c150324818482f2e047"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "55243c08b2c69026834c87b1a6f24f0254a51f5d1343ce59b7defbf2734262c4"
+hash = "341d2e78831b1efc11a0888d56dc784d758ad7d822ba7ed4bf417ac7cb8b98b6"
 
 [[files]]
 file = "config/iris.properties"
