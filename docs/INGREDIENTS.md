@@ -157,6 +157,7 @@ Gone: the Superconductor (`no_wireless_energy.js`). Recipes that used it take a 
 | Low Covalence Dust | 8 cobblestone and charcoal |
 | Medium Covalence Dust | Iron and redstone |
 | High Covalence Dust | Diamond or emerald and coal |
+| 2 Amethyst Shards | A diamond and a lapis, with the Philosopher's Stone |
 | Alchemical Coal, Mobius and Aeternalis Fuel | 4 of the fuel below, with the Philosopher's Stone |
 | Iron Band | 8 iron and a lava bucket |
 | Nova Catalyst | TNT and Mobius Fuel |

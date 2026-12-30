@@ -26,8 +26,8 @@ const GEMS_IN_PIECE = 4000
 const TOP_WEIGHT = 5000000
 
 // What each mob's pieces are made of, by the depth each metal and gem first appears at. A Magma Cube splits into many to
-// kill, so each drops fewer. Piglins have only two gems at first, so that they're a quick source of the amethyst for the first
-// Enderic Laser and Budding Amethyst (budding_amethyst.js).
+// kill, so each drops fewer. Piglins have only two gems at first, one of them amethyst,
+// though the first comes sooner from a diamond (budding_amethyst.js).
 const JEWELRY_MOBS = [
   {
     mobs: ['minecraft:blaze'], share: 1,

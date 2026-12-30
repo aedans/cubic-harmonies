@@ -15,6 +15,7 @@ Give the condenser one of an item and it makes more of it out of whatever else y
 That gets you past almost anything you run short of early on, before you have a farm for it.
 It costs 100 FE an item and 1 FE per EMC, so farms win once you need a lot. It takes FE from blocks next to it, so start it right beside The Cube.
 The philosopher's stone takes FE from items in your inventory, but crafting with it is free.
+It also clears oil spills: sneak and right-click the oil, for 100 FE a block. Charging the stone clears a bigger area at once, and what's left flowing dries up.
 
 ### A Generous Gift
 
@@ -92,10 +93,13 @@ Past copper, each tier takes an alloy in place of its metal: steel for iron, ele
 ### Backpack Upgrades
 
 Requirements: I need more inventory space!
-Items: (Optional) Feeding Upgrade, (Optional) Tool Swapper Upgrade, (Optional) Refill Upgrade, (Optional) Pickup Upgrade, (Optional) Advanced Compacting Upgrade
+Items: (Optional) Feeding Upgrade, (Optional) Tool Swapper Upgrade, (Optional) Refill Upgrade, (Optional) Pickup Upgrade, (Optional) Advanced Compacting Upgrade, (Optional) Crafting Upgrade, (Optional) Restock Upgrade, (Optional) Deposit Upgrade, (Optional) Void Upgrade, (Optional) Everlasting Upgrade, (Optional) Inception Upgrade
 
 Backpack upgrades work while you wear it.
-The feeding upgrade feeds you, the tool swapper picks the right tool for the block you're mining, the refill upgrade keeps your hotbar stocked, and the pickup upgrade puts what you pick up straight into the backpack.
+The feeding upgrade feeds you, the tool swapper picks the right tool for the block you're mining, and the pickup upgrade puts what you pick up straight into the backpack.
+The refill upgrade tops up your hotbar with whatever you put in its filter, so you don't run out of blocks while building.
+Sneak and right-click a chest with the backpack to fill it from the chest with a restock upgrade, or empty it into the chest with a deposit upgrade.
+The crafting upgrade is a crafting table you carry, the void upgrade destroys junk you filter, the everlasting upgrade keeps a dropped backpack safe from lava and the void, and the inception upgrade lets backpacks hold backpacks.
 The advanced compacting upgrade packs nine items into a block for no FE, but only up to compression level 1. The plain one only packs four. Chests and barrels take them too.
 
 ### Where is my XP
@@ -174,6 +178,15 @@ Goo slowly turns a storage block next to it into an ore that drops 3 to 4 raw or
 It dies half the times it makes an ore, and is revived with one of its own ingredients: sugar or rotten flesh for tier 1.
 A clicker can revive it.
 
+### Faster Ladders
+
+Requirements: Goo
+Items: Iron Ladder, (Optional) Golden Ladder, (Optional) Diamond Ladder, (Optional) Netherite Ladder
+
+Better ladders are much faster both ways, and every eight take only one ingot or gem.
+Going down, a copper ladder is twice as fast as a plain one, an iron one is four times as fast, and a netherite one is ten.
+Build a shaft with them before you start mining bedrock's ore nodes.
+
 ### Better Goo
 
 Requirements: Goo
@@ -196,6 +209,7 @@ Requirements: Goo, Tin and Zinc, Enderic Laser
 Items: Bedrock Extractor
 
 The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out. There's one for every ore but platinum.
+A boulder mixes a few ores, and you get each as often as its nodes come up in the 3x3 below. Look at the extractor to see what's under it and what it holds.
 Place it on the node.
 Every ore costs 50 FE, up to one ore a tick, so it's worth finding a way to bring it power and carry the ore back. An enderic laser is the easy way, for 100 FE an ore.
 
@@ -249,6 +263,15 @@ Just dire things' advanced machines do a player's work for FE: breaking, placing
 Those prices are for the block right in front. Each block farther away costs the same again, so 3 blocks past it a break is 200 FE.
 One machine with a big area is easy to set up, but machines placed right beside their work use much less FE.
 The clicker can use items, attack mobs, and feed and breed animals.
+
+### Player Accessor
+
+Requirements: Just Dire Things Machines, Better Goo
+Items: Player Accessor
+
+A player accessor lets pipes put items in your inventory and take them out, whatever dimension you're in.
+Each side reaches your inventory, armor or offhand. It only works for whoever placed it, and only while it's loaded.
+It can keep a battery charged: hold one in your offhand, pipe it to a battery box when it isn't full, and pipe a full one back.
 
 ### Sensors
 
@@ -466,11 +489,14 @@ An analog cell can hold that signal until the charge reaches a higher level, so 
 ### Enderic Laser
 
 Requirements: Energy Pipes
-Items: Enderic Laser
+Items: Enderic Laser, Target Designator
 
 An enderic laser beams FE into the one block it's aimed at, up to 128 blocks away, so a machine can run far from The Cube.
 Only half the FE arrives. Aim it at a battery box to power several machines, and once you can move batteries there instead, the same FE does twice as much.
 Aimed at anything else, it breaks the block, which costs more FE the harder the block is.
+To aim it, sneak and right-click the target with a target designator, then sneak and right-click the laser.
+The beam hits the first thing in its way, so keep its path clear.
+For your first amethyst, craft a diamond and lapis with the philosopher's stone, then copy the shards in an energy condenser.
 
 ### Growing Amethyst
 
@@ -586,7 +612,7 @@ Items: Uncrafting Table, (Optional) Precision Uncrafter
 
 Nether mobs drop jewelry, each mob with metals and gems of its own.
 Deeper nethers drop more of it, and add better metals.
-Piglins' has amethyst, so an enderic laser doesn't need a geode.
+Piglins' has amethyst, for one.
 An uncrafting table takes any piece apart for 20,000 FE, so only some are worth it.
 A precision uncrafter takes 5,000.
 Material, pattern and quality labels sort jewelry in pipe filters.

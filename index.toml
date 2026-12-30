@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "cdfcb3335f8e48e9f323245b0b34fb2ed95f6c1e81130c150324818482f2e047"
+hash = "42be51a199f1bd69f27f765b69226ba02a4d9bee77cda3c1f3c51670aa7e0479"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0dd9e6a9e4aa0011d1474794daf6f919e07732dd6004699a0dcf03c32c69b024"
+hash = "ccd2acd29e6c686e6bad31d4c6e7ecd0bf36c3aa7805dd20fad7fe9525aa142b"
 
 [[files]]
 file = "config/iris.properties"
@@ -786,7 +786,7 @@ hash = "cf66a74deb80700c908851f68730ad50549149805f9cd39b33f238305385c885"
 
 [[files]]
 file = "kubejs/client_scripts/the_cube_harmonics.js"
-hash = "9d5a1576cf80dc229ce8ab0859acbd35813e7bdc0289032f397b05935fce498a"
+hash = "ddaf5da46181297d6a6ae64e9cc52cc1c8ca60b6d05934b5e9989099dac660b0"
 
 [[files]]
 file = "kubejs/client_scripts/unobtainable.js"
@@ -794,7 +794,7 @@ hash = "f73183117efae33e8f64506d2e1471d7696e5d121d15ea5aea0461400102df85"
 
 [[files]]
 file = "kubejs/client_scripts/world_info.js"
-hash = "e164cb64025c8c55f93441ec8c838c8a25f1ef69d920476c97f35eb96527631d"
+hash = "fbc33b4c2ed035d5164f695e9ef951828b6b1c8021da9e11e76ae4024f728d9b"
 
 [[files]]
 file = "kubejs/data/c/tags/block/storage_blocks/garnet.json"
@@ -1003,6 +1003,10 @@ hash = "5eabb014f50ca75ffeeb024303b2c4fc1fcedb97101b59bc8669a7cb10023eda"
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/earth.json"
 hash = "ca79dfff16ec37db8444b56a7c26ecfaa042b2f227f08d6a47152466a092cf5f"
+
+[[files]]
+file = "kubejs/data/cube/pe_world_transmutations/oil.json"
+hash = "db6ebfac57645ad791342c946189a2a9e5354d9902c002bcb8453e7bf7f4dd80"
 
 [[files]]
 file = "kubejs/data/cube/pe_world_transmutations/oritech.json"
@@ -1490,11 +1494,15 @@ hash = "39997455d8b154582ad80354d63e0df1634334f3c761f75097f582fc5ee36017"
 
 [[files]]
 file = "kubejs/server_scripts/budding_amethyst.js"
-hash = "2450b359438a4a1d34a9c2ecdce3fb7439901f6581a3e184d24fd9b93b1a5656"
+hash = "37685c6acab590f38cd87649e877d47a44a8e391e3cdf9dab3ae31673efded41"
 
 [[files]]
 file = "kubejs/server_scripts/clamp_recipe_outputs.js"
 hash = "076746bef1a91e0c924ee671e99075034d10bb3fb93ee61b6042fe8750ae824b"
+
+[[files]]
+file = "kubejs/server_scripts/clear_oil.js"
+hash = "d645fe3d151dbc7ccfcf27ff09171222c5168b140dd9b6352200c41ac10800bf"
 
 [[files]]
 file = "kubejs/server_scripts/compress_machines.js"
@@ -1586,7 +1594,7 @@ hash = "24e4021451d3069b6143490385e75c9fb988781508ffa94908bc680a9f7261a4"
 
 [[files]]
 file = "kubejs/server_scripts/nether_jewelry.js"
-hash = "e76b15181812efaf8e6da5ade188b7ecd0896584987178a9d11dd9a9cd2c9bdb"
+hash = "fc6e2d32fc7e4630a6c4b79ca76f4f6368a137c5c021b31d0b469069e587516c"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
@@ -1671,6 +1679,10 @@ hash = "bca9996b3795a63ee0c7d219c2180a45146c96fd040999089e32693c3ff260b9"
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
 hash = "bd8101b1e42e548a967a21adda4dc8442e3daf49dbb4a0d5bb74f68890ee1d8c"
+
+[[files]]
+file = "kubejs/server_scripts/target_designator.js"
+hash = "08f7347ce6d03b01ab3a4bc2349f34db7f008d0db95257c8fdbe49dc0a0e8ce6"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -1891,7 +1903,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "e473e43a9de853ad2a9eafcd59421eb6fc97b69bb7159c9af720ffff28130e6b"
+hash = "96da413657f9583187b77d1decbbbd13f2e4174e7b5bc94005d73f4537188b10"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

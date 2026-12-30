@@ -1,0 +1,9 @@
+{
+  "comment": "Clears spilled oil. Only sources are listed, so nobody pays for the oil flowing from them, which dries up by itself. The stone only reaches fluids while sneaking.",
+  "transmutations": [
+    {
+      "origin": { "Name": "oritech:still_oil_block", "Properties": { "level": "0" } },
+      "result": "minecraft:air"
+    }
+  ]
+}

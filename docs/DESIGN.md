@@ -8,8 +8,8 @@ What the pack is going for, and the decisions behind it. Prices are in `PRICING.
 - **One Cube.** The pack is about spending one Cube's FE well, in a factory the player designs. The Cube is the only FE
   source, and only its own harmonics add to it, so FE scarcity is the main balance lever. Anything that makes FE, moves
   it freely or skips an FE cost undercuts the pack. FE reaches machines only from an adjacent Cube or Battery
-  Box, or with a loss through Energy Pipes or Oritech's Enderic Laser (Moving FE, below). A carried Cube powers the items in its player's inventory at the same 50 FE/t, holding 5,000
-  FE so the Philosopher's Stone can pay for a mob randomize or a batch of world transmutations at once. It's still the
+  Box, or with a loss through Energy Pipes or Oritech's Enderic Laser (Moving FE, below). A carried Cube powers the items in its player's inventory at the same 50 FE/t, holding 72,900
+  FE so the Philosopher's Stone can clear 9×9×9 blocks at once. It's empty when picked up, so breaking and placing it makes no FE. It's still the
   one Cube, and carried it emits no harmonics.
 - **Challenges, not scarcity.** The pack is already broken on purpose, so a challenge has to stay hard for a player
   with plenty of everything. Put the difficulty in what it asks for (structures, puzzles, systems that work together),
@@ -107,7 +107,7 @@ real bug, because condensing then skips work. Extend `emc/GenericRecipeMapper` i
 by hand.
 
 The Transmutation Tablet comes early, for one Dark Matter, because inventory space is short. FE is its limit: it pays
-from what the player carries, all at once, and a carried Cube holds only 5,000 FE, so pricier items need a battery.
+from what the player carries, all at once, and a carried Cube holds 72,900 FE, 73 seconds of its output, so pricier items need a battery.
 
 ## Recipes
 
@@ -131,6 +131,7 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
 - **Spread the part making out.** The Basic Auto Table makes pipes, and comes first. The Assembler makes batteries, boxes and
   machines, and the Foundry alloys. Those two are level, and neither needs the other, so a player picks which to have first.
 - **Conveniences stay cheap.** The Equipment Charger only saves carrying a battery, so it takes nothing past the parts for one.
+  The Target Designator only aims the Enderic Laser, which is useless without it, so it's cheaper than the laser and needs no machine.
 - **Each kind of pipe has its own step.** Wooden pipes are cheap by hand, the others take the Basic Table, networked pipes a
   silicon line (quartz blocks from an Auto Table into a Pulverizer), and Recipe Pipes the Assembler.
 - **Crafting on request comes after keeping stock.** Recipe Pipes are cheap only in the Assembler, so players first build
@@ -381,9 +382,11 @@ asks for a different kind of automation, like goo's tiers.
   players sort by material or quality. It takes only vanilla gear and jewelry, since taking apart anything the Assembler
   makes cheaply would be free materials. Each mob has its own metals and gems, and the Precision Uncrafter takes a block
   of every gem, so it needs every farm.
-- **Nothing needs a geode.** Piglins' jewelry has the amethyst for the first Enderic Laser, and one shard is enough for the
-  condenser to copy. Budding Amethyst crafts from amethyst and ender pearls (`budding_amethyst.js`). Uncrafting is only for
-  the first amethyst: the laser grows it for a quarter of what the Precision Uncrafter takes (`PRICING.md`).
+- **The Philosopher's Stone clears oil** (`data/cube/pe_world_transmutations/oil.json`, `clear_oil.js`). An oil spring's column spills over the
+  land around it, long before there's a Pump. It costs twice what a Pump takes and gives no oil, so Pumps keep their job.
+- **Nothing needs a geode.** The Philosopher's Stone turns a diamond and lapis into 2 amethyst shards, and one is enough for the condenser to
+  copy. Piglins' jewelry has some too, but only one kill in 150 drops any. Budding Amethyst crafts from amethyst and ender pearls (`budding_amethyst.js`). The
+  diamond is only for the first shards: the laser grows them for less (`PRICING.md`).
 - **End: balance 16 colors** (`end_colors.js`). A full set makes about four times as much. The world's seed sets how
   often each color drops, so no guide can give the ratio. Changing a color loses half and takes FE, so dyeing and
   washing shulker boxes are gone and colors have no EMC, the one exception to giving everything a value.

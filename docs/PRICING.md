@@ -21,6 +21,7 @@ Every derived price is built from these.
 | Break a block | 50 FE (25 EMC) | Just Dire Things' powered tools, and about what a Block Breaker (Tier 2) takes for an ore without Efficiency |
 | Click | 50 FE | Clicker (Tier 2) |
 | Place or pump a fluid block | 50 FE | Fluid Placer (Tier 2), Oritech's Pump |
+| Clear a block of oil | 100 FE | Philosopher's Stone, ProjectFE's flat price, since air has no EMC. The FE has to be in the player's inventory |
 | Swap a block | 50 FE | Block Swapper (Tier 2) |
 | Drop an item | 25 FE | Dropper (Tier 2) |
 | Scan | 10 FE | Sensor (Tier 2) |
@@ -175,7 +176,8 @@ The amounts players see are in tooltips; these are where they're set.
   50 more for a Breaker with a pickaxe to break it into 4 shards. That's about 650 FE a shard before Fortune, against
   2,288 to condense one. A piglin's piece with amethyst has 1.9 shards on average, so uncrafting costs 10,700 FE a shard in
   the table and 2,700 in the Precision Uncrafter, before the kills. A third of their pieces have any in the first nethers,
-  about one in 150 kills.
+  about one in 150 kills. A diamond and lapis make 2 with the Philosopher's Stone, which is about 800 FE each with its 32 iron from an
+  extractor.
 - Processing mob gear in the Pulverizer or Centrifuge: 20 ticks in place of 100 (`server_scripts/mob_gear.js`), 640 FE.
   At 3,200 almost no gear would be worth it.
 - PackagedAuto: 1 FE a package in the Packager and again in the Unpackager, about what moving four stacks through a

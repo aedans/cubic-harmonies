@@ -231,6 +231,18 @@
 		}
 		{
 			dependencies: ["1CBE000000000014"]
+			id: "1CBE000000000092"
+			tasks: [
+				{ id: "1CBE000000009201", item: { count: 1, id: "ironladders:iron_ladder" }, type: "item" }
+				{ id: "1CBE000000009202", item: { count: 1, id: "ironladders:golden_ladder" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009203", item: { count: 1, id: "ironladders:diamond_ladder" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009204", item: { count: 1, id: "ironladders:netherite_ladder" }, optional_task: true, type: "item" }
+			]
+			x: -4.0d
+			y: 0.6d
+		}
+		{
+			dependencies: ["1CBE000000000014"]
 			id: "1CBE000000000016"
 			tasks: [{ id: "1CBE000000001601", item: { count: 1, id: "justdirethings:ferricore_pickaxe" }, type: "item" }]
 			x: -3.6d
@@ -249,6 +261,13 @@
 			]
 			x: -5.5d
 			y: -1.5d
+		}
+		{
+			dependencies: ["1CBE000000000015", "1CBE000000000058"]
+			id: "1CBE000000000093"
+			tasks: [{ id: "1CBE000000009301", item: { count: 1, id: "justdirethings:playeraccessor" }, type: "item" }]
+			x: -6.6d
+			y: -1.1d
 		}
 		{
 			dependencies: ["1CBE000000000015"]
@@ -456,7 +475,10 @@
 		{
 			dependencies: ["1CBE000000000049"]
 			id: "1CBE000000000025"
-			tasks: [{ id: "1CBE000000002501", item: { count: 1, id: "oritech:laser_arm_block" }, type: "item" }]
+			tasks: [
+				{ id: "1CBE000000002501", item: { count: 1, id: "oritech:laser_arm_block" }, type: "item" }
+				{ id: "1CBE000000002502", item: { count: 1, id: "oritech:target_designator" }, type: "item" }
+			]
 			x: -5.5d
 			y: 1.7d
 		}
@@ -654,6 +676,12 @@
 				{ id: "1CBE000000000603", item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000000604", item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000000605", item: { count: 1, id: "sophisticatedbackpacks:advanced_compacting_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000606", item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000607", item: { count: 1, id: "sophisticatedbackpacks:restock_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000608", item: { count: 1, id: "sophisticatedbackpacks:deposit_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000609", item: { count: 1, id: "sophisticatedbackpacks:void_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000610", item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000611", item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }, optional_task: true, type: "item" }
 			]
 			x: 4.5d
 			y: 1.8d
