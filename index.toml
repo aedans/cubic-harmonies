@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ccd2acd29e6c686e6bad31d4c6e7ecd0bf36c3aa7805dd20fad7fe9525aa142b"
+hash = "bf4408b6b7549ab60e94d9119730c39aef4f6c1803190ba7acbae99bb0ef80b6"
 
 [[files]]
 file = "config/iris.properties"
@@ -1903,7 +1903,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "96da413657f9583187b77d1decbbbd13f2e4174e7b5bc94005d73f4537188b10"
+hash = "d7fe9e1f8ccd4c699403d541c6fbb6b187a55fa8e006739717dcdcb5f4cf5b30"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

@@ -457,6 +457,7 @@ Requirements: Pipes, Batteries
 Items: Full Charge Label, Partial Charge Label, Empty Charge Label, Not Empty Charge Label, Not Full Charge Label
 
 Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries.
+Labels also work in the filters of item loaders and unloaders, machines and storage upgrades.
 
 ### Redstone Control
 

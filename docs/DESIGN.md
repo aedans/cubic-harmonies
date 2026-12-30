@@ -225,6 +225,9 @@ package), and fork it only if the patches start fighting its design.
   a row. Longer crafts should be stocked in parts, which the Autocrafting quest says, so there's no screen for watching
   or cancelling requests.
 - Charge Labels filter batteries by charge: Full, Partial, Empty, Not Empty and Not Full.
+- Every label works in every item filter (cube-tweaks), not only in pipes: Railcraft's loaders, unloaders and detectors, Just
+  Dire Things' machines and Sophisticated upgrades. A train that stops at several sites needs it, or the second site's
+  unloader would take the empty batteries from the first.
 - The Flint Pipe is removed: it's a dispenser for only pipe FE.
 
 ### Redstone control

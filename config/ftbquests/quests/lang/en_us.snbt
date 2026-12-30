@@ -514,6 +514,7 @@
 	"quest.1CBE000000000024.title": "Charge Labels"
 	"quest.1CBE000000000024.quest_desc": [
 		"Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries."
+		"Labels also work in the filters of item loaders and unloaders, machines and storage upgrades."
 	]
 	"quest.1CBE000000000082.title": "Redstone Control"
 	"quest.1CBE000000000082.quest_desc": [
