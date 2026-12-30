@@ -44,9 +44,9 @@ another row (`DESIGN.md`, Progression).
 
 | Table | Resources it brings in |
 | --- | --- |
-| Advanced | iron, copper, tin, Ferricore, ender pearls, rotten flesh, gunpowder, wood, amethyst (Fluxite), and a Processing Unit for plastic, coal, Blazegold and glowstone |
-| Elite | zinc, nickel, platinum, silicon, Blazegold, crops (Biosteel), plastic, glowstone (Luminessence), soul sand, Dark Matter |
-| Ultimate | Celestigem, Eclipse Alloy, Red Matter, steel, blaze powder, bones, sculk, oil (carbon sheets), Nether Stars, and more zinc, platinum, silicon, Biosteel, plastic and Fluxite |
+| Advanced | iron and nickel (invar), copper and tin (bronze), Ferricore and ender pearls (Ender Ingots), rotten flesh, gunpowder, wood, amethyst (Fluxite), and a Processing Unit for plastic, coal, Blazegold and glowstone |
+| Elite | zinc (brass), platinum, silicon, Blazegold, crops (Biosteel), plastic, glowstone (Luminessence), blaze powder, bones, soul sand, Dark Matter, and more of the Advanced Table's |
+| Ultimate | Celestigem, Eclipse Alloy, Red Matter, sculk, oil (carbon sheets), Nether Stars, and more gunpowder, blaze powder, bronze, brass, platinum, silicon, Biosteel, plastic and Energite |
 
 The second Cube takes all of them, and what each optional challenge makes: jewelry, shulker colors, an Orest's saplings.
 
@@ -76,9 +76,10 @@ and level 2 is 729.
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
 | Speed Addon (`speed_addon.js`) | 8 Blocks of Blaze Powder, a Magnetic Coil | 2 Blocks of Blaze Powder, a Magnetic Coil |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
-| Advanced Table (`table_tiers.js`) | level-2 Ferricore, ender pearl, rotten flesh and gunpowder, level-1 bronze and Wooden Tie, a Fluxite Block, a Processing Unit | |
-| Elite Table | 3 level-1 brass, 2 level-1 Biosteel and plastic, 2 level-2 Blazegold and silicon, level-2 nickel and Luminessence, level-1 platinum and Dark Matter, level-3 soul sand, a Honeycomb Block | |
-| Ultimate Table | 4 level-2 Celestigem, 2 level-1 Eclipse Alloy, level-2 brass, Biosteel, platinum and steel, 2 level-2 silicon, 4 level-1 plastic, level-1 Fluxite, level-3 blaze powder, bone and sculk | |
+| Advanced Table (`table_tiers.js`) | level-2 Ender Ingot, invar, rotten flesh and gunpowder, level-1 bronze and Wooden Tie, a Fluxite Block, a Processing Unit | |
+| Elite Table | 2 level-3 rotten flesh, gunpowder and blaze powder, level-3 ender pearl, bone, nickel, Luminessence and soul sand, level-2 brass, bronze, Biosteel, plastic, silicon, electrum, Blazegold and Dark Matter, level-1 platinum, a Honeycomb Block | |
+| Ultimate Table | level-4 gunpowder and blaze powder, level-3 plastic, silicon and sculk, 4 level-2 Biosteel and Celestigem, 3 level-2 brass, 2 level-2 bronze and platinum, 2 level-1 Eclipse Alloy and Energite, 2 Red Matter Blocks | |
+| Machine Extender (`machine_extender.js`) | Adamant, 4 level-2 Machine Cores, 4 plating | |
 
 Parts have a wider gap between the two, so a factory that uses many needs the machine:
 

@@ -1,6 +1,7 @@
 // Every way to make an item, as data: what one takes, and the work that goes into it. Recipes are most of them. The rest are what
 // no recipe says: goo, ores' byproducts, withers, compression, and the condenser.
 import type { Factory } from './factories.ts'
+import { gathered } from './gathering.ts'
 import { craft, workOf } from './machines.ts'
 import type { Work } from './machines.ts'
 import type { Choice, Pack, Recipe } from './pack.ts'
@@ -70,23 +71,24 @@ const compression = (items: Iterable<string>): Offer[] => [...items].flatMap(ite
   return [{ item, how: 'compressing', parts: [one(below, 9)], work: [craft(Math.max(1, level - 1), 9)] }]
 })
 
-const condensed = (emc: Map<string, number>): Offer[] => [...emc].filter(([, value]) => value > 0).map(([item, value]) => ({
+export const condensed = (emc: Map<string, number>): Offer[] => [...emc].filter(([, value]) => value > 0).map(([item, value]) => ({
   item, how: 'condensing', parts: [], work: [{ machine: 'condenser', fe: value * FE_PER_EMC + FE_PER_ITEM, ticks: 0 }],
 }))
 
-const gathered = ({ raw }: Factory): Offer[] => Object.entries(raw).map(([item, fe]) => ({
+const fromGathering = ({ gathers }: Factory): Offer[] => Object.entries(gathered(gathers)).map(([item, fe]) => ({
   item, how: 'gathering', parts: [], work: [{ machine: 'gathering', fe, ticks: 0 }],
 }))
 
-// The offers a factory has the machines for, at what it pays
+const packs = ({ item, parts, work }: Offer) =>
+  parts.length === 1 && parts[0]?.count === 9 && work.every(({ machine }) => machine === 'auto table')
+  && Number(COMPRESSED.exec(item)?.[3] ?? 0) <= 1
+
+// Every offer, at what a factory pays
 export const offersFor = (factory: Factory, { recipes, emc }: Pack): Offer[] =>
   [
-    ...recipes.flatMap(fromRecipe), ...fromGoo(factory), ...byproducts, ...others, ...compression(emc.keys()), ...condensed(emc),
-    ...gathered(factory),
-  ].flatMap(offer => {
-    const work = offer.work.flatMap(step => {
-      const pays = factory.pays[step.machine]
-      return pays === undefined ? [] : [{ ...step, fe: step.fe * pays }]
-    })
-    return work.length === offer.work.length ? [{ ...offer, work }] : []
-  })
+    ...recipes.filter(({ kind }) => kind !== 'cooler' || factory.quenches).flatMap(fromRecipe), ...fromGoo(factory), ...byproducts,
+    ...others, ...compression(emc.keys()), ...condensed(emc), ...fromGathering(factory),
+  ].map(offer => ({
+    ...offer,
+    work: factory.compacts && packs(offer) ? [] : offer.work.map(step => ({ ...step, fe: step.fe * factory.pays[step.machine] })),
+  }))

@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "9b3cf3279fa47edb77d8d357d345a6c5e9eae85e15929b5a2cc6360ab9d842c0"
+hash = "53d700e03ed2840a62d0c9b3367c006b78305ddfdf5ca0536f9bc5a287df9e62"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b57037415d08048cff2bbcf526122096719d434e2c551f66d26d7cdc8687cd1c"
+hash = "3016def04bdcb15e296bed3bc44eb5d79ec381a782cdec71238157917370fefa"
 
 [[files]]
 file = "config/iris.properties"
@@ -1565,6 +1565,10 @@ file = "kubejs/server_scripts/luminessence.js"
 hash = "eebb53ad7f9c7618cbaad7c7f8757d53065618bb8be44fb9b83fe428c10aed1c"
 
 [[files]]
+file = "kubejs/server_scripts/machine_extender.js"
+hash = "9566c465ca096807130c7812314b0b315a1d8d18186d663b489c5186954ca2f2"
+
+[[files]]
 file = "kubejs/server_scripts/matter.js"
 hash = "526ff75aa859c160a8f03ee83bdef82c1dafd9eb432d51e1f24a61c614de6d50"
 
@@ -1662,7 +1666,7 @@ hash = "8ad191a9c5a8301af6135e5529c9e5dea56e8ec2c22aab2a00875bdfc2d685e1"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
-hash = "acecc43d61db1382ac8614997461a12465f0e35607f70c6c33b3a7881d282775"
+hash = "bd8101b1e42e548a967a21adda4dc8442e3daf49dbb4a0d5bb74f68890ee1d8c"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube.js"
@@ -1678,19 +1682,19 @@ hash = "9dd8bc5185b118f2d7609f9d08692f4734ac3b15733fe3420b9396708044cbc6"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_dipoles.js"
-hash = "1e2985a268c45f1f84ccac985cff6dcc71392eaad08a9d062c4302b58eb92ee7"
+hash = "079f025aea9eff79e18230e3709aea31dba6e547a060609707004e506de0315b"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_octupoles.js"
-hash = "643c4abfca56d6228afc6093a347b8929e9f4e7917fc47372b9e99c820239efe"
+hash = "6145869b4babee57e4ff6e83f189cd5e1404dc55cf0b9c5a106303b1e56876bd"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_harmonics_quadrupoles.js"
-hash = "5761de95d98a697bd4b8e5939d3c316a940f9429b11347b8b277af35c24e8df4"
+hash = "8d9e188627083db2e7bb6e470fb917663fb74b08e15fc2be0e85575f965ddb2f"
 
 [[files]]
 file = "kubejs/server_scripts/the_cube_recipe.js"
-hash = "722096549bb0b4f09684813ac07f5f7b4d1497691514235f9b4788a803d39dbb"
+hash = "22e11185b2b519c665e986d9c5f81f348a7a5e14287493f3e49fbc42f339d268"
 
 [[files]]
 file = "kubejs/server_scripts/tiered_furnaces.js"

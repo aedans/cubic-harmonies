@@ -1,5 +1,5 @@
 // The second Cube, in the Ultimate Table: the goal for players who keep going after every harmonic (DESIGN.md,
-// Progression). It's sized for a factory with every optimization, about 1.5 hours of FE with every harmonic running, and three times
+// Progression). It's sized for a factory with every optimization, about 4 hours of FE with every harmonic running, and four times
 // that for one with none. Whenever new content makes one of these cheaper, raise it, so The Cube gets harder as the
 // pack grows and nothing before it does.
 //
@@ -16,7 +16,7 @@
 //      from an Orest, a catalyst, all sixteen shulker colors, and the mob farms' drops.
 //   4. Every other resource, each at the level that stands for automating it at endgame scale. What takes the most
 //      FE and has the most to gain from optimizing (bronze, brass, biosteel, plastic, electrum, Duratium and Red
-//      Matter) fills two cells.
+//      Matter) fills two cells, four of them a level apart. Mob drops go up to level 5 for the same reason.
 // Materials another block here already takes are left out: iron, gold and diamonds, which the Philosopher's Stone makes
 // from emeralds; coal, in steel and Red Matter; redstone, in Redstone Ingots; quartz, in silicon; invar, which is iron
 // and nickel; and Dark Matter, in Red Matter.
@@ -55,10 +55,10 @@ const CUBE_RINGS = [
     'cube_tweaks:rejuvenation_catalyst',
     'compress:kubejs/shulker_shell_block/1',
     'compress:minecraft/sculk/4',
-    'compress:kubejs/ender_pearl_block/3',
-    'compress:kubejs/blaze_powder_block/3',
-    'compress:kubejs/gunpowder_block/3',
-    'compress:kubejs/rotten_flesh_block/3',
+    'compress:kubejs/ender_pearl_block/4',
+    'compress:kubejs/blaze_powder_block/5',
+    'compress:kubejs/gunpowder_block/5',
+    'compress:kubejs/rotten_flesh_block/5',
     'compress:minecraft/bone_block/3',
     'compress:kubejs/wooden_tie_block/3',
     'compress:minecraft/soul_sand/4',
@@ -67,13 +67,13 @@ const CUBE_RINGS = [
     'compress:extendedcrafting/nether_star_block/1',
   ],
   [
+    'compress:railcraft/brass_block/4',
     'compress:railcraft/brass_block/3',
-    'compress:railcraft/brass_block/3',
+    'compress:railcraft/bronze_block/4',
     'compress:railcraft/bronze_block/3',
-    'compress:railcraft/bronze_block/3',
+    'compress:oritech/biosteel_block/4',
     'compress:oritech/biosteel_block/3',
-    'compress:oritech/biosteel_block/3',
-    'compress:oritech/plastic_block/3',
+    'compress:oritech/plastic_block/4',
     'compress:oritech/plastic_block/3',
     'compress:oritech/electrum_block/3',
     'compress:oritech/electrum_block/3',

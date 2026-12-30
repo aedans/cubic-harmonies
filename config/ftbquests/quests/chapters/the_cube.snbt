@@ -525,11 +525,25 @@
 			y: 3.1d
 		}
 		{
+			dependencies: [
+				"1CBE000000000075"
+				"1CBE000000000040"
+			]
+			id: "1CBE000000000090"
+			tasks: [
+				{ id: "1CBE000000009001", item: { count: 1, id: "oritech:machine_efficiency_addon" }, type: "item" }
+				{ id: "1CBE000000009002", item: { count: 1, id: "oritech:machine_extender" }, type: "item" }
+				{ id: "1CBE000000009003", item: { count: 1, id: "oritech:machine_speed_addon" }, optional_task: true, type: "item" }
+			]
+			x: -12.25d
+			y: 0.85d
+		}
+		{
 			dependencies: ["1CBE000000000040"]
 			id: "1CBE000000000077"
 			tasks: [{ id: "1CBE000000007701", item: { count: 1, id: "oritech:cooler_block" }, type: "item" }]
 			x: -12.25d
-			y: 2.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["1CBE000000000017"]
@@ -648,7 +662,7 @@
 				{ id: "1CBE000000000602", item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000000603", item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000000604", item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }, optional_task: true, type: "item" }
-				{ id: "1CBE000000000605", item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000000605", item: { count: 1, id: "sophisticatedbackpacks:advanced_compacting_upgrade" }, optional_task: true, type: "item" }
 			]
 			x: 4.5d
 			y: 1.8d

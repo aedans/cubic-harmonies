@@ -2,8 +2,8 @@
 // (startup_scripts/the_cube_harmonics_quadrupoles.js). the_cube_harmonics.js runs the resonator.
 
 // The Quadrupole Coil and Resonator are crafted in the Elite Table, which takes Dark Matter
-// (table_tiers.js), each around its dipole counterpart. The coil takes a level-2 compressed steel
-// block and a brass block, and the resonator level-2 Luminessence blocks, for automating both at scale. Twelve coils make the three squares,
+// (table_tiers.js), each around its dipole counterpart. The coil takes a level-2 compressed invar
+// block and a level-1 brass block, and the resonator level-3 Luminessence blocks, for automating them at scale. Twelve coils make the three squares,
 // two a craft.
 const quadrupoleTableIngredient = id => id.startsWith('#') ? { tag: id.substring(1) } : { item: id }
 const quadrupoleTableKey = key => {
@@ -20,12 +20,12 @@ ServerEvents.recipes(event => {
     tier: 3,
     pattern: ['DSSWSSD', 'SEGMGES', 'SLEFELS', 'PMFCFMP', 'SLEFELS', 'SEGMGES', 'DSSBSSD'],
     key: quadrupoleTableKey({
-      D: 'projecte:dark_matter',
+      D: 'projecte:dark_matter_block',
       S: 'railcraft:steel_plate',
       P: 'oritech:motor',
-      W: 'compress:oritech/steel_block/2',
-      B: 'railcraft:brass_block',
-      E: 'oritech:energite_ingot',
+      W: 'compress:railcraft/invar_block/2',
+      B: 'compress:railcraft/brass_block/1',
+      E: 'oritech:energite_block',
       G: 'justdirethings:celestigem',
       L: 'oritech:enderic_lens',
       M: 'oritech:magnetic_coil',
@@ -46,7 +46,7 @@ ServerEvents.recipes(event => {
       F: 'oritech:flux_gate',
       D: 'projecte:dark_matter',
       H: 'oritech:advanced_battery',
-      Q: 'compress:extendedcrafting/luminessence_block/2',
+      Q: 'compress:extendedcrafting/luminessence_block/3',
       E: 'oritech:energite_block',
       X: 'projecte:red_matter',
       R: global.cubeHarmonics.dipoles.resonator.id,

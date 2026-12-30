@@ -255,31 +255,60 @@ Capacitor addons still add to any machine's buffer.
 
 What each goal costs in FE, everything in it included, and how long that takes with all the FE a player makes by then.
 
-| Goal | FE/t by then | Ordinary factory | Best factory | Condensed |
-|---|---|---|---|---|
-| Advanced Table | 50 | 1.6M, 0.4 h | 0.6M, 0.2 h | 6.6M, 1.8 h |
-| Dipoles | 50 | 1.5M, 0.4 h | 0.3M, 0.1 h | 8.7M, 2.4 h |
-| Elite Table | 150 | 9.0M, 0.8 h | 3.0M, 0.3 h | 47.6M, 4.4 h |
-| Quadrupoles | 150 | 9.1M, 0.8 h | 3.5M, 0.3 h | 56.7M, 5.3 h |
-| Ultimate Table | 500 | 35.4M, 1.0 h | 11.9M, 0.3 h | 306M, 8.5 h |
-| Every harmonic | 500 | 63.8M, 1.8 h | 20.8M, 0.6 h |  |
-| The second Cube | 2,070 | 683M, 4.6 h | 216M, 1.5 h |  |
+| Goal | FE/t by then | Ordinary factory | Experienced player | Best factory | Condensed |
+| --- | --- | --- | --- | --- | --- |
+| Advanced Table | 50 | 3.8M, 1.1 h | 0.7M, 0.2 h | 0.5M, 0.1 h | 22.0M, 6.1 h |
+| Dipoles | 50 | 2.2M, 0.6 h | 0.5M, 0.1 h | 0.4M, 0.1 h | 22.0M, 6.1 h |
+| Elite Table | 150 | 46.1M, 4.3 h | 17.1M, 1.6 h | 10.8M, 1.0 h | 239M, 22.2 h |
+| Quadrupoles | 150 | 26.1M, 2.4 h | 9.9M, 0.9 h | 6.9M, 0.6 h | 163M, 15.1 h |
+| Ultimate Table | 500 | 164M, 4.6 h | 78.0M, 2.2 h | 43.5M, 1.2 h | 792M, 22.0 h |
+| Every harmonic | 500 | 220M, 6.1 h | 117M, 3.3 h | 69.7M, 1.9 h |  |
+| The second Cube | 2,070 | 2528M, 17.0 h | 1125M, 7.5 h | 639M, 4.3 h |  |
 
-- The ordinary factory is automated and nothing more: a drill fed by a laser, unherded mobs in front of an unenchanted Dark
-  Matter Sword, water for molten metal, Peltier Elements, and platinum from catalysts made in the Advanced Table.
-- The best one has batteries at its drills, Fortune, herding and enchanted swords, the Foundry and Chiller at home, matter
-  furnaces on plain fuel, Efficiency Addons (taken as half off) and catalysts from turbofuel.
-- Optimizing everything saves about three times the FE, and so does each degree of harmonics. A player can do either to reach
-  the next table in about the same time.
-- At 50 FE/t the best factory would take 0.8 hours for the Elite Table and 3.3 for the Ultimate, so that's where even it needs
-  harmonics. Dipoles come a table before.
-- These hours are only FE. Goo is the slowest part of every table: the Advanced takes about 7 hours of one block face,
-  the Elite 21 and the Ultimate 80, so players build many.
-- Every harmonic includes the Harmonic Crown, whose Octupole Coil is a ninth.
+- The crown should take a player who knows the pack 20 to 40 hours. A playtest took 8 to reach Blazegold, so the Advanced Table comes at
+  about 10 to 12. The goals after it are about 8 hours of FE for that player and 18 for an ordinary factory, and nobody
+  spends all of The Cube's FE on a goal, so they take about twice that to play.
+- The ordinary factory is automated and nothing more: drills fed by lasers, mobs left where they spawn, an unenchanted Dark
+  Matter Sword, water for molten metal, Peltier Elements, and catalysts from the Advanced Table.
+- The experienced player has every optimization below that comes early, and the best factory has them all.
+- Optimizing has to save more time than it takes to build, or waiting is the better plan. An ordinary factory saves about 11 hours on the way to the
+  crown with the early ones, and 14 with all of them.
+- Someone can always wait instead. Condensing everything takes five to ten times as long as an ordinary factory, so a night buys
+  about one goal.
+- These hours are only FE. Goo is slow too: the Advanced Table takes about 7 hours of one block face, and the Elite and Ultimate
+  21 and 80. Keep goo low in the goals, since more of it only means placing more.
 - Worked out from every recipe on a running server, not played.
 
-`tools/progression` makes this table, and shows what's in any item. When new content makes something cheaper, change what it
-costs the best factory (`factories.ts`), run it again and raise the second Cube. Leave the others alone.
+What there is to build in the meantime, and the hours each saves an ordinary factory by itself:
+
+| Optimization | After | Advanced Table | Dipoles | Elite Table | Quadrupoles | Ultimate Table | Every harmonic | The second Cube |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Batteries at the drills | Early |  |  | 0.2 | 0.2 | 0.1 | 0.1 | 0.2 |
+| Herding mobs | Early |  |  | 0.1 |  | 0.1 | 0.1 | 0.4 |
+| The right sword for each farm | Early |  |  | 0.3 |  | 0.3 | 0.2 | 0.8 |
+| Sweeping Edge | Early |  |  | 0.2 |  | 0.2 | 0.2 | 0.5 |
+| Looting | Early |  |  | 0.4 | 0.1 | 0.4 | 0.4 | 1.2 |
+| Fortune III on goo and amethyst | Early |  | 0.1 |  |  |  |  | 0.1 |
+| Efficiency on Breakers | Early |  |  |  |  |  |  | 0.1 |
+| Crops on goo soil | Early |  |  |  |  |  |  |  |
+| Advanced Compacting Upgrades | Early |  |  | 0.3 | 0.1 | 0.2 | 0.2 | 0.5 |
+| Quenching in the Chiller | Early | 0.3 | 0.2 | 0.8 | 0.4 | 0.8 | 1.2 | 4.6 |
+| The Foundry in a hot biome | Early | 0.4 | 0.2 | 0.5 | 0.6 | 0.4 | 0.5 | 1.8 |
+| The Chiller in a cold biome | Early |  |  |  |  |  |  |  |
+| Matter furnaces | Early | 0.2 | 0.1 | 0.3 | 0.4 | 0.2 | 0.2 | 0.4 |
+| Efficiency Addons | Advanced Table | 0.3 | 0.2 | 1.0 | 0.5 | 1.3 | 1.8 | 5.7 |
+| Catalysts from turbofuel | Advanced Table |  |  |  |  | 0.1 | 0.1 | 0.1 |
+| Fortune past III | Advanced Table |  |  |  |  |  |  |  |
+| An Orest | Elite Table | 0.1 |  | 0.3 | 0.3 | 0.3 | 0.2 | 0.5 |
+
+- Fortune and Efficiency on Breakers save goo's time and not FE: Fortune III more than halves the goo a player needs. Crops cost little either
+  way, so goo soil is worth its speed.
+- A cold biome only helps once there's a Chiller, where it saves about as much as it costs to run: 448 FE a molten metal.
+- Every optimization should save something on a goal that comes after it. One that doesn't isn't worth building, and the goals need more of
+  what it makes.
+
+`tools/progression` makes both tables, and shows what's in any item. When new content makes something cheaper, add it to
+`optimizations.ts`, run it again and raise the second Cube. Leave the others alone.
 
 ## Derived EMC values
 
@@ -496,8 +525,8 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 3.3M, the Elite
-  23.8M and the Ultimate 153M. The Cube makes 3.6M FE an hour, and an EMC takes 2 FE. Amounts are in `INGREDIENTS.md`.
+  the Assembler is about 1.0M EMC, the Foundry 1.2M, Tier 2 Goo 1.3M, Tier 3 Goo 4.2M, the Advanced Table 11M, the Elite
+  120M and the Ultimate 396M. The Cube makes 3.6M FE an hour, and an EMC takes 2 FE. Amounts are in `INGREDIENTS.md`.
 
 - **Sculk is worth an Ender Pearl**, 1,024, since either makes an Enderic Compound. At ProjectE's 16, Tier 4 Goo was 70,000 EMC more
   than Tier 3. Kills within 8 blocks of a Sculk Catalyst spread it, so any mob farm makes it. The Ultimate Table takes 2

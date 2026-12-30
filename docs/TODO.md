@@ -4,7 +4,11 @@
 
 What doesn't follow `DESIGN.md`'s Progression yet.
 
-- Play the new gates. Their FE is worked out from recipes (`PRICING.md`, Goals), and how long building takes isn't.
+- Play the new gates. Their FE is worked out from recipes (`PRICING.md`, Goals), and how long building takes isn't. Note the hours to the
+  Energy Condenser, Blazegold, each table and the crown.
+- Check that running short of FE late sends players back to optional content they skipped, since little new opens after the Elite
+  Table (`DESIGN.md`, Progression). If they wait instead, the late goals need more of what that content makes.
+- Plastic has only Efficiency Addons to improve it, and is a quarter of the Ultimate Table for a player with everything else.
 - Give the Harmonic Crown its powers. The item and its recipe are there, but it doesn't do anything. An idea: it's worn on the
   head, with all fifteen harmonics turning around it as they do in The Cube. Its wearer flies, can't die and breaks any
   block by hand at once, for no FE, and no machine can use it.

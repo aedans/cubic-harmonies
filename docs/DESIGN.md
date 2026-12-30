@@ -50,6 +50,11 @@ Size a goal by the hours of FE it takes at what a player makes by then, for an o
 ### Between the goals
 
 - **Getting a resource is easy, and scaling it takes the work.** No resource should be automated once and forgotten.
+- **There's always something to build while a goal fills up**, and it's worth more than waiting. Optimizing has to save more time than it takes to
+  build, so goals lean long, about 20 to 40 hours to the crown for a player who knows the pack, and their FE is spread over what players can
+  improve. Every optimization saves time on a goal after it (`PRICING.md`, Goals). Waiting always works, but it's the slowest way.
+- **FE matters more the further a player gets.** Few new things open late, on purpose. Each goal costs more, so every optimization saves more on
+  it than on the last, and running short of FE sends players back to the optional content they skipped.
 - **Optimizations stack.** Each improves a step of a line that already works and stays worth having later on, as wolves
   replace a farm's Clicker but not its cage. Players can skip any of them until the second Cube.
 - **What replaces an automation needs it first.** If a new one does the whole job of an older, slower one, unlocking it takes
@@ -126,8 +131,8 @@ from what the player carries, all at once, and a carried Cube holds only 5,000 F
 - **Crafting on request comes after keeping stock.** Recipe Pipes are cheap only in the Assembler, so players first build
   lines that keep parts in stock, with an Auto Table and stocking pipes. It isn't a bulk gate, since autocrafting is how
   players get through those.
-- **A gate costs at least 20 minutes of The Cube to buy with EMC**, so waiting for it is never quicker than building its
-  farm. The Deep Drill is the exception, since it comes before bulk ore.
+- **A gate costs at least 20 minutes of The Cube to buy with EMC, and a table at least a night**, so waiting for it is never quicker than
+  building its farm. The Deep Drill is the exception, since it comes before bulk ore.
 - **A gate's farm keeps paying off.** Something players build many of takes the same material afterwards: blaze powder goes
   into Tier 2 Goo and then Speed Addons, and tin and zinc into the Assembler and then batteries and boxes.
 - **Farming should beat condensing** by about twice in FE for what gates take, counting the kills and the moving, not only

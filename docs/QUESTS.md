@@ -86,11 +86,11 @@ Past copper, each tier takes an alloy in place of its metal: steel for iron, ele
 ### Backpack Upgrades
 
 Requirements: I need more inventory space!
-Items: (Optional) Feeding Upgrade, (Optional) Tool Swapper Upgrade, (Optional) Refill Upgrade, (Optional) Pickup Upgrade, (Optional) Compacting Upgrade
+Items: (Optional) Feeding Upgrade, (Optional) Tool Swapper Upgrade, (Optional) Refill Upgrade, (Optional) Pickup Upgrade, (Optional) Advanced Compacting Upgrade
 
 Backpack upgrades work while you wear it.
 The feeding upgrade feeds you, the tool swapper picks the right tool for the block you're mining, the refill upgrade keeps your hotbar stocked, and the pickup upgrade puts what you pick up straight into the backpack.
-The compacting upgrade packs nine items into a block, but only up to compression level 1.
+The advanced compacting upgrade packs nine items into a block for no FE, but only up to compression level 1. The plain one only packs four. Chests and barrels take them too.
 
 ### Where is my XP
 
@@ -208,6 +208,16 @@ Items: Foundry
 The foundry makes alloys from one of each ingredient instead of four.
 It pours two molten metal for each alloy. Dropped in water, each has a 50% chance to become an ingot. Two also craft with a water bucket into one ingot, which an auto table can automate.
 It runs twice as fast on an eighth of the FE in deserts, badlands and savannas.
+
+### Efficiency Addons
+
+Requirements: Foundry, Centrifuge
+Items: Efficiency Addon, Machine Extender, (Optional) Speed Addon
+
+An efficiency addon next to one of oritech's machines saves FE on everything it makes: one saves 17%, two save 29%, and five save half.
+Most machines only have room for one to three. A machine extender makes room for more around itself, and better machine cores allow more extenders.
+Refineries and atomic forges don't take any.
+A speed addon makes a machine faster, but each one costs 20% more FE.
 
 ### Quenching
 
@@ -644,6 +654,7 @@ A rejuvenation catalyst regrows the world around it, including ores.
 Platinum has no resource node to drill, so catalysts are the best way to it. Its ore is most common at bedrock.
 Craft it with sample blocks to filter to only those blocks.
 Structures are not regenerated.
+The centrifuge makes them from turbofuel for about a third of the FE.
 
 ### The Orest
 
