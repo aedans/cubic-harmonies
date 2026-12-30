@@ -74,7 +74,7 @@ hash = "6369832f5f994427e33ec95091469ca035082aced0144ef166cca247373dfd05"
 
 [[files]]
 file = "config/oritech-common.toml"
-hash = "94b46ceb6fcbed139be382beaa281dc9ea9f200f92ff5948af430765add31253"
+hash = "b82a2c92c03a8b720b5b313873a39f7f09441d1206a9e3e15f84eb2d171f7b34"
 
 [[files]]
 file = "config/oritech-startup.toml"
@@ -1891,7 +1891,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "7a86925e371cb0e9b77e04b15eaaf6f3701033c5d8ea5756012d2ef7cc8fb4ef"
+hash = "6461496f62c6297da56d3ba2224dd2d494c212cce9f8fbe725413ad9e8679fd0"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

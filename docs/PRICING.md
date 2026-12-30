@@ -246,8 +246,9 @@ resonators split their FE evenly between the blocks beside them that still take 
 | The Rangefinder Tuner | 1,000 | 500 FE a tick of its 20-minute tuning | cube-tweaks |
 
 The Accelerator Motor at portal and black hole speeds, the Augmentation Center and the Addon Splicer draw more than a
-Battery Box gives, so they take Oritech's storage or the wait to fill. Other blocks can't drain the Motor or the
-Augmentation Center (cube-tweaks `MachineOnlyEnergy`), and the Charger only charges items. ProjectFE's blocks hold
+Battery Box gives, so they take Oritech's storage or the wait to fill. Other blocks can't drain the Motor, the
+Augmentation Center or the Charger (cube-tweaks `MachineOnlyEnergy`). The Charger's `maxEnergyExtraction` is also how fast it
+charges items, so it can't be 0. ProjectFE's blocks hold
 only the pending job's price, and Oritech's Arcane Catalyst turns all its FE into soul capacity each tick. Oritech's
 Capacitor addons still add to any machine's buffer.
 
