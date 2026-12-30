@@ -1666,7 +1666,7 @@ hash = "f1f546ac40c962836ff49f516d9e44cf58385185fa4bfa26a8a55299d9a6c945"
 
 [[files]]
 file = "kubejs/server_scripts/storage_blocks.js"
-hash = "8ad191a9c5a8301af6135e5529c9e5dea56e8ec2c22aab2a00875bdfc2d685e1"
+hash = "bca9996b3795a63ee0c7d219c2180a45146c96fd040999089e32693c3ff260b9"
 
 [[files]]
 file = "kubejs/server_scripts/table_tiers.js"
