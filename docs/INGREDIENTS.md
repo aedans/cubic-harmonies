@@ -209,6 +209,7 @@ steel replace Railcraft's.
 | Corrupted Essence | 4 bone blocks and 2 obsidian; Centrifuge: one bone block in 250 mB of Polymorphic Fluid |
 | Corrupted Ingot | Iron, 4 Vile Dust, 4 Corrupted Essence; Assembler: one of each |
 | Soul Shard | Structure: 4 obsidian, 4 quartz blocks, glowstone and a diamond; Assembler: one of each |
+| Other enchanted books (`enchanted_books.js`) | A book or the level below, and more of one material each level: quartz for Sharpness, lapis for Fortune, emeralds for Looting |
 | Soul Stealer book, I to V | A book or the level below, and 2, 2, 3, 4 or 5 Corrupted Ingots |
 | Soul Infuser | A Soul Cage, 4 Corrupted Ingots, 2 motors, 2 compressed soul sand |
 

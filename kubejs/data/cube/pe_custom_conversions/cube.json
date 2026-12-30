@@ -1244,6 +1244,20 @@
           "ingredients": [
             {
               "type": "projecte:item",
+              "id": "oritech:packed_wheat",
+              "amount": 1
+            }
+          ],
+          "output": {
+            "type": "projecte:item",
+            "id": "oritech:solid_biofuel"
+          },
+          "comment": "Either makes one Raw Biopolymer, and Fire Aspect burns rotten flesh into biofuel (fire_aspect.js), so at its Assembler price a zombie farm would make EMC"
+        },
+        {
+          "ingredients": [
+            {
+              "type": "projecte:item",
               "id": "minecraft:beehive",
               "amount": 1
             }

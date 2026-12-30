@@ -18,7 +18,7 @@ Every derived price is built from these.
 | Action | Price | Set by |
 |---|---|---|
 | Place a block | 50 FE (25 EMC) | Block Placer (Tier 2), `cube_tweaks-server.toml` |
-| Break a block | 50 FE (25 EMC) | Block Breaker (Tier 2), and Just Dire Things' area abilities on powered tools |
+| Break a block | 50 FE (25 EMC) | Just Dire Things' powered tools, and about what a Block Breaker (Tier 2) takes for an ore without Efficiency |
 | Click | 50 FE | Clicker (Tier 2) |
 | Place or pump a fluid block | 50 FE | Fluid Placer (Tier 2), Oritech's Pump |
 | Swap a block | 50 FE | Block Swapper (Tier 2) |
@@ -45,8 +45,18 @@ Time Fluid is left out of the price. A Time Crystal (below) turns a Polymorphic 
 The amounts players see are in tooltips; these are where they're set.
 
 - Just Dire Things' Tier 2 machines and Oritech's Pump: `cube_tweaks-server.toml`, the base prices above.
+- The Block Breaker: 5 FE a tick it works on a block and 5 to finish it, so a faster tool or Efficiency saves FE. EMC values still
+  count a break as 50 FE.
+
+  | Tool | Ore | Obsidian |
+  |---|---|---|
+  | Diamond | 65 | 945 |
+  | Dark Matter | 40 | 545 |
+  | Dark Matter, Efficiency V | 20 | 195 |
+
+  Anything soft enough to break in a tick, like crops, is 10.
 - Those machines' prices are for the block in front, and each step along the axes away from it costs the base price again
-  (cube-tweaks `Reach`): a break is 50 FE in front, 100 a step aside, 200 at 3 steps and 350 at 6. A Clicker pays for the
+  (cube-tweaks `Reach`): a place is 50 FE in front, 100 a step aside, 200 at 3 steps and 350 at 6. A Clicker pays for the
   nearest block a mob is in, at only 5 FE a step, a Sensor for the farthest block it scans, and a Swapper for each block by its distance from
   the swapper on its own side. Prices here that take a break, a place or a click assume the block in front.
 - Oritech's Deep Drill: 25 FE a step and 2 steps an ore, so 50 FE an ore, a Block Breaker's price (Oritech's default
@@ -81,6 +91,9 @@ The amounts players see are in tooltips; these are where they're set.
   at 10 FE/t and Elytra at 100 FE/s, `cube_tweaks-abilities-server.toml`.
 - Oritech's Jetpack and Boosted Elytra: 5 FE/t thrusting (default 128), holding 10,000 FE (default 100,000), a
   tenth of The Cube and half of creative flight, as they come before the Nether. `config/oritech-startup.toml`.
+- Wear on powered tools and armor: 10 FE a point (`poweredFePerWear`; Just Dire Things charges 1), divided by Unbreaking's level and 1. A
+  sword pays a point a hit, so in a Clicker a Celestigem or Eclipse Alloy Sword is 60 FE a hit, or 53 with Unbreaking III. Mining and
+  abilities keep Just Dire Things' prices, which Unbreaking lowers by a tenth a level.
 - Unpowered tools' Hammer, Ore Miner, Treefeller, Leaf Breaker, Lawnmower, Sky Sweeper, Smelter and Smoker: 2
   durability a block or item (`blockAbilityDurability`), about 13 FE at the Repair Talisman's rate, a quarter of the
   powered price. A perk of the unpowered tier. Lava Repair is off, since one lava source repaired a whole tool.
@@ -108,7 +121,7 @@ The amounts players see are in tooltips; these are where they're set.
 - Soul Shards' cages: 400 FE a mob, about what a common mob's drops are worth, or 50 in its home dimension, a click's
   price, at twice the speed. That's 7.5 FE/t for a top cage at home and 30 away. `cube_tweaks-mobs-server.toml`; the
   `cube_tweaks:nether_mobs` and `end_mobs` tags set the homes.
-- Mob farms: priced with a Clicker holding a Dark Matter Sword (82,000 EMC, 13 damage, and it never wears out). A click costs 50 FE
+- Mob farms: priced with a Clicker holding a Dark Matter Sword (95,579 EMC, 13 damage, and it never wears out). Before that, an Iron Sword with Smite II also takes two hits for a zombie. A click costs 50 FE
   for each mob it hits in front of it, and 5 FE more for each block away. A mob with 20 health takes two, so at home its kill is 150 FE with its spawn, and an
   Enderman's, which takes four, 250. With 25 FE to move each drop, against burning something and condensing the drop in bulk:
 
@@ -131,6 +144,22 @@ The amounts players see are in tooltips; these are where they're set.
   | Ender Pearl | 525 | 645 | 725 | 805 | 2,048 |
   | Gunpowder, Bone, Rotten Flesh | 175 | 205 | 225 | 245 | 384 |
 
+- Enchanted swords: each mob Sweeping Edge hits is 25 FE, half a click, wherever it is (`clickerFePerSweptMob`). Hits on mobs that are
+  dying or were just hit are free, since they do nothing. For a Dark Matter Sword at home, herded:
+
+  | Sword | A 20 health mob's kill, spawn included | A drop, at 1 a kill |
+  |---|---|---|
+  | No enchantments, or Sharpness V | 150 | 175 |
+  | Its own enchantment at III (Smite for zombies) | 100 | 125 |
+  | Sweeping Edge III, on a wave of 6 | 108 | 133 |
+  | Both, with its own at IV | 79 | 104 |
+  | Looting III, for a mob that drops 0 to 2 | 150 | 85 |
+  | All three | 79 | 57 |
+
+  A tier 5 cage makes 0.15 mobs a tick, so these take it from 22.5 FE/t to 12. An Enderman is 250 FE plain, 200 with Sharpness V, 150 with
+  Downpour V and 100 with XI. Raising the click's price would make them worth more, but at 100 FE plain gunpowder would cost 275
+  against 384 condensed, and farming should cost about half. Worked out from damage and armor. Tests cover Smite III on zombies and
+  what a sweep costs.
 - The Soul Infuser: 250 FE a soul to tier 1 and twice as much each tier after, so 4,000 FE fills a shard to tier 1,
   68,000 to tier 3 and 580,000 to tier 5, at up to 100 FE/t. Nether mobs cost twice as much and End mobs four times. It
   takes 1 drop a soul to tier 1, then 4, 8, 16 and 32: 16, 144, 528, 1,552 and 4,624 drops in all. Shards combine from tier
@@ -154,8 +183,8 @@ The amounts players see are in tooltips; these are where they're set.
   above. A cart travels free once loaded.
 - Goo soil (Just Dire Things' hoes, Blazegold up) harvests and replants crops for free, like a Soul Cage's mobs: 48
   plots make about 11 wheat a minute. A Harvest Goddess Band on a pedestal over it spends 0.32 EMC and 0.32 FE a tick
-  (ProjectFE) and makes about ten times that, so roughly 6 FE a wheat. A Breaker and Placer would pay 100, more than
-  condensing it as Hay Bales (about 60), so crops are only worth farming because of the soil.
+  (ProjectFE) and makes about ten times that, so roughly 6 FE a wheat. A Breaker and Placer would pay 60, as much as
+  condensing it as Hay Bales, so crops are only worth farming because of the soil.
 - Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
   paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
   `config/buildinggadgets2-common.toml`.
@@ -185,7 +214,8 @@ resonators split their FE evenly between the blocks beside them that still take 
 
 | Block | Buffer | The most it draws in a tick | Set in |
 |---|---|---|---|
-| Just Dire Things' Tier 2 Placer, Breaker, Clicker, Fluid Placer | 100, more with reach | a use at the farthest block they reach, 50 FE in front | cube-tweaks, from `MachineCosts` and `Reach` |
+| Just Dire Things' Tier 2 Placer, Clicker, Fluid Placer | 100, more with reach or Sweeping Edge | a use at the farthest block they reach, 50 FE in front, and 5 swept mobs | cube-tweaks, from `MachineCosts` and `Reach` |
+| Just Dire Things' Tier 2 Breaker | 20, more with reach | the tick it finishes the farthest block it reaches in, 10 FE in front | cube-tweaks |
 | Just Dire Things' Tier 2 Swapper | 200, more with its area | a swap of its whole area on both sides, 100 FE for one block | cube-tweaks |
 | Just Dire Things' Tier 2 Dropper, Sensor | 50, 20, more with reach | a use, 25 or 10 FE in front | cube-tweaks |
 | Tiered Furnaces with a Peltier Element | 2 (Base furnace) to 100 (Netherite blast furnace) | 1 FE/t × the tier's speed, twice that in a blast furnace, smoker or kiln | cube-tweaks |
@@ -259,6 +289,9 @@ worth more.
 | Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
 | Ore Sapling, Nether Ore Sapling | breaking 20 Ore Leaves, which drop one 1 time in 20 | 500 |
 | Filtered Nova Catalyst | a Nova Catalyst; the sample blocks come back | its catalyst |
+
+Solid Biofuel is worth a Packed Wheat, 96, since either makes one Raw Biopolymer. The Assembler's recipe would price it at 6,489, and
+Fire Aspect burns flesh into it, so a zombie farm would make EMC. Coal dust, at 1,649, burns from a quarter of skeletons a level.
 
 ### Mob gear and jewelry
 

@@ -323,7 +323,27 @@ asks for a different kind of automation, like goo's tiers.
   rarer ones count as several (`soul_shards.js`). Combining shards is cheaper than filling one, for more blanks and handling, but starts at tier 2: sixteen tier 1 shards
   would skip almost all the drops.
 - Copper Pipes can leave what's in their filter, so one can empty a repair chest of what's finished.
-- No enchanted gear: mob farms come long before enchanting.
+- No enchanted gear: enchanting is the player's to do (below), and drops would skip it.
+
+## Enchanting
+
+- **Books craft up to each enchantment's usual highest level** (`server_scripts/enchanted_books.js`), each from the level below and
+  something that suits it, and go on gear in a crafting grid. Levels past that take souls, which is what Oritech's Enchanter and
+  Arcane Catalyst are for. The Enchanter has no highest level (cube-tweaks), but needs another catalyst around it for each one.
+- **An enchantment should save FE or change what a farm makes.** A Clicker pays by the hit, so damage matters when it takes a hit off
+  a kill, and nothing in between does.
+- **Each farm wants its own sword.** Smite, Bane of Arthropods and the pack's Frostbite (the Nether), Downpour (the End) and Rounding
+  (creepers and slimes) add 2.5 damage a level against their mobs, and only one goes on a sword. At level III they save a hit that Sharpness needs XIV for.
+- **Sweeping Edge rewards herding.** It hits up to 5 more mobs beside the one clicked, for half a click each. Free, it would make
+  every other damage enchantment pointless, since hits would cost almost nothing beside the spawns.
+- **Fire Aspect does a machine's job on the kill** (`fire_aspect.js`), so a sword picks what a farm makes. Besides cooking meat, bones
+  burn into coal dust for carbon fibre, more often with each level, and flesh into solid biofuel, a second way to plastic.
+- **Efficiency saves a Breaker FE**, since it pays by how long a block takes, and **Unbreaking saves it on powered gear**, which pays
+  FE for wear wherever it's used: hits, armor taking damage and tools in machines.
+- **Dark Matter tools come after Tier 3 Goo**, taking Celestigems (`matter_tools.js`). They never wear out, so any earlier the tools
+  before them, and Unbreaking, had no use.
+- Every enchantment has a description (Enchantment Descriptions), which says so where the pack changes what it does.
+- Matter tools and armor take enchantments like anything else, except Unbreaking, since they never wear out.
 
 ## Jewelry
 

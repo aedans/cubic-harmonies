@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a38dc1b8cbd5c83ab262bbb41b3d69135a73be029e63a4979696806b1a9bbfcc"
+hash = "7134138504b5a6a115adb54af154dcc2b8cfe0456abdab6909c88a172787ba98"
 
 [[files]]
 file = "config/iris.properties"
@@ -103,6 +103,10 @@ hash = "4f70eadc9330ad5f53ebf950abd31e13e5181b1c476754c5c41186a1540e0947"
 [[files]]
 file = "kubejs/assets/batterybox/lang/en_us.json"
 hash = "c148f126d1ec02f092017a33b42dea5fdb38afe818a69d8b817ef75de79f7282"
+
+[[files]]
+file = "kubejs/assets/cube/lang/en_us.json"
+hash = "e1cc4aec366a02d4aa937f214699e7518734c2348faa5b34cbe84514e7adde2c"
 
 [[files]]
 file = "kubejs/assets/irons_jewelry/lang/en_us.json"
@@ -689,12 +693,20 @@ file = "kubejs/assets/kubejs/textures/palettes/zinc.png"
 hash = "e2ddd67a075a5d7acf818ebbbdf1d57b68d4d22475c4aaf6ee36c9982134b1d2"
 
 [[files]]
+file = "kubejs/assets/minecraft/lang/en_us.json"
+hash = "31beeea1f4a56858032b338fd5faa4fbf127e7eb28ca952be9d282f3ec632743"
+
+[[files]]
 file = "kubejs/assets/oritech/lang/en_us.json"
 hash = "3f8bde473abc2f52562ce3885e8863ba05b728d3ad498ce3722927cdb1f4e2c3"
 
 [[files]]
 file = "kubejs/client_scripts/black_hole_band.js"
 hash = "0d288e072c0bfc1a2ec24ef2c8861ae5544f906be77335917554104bd3c6c025"
+
+[[files]]
+file = "kubejs/client_scripts/enchanting_info.js"
+hash = "2e9247fb80f6395946d38a4ca4b201023253a9e9a546f8f26483d5bfa1e54a81"
 
 [[files]]
 file = "kubejs/client_scripts/extended_crafting.js"
@@ -817,6 +829,18 @@ file = "kubejs/data/cube/curios/entities/player.json"
 hash = "4cf9197c5c20802117500bf5796c2a2ef8c9eec17205b15b5d7ef26a08482489"
 
 [[files]]
+file = "kubejs/data/cube/enchantment/downpour.json"
+hash = "5086ddb36a49caf2253abc1f64e914391036288662a5bf9474e2d93d17425df2"
+
+[[files]]
+file = "kubejs/data/cube/enchantment/frostbite.json"
+hash = "c05418c30f4eb85b6a69dd5e1ba92db64b5e94b00e709c8a0bda79740edb5b53"
+
+[[files]]
+file = "kubejs/data/cube/enchantment/rounding.json"
+hash = "23b54c60a4333a4580ded2ce15346514b8580501ba8c812967098a7e81cebc9d"
+
+[[files]]
 file = "kubejs/data/cube/irons_jewelry/material/adamant.json"
 hash = "519dfdb392230a04f4a127d25bb7f59c72794044d11c7039448917839e1ea5c9"
 
@@ -902,7 +926,7 @@ hash = "3abd259b3b349c20c402136b0fbf5557d24c940304ff20c5ae3948ab9880aa8e"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "50baf26d6409a78d25ee43910d27a08008a3fe80f83ca9a1f1804cc1e53885ab"
+hash = "378314e469ee40e4aa5698f2486b9da65770589e6ca0052782e56d7722d0306e"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/ladders.json"
@@ -951,6 +975,18 @@ hash = "7e14e5af7b39f00d85cd275f23b65536f9144b376609f48e1cf723228c78a690"
 [[files]]
 file = "kubejs/data/cube/recipe/water_bucket_from_ice.json"
 hash = "1c02d7e4151eca9c93498c576633dd557df03956fb74aa64a08064e05a5be540"
+
+[[files]]
+file = "kubejs/data/cube/tags/entity_type/sensitive_to_downpour.json"
+hash = "4b19af424173b791839e9899e7ed46427cd3b6bff372bfee602de128a72f0013"
+
+[[files]]
+file = "kubejs/data/cube/tags/entity_type/sensitive_to_frostbite.json"
+hash = "663a58f770654a703433eadb42f4569d4465ce057fc8ab778e15f828fd48420a"
+
+[[files]]
+file = "kubejs/data/cube/tags/entity_type/sensitive_to_rounding.json"
+hash = "4b319120d40dd9e1cdd3177d57e615d897a29c3af6fd9b68c0a9ae3c9a38cc6a"
 
 [[files]]
 file = "kubejs/data/cube/tags/irons_jewelry/material/common_gem.json"
@@ -1123,6 +1159,14 @@ hash = "b76b05bdec30d509b201dc763611fea882dd016c95ffd8406e3338080d27c004"
 [[files]]
 file = "kubejs/data/minecraft/loot_table/entities/zombie_villager.json"
 hash = "7c46685dafd93f0f08d572e273001dc9f34aea92dd5f32284cafe57d00d26d40"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/exclusive_set/damage.json"
+hash = "71450f044b8fac4f0c7906c2fcc6346bdbcfa6b5440a24dacb5cc38fcbdf8c5c"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/tooltip_order.json"
+hash = "71450f044b8fac4f0c7906c2fcc6346bdbcfa6b5440a24dacb5cc38fcbdf8c5c"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/pillager_outpost.json"
@@ -1401,6 +1445,10 @@ file = "kubejs/server_scripts/efficiency_addon.js"
 hash = "0d297d19f9b0c405e1e906875415909792404aaedae4cf58e323ebd566af4c86"
 
 [[files]]
+file = "kubejs/server_scripts/enchanted_books.js"
+hash = "e851b455ca4e0966cdfefa1400fb8d23c379da3680ccdbf4d05e3997743d212e"
+
+[[files]]
 file = "kubejs/server_scripts/end_colors.js"
 hash = "923858620deb3536ab300f2dd66c97ea02b75f690177118a87b9b54c2c75a11c"
 
@@ -1411,6 +1459,10 @@ hash = "279061b87ac4d75b93243848004bc33d6634ea85895e1b25b26ee945de387592"
 [[files]]
 file = "kubejs/server_scripts/extended_crafting.js"
 hash = "c383e15d09c4724b6b0c03a3d1fa54339dd07d83b10ed9598c8d7dd96682aa3c"
+
+[[files]]
+file = "kubejs/server_scripts/fire_aspect.js"
+hash = "0310e3fbc094d37f013267bd2aef59a360d326203aa54a3fe61044befcb5f4c9"
 
 [[files]]
 file = "kubejs/server_scripts/flight.js"
@@ -1443,6 +1495,10 @@ hash = "eebb53ad7f9c7618cbaad7c7f8757d53065618bb8be44fb9b83fe428c10aed1c"
 [[files]]
 file = "kubejs/server_scripts/matter.js"
 hash = "526ff75aa859c160a8f03ee83bdef82c1dafd9eb432d51e1f24a61c614de6d50"
+
+[[files]]
+file = "kubejs/server_scripts/matter_tools.js"
+hash = "68aa5c6765ee6a083b6725ec145e2790b68f1b810845ccf8199a031c81332241"
 
 [[files]]
 file = "kubejs/server_scripts/mob_gear.js"
@@ -1707,6 +1763,11 @@ hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
 metafile = true
@@ -1737,7 +1798,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "68014a65f5bf05a2ddcd744bae0ffefbc521ecf5bb5feecf077b63c6396eb475"
+hash = "cb9a86bfc2161d2ddc52d648d1ddc4275bf39670decd25b17fbf9bc41df7e340"
 
 [[files]]
 file = "mods/cucumber.pw.toml"
@@ -1757,6 +1818,11 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "88b9e727611f06350c407aeb4ccb41207b5058fef127abe0ff24c13505618aaf"
 metafile = true
 
 [[files]]
@@ -1961,6 +2027,11 @@ metafile = true
 [[files]]
 file = "mods/polylib.pw.toml"
 hash = "bb53e2c30a71e477476f8964b9a8c5294207969659c755b5c9993bca94139385"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
 
 [[files]]

@@ -21,8 +21,12 @@ out, so a line of emerald jewelry has to keep it supplied. That takes a mixin, s
 
 A themed way to run a mob farm: the Clicker runs on FE, and wolves run on meat. All of this is worked out, not tested.
 
-- A Wolf Bowl in cube-tweaks that pipes fill with raw meat. Hurt wolves walk over and eat, and one meat heals a wolf fully,
+- A Wolf Bowl in cube-tweaks that pipes fill with meat. Hurt wolves walk over and eat, and a cooked beef heals a wolf fully,
   about 5 kills' worth. Feeding them with a Clicker costs 50 FE a click and breeds the ones at full health.
+- Meat heals by its food value, as in vanilla but 2.5 times as much, so cooking matters. Cooked beef and porkchops restore 8
+  food and raw ones 3, so a raw one heals 15 of a wolf's 40 health, about 2 kills' worth.
+- The bowl shouldn't take rotten flesh. Wolves eat it in vanilla, and it restores 4, more than raw beef, so a zombie farm would
+  feed its own wolves and nobody would need a meat farm.
 - Tamed wolves near a bowl hunt hostile mobs on their own, except creepers, ghasts and endermen. Vanilla ones only seek out skeletons.
 - Their hits already count as a player's, so mob gear drops. Player-only drops like skulls need the owner online and in the
   same dimension.
@@ -39,7 +43,35 @@ A themed way to run a mob farm: the Clicker runs on FE, and wolves run on meat. 
 - Wolves should be cheaper a drop but need a meat farm, room and a pack (at least 6 for a tier 3 cage, 15 for tier 5). Clickers
   stay compact, hit every mob, and get more from each cage once they have Looting III.
 - Build the bowl and hunting first, measure the damage wolves take per kill at a tier 3 cage, then set the rest. If wolves are
-  too good early on, make a meat last fewer kills. Check that the Clicker's sword can take Looting.
+  too good early on, make a meat last fewer kills.
+
+## Meat farm
+
+Cows bred for the wolves above. Nothing else needs much meat, leather or wool, so build it with the Wolf Bowl. Worked out
+from the code, not tested.
+
+- Bring back Railcraft's Feed Station, which `startup_scripts/no_duplicates.js` removes in favor of the Clicker. It feeds animals
+  within 3 blocks for no FE, one food for every two. Without it breeding costs more than a cage. A cow in FE, before moving drops:
+
+  | | Spawn or feed | Kill | Total |
+  |---|---|---|---|
+  | Soul Cage at home | 50 | 50 | 100 |
+  | Bred with a Clicker | 100 | 50 | 150 |
+  | Bred with a Feed Station | 0 | 50 | 50 |
+
+- It stays slow, so cages keep their place. A station feeds an animal about every 13 seconds, which takes about 23 breeders to
+  keep up with and makes 2 to 3 cows a minute. A tier 1 cage makes 12, and a tier 3 cage 72. A tier 3 cage's wolves
+  would eat about 14 cooked beef a minute, or three stations' worth, and 2.7 times as much raw.
+- Don't sort calves from adults, count them. Calves grow up in the breeding pen, an Advanced Sensor set to adult animals
+  signals when there are more than the herd needs, and a Clicker set to adults kills while the signal is on. A scan is
+  10 FE at the nearest, so it should run every few seconds, not every tick. Check that the Clicker stops before it kills too many.
+- If that's fiddly, give the Clicker a setting in cube-tweaks for how many animals to leave alive, which needs no sensor.
+  The other ways are worse: a water stream through a one-block gap lets only calves through but takes a second pen, and
+  a pair of Advanced Swappers moves calves for 50 FE each, all that breeding saves over a cage.
+- Fire Aspect gets a use here. A kill with it drops the meat cooked, even in one hit, so there's no smelting step. It needs a
+  sword with the book, which crafts from blaze powder (`enchanted_books.js`). Lava cooks the
+  meat too, for no FE, so decide whether that's fine.
+- Wool doesn't need breeding. A Clicker with shears gets 1 to 3 for 50 FE and the sheep regrows it.
 
 ## Other animals that do a machine's job
 
@@ -127,14 +159,5 @@ had no other source, or no other renewable one.
 - Trial Explorer Map: only cartographers sold it. Explorer's Compass replaces it, but it finds every structure,
   including strongholds (skipping Eyes of Ender), ancient cities and end cities, for a cheap vanilla recipe. Balance
   it: blacklist structures in its config, give it a later-tier recipe, or both.
-- Emeralds: now only from ore and loot (every village chest holds 1 to 4), and used only by beacons and as EMC.
-  Give them a real use, or leave them as EMC fodder.
-
-## Enchanting without XP
-
-There's no XP (No Experience), so Mending does nothing and the enchanting table and anvils are removed. Oritech's
-Enchanter, which spends souls, is the only way to make most enchantments, and it comes late.
-
-- Craftable enchanted books for the enchantments that matter early, like Fortune, Silk Touch and Efficiency, maybe
-  in an Extended Crafting table, priced in EMC. Soul Stealer's are done (`soul_shards.js`). Books go on gear in a
-  crafting grid (cube-tweaks), but only up to the book's own level, so raising one still takes souls.
+- Emeralds: now only from ore and loot (every village chest holds 1 to 4), and used only by Looting books, beacons and as EMC.
+  Give them a bigger use, or leave them as EMC fodder.

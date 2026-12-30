@@ -63,6 +63,11 @@ Items: Arcane Catalyst, Stabilized Enchanter
 Arcane catalysts collect souls from mobs that die near them.
 The stabilized enchanter spends FE and souls from catalysts around it to add one level of an enchantment you pick, and higher levels need more catalysts.
 Craft an enchanted book with gear to put it on.
+Books craft up to an enchantment's usual highest level, and the enchanter goes past it.
+A clicker pays for each hit, so a sword that kills in one saves FE: smite for undead, frostbite for the nether's other mobs, downpour for the end's, and rounding for creepers and slimes.
+Sweeping edge hits up to 5 more mobs beside the one clicked for 25 FE each.
+Fire aspect can burn bones into coal dust and rotten flesh into solid biofuel.
+Efficiency saves a breaker FE, and unbreaking saves it on powered tools and armor.
 A catalyst can also apply one, raising that enchantment by one level.
 Past its max level, that uses up the book and many more souls.
 An unstable catalyst can explode, so stabilize it with an enderic laser first.
@@ -322,7 +327,7 @@ Shards of one mob craft together from tier 2 up, which fills one for less.
 A filled shard in a soul cage spawns that mob for 50 FE each in its home dimension.
 Anywhere else a mob costs 400 FE and the cage is half as fast.
 Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
-A clicker pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so give it a dark matter sword, which kills most mobs in two hits and never wears out.
+A clicker pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so give it a sword that kills in few hits. Smite II on an iron one kills zombies in two, and a dark matter sword kills most mobs in two and never wears out.
 An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can herd them to the clicker where water can't, like in the Nether or with endermen.
 Put it behind a wall, since its light can stop mobs spawning.
 

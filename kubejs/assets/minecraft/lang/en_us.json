@@ -1,0 +1,7 @@
+{
+  "enchantment.minecraft.fire_aspect.desc": "Sets mobs on fire. The killing hit cooks meat, and can burn bones into coal dust and rotten flesh into solid biofuel, more often each level.",
+  "enchantment.minecraft.sweeping_edge.desc": "Increases the damage of sweeping attacks. In a Clicker, it also hits up to 5 mobs beside the one clicked.",
+  "enchantment.minecraft.unbreaking.desc": "Causes gear to lose durability at a slower rate. Powered gear uses less FE for wear instead.",
+  "enchantment.minecraft.efficiency.desc": "Increases mining speed of the tool. In a Block Breaker, that saves FE too.",
+  "enchantment.minecraft.mending.desc": "Does nothing, since there's no XP."
+}
