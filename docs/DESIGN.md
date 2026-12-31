@@ -408,7 +408,8 @@ asks for a different kind of automation, like goo's tiers.
   is 12 too, so they still go outside the room.
 - Soul Cages follow the same rules at every tier: no player nearby, the mob's own spawning rules, and redstone turns them
   off. Tiers only make them faster (`config/soulshards/tiers.json`). Soul Shards' own check for light at the cage is off,
-  since it stopped animals, which need light.
+  since it stopped animals, which need light. Their mobs don't despawn for being far from players, so a
+  Worldspike keeps a farm running from anywhere.
 - Soul Cages take FE like a machine with a home climate: an eighth of it, at twice the speed, in the mob's own
   dimension. Every nether counts as the Nether. Going far stays a bonus.
 - The Soul Infuser makes shards from a mob's own drops and FE. Each tier takes many more drops, about 10 minutes of the
