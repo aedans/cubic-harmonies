@@ -4,9 +4,9 @@
       "items": [
         "classicpipes:advanced_copper_pipe"
       ],
-      "purpose": "Pulls up to 64 items at a time from a container, where a Copper Pipe pulls 1",
+      "purpose": "Pulls a whole stack at a time from a container, where a Copper Pipe pulls 1 item",
       "numbers": [
-        "Pulls every 0.45 seconds, up to 64 items each time"
+        "Pulls a stack of up to 9 every 0.45 seconds"
       ],
       "use": [
         "Place it beside a chest or other inventory, which it pulls from",
@@ -14,7 +14,8 @@
         "Pulls only with a redstone signal; the Inverted one only without"
       ],
       "changes": [
-        "Looks joined to a Quartz Pipe beside it, but items never go into it"
+        "Looks joined to a Quartz Pipe beside it, but items never go into it",
+        "Up to 5 stacks queue in it when the container ahead is full"
       ]
     },
     {

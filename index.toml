@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "84f30a7e3ef763411cc1e53aba347b2abf3125baf841f372ba0b5d6d56718416"
+hash = "ec73adc804d113cdb9bc63362ec8c0b77347ff8bd8ec521319b341fc6f73dd6d"
 
 [[files]]
 file = "config/iris.properties"
@@ -90,7 +90,7 @@ hash = "8b5f019561a1ab4d44f0e52a8fe1dc0400a6001b8682bb14b5fbb5b0651fa5ec"
 
 [[files]]
 file = "config/soulshards/tiers.json"
-hash = "4fea881029edc8c01e4b2c0e24e49fb762b64073e9a2bd37d52fb6199530cdad"
+hash = "950b379c9fef6cfc697e661e3564aaf0fa03626a4cfe20e26f28dbd7a6aa27a9"
 
 [[files]]
 file = "config/tieredfurnaces-common.toml"
@@ -150,7 +150,7 @@ hash = "e293a3b10c701dcfe5e90b9f5ac8fc28ff43c1fc63f45747faa0e1470f42cfdc"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/classicpipes.json"
-hash = "da3f5eb31278855304b76ed0eac65f7b053bdd224c1ca969c20a5d692a909e83"
+hash = "d739f49af0dcbf7ad381f960b6d1cf990b66b10eba6dd5e85163455f883923be"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/explorerscompass.json"
@@ -214,7 +214,7 @@ hash = "ebbd0abd5a9f3e5404aa8f3284113350799abc1c5b1f6f2692cdf31f40255c3e"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/soulshards.json"
-hash = "9f47dab8f196229184da8e1ae8eaa4b2217a8fac1f0b7989674def1d83bdbc9f"
+hash = "289485e104be93ed1154f7cd604cb1008cb50f10983f94cbdf11d51d909f6d18"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/tieredfurnaces.json"
@@ -2023,7 +2023,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "85bca88f96e0056fdf18af9ce58381d24c0f0599c2b52180ca515c167abfc013"
+hash = "f8e0605a600f648535f289412dbb245585ac2796116e27c0aa8336e1a9f60654"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

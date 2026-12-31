@@ -22,8 +22,8 @@
         "Right-click an empty Soul Cage with a bound Soul Shard to put the shard in",
         "Feed it FE from any side, up to two waves' worth; it never gives FE back",
         "Under 16 souls, the cage spawns nothing",
-        "Tiers 1 to 3 spawn mobs only in light of 8 or less at the cage",
-        "Tiers 1 and 2 also need a player within 16 blocks"
+        "Mobs need a spot they could spawn in: dark for monsters, lit grass for animals",
+        "Works with no player nearby while its chunk is loaded; redstone turns it off"
       ]
     },
     {

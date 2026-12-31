@@ -338,7 +338,8 @@ Items: Quartz Pipe
 Like most things, pipes require FE.
 FE is provided by connecting a quartz pipe to each group of pipes, with a battery box or The Cube next to it.
 Quartz pipes connect to each other and carry power, never items, so one line of quartz pipes can power several groups of pipes.
-Items wait in the pipes until there's room for them. One with nowhere to go blocks the ones behind it, so keep different items apart or sort them.
+Items queue in the pipes until there's room for them, about four stacks to a pipe. One with nowhere to go blocks the ones behind it, so keep different items apart or sort them.
+Whatever has left a chest is already in line, so changing what's in the chest only changes what comes after it. Breaking a pipe drops what's in it.
 
 ### Silicon
 
@@ -547,6 +548,8 @@ Items: Soul Shard, Soul Cage, (Optional) Vile Sword, (Optional) Enchanted Book -
 
 Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls.
 A filled shard in a soul cage spawns that mob for 50 FE in its home dimension. Anywhere else it costs 400 FE, and the cage is half as fast.
+Mobs only appear where they could spawn: most monsters need the dark, and animals need light and grass.
+You don't have to stay nearby if a worldspike keeps the cage loaded. Higher tiers only make it faster.
 Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
 
 ### Soul Infuser
