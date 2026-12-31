@@ -30,6 +30,23 @@
     ],
     "use": [
       {
+        "line": "Use while aiming at a block to place it, using FE and blocks from your inventory",
+        "proof": [
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/items/BaseGadget.java",
+            "quote": "if (level.getBlockState(lookingAt.getBlockPos()).isAir() && GadgetNBT.getAnchorPos(gadget).equals(GadgetNBT.nullPos)) {"
+          },
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/items/BaseGadget.java",
+            "quote": "return this.onAction(context);"
+          },
+          {
+            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
+            "quote": "if (!player.isCreative() && !hasEnoughEnergy(gadget)) {"
+          }
+        ]
+      },
+      {
         "line": "Shift-use on a block to copy its type into the gadget",
         "proof": [
           {
@@ -52,74 +69,6 @@
           {
             "file": "com/direwolf20/buildinggadgets2/common/items/GadgetBuilding.java",
             "quote": "ArrayList<StatePos> buildList = mode.collect(context.hitResult().getDirection(), context.player(), getHitPos(context), setState);"
-          }
-        ]
-      },
-      {
-        "line": "Use while aiming at a block to place it, using FE and blocks from your inventory",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/BaseGadget.java",
-            "quote": "if (level.getBlockState(lookingAt.getBlockPos()).isAir() && GadgetNBT.getAnchorPos(gadget).equals(GadgetNBT.nullPos)) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/BaseGadget.java",
-            "quote": "return this.onAction(context);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "if (!player.isCreative() && !hasEnoughEnergy(gadget)) {"
-          }
-        ]
-      },
-      {
-        "line": "Press {key.buildinggadgets2.anchor} on a block to pin it; the next use builds there once",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketAnchor.java",
-            "quote": "GadgetNBT.setAnchorPos(gadgetStack, lookingAtPos);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "KeyBindings.anchor.consumeClick()"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetBuilding.java",
-            "quote": "GadgetNBT.clearAnchorPos(gadget);"
-          }
-        ]
-      },
-      {
-        "line": "{key.buildinggadgets2.undo} removes the last build and gives its blocks back",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "KeyBindings.undo.consumeClick()"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/BaseGadget.java",
-            "quote": "boolean giveItemsBack = !player.isCreative();"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/GadgetNBT.java",
-            "quote": "static final int undoListSize = 10;"
-          }
-        ]
-      },
-      {
-        "line": "{key.buildinggadgets2.range} steps the range up; with Shift it steps down",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "KeyBindings.range.consumeClick()"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "if (mc.player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "newRange = oldRange - 1 > 0 ? oldRange - 1 : 15;"
           }
         ]
       }
@@ -146,35 +95,8 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Areas up to 500 blocks along each side and 100,000 blocks in total",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/modes/Copy.java",
-            "quote": "int maxAxis = 500;"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/modes/Copy.java",
-            "quote": "int maxSize = 100000;"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
-      {
-        "line": "Starts in Copy mode. Change it with {key.buildinggadgets2.settings_menu}",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/GadgetNBT.java",
-            "quote": "? modesForGadget.stream().filter(m -> m.getId().getPath().equals(\"copy\")).findFirst().orElse((BaseMode)modesForGadget.first())"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "mc.setScreen(new ModeRadialMenu(tool));"
-          }
-        ]
-      },
       {
         "line": "Right-click one corner, then Shift-right-click the opposite corner to copy",
         "proof": [
@@ -202,53 +124,6 @@
         ]
       },
       {
-        "line": "Copying is free. Pasting uses FE, and skips blocks missing from your inventory",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/setup/Config.java",
-            "quote": "Base cost per block Paste (Copy is Free)"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "if (!player.isCreative() && needItems && !removeStacksFromInventory(player, neededItems, true, boundPos, direction)) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "useEnergy(gadget);"
-          }
-        ]
-      },
-      {
-        "line": "If bound to a chest, it takes blocks from there before your inventory",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "if (boundInventory != null) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "IItemHandler boundHandler = getHandlerFromBound(player, boundInventory, direction);"
-          }
-        ]
-      },
-      {
-        "line": "Range key {key.buildinggadgets2.range} turns the blocks 90 degrees each press",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "PacketDistributor.sendToServer(RotatePayload.INSTANCE, new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketRotate.java",
-            "quote": "ArrayList<StatePos> newPosList = StatePos.rotate90Degrees(currentPosList, tagListMutable);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/datatypes/StatePos.java",
-            "quote": "BlockState newState = oldState.rotate(Rotation.CLOCKWISE_90);"
-          }
-        ]
-      },
-      {
         "line": "Paste replace in the settings menu overwrites blocks that differ from the copy",
         "proof": [
           {
@@ -262,11 +137,15 @@
         ]
       },
       {
-        "line": "Chest contents and other block data aren't copied",
+        "line": "Drops of removed blocks are voided",
         "proof": [
           {
-            "file": "com/direwolf20/buildinggadgets2/util/modes/Copy.java",
-            "quote": "coordinates.add(new StatePos(GadgetUtils.cleanBlockState(level.getBlockState(pos)), pos.subtract(copyStart)));"
+            "file": "en_us.json",
+            "quote": "\"buildinggadgets2.voidwarning\": \"WARNING: Voids Drops of removed blocks!!\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"buildinggadgets2.tooltips.holdshift\": \"Hold Shift for details\""
           }
         ]
       }
@@ -295,35 +174,8 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Areas up to 500 blocks along each side and 100,000 blocks in total",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCutPaste.java",
-            "quote": "int maxAxis = 500;"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCutPaste.java",
-            "quote": "int maxSize = 100000;"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
-      {
-        "line": "Starts in Cut mode. Change it with {key.buildinggadgets2.settings_menu}",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/GadgetNBT.java",
-            "quote": "return modesForGadget.stream().filter(m -> m.getId().getPath().equals(\"cut\")).findFirst().orElse((BaseMode)modesForGadget.first());"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "mc.setScreen(new ModeRadialMenu(tool));"
-          }
-        ]
-      },
       {
         "line": "Right-click one corner, then Shift-right-click the opposite corner to select",
         "proof": [
@@ -351,23 +203,6 @@
         ]
       },
       {
-        "line": "Cutting checks FE for the whole area, and each pasted block uses FE too",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCutPaste.java",
-            "quote": "int totalCost = gadgetCutPaste.getEnergyCost() * (int)size;"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCutPaste.java",
-            "quote": "if (!player.isCreative() && !BuildingUtils.hasEnoughEnergy(heldItem, totalCost)) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "useEnergy(gadget);"
-          }
-        ]
-      },
-      {
         "line": "Set Paste mode and right-click to place it, after the cut has finished",
         "proof": [
           {
@@ -381,41 +216,15 @@
         ]
       },
       {
-        "line": "Pasting needs no blocks from your inventory, and each paste ends in Cut mode",
+        "line": "Drops of removed blocks are voided",
         "proof": [
           {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "buildUUID = build(level, player, blockPosList, lookingAt, gadget, false);"
+            "file": "en_us.json",
+            "quote": "\"buildinggadgets2.voidwarning\": \"WARNING: Voids Drops of removed blocks!!\""
           },
           {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCutPaste.java",
-            "quote": "GadgetNBT.setMode(gadget, new Cut());"
-          }
-        ]
-      },
-      {
-        "line": "Range key {key.buildinggadgets2.range} turns the blocks 90 degrees after a cut is done",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "PacketDistributor.sendToServer(RotatePayload.INSTANCE, new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketRotate.java",
-            "quote": "if (gadgetStack.getItem() instanceof GadgetCutPaste && ServerTickHandler.gadgetWorking(gadgetUUID)) {"
-          }
-        ]
-      },
-      {
-        "line": "Paste replace in the settings menu overwrites blocks that differ from the copy",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/screen/ModeRadialMenu.java",
-            "quote": "PacketDistributor.sendToServer(new ToggleSettingPayload(GadgetNBT.ToggleableSettings.PASTE_REPLACE.getName()), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "!level.getBlockState(blockPos.offset(lookingAt)).equals(pos.state)"
+            "file": "en_us.json",
+            "quote": "\"buildinggadgets2.tooltips.holdshift\": \"Hold Shift for details\""
           }
         ]
       }
@@ -447,6 +256,19 @@
     "numbers": [],
     "use": [
       {
+        "line": "Use while aiming at a block to break the box; depth goes into the block",
+        "proof": [
+          {
+            "file": "com/direwolf20/buildinggadgets2/util/GadgetUtils.java",
+            "quote": ".relative(face.getOpposite(), depth - 1);"
+          },
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetDestruction.java",
+            "quote": "BlockPos startBlock = getHitPos(context);"
+          }
+        ]
+      },
+      {
         "line": "Shift-use or {key.buildinggadgets2.settings_menu} sets the box; depth 0 breaks nothing",
         "proof": [
           {
@@ -464,32 +286,6 @@
         ]
       },
       {
-        "line": "Use while aiming at a block to break the box; depth goes into the block",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/GadgetUtils.java",
-            "quote": ".relative(face.getOpposite(), depth - 1);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetDestruction.java",
-            "quote": "BlockPos startBlock = getHitPos(context);"
-          }
-        ]
-      },
-      {
-        "line": "Press {key.buildinggadgets2.anchor} on a block to start the box there for one use",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketAnchor.java",
-            "quote": "GadgetNBT.setAnchorSide(gadgetStack, lookingAt.getDirection());"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetDestruction.java",
-            "quote": "GadgetNBT.clearAnchorPos(gadget);"
-          }
-        ]
-      },
-      {
         "line": "Chests and other blocks with tile entities are skipped unless Affect Tiles is on",
         "proof": [
           {
@@ -499,28 +295,15 @@
         ]
       },
       {
-        "line": "Each block broken uses FE, and breaking stops when the FE runs out",
+        "line": "Drops of removed blocks are voided",
         "proof": [
           {
-            "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
-            "quote": "if (!player.isCreative() && !hasEnoughEnergy(gadget)) {"
-          }
-        ]
-      },
-      {
-        "line": "{key.buildinggadgets2.undo} puts back the last area it broke; 10 are remembered",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "KeyBindings.undo.consumeClick()"
+            "file": "en_us.json",
+            "quote": "\"buildinggadgets2.voidwarning\": \"WARNING: Voids Drops of removed blocks!!\""
           },
           {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetDestruction.java",
-            "quote": "ServerBuildList.BuildType.UNDO_DESTROY,"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/GadgetNBT.java",
-            "quote": "static final int undoListSize = 10;"
+            "file": "en_us.json",
+            "quote": "\"buildinggadgets2.tooltips.holdshift\": \"Hold Shift for details\""
           }
         ]
       }
@@ -563,32 +346,6 @@
     ],
     "use": [
       {
-        "line": "Shift-use on a block to copy its type into the gadget",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetExchanger.java",
-            "quote": "return GadgetUtils.setBlockState(context.stack(), blockState) ? InteractionResultHolder.success(context.stack()) : super.onShiftAction(context);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/BaseGadget.java",
-            "quote": "if (player.isShiftKeyDown()) {"
-          }
-        ]
-      },
-      {
-        "line": "{key.buildinggadgets2.settings_menu} opens the mode menu, which sets the shape",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "mc.setScreen(new ModeRadialMenu(tool));"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetExchanger.java",
-            "quote": "ArrayList<StatePos> buildList = mode.collect(context.hitResult().getDirection(), context.player(), getHitPos(context), setState);"
-          }
-        ]
-      },
-      {
         "line": "Use while aiming at a block to swap, needing FE and the new block in your inventory",
         "proof": [
           {
@@ -602,6 +359,19 @@
           {
             "file": "com/direwolf20/buildinggadgets2/util/BuildingUtils.java",
             "quote": "if (!player.isCreative() && !hasEnoughEnergy(gadget)) {"
+          }
+        ]
+      },
+      {
+        "line": "Shift-use on a block to copy its type into the gadget",
+        "proof": [
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetExchanger.java",
+            "quote": "return GadgetUtils.setBlockState(context.stack(), blockState) ? InteractionResultHolder.success(context.stack()) : super.onShiftAction(context);"
+          },
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/items/BaseGadget.java",
+            "quote": "if (player.isShiftKeyDown()) {"
           }
         ]
       },
@@ -632,40 +402,6 @@
           {
             "file": "com/direwolf20/buildinggadgets2/util/modes/BaseMode.java",
             "quote": "if (oldState.hasBlockEntity() && !GadgetNBT.getSetting(gadget, GadgetNBT.ToggleableSettings.AFFECT_TILES.getName())) {"
-          }
-        ]
-      },
-      {
-        "line": "Press {key.buildinggadgets2.anchor} on a block to fix the shape there for one use",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketAnchor.java",
-            "quote": "GadgetNBT.setAnchorList(gadgetStack, blockPosList);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/modes/BaseMode.java",
-            "quote": "posList.forEach(e -> buildList.add(new StatePos(state, e)));"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetExchanger.java",
-            "quote": "GadgetNBT.clearAnchorPos(gadget);"
-          }
-        ]
-      },
-      {
-        "line": "{key.buildinggadgets2.undo} puts back the blocks it swapped; 10 uses are remembered",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/events/EventKeyInput.java",
-            "quote": "KeyBindings.undo.consumeClick()"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetExchanger.java",
-            "quote": "if (!pos.state.isAir() && pos.state.canSurvive(level, pos.pos)) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/util/GadgetNBT.java",
-            "quote": "static final int undoListSize = 10;"
           }
         ]
       }
@@ -703,15 +439,6 @@
         ]
       },
       {
-        "line": "That gadget needs a copied build, or Save fails",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (buildList != null && !buildList.isEmpty()) {"
-          }
-        ]
-      },
-      {
         "line": "Put an empty Redprint in the second slot, type a name, and press Save",
         "proof": [
           {
@@ -725,28 +452,6 @@
           {
             "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
             "quote": "if (templateStack.is((Item)Registration.Redprint.get()) && payload.templateName().isEmpty()) {"
-          }
-        ]
-      },
-      {
-        "line": "A blank name or a name already in use won't save",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (templateStack.is((Item)Registration.Redprint.get()) && payload.templateName().isEmpty()) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/worlddata/BG2Data.java",
-            "quote": "else if (this.redprintLookup.containsValue(name))"
-          }
-        ]
-      },
-      {
-        "line": "A Redprint that already holds a build can't be saved over",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/worlddata/BG2Data.java",
-            "quote": "if (this.redprintLookup.containsKey(uuid)) {"
           }
         ]
       },
@@ -779,23 +484,6 @@
             "quote": "sourceStack.shrink(1);"
           }
         ]
-      },
-      {
-        "line": "Operators can give a copy of a saved Redprint to a player, by its name",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/commands/RedprintCommand.java",
-            "quote": "Commands.literal(\"give\").requires(p_214470_ -> p_214470_.hasPermission(3))"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/commands/RedprintCommand.java",
-            "quote": "Commands.argument(\"name\", StringArgumentType.word())"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/commands/RedprintCommand.java",
-            "quote": "serverPlayer.addItem(newRedprint);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -817,37 +505,11 @@
     "numbers": [],
     "use": [
       {
-        "line": "Make one: Paper in a Template Manager's right slot turns into one on Save",
+        "line": "Right-click a block to build the template on top of it",
         "proof": [
           {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "container.setItem(1, container.getStateId(), new ItemStack((ItemLike)Registration.Template.get()));"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (buildList == null || buildList.isEmpty()) {"
-          }
-        ]
-      },
-      {
-        "line": "The gadget in the left slot needs a build, or Save fails",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (buildList != null && !buildList.isEmpty()) {"
-          }
-        ]
-      },
-      {
-        "line": "Load copies it into a Copy Paste Gadget in the left slot, then press Load",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "copyData((ServerPlayer)player, templateStack, gadgetStack, payload.templateName());"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (gadgetStack.is((Item)Registration.CutPaste_Gadget.get()) && !templateStack.is((Item)Registration.Redprint.get())) {"
+            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCopyPaste.java",
+            "quote": "getHitPos(context).above().offset(GadgetNBT.getRelativePaste(gadget))"
           }
         ]
       },
@@ -861,11 +523,15 @@
         ]
       },
       {
-        "line": "Right-click a block to build the template on top of it",
+        "line": "Make one: Paper in a Template Manager's right slot turns into one on Save",
         "proof": [
           {
-            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCopyPaste.java",
-            "quote": "getHitPos(context).above().offset(GadgetNBT.getRelativePaste(gadget))"
+            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
+            "quote": "container.setItem(1, container.getStateId(), new ItemStack((ItemLike)Registration.Template.get()));"
+          },
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
+            "quote": "if (buildList == null || buildList.isEmpty()) {"
           }
         ]
       },
@@ -879,23 +545,6 @@
           {
             "file": "com/direwolf20/buildinggadgets2/common/items/TemplateItem.java",
             "quote": "ScreenOpener.openMaterialList(playerIn.getItemInHand(handIn));"
-          }
-        ]
-      },
-      {
-        "line": "Copy and Paste on a Template Manager move the build to and from clipboard text",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/screen/TemplateManagerGUI.java",
-            "quote": "this.getMinecraft().keyboardHandler.setClipboard(json);"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/client/screen/TemplateManagerGUI.java",
-            "quote": "String CBString = this.getMinecraft().keyboardHandler.getClipboard();"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketSendPaste.java",
-            "quote": "bg2Data.addToCopyPaste(GadgetNBT.getUUID(templateStack), buildList);"
           }
         ]
       }
@@ -963,28 +612,6 @@
         ]
       },
       {
-        "line": "With the right slot empty, Save names the gadget instead",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "GadgetNBT.setTemplateName(gadgetStack, payload.templateName());"
-          }
-        ]
-      },
-      {
-        "line": "A Redprint needs a name, and each name can only be used once",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (templateStack.is((Item)Registration.Redprint.get()) && payload.templateName().isEmpty()) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (targetStack.is((Item)Registration.Redprint.get()) && !bg2Data.addToRedprints(targetUUID, templateName)) {"
-          }
-        ]
-      },
-      {
         "line": "Load copies the right slot's build over the gadget's own, and needs both slots filled",
         "proof": [
           {
@@ -994,23 +621,6 @@
           {
             "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
             "quote": "bg2Data.addToCopyPaste(targetUUID, buildList);"
-          }
-        ]
-      },
-      {
-        "line": "Cut Paste Gadgets load only Redprints, and a loaded Redprint is used up",
-        "proof": [
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (templateStack.is((Item)Registration.Redprint.get()) && !gadgetStack.is((Item)Registration.CutPaste_Gadget.get())) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "if (gadgetStack.is((Item)Registration.CutPaste_Gadget.get()) && !templateStack.is((Item)Registration.Redprint.get())) {"
-          },
-          {
-            "file": "com/direwolf20/buildinggadgets2/common/network/handler/PacketUpdateTemplateManager.java",
-            "quote": "sourceStack.shrink(1);"
           }
         ]
       }

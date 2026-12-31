@@ -5,16 +5,10 @@
         "tieredfurnaces:copper_kiln"
       ],
       "purpose": "Fires items 2 times as fast as a Kiln, using fuel or a Peltier Element",
-      "numbers": [
-        "Firing on a Peltier Element uses 80 FE a second"
-      ],
       "use": [
         "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
         "Put a Peltier Element in the bottom slot to take FE from outside instead of fuel",
         "If it runs short of FE while firing, the item's progress resets to zero"
-      ],
-      "changes": [
-        "Holds only 8 FE, so FE must keep arriving; the bufferCapacity setting is ignored"
       ]
     },
     {
@@ -22,16 +16,10 @@
         "tieredfurnaces:kiln"
       ],
       "purpose": "Fires items using fuel or a Peltier Element",
-      "numbers": [
-        "Firing on a Peltier Element uses 40 FE a second"
-      ],
       "use": [
         "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
         "Put a Peltier Element in the bottom slot to take FE from outside instead of fuel",
         "If it runs short of FE while firing, the item's progress resets to zero"
-      ],
-      "changes": [
-        "Holds only 4 FE, so FE must keep arriving; the bufferCapacity setting is ignored"
       ]
     },
     {
@@ -39,19 +27,13 @@
         "tieredfurnaces:peltier_element"
       ],
       "purpose": "Lets a furnace cook on FE in place of coal",
-      "numbers": [
-        "Uses 20 to 1000 FE a second while cooking, base Furnace to Netherite Blast Furnace"
-      ],
       "use": [
         "Put it in the fuel slot, under the top slot",
-        "Shift-click it from the inventory and it goes straight to the fuel slot",
         "Connect an FE source to any side: the furnace takes FE only while this is in fuel",
-        "Cooking needs a cookable item in the top slot and enough FE each tick",
-        "It isn't used up: it stays in the fuel slot while the furnace cooks"
+        "Cooking needs a cookable item in the top slot and enough FE each tick"
       ],
       "changes": [
-        "In the top slot it makes no FE, so it only passes on FE the furnace already holds",
-        "Holds only 2 ticks of its FE use, so one short tick resets the cook to zero"
+        "In the top slot it makes no FE, so it only passes on FE the furnace already holds"
       ]
     }
   ]

@@ -9,13 +9,9 @@
         "Next ring, motor or sensor within 2 blocks at 16 blocks a second or less, 10 from 400"
       ],
       "use": [
-        "Place a Particle Accelerator Guide Ring directly behind it, where the item starts",
         "Put items in the input slot; one fires at a time, only while the output slot is empty",
-        "Run Particle Accelerator Guide Rings out from it; bends close together throw items off",
-        "Each Particle Accelerator Linear Motor adds 1 speed per pass, costing FE equal to speed",
+        "Place a Particle Accelerator Guide Ring directly behind it, where the item starts",
         "Colliding items are both used up; a recipe result needs enough combined speed",
-        "Two Ender Pearls over 10000 combined blocks a second make an End Portal at impact",
-        "Two Fire Charges over 5000 combined blocks a second make a Nether Portal at impact",
         "An item that leaves the track without a collision is lost, and hurts mobs in its path"
       ],
       "changes": [
@@ -36,7 +32,6 @@
         "It adds speed only if it holds enough FE for that pass"
       ],
       "changes": [
-        "Its FE only speeds up particles, so it can't be used as a battery",
         "Particles lose some speed every tick, so motors must keep adding speed"
       ]
     },
@@ -49,13 +44,10 @@
         "Next gate within 2 blocks at low speed, and within 10 blocks at speed 400"
       ],
       "use": [
-        "Line rings up so each one's ends point along the route",
         "Right-click a ring to cycle it: straight, bent left, then bent right",
-        "Space bends out: at speed 100, the two runs before a bend must total over 4 blocks",
-        "Redstone straightens a bent ring, and removing the power bends it back",
-        "A particle that leaves the line hits mobs and blocks a short way ahead",
         "Put a ring at the controller's start spot",
-        "An item in its input slot, with the output empty, launches a particle"
+        "An item in its input slot, with the output empty, launches a particle",
+        "Space bends out: at speed 100, the two runs before a bend must total over 4 blocks"
       ],
       "changes": [
         "Particles lose some speed every tick, so motors must keep adding speed"
@@ -72,8 +64,7 @@
       "use": [
         "Set it in the track where a Particle Accelerator Guide Ring would go",
         "Particles go straight through, so the next piece of track must be straight ahead",
-        "Each particle sets the reading, which falls back to 0 after about 0.4 seconds",
-        "A comparator can read the signal"
+        "Each particle sets the reading, which falls back to 0 after about 0.4 seconds"
       ]
     },
     {
@@ -85,13 +76,10 @@
         "Up to three stations research at once, one augment each"
       ],
       "use": [
-        "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
-        "Placed from the side, its three core spots are beside and above it",
-        "Each core spot must be empty or replaceable",
         "Right-click with a machine core in your main hand to fill the next core spot",
         "Once all three cores are in, right-click to assemble it; only assembled stations research",
-        "A missing core shows a message and marks the spots without one",
-        "Research takes FE and items from the Cybernetic Augmentation Center and your inventory"
+        "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
+        "Each core spot must be empty or replaceable"
       ]
     },
     {
@@ -103,14 +91,10 @@
         "Up to three stations research at once, one augment each"
       ],
       "use": [
-        "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
-        "Placed from the side, its three core spots are beside and above it",
-        "Each core spot must be empty or replaceable",
         "Right-click with a machine core in your main hand to fill the next core spot",
         "Once all three cores are in, right-click to assemble it; only assembled stations research",
-        "A missing core shows a message and marks the spots without one",
-        "Research takes FE and items from the Cybernetic Augmentation Center and your inventory",
-        "A recipe in the pack's flight.js needs this station to research"
+        "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
+        "Each core spot must be empty or replaceable"
       ]
     },
     {
@@ -119,7 +103,7 @@
       ],
       "purpose": "Crafts items from its own recipes, using FE, with four input slots",
       "numbers": [
-        "Uses 128 FE/t, with a 256 FE buffer"
+        "Uses 128 FE/t"
       ],
       "use": [
         "Needs 3 machine cores: right-click to place the next, then again to assemble",
@@ -150,14 +134,10 @@
         "Holds up to 1 billion FE"
       ],
       "use": [
-        "Put 5 cores on its level and 5 on the level above, around it, with one side open",
         "Right-click with a core to add it, again to assemble, and once more to open its screen",
-        "Walking into it while moving pulls you onto its center and opens the screen",
-        "Feed it FE from any side",
-        "Up to 3 research stations go on fixed spots 2 or more blocks away, built the same way",
-        "Research starts only on a free station of the type its augment names",
-        "Research takes its items and FE at the start, then runs for the recipe's time",
-        "Once researched, any player can install it, taking items from its slots or theirs"
+        "Put 5 cores on its level and 5 on the level above, around it, with one side open",
+        "Once researched, any player can install it, taking items from its slots or theirs",
+        "Can also remove augments that are already installed"
       ],
       "changes": [
         "Research takes up to its whole FE cost at the start, and starts even if short"
@@ -183,7 +163,7 @@
       ],
       "purpose": "Turns an input item into up to two outputs, and takes fluid with a Fluid Addon",
       "numbers": [
-        "Uses 1,280 FE a second"
+        "Uses 64 FE/t"
       ],
       "use": [
         "Right-click to place its core above it, then right-click again to assemble it",
@@ -204,11 +184,7 @@
         "Right-click it and put one item in the left slot; a bigger stack does nothing",
         "Cables and pipes fill its FE, which only goes into the item in the left slot",
         "Pipe fluid into its 16-bucket tank, which fills a fluid item in the left slot",
-        "A fluid item only moves on while the tank still has fluid",
         "A full item moves to the right slot if that slot is empty"
-      ],
-      "changes": [
-        "Its FE only goes into the item in the slot, so the buffer can't act as a battery"
       ]
     },
     {
@@ -216,14 +192,9 @@
         "oritech:cooler_block"
       ],
       "purpose": "Makes items from the fluid in its tank, using FE",
-      "numbers": [
-        "Uses 5,120 FE a second"
-      ],
       "use": [
         "Right-click to place its core, then right-click again to assemble it",
-        "In a cold biome it runs twice as fast, on less FE",
-        "Fluid pipes can fill its tank from any side, which holds 4 buckets",
-        "It takes no items, only fluid, and makes its results in one output slot"
+        "Fluid pipes can fill its tank from any side, which holds 4 buckets"
       ]
     },
     {
@@ -231,15 +202,10 @@
         "oritech:deep_drill_block"
       ],
       "purpose": "Mines the ore under it into its own inventory, powered by an Enderic Laser",
-      "numbers": [
-        "Each ore costs 50 FE, and the buffer holds just 50 FE, one ore's worth"
-      ],
       "use": [
         "Right-click the Bedrock Extractor with a Machine Core in your main hand to place a core",
         "Right-click once more after the last core to assemble it",
-        "Right-click again once built; it says so if it isn't on ore nodes",
-        "An Enderic Laser aimed at the drill fills its buffer, and mining draws from it",
-        "Breaking it drops everything in its inventory"
+        "An Enderic Laser aimed at the drill fills its buffer, and mining draws from it"
       ],
       "changes": [
         "Has more than one inventory slot, and waits when the rolled ore has no room"
@@ -258,13 +224,7 @@
         "Once all 11 are placed, right-click to build it, and again to open the screen",
         "Put a Target Designator in the card slot to set the target; it then moves to slot 2",
         "Fill its 15 item slots by hand or pipe; the receiving port's must be empty first",
-        "Each 28-second trip carries everything in its slots and tank at once",
-        "Feed it FE from a cable or energy pipe; it sends only once its buffer covers a trip",
-        "Fluid goes along only if the receiving port has a Fluid Addon in an addon slot",
-        "Redstone power on a port stops it sending, and stops others sending to it"
-      ],
-      "changes": [
-        "Its FE buffer holds two trips to its target, not a fixed 32,768 FE"
+        "Feed it FE from a cable or energy pipe; it sends only once its buffer covers a trip"
       ]
     },
     {
@@ -274,7 +234,8 @@
       "purpose": "Kills a vex, allay or phantom and leaves Unholy Intelligence",
       "use": [
         "Right-click a vex, allay or phantom with it in hand",
-        "Each kill uses up one container"
+        "Each kill uses up one container",
+        "Allays always try to take the item from you"
       ]
     },
     {
@@ -282,14 +243,10 @@
         "oritech:electric_mace"
       ],
       "purpose": "Mace that calls a lightning storm onto what you hit, powered by FE",
-      "numbers": [
-        "A storm takes 16384 FE and each hit 2048 FE; Unbreaking can lower both"
-      ],
       "use": [
-        "Put it in the charger's left input slot; it moves to the output slot when full",
         "Left-click to hit; a hit can start a storm, at most once every 2 seconds",
+        "Put it in the charger's left input slot; it moves to the output slot when full",
         "Smash after falling over 1.5 blocks: with FE for the hit, the bolts hit harder",
-        "A storm adds five lightning hits of 4 damage, half a second apart, more after a smash",
         "Held in the main hand: +10 safe fall distance and +3 reach to hit mobs"
       ]
     },
@@ -298,9 +255,6 @@
         "oritech:enchanter_block"
       ],
       "purpose": "Raises enchantments past their usual highest level, starting from that level",
-      "numbers": [
-        "Holds 1024 FE: two steps of 512 FE each"
-      ],
       "use": [
         "Place it, then right-click to open its screen",
         "Needs FE, and enough Arcane Catalysts holding souls within 15 blocks",
@@ -318,15 +272,10 @@
       ],
       "use": [
         "Put souls in it and place it in range of a Refinery, or it does nothing",
-        "An explosion on that Refinery taints it, and the catalyst blows up and is removed",
-        "An Enchanter within 15 blocks takes souls from it to raise enchantments",
-        "FE in it raises its soul limit, at 20 FE per extra soul",
         "Holding more souls than its limit for 3 seconds in a row makes it explode",
-        "Right-click it to open its screen; its first slot takes only enchanted books",
-        "A comparator beside it reads how full it is of souls"
-      ],
-      "changes": [
-        "Its recipe takes a bookshelf where the usual enchanting table goes"
+        "An explosion on that Refinery taints it, and the catalyst blows up and is removed",
+        "Stores souls from entities that die nearby",
+        "Stabilize it with an Enderic Laser"
       ]
     },
     {
@@ -335,10 +284,8 @@
       ],
       "purpose": "Carries FE between machines, storage and other energy pipes",
       "use": [
-        "Place it beside an FE machine, generator or storage, or another energy pipe",
-        "Placed beside a machine, it becomes an Energy Pipe Connection, which joins it",
         "Aim at a side and right-click with a Pipe Wrench to connect or disconnect it",
-        "Shift-right-click with a Pipe Wrench to pick it up"
+        "Placed beside a machine, it becomes an Energy Pipe Connection, which joins it"
       ],
       "changes": [
         "Joins a Battery Box with no battery in it, but not one on a line fed by The Cube",
@@ -350,19 +297,12 @@
         "oritech:exo_jetpack"
       ],
       "purpose": "Exo jetpack that flies faster than the Jetpack and charges energy items you carry",
-      "numbers": [
-        "In flight it uses 5120 FE a second, so a full 5000000 FE lasts about 16 minutes"
-      ],
       "use": [
         "Right-click it in hand to wear it; it only flies from the chest slot",
         "Press Jump at least 0.25 seconds after leaving the ground to start flying",
         "Flying stays on until you land",
-        "Once flying, the move keys push without Jump at 70% strength; hold Jump to climb",
         "Turbofuel in its tank is burned before FE, which makes it faster",
         "Worn, it gives FE to energy items in your inventory every half second, draining itself"
-      ],
-      "changes": [
-        "Its recipe uses an Advanced Battery in place of an Exo Chestplate"
       ]
     },
     {
@@ -370,12 +310,8 @@
         "oritech:foundry_block"
       ],
       "purpose": "Makes one output item from up to two input items, using FE",
-      "numbers": [
-        "Uses 320 FE a second"
-      ],
       "use": [
         "Right-click to place its three core blocks, then right-click again to assemble it",
-        "Put ingredients in its two input slots; the result comes out of the output",
         "Feed it FE by cable or pipe: its buffer holds only 32 FE",
         "Addons go in its two addon spots"
       ]
@@ -385,25 +321,26 @@
         "oritech:fragment_forge_block"
       ],
       "purpose": "Grinds items into a main result plus extra outputs, powered by FE",
-      "numbers": [
-        "Needs 256 FE/t to run"
-      ],
       "use": [
         "Right-click to place its seven machine cores, then right-click again to assemble",
-        "Put an item in its input slot; results come out in its three output slots",
         "Connect it to an FE source, such as an Energy Pipe",
         "Put addons in its addon slots, then right-click it to link them",
         "Nine small dusts in the second output make one dust in the first, if a recipe fits"
-      ],
-      "changes": [
-        "Holds 512 FE, only two ticks of draw, so it can't store power for later"
       ]
     },
     {
       "items": [
-        "oritech:industrial_paint"
+        "oritech:industrial_paint",
+        "oritech:sculk_paint",
+        "oritech:diamond_paint",
+        "oritech:redstone_paint",
+        "oritech:orange_paint",
+        "oritech:camo_paint",
+        "oritech:fluxite_paint",
+        "oritech:white_paint",
+        "oritech:netherite_paint"
       ],
-      "purpose": "Recolors a machine to the Industrial color",
+      "purpose": "Recolors a machine to this paint's color",
       "use": [
         "Hold it and right-click a machine to paint it; each paint job uses one from the stack",
         "Right-clicking a core of an assembled machine paints the machine it belongs to",
@@ -416,14 +353,13 @@
       ],
       "purpose": "Chest jetpack that flies you up on FE or turbofuel",
       "numbers": [
-        "In flight it uses 100 FE a second, so a full 10000 FE lasts about 100 seconds"
+        "A full charge flies for about 100 seconds"
       ],
       "use": [
         "Right-click it in hand to wear it; it only flies from the chest slot",
         "Press Jump at least 0.25 seconds after leaving the ground to start flying",
-        "Flying stays on until you land",
         "Hold Jump to climb; the move keys push you only while Jump is held",
-        "Turbofuel in its tank is burned before FE, which makes it faster"
+        "Flying stays on until you land"
       ]
     },
     {
@@ -438,8 +374,7 @@
         "Wear it in the chest slot: the boost only works there",
         "While gliding, hold jump to boost upward",
         "The movement keys steer only while jump is held",
-        "Turbofuel is used before FE, and its boost multiplier is 2.5 times higher",
-        "Once Turbofuel and FE run out, jump gives no boost"
+        "Turbofuel is used before FE, and its boost multiplier is 2.5 times higher"
       ]
     },
     {
@@ -462,19 +397,11 @@
         "oritech:laser_arm_block"
       ],
       "purpose": "Fires a beam that mines blocks, or charges blocks that hold FE",
-      "numbers": [
-        "Uses 128 FE for each tick it fires, 2560 FE a second with no addons"
-      ],
       "use": [
         "Right-click the Enderic Laser with a Machine Core in your main hand to place a core",
         "Right-click once more after the last core to assemble it",
-        "Right-click again once built to open its screen, which also scans its addons",
-        "A redstone signal stops it firing",
         "Charges FE blocks in the beam until full; mines other blocks once enough energy builds up",
-        "Speeds up Budding Amethyst in the beam"
-      ],
-      "changes": [
-        "Its buffer is two shots of FE, so Speed Addons, which make a shot cost more, enlarge it"
+        "A redstone signal stops it firing"
       ]
     },
     {
@@ -498,9 +425,8 @@
       ],
       "use": [
         "Place it on a solid block's face, touching the machine or another linked addon",
-        "Anything that pushes FE into it, from any side, fills the machine's storage",
-        "It breaks off if the block it's attached to is removed",
-        "It counts only while linked, and the machine's screen lists linked addons"
+        "It counts only while linked, and the machine's screen lists linked addons",
+        "It breaks off if the block it's attached to is removed"
       ]
     },
     {
@@ -513,8 +439,7 @@
       ],
       "use": [
         "Place it against a solid block, on a floor, ceiling or wall",
-        "Place it touching the machine's core or controller, or another linked addon",
-        "Open the machine's screen to see which addons are connected"
+        "Place it touching the machine's core or controller, or another linked addon"
       ]
     },
     {
@@ -527,8 +452,8 @@
       ],
       "use": [
         "Place it on a solid block's face, touching the machine or another linked addon",
-        "It breaks off if the block it's attached to is removed",
-        "It counts only while linked, and the machine's screen lists linked addons"
+        "It counts only while linked, and the machine's screen lists linked addons",
+        "It breaks off if the block it's attached to is removed"
       ]
     },
     {
@@ -541,29 +466,28 @@
       ],
       "use": [
         "Put the addon to splice in the Addon Splicer's addon spot, the only one it has",
-        "Fill the splicer with FE, and leave its one slot empty",
         "Turn on a redstone signal to it: it splices only at that moment, so charge first",
-        "Take the Heart from the splicer's slot: the addon it came from is gone",
         "Place the Heart on a machine's addon spot, with a solid block behind it",
-        "Alone on a machine, it gives the speed, efficiency, FE, chamber and burst it holds",
+        "Take the Heart from the splicer's slot: the addon it came from is gone",
         "Beside other addons, it adds none of those stats"
       ]
     },
     {
       "items": [
-        "oritech:machine_core_1"
+        "oritech:machine_core_1",
+        "oritech:machine_core_2",
+        "oritech:machine_core_3",
+        "oritech:machine_core_4",
+        "oritech:machine_core_5",
+        "oritech:machine_core_6",
+        "oritech:machine_core_7"
       ],
       "purpose": "Fills one core spot of a multiblock machine; every spot needs one to assemble",
-      "numbers": [
-        "Big Solar Panel on these cores: 32 FE/t by day, the base rate times quality 1.0"
-      ],
       "use": [
         "Hold cores in your main hand and right-click the machine's controller or module block",
-        "Each right-click places one core in the next empty spot",
         "Once no empty spot is left, right-click again to assemble the machine",
-        "Without a core in hand, right-click highlights the spots still missing one",
-        "Breaking a core of an assembled machine disassembles it; the other cores stay placed",
-        "Once assembled, the core turns invisible; pipes and cables connect through it"
+        "Once assembled, the core turns invisible; pipes and cables connect through it",
+        "Better cores only let more addon extenders connect"
       ]
     },
     {
@@ -576,8 +500,8 @@
       ],
       "use": [
         "Place it on a solid block's face, touching the machine or another linked addon",
-        "It breaks off if the block it's attached to is removed",
-        "It counts only while linked, and the machine's screen lists linked addons"
+        "It counts only while linked, and the machine's screen lists linked addons",
+        "It breaks off if the block it's attached to is removed"
       ]
     },
     {
@@ -587,8 +511,7 @@
       "purpose": "Extends a machine's addon network, so more addons can link to it",
       "use": [
         "Place it touching the machine or a linked addon; no solid block is needed behind it",
-        "Addons beside it can link to the machine through it",
-        "It adds no storage or FE/t of its own"
+        "Addons beside it can link to the machine through it"
       ]
     },
     {
@@ -600,10 +523,9 @@
         "Adds nothing to the machine's speed or FE use"
       ],
       "use": [
-        "Place it against a solid block, on a floor, ceiling or wall",
         "Place it touching the machine's core or controller, or another linked addon",
-        "Centrifuges, Drone Ports and Addon Splicers check for it",
-        "Open the machine's screen to see which addons are connected"
+        "Place it against a solid block, on a floor, ceiling or wall",
+        "Centrifuges, Drone Ports and Addon Splicers check for it"
       ]
     },
     {
@@ -612,8 +534,8 @@
       ],
       "purpose": "Gives items access to one chosen slot of the machine it's attached to",
       "use": [
-        "Place it on a machine's addon spot, with a solid block behind it",
         "Right-click it while attached to open its menu, Machine Inventory Access",
+        "Place it on a machine's addon spot, with a solid block behind it",
         "Unattached, right-clicking it opens nothing",
         "Items go in and out of one machine slot only, the one chosen for it"
       ]
@@ -627,10 +549,10 @@
         "Draws 1.5 times the base FE per tick on energy frame machines"
       ],
       "use": [
-        "Place it against a solid block, on a floor, ceiling or wall",
         "Place it touching the machine's core or controller, or another linked addon",
-        "Open the machine's screen to see which addons are connected",
-        "Several Auxiliary Processing Chamber Addons on one machine add up"
+        "Place it against a solid block, on a floor, ceiling or wall",
+        "Several Auxiliary Processing Chamber Addons on one machine add up",
+        "Lets the machine process an extra recipe instance per cycle"
       ]
     },
     {
@@ -639,12 +561,9 @@
       ],
       "purpose": "Passes redstone into its machine, or lets a comparator read a machine value",
       "use": [
-        "Place it on a machine's addon spot, with a solid block behind it",
-        "Once attached, the machine's screen shows a redstone option",
         "Right-click it to open its own menu, attached or not",
+        "Place it on a machine's addon spot, with a solid block behind it",
         "Its menu sets the mode: Input Control, or the value a comparator beside it reads",
-        "Comparator modes read energy, a chosen slot's amount, progress or active",
-        "Starts in Input Control, where a redstone signal on it goes to its machine",
         "Spliced in an Addon Splicer, it's removed and the Heart keeps none of its effect"
       ]
     },
@@ -657,9 +576,8 @@
         "Draws 1.8 times the base FE per tick on energy frame machines"
       ],
       "use": [
-        "Place it against a solid block, on a floor, ceiling or wall",
         "Place it touching the machine's core or controller, or another linked addon",
-        "Open the machine's screen to see which addons are connected",
+        "Place it against a solid block, on a floor, ceiling or wall",
         "Several Speed Addons or Synergy Matrix Addons on one machine add up"
       ]
     },
@@ -672,9 +590,8 @@
         "Draws about 1.9 times the base FE per tick on energy frame machines"
       ],
       "use": [
-        "Place it against a solid block, on a floor, ceiling or wall",
         "Place it touching the machine's core or controller, or another linked addon",
-        "Open the machine's screen to see which addons are connected",
+        "Place it against a solid block, on a floor, ceiling or wall",
         "Several Speed Addons or Synergy Matrix Addons on one machine add up"
       ]
     },
@@ -684,8 +601,8 @@
       ],
       "purpose": "A larger nuke that is set off by redstone or by lighting it",
       "use": [
-        "Power it with redstone to set it off",
         "Right-click it with Flint and Steel or a Fire Charge to light it",
+        "Power it with redstone to set it off",
         "A burning projectile that hits it sets it off"
       ]
     },
@@ -694,9 +611,6 @@
         "oritech:overcharged_crystal"
       ],
       "purpose": "Made from Fluxite and Energite Dust, and listed in The Cube's recipes",
-      "use": [
-        "Made by a particle collision of Fluxite and Energite Dust"
-      ],
       "changes": [
         "In an energy storage block's slot it gives no FE, where the mod normally adds some"
       ]
@@ -713,11 +627,7 @@
         "Put an item in its input slot; results come out in its two output slots",
         "Connect it to an FE source, such as an Energy Pipe",
         "Put addons in its addon slots, then right-click it to link them",
-        "Standing near the middle of its top while it works hurts: 1 damage, half a heart",
         "Nine small dusts in the second output make one dust in the first, if a recipe fits"
-      ],
-      "changes": [
-        "Holds 64 FE, only two ticks of draw, so it can't store power for later"
       ]
     },
     {
@@ -731,15 +641,8 @@
       "use": [
         "Place it above a pool with only air between; its Pump Trunk lowers to the fluid",
         "The trunk must end on a fluid source; flowing fluid or solid blocks won't pump",
-        "It only pumps while it has enough FE for the next block",
-        "Pipes or tanks beside it can take the fluid out, from any side; it holds 16 buckets",
         "Redstone power next to it stops the pumping",
-        "Water sources are left in place and pumped again; other sources become air",
-        "Right-click shows a status message: low FE, a full tank, or a finished pool",
-        "Breaking it also removes the Pump Trunk blocks below it"
-      ],
-      "changes": [
-        "Its FE buffer holds two blocks' worth, not 20,000 FE, so it needs steady power"
+        "Water sources are left in place and pumped again; other sources become air"
       ]
     },
     {
@@ -754,8 +657,8 @@
         "Needs 9 machine cores: right-click to place the next, then again to assemble",
         "A recipe runs only when its fluid matches what's in the input tank",
         "Fluid can be moved into its input, output and chamber tanks",
-        "Each chamber module on top unlocks one more fluid output",
-        "With no chamber modules, multi-fluid recipes double their first fluid and items"
+        "With no chamber modules, multi-fluid recipes double their first fluid and items",
+        "Up to 2 refinery tank chamber modules can stack on top"
       ]
     },
     {
@@ -767,21 +670,10 @@
         "Tank holds 4 buckets"
       ],
       "use": [
-        "Place it on top of the refinery, two blocks above its base, then a second above it",
         "Right-click to place the next core, then again to assemble",
+        "Place it on top of the refinery, two blocks above its base, then a second above it",
         "Only assembled modules count, and the second needs the first below it",
         "The lower module's tank takes the second fluid output; the upper takes the third"
-      ]
-    },
-    {
-      "items": [
-        "oritech:sculk_paint"
-      ],
-      "purpose": "Recolors a machine to the Sculk color",
-      "use": [
-        "Hold it and right-click a machine to paint it; each paint job uses one from the stack",
-        "Right-clicking a core of an assembled machine paints the machine it belongs to",
-        "Right-clicking a machine already that color, or any other block, uses no paint"
       ]
     },
     {
@@ -789,21 +681,11 @@
         "oritech:shrinker_block"
       ],
       "purpose": "Merges the addons linked to it into one Combi Addon, using a redstone pulse",
-      "numbers": [
-        "Each splice needs 50M FE stored, and uses 50M of it"
-      ],
       "use": [
+        "Put addons in its addon slots, then right-click it to link them",
         "Right-click to place its four machine cores, then right-click again to assemble",
         "Connect it to an FE source, such as an Energy Pipe",
-        "Put addons in its addon slots, then right-click it to link them",
-        "Each redstone signal that turns on starts one splice; a held signal does nothing more",
-        "A splice also needs an addon linked and its slot empty, or it does nothing",
-        "A failed splice isn't retried: turn the signal off and on again after fixing it",
-        "The linked addons are used up, and a Combi Addon appears in its slot",
-        "The Combi Addon keeps the speed, efficiency and other bonuses of the merged addons"
-      ],
-      "changes": [
-        "Its FE buffer is one splice's worth, so it can't save up for the next splice"
+        "A splice also needs an addon linked and its slot empty, or it does nothing"
       ]
     },
     {
@@ -811,17 +693,11 @@
         "oritech:simple_augment_station"
       ],
       "purpose": "Lets the Cybernetic Augmentation Center research augments needing a Cybernetic station",
-      "numbers": [
-        "Up to three stations research at once, one augment each"
-      ],
       "use": [
-        "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
-        "Placed from the side, its three core spots are beside and above it",
-        "Each core spot must be empty or replaceable",
         "Right-click with a machine core in your main hand to fill the next core spot",
         "Once all three cores are in, right-click to assemble it; only assembled stations research",
-        "A missing core shows a message and marks the spots without one",
-        "Research takes FE and items from the Cybernetic Augmentation Center and your inventory"
+        "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
+        "Placed from the side, its three core spots are beside and above it"
       ]
     },
     {
@@ -829,14 +705,8 @@
         "oritech:small_tank_block"
       ],
       "purpose": "Stores one fluid, filled or emptied with a bucket or other fluid container",
-      "numbers": [
-        "Holds 256 buckets of one fluid"
-      ],
       "use": [
         "Right-click with an empty bucket to take fluid out, or a full one to pour it in",
-        "Right-click empty-handed to open its screen",
-        "Top-left slot fills a container from it; bottom-left empties one into it",
-        "Put one container at a time in those slots; finished ones go to the right slot",
         "Every side reaches the same tank, so pipes on any side can fill or drain it",
         "Drains its fluid into a tank directly below it",
         "A comparator reads how full it is"
@@ -847,17 +717,12 @@
         "oritech:target_designator"
       ],
       "purpose": "Saves a block's spot, then aims an Enderic Laser, sets a Drone Port or links Power Poles",
-      "numbers": [
-        "Enderic Laser aims up to 128 blocks away, measured along x, y and z together"
-      ],
       "use": [
         "Right-click a block to save its spot. To replace it, click a plain block first",
         "Right-click an Enderic Laser to aim it at the spot; it breaks the first block in the way",
         "Drone Port: right-click the destination first, then the sender, 50+ blocks from it",
-        "Or put it in a Drone Port's card slot; it moves to the second slot even if refused",
         "Right-click an Energy Transmission Pole with a spot saved to link it. The spot clears",
-        "Linking needs the spot 50 to 1000 blocks from the pole, x, y and z added together",
-        "Right-click a linked pole the same way to unlink it"
+        "Linking needs the spot 50 to 1000 blocks from the pole, x, y and z added together"
       ]
     },
     {
@@ -875,17 +740,10 @@
         "oritech:unstable_container"
       ],
       "purpose": "Captures the block you pick in a large energy store, sized by that block",
-      "numbers": [
-        "Capacity without lasers: 6M FE low, 20M medium, 100M high"
-      ],
       "use": [
         "Right-click a block from the tier lists with it in hand; that block is captured inside",
         "Needs clear space 3 wide, from 2 blocks below the target to 1 above it",
-        "The block directly under the target doesn't block placement, but it breaks and drops",
-        "Right-click the container to open its energy screen",
         "Aim an Enderic Laser at it to raise capacity, up to 5000 times the tier's capacity",
-        "128 FE/t of laser power doubles capacity; 1024 FE/t multiplies it by 65",
-        "Sends FE to energy blocks 3 below and 2 above it",
         "Side faces take FE in; top and bottom only let it out"
       ]
     },
@@ -894,13 +752,9 @@
         "oritech:weed_killer"
       ],
       "purpose": "Clears plants in a patch from the block you click, then is used up",
-      "numbers": [
-        "Reaches plants up to 19 blocks from the clicked block, adding across, up and along"
-      ],
       "use": [
         "Hold it and right-click a block: the plants near that block are cleared first",
         "Clearing spreads to plants 3 blocks across and 1 up or down; a gap of 3 can stop it",
-        "Works through a patch at up to 20 plants a second, so a big one takes a while",
         "Each right-click uses it up, even when no plant is in reach"
       ]
     },
@@ -909,12 +763,8 @@
         "oritech:wither_crop_block"
       ],
       "purpose": "A crop that only grows when planted on Soul Soil",
-      "numbers": [
-        "Grows on its own in light 9 or more, and needs light 8 or more to survive"
-      ],
       "use": [
         "Plant it on Soul Soil. Farmland won't take it",
-        "Grows at random, with a 1 in 5 chance per random tick",
         "Bone meal works in any light and adds 1 or 2 stages, stopping at fully grown"
       ]
     },
@@ -923,18 +773,11 @@
         "oritech:wrench"
       ],
       "purpose": "Configures pipes, and carries you along a cable as a zipline",
-      "numbers": [
-        "Holding forward on a flat cable levels off near 65 blocks a second"
-      ],
       "use": [
         "Right-click a pipe's side you're looking at to toggle its connection",
-        "Right-click the face of a block that a pipe touches to toggle the pipe's side facing it",
-        "Shift-right-click a pipe to break it, and it drops",
         "Right-click a connection facing a machine with an empty hand to switch it to extract",
         "In your main hand, right-click a cable you're looking at within 6 blocks to zipline",
-        "Hold forward to speed up the way you look, and back to slow down or reverse",
-        "Shift drops you off, and jump launches you with your speed",
-        "Past 12 blocks a second, you're thrown off early near a cable's end"
+        "Shift drops you off, and jump launches you with your speed"
       ]
     }
   ]

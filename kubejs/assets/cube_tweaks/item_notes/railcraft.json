@@ -10,8 +10,8 @@
       ],
       "use": [
         "Place it on solid ground, or on track that reaches solid ground within 2 blocks",
-        "Losing its support breaks it and drops it as an item",
-        "It can't sit directly above or below another rail"
+        "It can't sit directly above or below another rail",
+        "Losing its support breaks it and drops it as an item"
       ]
     },
     {
@@ -37,7 +37,6 @@
       "use": [
         "Right-click it with an empty hand to open the filter screen",
         "Pick up a cart item and click an empty slot to copy it in. Only carts fit",
-        "Left-click a filled slot with an empty hand, or middle-click it, to clear it",
         "A cart counts only if it's within 0.2 blocks of the detector",
         "A filter with a name only matches carts with that same name"
       ]
@@ -48,14 +47,9 @@
       ],
       "purpose": "Loads items from its own slots into a cart on the track beside it",
       "use": [
-        "Place it beside the track from the track's side; right-clicking with a crowbar turns its cart side",
         "Right-click to open its 9 slots; pipes can fill them too",
-        "Set item filters to pick what moves; with none set, any item loads",
-        "Stock tops the cart up to each filter's amount",
-        "Transfer sends each filtered item up to its amount, once per cart",
-        "Excess sends what is above each filter's amount, and other items if nothing else moves",
-        "Cart filters limit it to the carts you pick; with none set, any cart with an inventory",
-        "Immediate sends a cart once nothing moves; Manual holds it until sent by hand"
+        "Place it beside the track from the track's side; right-clicking with a crowbar turns its cart side",
+        "Set item filters to pick what moves; with none set, any item loads"
       ],
       "changes": [
         "Takes items only from its own slots, not from the chests beside it"
@@ -68,12 +62,8 @@
       "purpose": "Empties a cart on the side it faces into its own 9 slots, for a pipe to take",
       "use": [
         "Only a cart on the side it faces is unloaded; placed, it turns to face you",
-        "Item filters pick the items to take out; with none set, everything comes out",
-        "Cart filters limit it to the cart types placed in them; with none, any cart works",
-        "Complete, the default, releases the cart once nothing else can move into its slots",
-        "Immediate releases the cart as soon as it has nothing to move right now",
-        "Manual never releases the cart by itself",
-        "A pipe takes items out of its slots, and its group pays for them"
+        "A pipe takes items out of its slots, and its group pays for them",
+        "Right-click with a crowbar to rotate it"
       ],
       "changes": [
         "Chests beside it get no items; items wait in its slots until a pipe takes them"
@@ -85,8 +75,6 @@
       ],
       "purpose": "Sends a redstone signal while a cart carries a passenger, unless it's a baby mob",
       "use": [
-        "A baby animal or villager in a cart keeps it off",
-        "Empty carts never power it",
         "A cart counts only if it's within 0.2 blocks of the detector"
       ]
     },
@@ -98,10 +86,8 @@
       "use": [
         "Right-click it to open its settings",
         "Choose which redstone strengths give each aspect; no match shows OFF",
-        "Reads the strongest redstone from its sides, at its height or one lower, and below",
-        "Redstone from a side touching another signal box is ignored",
-        "When several aspects match, the more restrictive one shows",
-        "Link it to a receiver with a Signal Tuner so the receiver gets its aspect"
+        "Link it to a receiver with a Signal Tuner so the receiver gets its aspect",
+        "Reads the strongest redstone from its sides, at its height or one lower, and below"
       ]
     },
     {
@@ -111,7 +97,6 @@
       "purpose": "Sends a redstone signal while a cart carries an animal",
       "use": [
         "Babies count too, but players and monsters in a cart don't",
-        "Empty carts never power it",
         "A cart counts only if it's within 0.2 blocks of the detector"
       ]
     },
@@ -121,8 +106,7 @@
       ],
       "purpose": "Gives redstone power while any minecart is in its space",
       "use": [
-        "Power comes out the side that faces you when you place it",
-        "Any minecart turns it on, whatever it holds or whoever rides it"
+        "Power comes out the side that faces you when you place it"
       ]
     },
     {
@@ -149,9 +133,10 @@
         "1 receiver per Block Signal"
       ],
       "use": [
-        "The surveyor won't start on a Block Signal without a valid track",
         "Use a Signal Block Surveyor on one Block Signal, then on the other to pair them",
-        "Use a Signal Tuner on this signal, then on a receiver, such as a Distant Signal"
+        "Use a Signal Tuner on this signal, then on a receiver, such as a Distant Signal",
+        "The surveyor won't start on a Block Signal without a valid track",
+        "Detects carts in the signal block"
       ]
     },
     {
@@ -166,7 +151,6 @@
         "Right-click a rail with it to place it on the track",
         "Hold an item and click the left filter slot to set the filter",
         "Only the filter item fits in the 18 slots, so set the filter before loading",
-        "Middle-click the filter slot to clear it",
         "Item Loaders fill it and Item Unloaders empty it beside the track"
       ]
     },
@@ -179,12 +163,11 @@
         "3 cart slots"
       ],
       "use": [
-        "Put minecarts in its 3 slots; other items are refused",
         "Put a straight track on the side it faces; carts appear there",
+        "Put minecarts in its 3 slots; other items are refused",
         "Each new redstone pulse sends one cart out, from the left slot first",
         "A steady signal sends only one cart; turn it off and on for the next",
-        "A pulse pulls a cart on the spot in front back into the slots, if they have room",
-        "A pulse with no straight track in front drops all its carts on the ground there"
+        "Pair it with a Control track"
       ]
     },
     {
@@ -196,9 +179,9 @@
         "Snow on the block above is cleared within 1.6 seconds"
       ],
       "use": [
-        "Right-click it with a dye to change its smoke color; it starts black",
         "Smoke only shows when the block above it is empty air",
-        "A redstone signal next to it stops both the smoke and the snow clearing"
+        "A redstone signal next to it stops both the smoke and the snow clearing",
+        "Right-click it with a dye to change its smoke color; it starts black"
       ]
     },
     {
@@ -210,11 +193,9 @@
         "The Coke Oven's tank holds 64 buckets of creosote"
       ],
       "use": [
-        "Coking in the Coke Oven fills its tank with creosote",
-        "Put an empty bucket in the Coke Oven's top slot to fill it from the tank",
         "Right-click a still creosote pool with an empty bucket to get a Creosote Bucket",
+        "Coking in the Coke Oven fills its tank with creosote",
         "The pack's alloy recipes take creosote as a fluid input",
-        "Standing in it gives you Creosote for 5 seconds, which only hurts arthropod mobs",
         "Fire can spread into a creosote pool, so keep flames away from it"
       ]
     },
@@ -228,11 +209,9 @@
       ],
       "use": [
         "Right-click a block with it in hand to turn it 90 degrees clockwise, except rails",
-        "Shift-right-click a lever, button or chest to turn it; plain right-click still uses it",
-        "Right-click a minecart to push it; some carts reverse or change mode instead",
         "Shift-right-click one minecart, then a second, to link them; a linked pair unlinks",
-        "With Destruction, mining breaks nearby blocks it can harvest; higher levels go further",
-        "Holding Shift while mining stops it"
+        "Right-click a minecart to push it; some carts reverse or change mode instead",
+        "Shift-right-click a lever, button or chest to turn it; plain right-click still uses it"
       ]
     },
     {
@@ -246,9 +225,7 @@
       "use": [
         "Right-click with a fuel bucket in hand to fill the tank; other fluids are refused",
         "Or put fuel buckets in the fuel slot, and they empty into the tank by themselves",
-        "Pulls fuel from carts in its train when its own tank is under half full",
-        "Pulls hardest at 105°C, shown on its screen's gauge; cold, it pulls about half as hard",
-        "It needs fuel to run and shuts down when the tank runs dry"
+        "Pulls fuel from carts in its train when its own tank is under half full"
       ],
       "changes": [
         "A Fluid Loader fills it from the loader's own tank, not from tanks beside the loader"
@@ -276,10 +253,10 @@
         "1 receiver for the Block Signal side, and 1 controller for the second color"
       ],
       "use": [
-        "The surveyor won't start on a Block Signal without a valid track",
         "Use a Signal Block Surveyor on one Block Signal, then on the other to pair them",
-        "Use a Signal Tuner on this signal, then on a receiver, such as a Distant Signal",
-        "Use a Signal Tuner on a controller, such as a Block Signal, then on this signal"
+        "The surveyor won't start on a Block Signal without a valid track",
+        "Use a Signal Tuner on a controller, such as a Block Signal, then on this signal",
+        "Detects carts in its signal block"
       ]
     },
     {
@@ -303,13 +280,9 @@
       ],
       "use": [
         "Link signals into one ring: use the Signal Block Surveyor on one, then on another",
-        "The token lamp shows the ring's color, the distant lamp a paired controller's",
         "Use the Signal Tuner on a controller, then on the signal to pair the distant lamp",
         "Place it in a straight row or column within 2 blocks of the rail it watches",
-        "Blinks yellow while it is being linked, and red while it is alone in its ring",
-        "Green when no cart is in the token area, red when one is",
-        "A cart that stops on the watched rail makes the lamp flicker between green and red",
-        "Every signal in a ring shows the same color"
+        "Green when no cart is in the token area, red when one is"
       ]
     },
     {
@@ -321,11 +294,10 @@
         "About 8 blocks a second, up or down"
       ],
       "use": [
-        "Place each track against a solid block; it breaks if that block goes",
         "Stack the tracks in a straight column; carts climb only into the track above",
         "Power the top track with redstone to send carts up; with no power they go down",
-        "Another minecart in the next track stops the one riding the column",
-        "A rail beside the top or bottom track lets the cart roll off"
+        "Place each track against a solid block; it breaks if that block goes",
+        "Another minecart in the next track stops the one riding the column"
       ]
     },
     {
@@ -348,12 +320,9 @@
       ],
       "use": [
         "Set it in the bottom layer, under High or Low Pressure Steam Boiler Tanks",
-        "Don't mix solid and fluid fireboxes in one boiler",
         "Nothing goes in, and no screen opens, until the boiler is complete",
-        "Right-click any block of the boiler with an empty hand to open the boiler's screen",
-        "Water buckets go in the top slot, or pipe water into any block of the boiler",
         "Fuel buckets go in the same top slot, and empty into the fuel tank",
-        "Pipe fuel into any block of the boiler to fill the boiler's fuel tank"
+        "Water buckets go in the top slot, or pipe water into any block of the boiler"
       ]
     },
     {
@@ -367,12 +336,7 @@
       "use": [
         "Place it two blocks above the track, so the pipe can reach down into the cart",
         "Right-click with a bucket to fill or empty its tank; a pipe can fill it too",
-        "Filled buckets in the input slot empty into the tank",
-        "A fluid filter set to one fluid makes the tank refuse every other fluid",
-        "Cart filters limit it to the carts you pick; with none set, any tank cart",
-        "Complete holds the cart until it is full or the tank runs empty",
-        "Immediate sends it once nothing moves and the pipe has retracted",
-        "Manual holds the cart until sent by hand"
+        "Cart filters limit it to the carts you pick; with none set, any tank cart"
       ],
       "changes": [
         "Doesn't draw fluid from tanks beside it, so pipes and buckets are what fill it"
@@ -388,12 +352,8 @@
       ],
       "use": [
         "Only a cart on the track directly above it is drained, such as a Minecart with Tank",
-        "A filled bucket in its filter slot takes only that fluid; with none, any fluid",
-        "Empty buckets in its input slot come out full from its output slot",
-        "Complete, the default, holds the cart while the cart has fluid, even if its tank is full",
-        "Immediate releases the cart as soon as it has nothing to move right now",
-        "Manual never releases the cart by itself",
-        "A pipe takes fluid out of its tank, and the pipe's group pays for it"
+        "A pipe takes fluid out of its tank, and the pipe's group pays for it",
+        "Complete, the default, holds the cart while the cart has fluid, even if its tank is full"
       ],
       "changes": [
         "Tanks beside it get no fluid; its fluid waits in its tank until a pipe takes it"
@@ -411,8 +371,6 @@
         "Place a Force Track Emitter and power it with redstone",
         "It needs charge from a charge network: 22 + 2 per track each tick while powered",
         "Its track starts one block up, in front of the emitter, and runs straight out",
-        "Dyeing the emitter recolours the track, and a new colour clears the line",
-        "Breaking one track clears the line from there to its far end, and gives nothing back",
         "Runs straight only, with no turns or slopes"
       ]
     },
@@ -422,8 +380,8 @@
       ],
       "purpose": "Helmet that holds an aura Railcraft checks while you wear it",
       "use": [
-        "Wear it in the helmet slot, where Railcraft reads the aura from",
-        "Right-click while holding it cycles the aura, and doesn't equip it"
+        "Right-click while holding it cycles the aura, and doesn't equip it",
+        "Wear it in the helmet slot, where Railcraft reads the aura from"
       ]
     },
     {
@@ -437,7 +395,6 @@
       "use": [
         "Hold it and right-click to write its destination",
         "Put it in a locomotive's ticket slot to set the locomotive's destination",
-        "It stays in the slot after use, so you can take it back out",
         "On a locked or private locomotive, the issuer must own it or be an op"
       ]
     },
@@ -450,50 +407,50 @@
         "Each tank adds 32 buckets of steam capacity"
       ],
       "use": [
+        "Right-click any part with a water bucket to fill its water",
         "Stack only high pressure tanks in a square column; 3x4x3 is 3 wide, 4 layers high",
         "Under the column, fill its base with Solid or Fluid Fueled Fireboxes, all one kind",
-        "Keep more of the same tank or firebox out of the ring around the column and above it",
-        "A missing or wrong block stops the boiler from forming",
-        "Right-click any part with a water bucket to fill its water",
-        "Water only goes in, so a bucket can't take it back out",
-        "Fuel the firebox, which lights while the boiler is burning",
         "A pipe beside the boiler can draw steam from any side"
       ]
     },
     {
       "items": [
-        "railcraft:high_speed_track"
+        "railcraft:high_speed_track",
+        "railcraft:high_speed_electric_track"
       ],
       "purpose": "Plain track that high speed trains run on, with no redstone needed",
       "use": [
         "Needs a solid block directly below it; connected track doesn't hold it up",
         "Carts that roll over it can become high speed",
-        "A locomotive on max speed pulls 3.5 times harder once its train is high speed",
         "Can't sit directly above or below another rail",
-        "A Spike Maul changes it into a turnout, wye or junction version"
+        "Reaching high speed needs boosters or transitions; high speed carts can't turn corners"
       ]
     },
     {
       "items": [
-        "railcraft:high_speed_transition_track"
+        "railcraft:high_speed_transition_track",
+        "railcraft:high_speed_electric_transition_track"
       ],
       "purpose": "Speeds carts up one way and slows them the other way while powered",
       "numbers": [
         "Redstone reaches along connected powered track up to 16 blocks"
       ],
       "use": [
-        "Place it directly, or apply a Transition Track Kit to a straight High Speed Track",
         "Power it with redstone next to it, or from connected powered track",
         "Right-click it with a crowbar to flip which way it speeds carts up",
-        "Placed while facing south or west, it starts flipped",
         "Unflipped, it speeds carts going north on north-south track, east on east-west",
-        "High speed carts going the other way slow down; a locomotive among them idles for 1 second",
-        "A stopped cart gets a small push while powered, away from a solid block beside the track"
+        "Placed while facing south or west, it starts flipped"
       ]
     },
     {
       "items": [
-        "railcraft:iron_activator_track"
+        "railcraft:iron_activator_track",
+        "railcraft:abandoned_activator_track",
+        "railcraft:electric_activator_track",
+        "railcraft:high_speed_activator_track",
+        "railcraft:high_speed_electric_activator_track",
+        "railcraft:reinforced_activator_track",
+        "railcraft:strap_iron_activator_track"
       ],
       "purpose": "Tells each cart that rolls over it whether the track is powered by redstone",
       "numbers": [
@@ -506,47 +463,66 @@
     },
     {
       "items": [
-        "railcraft:iron_booster_track"
+        "railcraft:iron_booster_track",
+        "railcraft:abandoned_booster_track",
+        "railcraft:electric_booster_track",
+        "railcraft:high_speed_booster_track",
+        "railcraft:high_speed_electric_booster_track",
+        "railcraft:reinforced_booster_track",
+        "railcraft:strap_iron_booster_track"
       ],
       "purpose": "Speeds carts up while it has redstone power, and slows them without",
       "numbers": [
         "Redstone power reaches up to 8 tracks along a line"
       ],
       "use": [
-        "Made by putting a Booster Track Kit on a plain rail",
         "Redstone next to it, or next to a powered track in the same line, powers it",
+        "Made by putting a Booster Track Kit on a plain rail",
         "A stopped cart starts only with power and a solid block beside one end of the track"
       ]
     },
     {
       "items": [
-        "railcraft:iron_buffer_stop_track"
+        "railcraft:iron_buffer_stop_track",
+        "railcraft:abandoned_buffer_stop_track",
+        "railcraft:electric_buffer_stop_track",
+        "railcraft:reinforced_buffer_stop_track",
+        "railcraft:strap_iron_buffer_stop_track"
       ],
       "purpose": "Ends a line of track with a raised bumper block",
       "use": [
         "Made by putting a Buffer Stop Track Kit on a plain rail",
-        "Can't be made into a slope"
+        "Can't be made into a slope",
+        "Right-click with a crowbar to change direction"
       ]
     },
     {
       "items": [
-        "railcraft:iron_control_track"
+        "railcraft:iron_control_track",
+        "railcraft:abandoned_control_track",
+        "railcraft:electric_control_track",
+        "railcraft:reinforced_control_track",
+        "railcraft:strap_iron_control_track"
       ],
       "purpose": "Pushes carts one way along the track, and the other way when it has redstone power",
       "numbers": [
         "Redstone power reaches up to 16 tracks along a line"
       ],
       "use": [
-        "Made by putting a Control Track Kit on a plain rail",
         "Unpowered it pushes north or east, powered it pushes south or west, unless flipped",
         "Redstone next to it, or next to a powered track in the same line, powers it",
+        "Made by putting a Control Track Kit on a plain rail",
         "Starts a stopped cart rolling, with no block needed at the end of the track",
-        "A shut-down locomotive turns to face the way it's pushed"
+        "Right-click with a crowbar to flip its push direction"
       ]
     },
     {
       "items": [
-        "railcraft:iron_coupler_track"
+        "railcraft:iron_coupler_track",
+        "railcraft:abandoned_coupler_track",
+        "railcraft:electric_coupler_track",
+        "railcraft:reinforced_coupler_track",
+        "railcraft:strap_iron_coupler_track"
       ],
       "purpose": "Links or unlinks passing carts, or switches auto-linking, while redstone powers it",
       "numbers": [
@@ -554,17 +530,20 @@
       ],
       "use": [
         "Place it as track, then give it redstone from a lever or a block beside it",
-        "Made by right-clicking iron track, not a curve, with a Coupler Track Kit",
         "Right-click with a Crowbar to switch mode, Shift-right-click to go back",
         "Coupler: a cart passing while powered links to the last one that passed while powered",
-        "Carts link only when they're close together and each is at the end of a train",
-        "Decoupler: a cart passing while powered unlinks from the carts it's coupled to",
-        "Auto Coupler: passing carts get auto-linking on while powered, off when not"
+        "Carts link only when they're close together and each is at the end of a train"
       ]
     },
     {
       "items": [
-        "railcraft:iron_delayed_locking_track"
+        "railcraft:iron_delayed_locking_track",
+        "railcraft:abandoned_delayed_locking_track",
+        "railcraft:electric_delayed_locking_track",
+        "railcraft:high_speed_delayed_locking_track",
+        "railcraft:high_speed_electric_delayed_locking_track",
+        "railcraft:reinforced_delayed_locking_track",
+        "railcraft:strap_iron_delayed_locking_track"
       ],
       "purpose": "Holds a passing train for a set delay, while redstone powers it",
       "numbers": [
@@ -572,14 +551,18 @@
       ],
       "use": [
         "Place it as track, then give it redstone from a lever or a block beside it",
-        "Made by right-clicking flat, straight iron track with a Delayed Locking Track Kit",
-        "Right-click with a Crowbar to open its delay settings",
-        "Each train reaching it while powered stops for the delay, then goes on"
+        "Right-click with a Crowbar to open its delay settings"
       ]
     },
     {
       "items": [
-        "railcraft:iron_detector_track"
+        "railcraft:iron_detector_track",
+        "railcraft:abandoned_detector_track",
+        "railcraft:electric_detector_track",
+        "railcraft:high_speed_detector_track",
+        "railcraft:high_speed_electric_detector_track",
+        "railcraft:reinforced_detector_track",
+        "railcraft:strap_iron_detector_track"
       ],
       "purpose": "Sends redstone while a minecart is on it, or only while one moves in a set direction",
       "numbers": [
@@ -587,21 +570,21 @@
       ],
       "use": [
         "Place it as track: only carts on it switch it on, redstone next to it does nothing",
-        "Made by right-clicking iron track, not a curve, with a Detector Track Kit",
         "Right-click with a Crowbar to switch mode, Shift-right-click to go back",
-        "Bi-directional: on while any minecart is on it",
         "Travel: on only while a cart moves east on east-west track, north on north-south",
-        "Travel Reversed: the same, but for carts moving west or south",
         "A comparator reading it gets a level from the cart on it, only while it's on"
       ]
     },
     {
       "items": [
-        "railcraft:iron_disembarking_track"
+        "railcraft:iron_disembarking_track",
+        "railcraft:abandoned_disembarking_track",
+        "railcraft:electric_disembarking_track",
+        "railcraft:reinforced_disembarking_track",
+        "railcraft:strap_iron_disembarking_track"
       ],
       "purpose": "Gets riders off a passing cart one block to the side, while powered by redstone",
       "use": [
-        "Made from a Disembarking Track Kit used on an iron track",
         "Needs a redstone signal next to it; empty carts pass unchanged",
         "By default, riders land one block west on a north-south track, or north on east-west",
         "Right-click with a crowbar to flip which side riders land on",
@@ -610,42 +593,49 @@
     },
     {
       "items": [
-        "railcraft:iron_dumping_track"
+        "railcraft:iron_dumping_track",
+        "railcraft:abandoned_dumping_track",
+        "railcraft:electric_dumping_track",
+        "railcraft:reinforced_dumping_track",
+        "railcraft:strap_iron_dumping_track"
       ],
       "purpose": "Dumps a passing cart's items, or takes its riders off, while it has no redstone signal",
       "numbers": [
         "One stack every 0.8 seconds to a container, or all at once to the ground"
       ],
       "use": [
-        "Made from a Dumping Track Kit used on an iron track",
         "Right-click with a crowbar to open its filters",
         "Cart slots limit it to those types; with them empty, every cart is handled",
-        "With no container nearby, the item filter picks what drops onto the ground",
-        "A redstone signal next to it turns it off, riders included",
-        "A cart with riders is emptied of them first; its items wait for a later pass",
-        "Items go into a container beside or below it, or drop to the ground below if there's none"
+        "Items go into a container beside or below it, or drop to the ground below if there's none",
+        "A cart with riders is emptied of them first; its items wait for a later pass"
       ]
     },
     {
       "items": [
-        "railcraft:iron_embarking_track"
+        "railcraft:iron_embarking_track",
+        "railcraft:abandoned_embarking_track",
+        "railcraft:electric_embarking_track",
+        "railcraft:reinforced_embarking_track",
+        "railcraft:strap_iron_embarking_track"
       ],
       "purpose": "Pulls a mob or player into a passing empty cart while powered by redstone",
       "numbers": [
         "Reaches 1 to 5 blocks in every direction, 2 by default"
       ],
       "use": [
-        "Made with the Embarking Track Kit used on an iron track",
         "Needs a redstone signal next to it, and the cart must be empty to take anyone",
+        "Right-click with a crowbar to open a screen that sets its reach",
         "Picks one random living thing in range; if it's excluded, nothing boards then",
-        "Crouching players and players with a Crowbar in their main hand don't board",
-        "Bats, blazes, iron golems, withers, dragons, magma cubes and water animals don't board",
-        "Right-click with a crowbar to open a screen that sets its reach"
+        "Crouching players and players with a Crowbar in their main hand don't board"
       ]
     },
     {
       "items": [
-        "railcraft:iron_gated_track"
+        "railcraft:iron_gated_track",
+        "railcraft:abandoned_gated_track",
+        "railcraft:electric_gated_track",
+        "railcraft:reinforced_gated_track",
+        "railcraft:strap_iron_gated_track"
       ],
       "purpose": "Track gate that blocks walkers when closed, and can send carts one way when open",
       "numbers": [
@@ -655,24 +645,31 @@
         "Right-click with a non-crowbar item in hand to open or close it by hand",
         "Redstone next to it opens or closes it, and a hand setting lasts until that changes",
         "Right-clicks with a crowbar step through plain, reversed, one-way, then one-way reversed",
-        "Shift-right-click with a crowbar to step back through those modes in reverse",
-        "A one-way gate, while open, pushes carts north or east, or south or west if reversed",
-        "Fences and walls on either side of it join up, so it can sit in a fence line"
+        "A one-way gate, while open, pushes carts north or east, or south or west if reversed"
       ]
     },
     {
       "items": [
-        "railcraft:iron_junction_track"
+        "railcraft:iron_junction_track",
+        "railcraft:abandoned_junction_track",
+        "railcraft:electric_junction_track",
+        "railcraft:high_speed_electric_junction_track",
+        "railcraft:high_speed_junction_track",
+        "railcraft:reinforced_junction_track",
+        "railcraft:strap_iron_junction_track"
       ],
       "purpose": "Track crossing where east-west and north-south carts each pass straight through",
       "use": [
-        "Lay it where two lines cross. It connects both lines and never turns a cart",
-        "A cart moving east or west takes the east-west line, otherwise north-south"
+        "Lay it where two lines cross. It connects both lines and never turns a cart"
       ]
     },
     {
       "items": [
-        "railcraft:iron_launcher_track"
+        "railcraft:iron_launcher_track",
+        "railcraft:abandoned_launcher_track",
+        "railcraft:electric_launcher_track",
+        "railcraft:reinforced_launcher_track",
+        "railcraft:strap_iron_launcher_track"
       ],
       "purpose": "Powered track that launches a passing cart upward, and onward if it's already rolling",
       "numbers": [
@@ -681,32 +678,39 @@
       "use": [
         "Only a redstone signal touching it powers it, not power running along the track",
         "Right-click it with a crowbar to open its launch force screen",
-        "A rolling cart is set to 12 blocks a second in its own direction, whatever its speed",
-        "A stopped cart goes straight up, with no push forward"
+        "A rolling cart is set to 12 blocks a second in its own direction, whatever its speed"
       ]
     },
     {
       "items": [
-        "railcraft:iron_locking_track"
+        "railcraft:iron_locking_track",
+        "railcraft:abandoned_locking_track",
+        "railcraft:electric_locking_track",
+        "railcraft:high_speed_electric_locking_track",
+        "railcraft:high_speed_locking_track",
+        "railcraft:reinforced_locking_track",
+        "railcraft:strap_iron_locking_track"
       ],
       "purpose": "Holds carts on the track until redstone powers it",
       "numbers": [
         "Train modes stay open 10 seconds after no car of that train is near the track"
       ],
       "use": [
-        "New tracks start on Lockdown, which stops each cart that rolls on while unpowered",
+        "Only redstone touching this track powers it, not a powered track beside it",
         "Right-click with a crowbar to change the mode; Shift-right-click goes back one instead",
-        "Lockdown holds one cart at a time; Train Lockdown lets a whole train through",
-        "Holding pushes a released cart on in the direction it was moving",
-        "Boarding pushes a released cart east, or north on a north-south track",
-        "The reversed Boarding mode pushes west, or south on a north-south track",
-        "Train modes also let the rest of their train through once released",
-        "Only redstone touching this track powers it, not a powered track beside it"
+        "New tracks start on Lockdown, which stops each cart that rolls on while unpowered",
+        "Lockdown holds one cart at a time; Train Lockdown lets a whole train through"
       ]
     },
     {
       "items": [
-        "railcraft:iron_locomotive_track"
+        "railcraft:iron_locomotive_track",
+        "railcraft:abandoned_locomotive_track",
+        "railcraft:electric_locomotive_track",
+        "railcraft:high_speed_electric_locomotive_track",
+        "railcraft:high_speed_locomotive_track",
+        "railcraft:reinforced_locomotive_track",
+        "railcraft:strap_iron_locomotive_track"
       ],
       "purpose": "Sets every locomotive in a passing train to one mode while redstone powers it",
       "numbers": [
@@ -720,7 +724,13 @@
     },
     {
       "items": [
-        "railcraft:iron_messenger_track"
+        "railcraft:iron_messenger_track",
+        "railcraft:abandoned_messenger_track",
+        "railcraft:electric_messenger_track",
+        "railcraft:high_speed_electric_messenger_track",
+        "railcraft:high_speed_messenger_track",
+        "railcraft:reinforced_messenger_track",
+        "railcraft:strap_iron_messenger_track"
       ],
       "purpose": "Shows its title, subtitle and actionbar text to players in a passing cart while powered",
       "numbers": [
@@ -728,19 +738,20 @@
       ],
       "use": [
         "Right-click with a crowbar to open the screen for its title, subtitle and actionbar text",
+        "Only redstone touching this track powers it, not a powered track beside it",
         "Only players riding in the passing cart get the text, not the rest of the train",
-        "A cart that stays on the track gets the text again every 5 seconds",
-        "Only redstone touching this track powers it, not a powered track beside it"
+        "A cart that stays on the track gets the text again every 5 seconds"
       ]
     },
     {
       "items": [
-        "railcraft:iron_one_way_track"
+        "railcraft:iron_one_way_track",
+        "railcraft:abandoned_one_way_track",
+        "railcraft:electric_one_way_track",
+        "railcraft:reinforced_one_way_track",
+        "railcraft:strap_iron_one_way_track"
       ],
       "purpose": "Turns back carts going the wrong way while it has a redstone signal",
-      "numbers": [
-        "Carts going the wrong way come back at 49% of their speed"
-      ],
       "use": [
         "Right-click with a crowbar to switch it between letting east/north or west/south through",
         "Needs a redstone signal from a block touching it to work"
@@ -748,15 +759,18 @@
     },
     {
       "items": [
-        "railcraft:iron_routing_track"
+        "railcraft:iron_routing_track",
+        "railcraft:abandoned_routing_track",
+        "railcraft:electric_routing_track",
+        "railcraft:reinforced_routing_track",
+        "railcraft:strap_iron_routing_track"
       ],
       "purpose": "Gives passing locomotives the destination on the Golden Ticket in its slot",
       "use": [
         "Right-click with a crowbar to open its ticket slot",
         "Put one Golden Ticket in the slot",
-        "The ticket isn't used up, so one ticket serves every locomotive that passes",
         "Needs a redstone signal from a block touching it to work",
-        "A locked locomotive only takes tickets owned by its owner or by an op"
+        "The ticket isn't used up, so one ticket serves every locomotive that passes"
       ]
     },
     {
@@ -764,9 +778,6 @@
         "railcraft:iron_spike_maul"
       ],
       "purpose": "Swaps turnout, wye and junction track to the next kind; also a heavy, slow weapon",
-      "numbers": [
-        "Lasts 250 swaps before it breaks"
-      ],
       "use": [
         "Hold it in either hand and right-click a turnout, wye or junction track",
         "Each click moves the track to the next of the three; sneak-click goes back",
@@ -776,65 +787,71 @@
     },
     {
       "items": [
-        "railcraft:iron_throttle_track"
+        "railcraft:iron_throttle_track",
+        "railcraft:abandoned_throttle_track",
+        "railcraft:electric_throttle_track",
+        "railcraft:high_speed_electric_throttle_track",
+        "railcraft:high_speed_throttle_track",
+        "railcraft:reinforced_throttle_track",
+        "railcraft:strap_iron_throttle_track"
       ],
       "purpose": "Sets the speed and reverse of every locomotive in a passing train",
-      "numbers": [
-        "In reverse, locomotives can go no faster than Normal"
-      ],
       "use": [
         "Right-click with a crowbar to step through Slowest, Slower, Normal and Max",
-        "Reaching Slowest also toggles reverse for the trains that pass",
-        "Needs a redstone signal from a block touching it to work"
+        "Needs a redstone signal from a block touching it to work",
+        "Reaching Slowest also toggles reverse for the trains that pass"
       ]
     },
     {
       "items": [
-        "railcraft:iron_turnout_track"
+        "railcraft:iron_turnout_track",
+        "railcraft:abandoned_turnout_track",
+        "railcraft:electric_turnout_track",
+        "railcraft:high_speed_electric_turnout_track",
+        "railcraft:high_speed_turnout_track",
+        "railcraft:reinforced_turnout_track",
+        "railcraft:strap_iron_turnout_track"
       ],
       "purpose": "Splits a track into a straight route and a branch to one side",
-      "numbers": [
-        "The route stays set for 1.5 seconds after a cart leaves"
-      ],
       "use": [
-        "Track on only one of its sides makes that side the branch",
         "Put a switch track lever, motor or router on the side opposite the branch",
-        "A router's Routing Table Book decides which carts take the switched route",
-        "Carts from the single end follow the actuator",
-        "A cart from the branch side sets the branch; one from the straight end locks it straight",
-        "Right-click it with a crowbar to swap its single end and straight end"
+        "Track on only one of its sides makes that side the branch",
+        "Right-click it with a crowbar to swap its single end and straight end",
+        "A router's Routing Table Book decides which carts take the switched route"
       ]
     },
     {
       "items": [
-        "railcraft:iron_whistle_track"
+        "railcraft:iron_whistle_track",
+        "railcraft:abandoned_whistle_track",
+        "railcraft:electric_whistle_track",
+        "railcraft:high_speed_electric_whistle_track",
+        "railcraft:high_speed_whistle_track",
+        "railcraft:reinforced_whistle_track",
+        "railcraft:strap_iron_whistle_track"
       ],
       "purpose": "Makes a passing locomotive whistle, but only while it has redstone power",
-      "numbers": [
-        "A locomotive whistles at most once every 8 seconds"
-      ],
       "use": [
         "Power it with redstone touching it, like a lever or redstone block",
-        "Powered track beside it doesn't count",
-        "Only locomotives trigger it, so carts pass silently"
+        "Powered track beside it doesn't count"
       ]
     },
     {
       "items": [
-        "railcraft:iron_wye_track"
+        "railcraft:iron_wye_track",
+        "railcraft:abandoned_wye_track",
+        "railcraft:electric_wye_track",
+        "railcraft:high_speed_electric_wye_track",
+        "railcraft:high_speed_wye_track",
+        "railcraft:reinforced_wye_track",
+        "railcraft:strap_iron_wye_track"
       ],
       "purpose": "Forks a track into two side branches, and a switch picks one",
-      "numbers": [
-        "The route stays set for 1.5 seconds after a cart leaves"
-      ],
       "use": [
-        "Place it with its single end against a track you already have",
-        "With rails on three sides, place it in the gap and it joins all three",
         "Put a switch track lever, motor or router on the side opposite its single end",
-        "A router's Routing Table Book decides which carts take the switched route",
-        "Carts from the single end follow the actuator",
-        "A cart coming off an arm sets the route to that arm",
-        "Right-click it with a crowbar to swap its single end and actuator side"
+        "Place it with its single end against a track you already have",
+        "Right-click it with a crowbar to swap its single end and actuator side",
+        "A router's Routing Table Book decides which carts take the switched route"
       ]
     },
     {
@@ -842,17 +859,10 @@
         "railcraft:item_detector"
       ],
       "purpose": "Gives redstone power based on the items in a minecart in its space",
-      "numbers": [
-        "Up to 9 filter slots, each with its own count"
-      ],
       "use": [
         "Right-click it to open its screen and pick a primary mode",
-        "Full means every slot in the cart holds something, even just one item each",
         "Filter slots only take items in Filtered mode, where one cart must meet every filter",
-        "With no filters set, Filtered mode turns on for any cart with item slots",
-        "Left-click an empty filter slot with an item for the whole stack, right-click for 1",
-        "With an empty cursor, left-click lowers a filter's count and right-click raises it",
-        "Filter mode sets how each filter's count compares to the cart's count",
+        "Full means every slot in the cart holds something, even just one item each",
         "Analog: a comparator reads the fullness of one cart, not all of them"
       ]
     },
@@ -862,14 +872,9 @@
       ],
       "purpose": "Loads items from its own slots into a cart on the track below it",
       "use": [
-        "Place it directly over the track, so the cart waits on the track below it",
         "Right-click to open its 9 slots; pipes can fill them too",
-        "Set item filters to pick what moves; with none set, any item loads",
-        "Stock tops the cart up to each filter's amount",
-        "Transfer sends each filtered item up to its amount, once per cart",
-        "Excess sends what is above each filter's amount, and other items if nothing else moves",
-        "Cart filters limit it to the carts you pick; with none set, any cart with an inventory",
-        "Immediate sends a cart once nothing moves; Manual holds it until sent by hand"
+        "Place it directly over the track, so the cart waits on the track below it",
+        "Set item filters to pick what moves; with none set, any item loads"
       ],
       "changes": [
         "Takes items only from its own slots, not from the chests beside it"
@@ -882,12 +887,8 @@
       "purpose": "Empties a cart above it into its own 9 slots, for a pipe to take",
       "use": [
         "Only a cart on the track directly above it is unloaded",
-        "Item filters pick the items to take out; with none set, everything comes out",
-        "Cart filters limit it to the cart types placed in them; with none, any cart works",
-        "Complete, the default, releases the cart once nothing else can move into its slots",
-        "Immediate releases the cart as soon as it has nothing to move right now",
-        "Manual never releases the cart by itself",
-        "A pipe takes items out of its slots, and its group pays for them"
+        "A pipe takes items out of its slots, and its group pays for them",
+        "Item filters pick the items to take out; with none set, everything comes out"
       ],
       "changes": [
         "Chests beside it get no items; items wait in its slots until a pipe takes them"
@@ -899,13 +900,10 @@
       ],
       "purpose": "Gives a redstone signal when a locomotive passes it, optionally matched by dye color",
       "use": [
-        "Right-click it to open its color screen",
         "Pick up a dye and click an empty slot to set it; the dye stays in your inventory",
-        "The top slot is the primary color, and the one below it is the secondary",
-        "Fill just one slot to match that color alone",
-        "Fill both slots to need both colors on the same locomotive",
         "Leave both slots empty to trigger on any locomotive",
-        "Middle-click a filled slot to clear it before setting another dye"
+        "The top slot is the primary color, and the one below it is the secondary",
+        "Fill both slots to need both colors on the same locomotive"
       ]
     },
     {
@@ -913,13 +911,10 @@
         "railcraft:logbook"
       ],
       "purpose": "Records each player who comes within 16 blocks sideways, once per day",
-      "numbers": [
-        "Keeps visits from the last month; older days drop off when it saves"
-      ],
       "use": [
         "Place it on the floor you want watched; players on other floors aren't logged",
-        "Placing it makes you its owner, so only you or a server op can break it",
-        "Right-click it to read the visitors, listed by day"
+        "Right-click it to read the visitors, listed by day",
+        "Placing it makes you its owner, so only you or a server op can break it"
       ]
     },
     {
@@ -927,18 +922,11 @@
         "railcraft:low_pressure_steam_boiler_tank"
       ],
       "purpose": "Holds water and steam for a steam boiler, with a lower temperature limit",
-      "numbers": [
-        "Each tank adds 16 buckets of steam capacity"
-      ],
       "use": [
         "Stack only low pressure tanks in a square column; 3x4x3 is 3 wide, 4 layers high",
         "Under the column, fill its base with Solid or Fluid Fueled Fireboxes, all one kind",
         "Keep more of the same tank or firebox out of the ring around the column and above it",
-        "A missing or wrong block stops the boiler from forming",
-        "Right-click any part with a water bucket to fill its water",
-        "Water only goes in, so a bucket can't take it back out",
-        "Fuel the firebox, which lights while the boiler is burning",
-        "A pipe beside the boiler can draw steam from any side"
+        "Right-click any part with a water bucket to fill its water"
       ]
     },
     {
@@ -947,9 +935,7 @@
       ],
       "purpose": "Gives a redstone signal when a mob rides a cart that passes it",
       "use": [
-        "Players don't count, so use a Player Cart Detector for them",
-        "Only a rider counts, not a mob walking or standing nearby",
-        "No screen or setup: it works as soon as it's placed"
+        "Players don't count, so use a Player Cart Detector for them"
       ]
     },
     {
@@ -986,9 +972,7 @@
       ],
       "purpose": "Gives a redstone signal when a player rides a cart that passes it",
       "use": [
-        "Mobs don't count, so use a Mob Cart Detector for them",
-        "Only a rider counts, not a player walking or standing nearby",
-        "No screen or setup: it works as soon as it's placed"
+        "Mobs don't count, so use a Mob Cart Detector for them"
       ]
     },
     {
@@ -1000,8 +984,8 @@
         "Up to 8.8 blocks a second on straight pieces, 8 on turns and slopes"
       ],
       "use": [
-        "Needs a solid block directly below it, and slopes need one under their raised end",
         "Right-click a flat piece with a Spike Maul to cycle through turnout, wye and junction",
+        "Needs a solid block directly below it, and slopes need one under their raised end",
         "Shift-click with a Spike Maul to cycle the other way"
       ]
     },
@@ -1013,12 +997,8 @@
       "use": [
         "Put one Routing Table Book in its slot, with its rules written in the book",
         "A rule is a line, or lines joined by AND, OR, NOT or IF; any match sends the signal",
-        "Put AND, OR, NOT and IF above the lines they join; // and # lines are ignored",
         "A book with an error sends no signal; the screen shows an error marker once it's put in",
-        "Right-click it to open its screen",
-        "Set Lock and Railway in its screen; locked, only its owner or an operator can change them",
-        "Private only reacts to carts with the same owner as the detector",
-        "Trains check the front cart, but a detected end cart with a destination, color or fuel"
+        "Private only reacts to carts with the same owner as the detector"
       ]
     },
     {
@@ -1032,12 +1012,8 @@
       "use": [
         "Hold it and right-click to open the editor, then type one rule per line, like Dest=Town",
         "Put it in the slot of a Switch Track Router (right-click it) or Routing Cart Detector",
-        "AND and OR join the two rules below them; NOT flips the rule below it",
-        "Rules no operator uses are joined by OR, so one match is enough",
-        "Lines starting with // or # are notes and are skipped",
         "Done saves your pages; put the book back in the slot so the new rules load",
-        "A line it can't read, like a bare 8, shows an error icon; hover to see it",
-        "Private Switch Track Routers ignore the book and switch only the owner's carts"
+        "AND and OR join the two rules below them; NOT flips the rule below it"
       ]
     },
     {
@@ -1072,9 +1048,8 @@
       "use": [
         "Hold it and right-click a Block Signal on a valid track to start a link",
         "Right-click a second Block Signal in the same dimension to finish the link",
-        "Clicking a block that isn't a signal keeps the first signal selected",
-        "If the two can't link, the tool shows an error and clears the first signal",
-        "Shift-click another block to cancel the link; clicking the first signal again doesn't"
+        "Shift-click another block to cancel the link; clicking the first signal again doesn't",
+        "If the two can't link, the tool shows an error and clears the first signal"
       ]
     },
     {
@@ -1087,12 +1062,9 @@
       ],
       "use": [
         "Right-click it to open its settings",
-        "Set the duration and mode: rising edge (the default) or falling edge",
         "Rising edge: green for the set time after a repeater powers it, then red",
         "Falling edge: green while a repeater powers it, and for the set time after",
-        "Redstone dust and levers don't start it; only repeaters and relay boxes do",
-        "While it holds, it gives 15 redstone to blocks around it, not to signal boxes",
-        "A Signal Block Relay Box beside it restarts the timer when its redstone turns on"
+        "Redstone dust and levers don't start it; only repeaters and relay boxes do"
       ]
     },
     {
@@ -1101,12 +1073,10 @@
       ],
       "purpose": "Sets its signal aspect, switching to a powered one when redstone reaches it",
       "use": [
-        "Right-click it to open its settings",
-        "Set the default aspect (green at first) and the powered aspect (red at first)",
         "Redstone reaching it from the sides or below switches it to the powered aspect",
-        "Redstone from a side touching another signal box is ignored",
-        "An aspect emitter box beside it also sets its aspect; the more restrictive one shows",
-        "Link it to a receiver with a Signal Tuner so the receiver gets its aspect"
+        "Link it to a receiver with a Signal Tuner so the receiver gets its aspect",
+        "Set the default aspect (green at first) and the powered aspect (red at first)",
+        "Redstone from a side touching another signal box is ignored"
       ]
     },
     {
@@ -1117,12 +1087,8 @@
       "use": [
         "Place two or more boxes touching on any side; touching boxes form one group",
         "Link each box to a Signal Controller Box with a Signal Tuner",
-        "Unlinked, a box counts as Blink Red and shows red",
         "Green and yellow, steady or blinking, ask for the lock; other colors don't",
-        "The first box to ask gets the lock and shows its color; the others show red",
-        "When the locked box shows any other color, the next waiting box takes the lock",
-        "Its color goes to any receiver linked to it with a Signal Tuner",
-        "An aspect emitter beside a box in the group can make its color stricter"
+        "Unlinked, a box counts as Blink Red and shows red"
       ]
     },
     {
@@ -1132,7 +1098,8 @@
       "purpose": "Gives a signal the name you gave this label in an anvil",
       "use": [
         "Without a name the label does nothing on a signal, so name it in an anvil first",
-        "Each signal you name uses up one label, unless you are in Creative"
+        "Each signal you name uses up one label, unless you are in Creative",
+        "Sneak right-click a signal or signal box to name it"
       ]
     },
     {
@@ -1143,9 +1110,7 @@
       "use": [
         "Link it to a Signal Controller Box with a Signal Tuner",
         "Unlinked, it counts as Blink Red and gives no power",
-        "By default, green gives 15 redstone power on every side",
-        "Right-click it with an empty hand to open its screen",
-        "Once locked, it can't be broken until it's unlocked"
+        "By default, green gives 15 redstone power on every side"
       ]
     },
     {
@@ -1157,8 +1122,6 @@
         "Put redstone wire, a repeater pointing at it, or another sequencer beside it",
         "Each step moves clockwise to the next side with one of those, skipping the others",
         "A repeater pointing at it steps it once each time the repeater turns on",
-        "A Signal Receiver Box beside it steps it when that box starts giving power",
-        "The side it has stepped to gets 15 redstone power; the other sides get none",
         "Another sequencer on the chosen side passes the step on down the chain"
       ]
     },
@@ -1169,7 +1132,6 @@
       "purpose": "Links a signal controller to a receiver, so the receiver shows the same color",
       "use": [
         "Hold it and right-click a controller, like a Block Signal, to start a link",
-        "The tuner remembers the controller while you walk to the receiver",
         "Then right-click a receiver, like a Distant Signal, to finish the link",
         "After each link it's empty, so click the controller again for the next receiver",
         "Shift-click any other block to cancel; clicking the controller again doesn't"
@@ -1185,13 +1147,9 @@
       ],
       "use": [
         "Set it in the bottom layer, under High or Low Pressure Steam Boiler Tanks",
-        "Don't mix solid and fluid fireboxes in one boiler",
-        "Nothing goes in, and no screen opens, until the boiler is complete",
-        "Right-click any block of the boiler with an empty hand to open the boiler's screen",
         "Water buckets go in the top slot, or pipe water into any block of the boiler",
-        "Put fuel in the three right-hand slots; the boiler feeds it to the burn slot on the left",
-        "Item pipes touching any block of the boiler add fuel",
-        "Containers beside each firebox keep feeding it until about 64 fuel items are stored"
+        "Don't mix solid and fluid fireboxes in one boiler",
+        "Item pipes touching any block of the boiler add fuel"
       ]
     },
     {
@@ -1205,11 +1163,8 @@
       "use": [
         "Right-click with a water bucket, or put water buckets in the water slot",
         "Put coal or any other burnable item in the four fuel slots",
-        "Fuel from carts in its train is pulled into its spare fuel slots",
         "Pulls water from tank carts in its train when under half full, unless superheated and dry",
-        "If the water tank runs dry it shuts down, and then it burns no fuel",
-        "Adding water while superheated and dry can make the boiler explode",
-        "A Fluid Loader won't fill it while it's superheated and dry"
+        "Adding water while superheated and dry can make the boiler explode"
       ],
       "changes": [
         "A Fluid Loader fills it from the loader's own tank, not from tanks beside the loader"
@@ -1225,15 +1180,15 @@
       ],
       "use": [
         "Build a 2x2x2 cube of 8 Steam Ovens; a partial cube won't open or take items",
-        "Right-click a complete oven to open it; the left 3x3 takes items a furnace can smelt",
-        "Item pipes can fill the left grid and take from the right grid",
         "Pipe steam into any of its blocks; it has no fuel slot and refuses other fluids",
+        "Item pipes can fill the left grid and take from the right grid",
         "With the output full, it makes nothing but still burns steam on smeltable input"
       ]
     },
     {
       "items": [
-        "railcraft:steel_crowbar"
+        "railcraft:steel_crowbar",
+        "railcraft:iron_crowbar"
       ],
       "purpose": "Turns blocks, links and pushes minecarts, and breaks nearby blocks with Destruction",
       "numbers": [
@@ -1242,15 +1197,14 @@
       "use": [
         "Right-click a block with it in hand to turn it 90 degrees clockwise, except rails",
         "Shift-right-click a lever, button or chest to turn it; plain right-click still uses it",
-        "Right-click a minecart to push it; some carts reverse or change mode instead",
         "Shift-right-click one minecart, then a second, to link them; a linked pair unlinks",
-        "With Destruction, mining breaks nearby blocks it can harvest; higher levels go further",
         "Holding Shift while mining stops it"
       ]
     },
     {
       "items": [
-        "railcraft:steel_spike_maul"
+        "railcraft:steel_spike_maul",
+        "railcraft:diamond_spike_maul"
       ],
       "purpose": "Swaps turnout, wye and junction track to the next kind; also a heavy, slow weapon",
       "numbers": [
@@ -1274,8 +1228,7 @@
       "use": [
         "Needs a solid block directly below it, and slopes need one under their raised end",
         "Right-click a flat piece with a Spike Maul to cycle through turnout, wye and junction",
-        "Shift-click with a Spike Maul to cycle the other way",
-        "Explosions break it more easily than Reinforced Track, so keep TNT away from it"
+        "Shift-click with a Spike Maul to cycle the other way"
       ]
     },
     {
@@ -1284,8 +1237,8 @@
       ],
       "purpose": "Sets the switch track beside it by hand, with no signal or router needed",
       "use": [
-        "Place it on a solid block beside a switch track; it turns to face the track",
         "Right-click it to flip the track between its two positions",
+        "Place it on a solid block beside a switch track; it turns to face the track",
         "Any player can flip it; the lever has no lock",
         "A comparator with the lever behind it reads 15 when switched, 0 when not"
       ]
@@ -1296,12 +1249,10 @@
       ],
       "purpose": "Switches the track beside it when a linked signal shows a chosen color",
       "use": [
-        "Place it on a solid block beside a switch track; it turns to face the track",
         "Link it to a signal controller with a Signal Tuner, controller first, then the motor",
         "Right-click it to pick the signal colors that switch the track; green by default",
-        "Turn on Redstone Triggered in its screen, so redstone power switches it too",
-        "Lock it in its screen so only its owner or an op can change its settings",
-        "A comparator with the motor behind it reads 15 when switched, 0 when not"
+        "Place it on a solid block beside a switch track; it turns to face the track",
+        "Turn on Redstone Triggered in its screen, so redstone power switches it too"
       ]
     },
     {
@@ -1310,14 +1261,11 @@
       ],
       "purpose": "Sends carts down the switch track by the rules in a Routing Table Book",
       "use": [
-        "Place it on a solid block beside a switch track; it turns to face the track",
         "Right-click it and put one Routing Table Book in its slot; without one, no cart switches",
+        "Place it on a solid block beside a switch track; it turns to face the track",
         "One rule per line: Dest, Color, Owner, Name, Type, NeedsRefuel, Rider, Redstone, Loco",
         "AND, OR, NOT and IF go above the rules they use; the book is read bottom-up",
-        "An error icon shows when the book you put in has a rule the router can't read",
-        "Set the railway to private: only same-owner carts switch, and the book is ignored",
-        "Lock it so only its owner or an op can change it or move the book",
-        "A comparator with the router behind it reads 15 while switched, 0 when not, as carts pass"
+        "Set the railway to private: only same-owner carts switch, and the book is ignored"
       ]
     },
     {
@@ -1340,9 +1288,8 @@
         "Analog mode gives 0 to 15 by fill level, counting only the filter fluid if one is set"
       ],
       "use": [
-        "Right-click it to open its screen",
-        "Set a filled fluid container in its filter slot, or leave it empty to match any fluid",
         "Pick a mode in its screen to set the fill level it reacts to",
+        "Set a filled fluid container in its filter slot, or leave it empty to match any fluid",
         "Only one tank cart on the detector is checked, the first one found",
         "A comparator reads 15 when it matches, or the fill level in Analog mode"
       ]
@@ -1356,7 +1303,6 @@
         "Holds 32 buckets of fluid by default"
       ],
       "use": [
-        "Right-click a rail with it to place it on the track",
         "Right-click it with a bucket or fluid container to fill or empty the tank",
         "Put a filled container in the top-middle slot to lock the tank to that fluid",
         "Put containers in the top-right slot and the cart fills or empties them",
@@ -1388,11 +1334,7 @@
       "use": [
         "Link signals into one ring: use the Signal Block Surveyor on one, then on another",
         "Place it in a straight row or column within 2 blocks of the rail it watches",
-        "Use the Signal Tuner on it, then on a distant signal to show its color there",
-        "Blinks yellow while it is being linked, and red while it is alone in its ring",
-        "Green when no cart is in the token area, red when one is",
-        "A cart that stops on the watched rail makes the lamp flicker between green and red",
-        "Every signal in a ring shows the same color"
+        "Use the Signal Tuner on it, then on a distant signal to show its color there"
       ]
     },
     {
@@ -1406,15 +1348,9 @@
       "use": [
         "Place at least two boxes around the stretch to watch; a lone box blinks red",
         "Use a Signal Block Surveyor on one box, then on the next, to link them",
-        "Green means clear, red means a cart is counted inside, blinking yellow means linking",
-        "A cart counts when it passes a box's track; its next pass over any box clears it",
-        "Only minecarts on the track it finds count, so it needs a valid track",
-        "By default it gives 15 redstone on every side while its ring is green",
-        "Right-click with an empty hand to open its screen",
-        "A locked box can't be mined by hand in survival"
+        "A cart counts when it passes a box's track; its next pass over any box clears it"
       ],
       "changes": [
-        "A cart stopped on a box's track flips the ring red and green every 0.4 seconds",
         "Counted carts clear once they're about 16 blocks beyond the outer boxes"
       ]
     },
@@ -1427,13 +1363,10 @@
         "Top speed is 2 blocks a second when On, 8 when Off"
       ],
       "use": [
-        "Right-click a rail to set the cart on it, then right-click the cart to open its screen",
         "Pick up a track and click the Pattern slot to choose the type it lays",
-        "To change a Pattern slot, left-click it with nothing picked up to clear it",
+        "On lays track, Off stops laying it",
         "Pulls matching track from carts in its train into Stock, if they allow it",
-        "It lays over air and plants, on solid ground",
-        "Rises a block over an obstacle, or drops a block where the ground falls away",
-        "On lays track, Off stops laying it"
+        "It lays over air and plants, on solid ground"
       ]
     },
     {
@@ -1445,13 +1378,10 @@
         "Top speed is 2 blocks a second when On, 8 when Off"
       ],
       "use": [
-        "Right-click a rail to set the cart on it, then right-click the cart to open its screen",
         "Pick up a track and click the left Pattern slot for the type it replaces",
         "Pick up a track and click the right Pattern slot for the new type",
-        "To change a Pattern slot, left-click it with nothing picked up to clear it",
-        "Pulls matching track from carts in its train into Stock, if they allow it",
-        "Skips any track with a Dumping Track beside it",
-        "On swaps track, even while parked; Off stops swapping"
+        "On swaps track, even while parked; Off stops swapping",
+        "Pulls matching track from carts in its train into Stock, if they allow it"
       ]
     },
     {
@@ -1463,9 +1393,7 @@
         "Its top speed on track is four times higher Off than On"
       ],
       "use": [
-        "Use it on a track to place it, like any cart",
         "While you aren't riding anything, use a crowbar on it to switch it On or Off",
-        "It starts On; Off stops it pulling up track",
         "Pulled-up track goes into the train, or on the ground if there's no room",
         "Force track is never pulled up",
         "Leaves a track alone while a minecart sits on it"
@@ -1482,12 +1410,9 @@
       "use": [
         "Use it on a track to place it, like any cart",
         "Each row: the two left slots name blocks to swap out, the middle one the new block",
-        "The right slot fills from the train; clearing the middle returns what's in it",
-        "Ballast must be a full solid block, so slabs and plants are refused",
-        "Leave both left slots of a row empty to swap most solid blocks in it",
         "The Under row swaps the block below the rails; Sides swaps the blocks beside that",
-        "A swapped-out block's drops go into the train, or on the ground if there's no room",
-        "It starts On; Off stops it filling its stock and swapping blocks"
+        "The right slot fills from the train; clearing the middle returns what's in it",
+        "Ballast must be a full solid block, so slabs and plants are refused"
       ]
     },
     {
@@ -1499,7 +1424,6 @@
         "The default train size is 5 carts"
       ],
       "use": [
-        "Right-click it to open its screen",
         "Set the train size in its screen; it turns on for trains at or above that size",
         "A train counts in full when any one of its carts is on the detector"
       ]
@@ -1513,14 +1437,11 @@
         "Up to 9 carts in one train"
       ],
       "use": [
+        "A redstone pulse on it or the block above starts a train if the spot in front is clear",
         "Put minecarts in its 18 bottom slots and a straight track on the side it faces",
         "Hold a cart and click an empty top slot to copy its type into that place in the train",
-        "Top-row slots mark a type and use no carts; middle-click clears one",
-        "Fill the top row from the left; the first empty slot ends the train",
-        "A redstone pulse on it or the block above starts a train if the spot in front is clear",
         "The slots must hold enough of one top-row cart type, or no train starts",
-        "Each new cart waits until the spot in front has no cart on it",
-        "A cart missing from the slots ends the train early, after the carts before it"
+        "Pair it with a Control track"
       ]
     },
     {
@@ -1533,9 +1454,8 @@
       ],
       "use": [
         "Place it where the cart with the villager stops or rolls past it",
-        "Only a villager riding in a minecart counts, not one walking nearby",
         "Put redstone dust or a lamp on the side that faced you when you placed it",
-        "Once a cart arrives it stays on for at least 0.5 seconds, then checks again"
+        "Only a villager riding in a minecart counts, not one walking nearby"
       ]
     },
     {
@@ -1547,9 +1467,7 @@
         "Empties all 27 slots every 0.4 seconds"
       ],
       "use": [
-        "Right-click it to open it and put items in",
-        "Pipes and hoppers can feed it, and anything they send is lost",
-        "Opening it angers idle piglins within 16 blocks that can see you"
+        "Pipes and hoppers can feed it, and anything they send is lost"
       ]
     },
     {
@@ -1559,9 +1477,7 @@
       "purpose": "Deletes items put into it within 0.4 seconds",
       "use": [
         "Hold it and right-click a rail to place it",
-        "Right-click it to open it, then put items in",
-        "Pipes and carts in a train can fill it, and the items are destroyed",
-        "Opening it can anger nearby piglins"
+        "Pipes and carts in a train can fill it, and the items are destroyed"
       ]
     },
     {
@@ -1574,12 +1490,8 @@
       ],
       "use": [
         "Every block of a 3x3x3 must be this block, except the middle, which stays empty",
-        "Pipes on any of its blocks fill or drain the same tank",
         "Top slot: full buckets empty into the tank while it has room; empty ones fill",
         "Filled or emptied buckets come out of the bottom slot",
-        "Once it holds one fluid, other fluids come out the bottom slot",
-        "Hover the gauge to see how many blocks see sky and the final rate",
-        "Rain triples the rate, but where it's cold enough to snow, it halves it instead",
         "Dry biomes cut the rate and heat subtracts from it; below zero, the tank drains"
       ]
     },
@@ -1593,8 +1505,8 @@
       ],
       "use": [
         "Hold it and right-click a locomotive, whether or not anyone is riding it",
-        "Works on locked and private locomotives too, so anyone can whistle them",
-        "Wait 8 seconds between whistles; clicks during the wait do nothing and cost no durability"
+        "Wait 8 seconds between whistles; clicks during the wait do nothing and cost no durability",
+        "Works on locked and private locomotives too, so anyone can whistle them"
       ]
     },
     {
@@ -1602,11 +1514,7 @@
         "railcraft:world_spike"
       ],
       "purpose": "Keeps the 3x3 chunks around it loaded; anyone can break it",
-      "numbers": [
-        "3x3 chunks, 48 blocks across, centered on the chunk it stands in"
-      ],
       "use": [
-        "Place it and the chunks around it load straight away; breaking it unloads them",
         "The chunks stay loaded after a restart while the spike is there"
       ]
     },
@@ -1620,8 +1528,7 @@
       ],
       "use": [
         "Hold it and right-click a rail to place it",
-        "Parked, it keeps its chunks loaded until it moves away from them",
-        "Breaking it releases all the chunks it held"
+        "Parked, it keeps its chunks loaded until it moves away from them"
       ]
     }
   ]

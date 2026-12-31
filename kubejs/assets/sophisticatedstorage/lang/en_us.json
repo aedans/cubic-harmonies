@@ -1,0 +1,22 @@
+{
+  "item.sophisticatedstorage.storage_tool.tooltip": "",
+  "item.sophisticatedstorage.paintbrush.tooltip": "",
+  "item.sophisticatedstorage.basic_tier_upgrade.tooltip": "",
+  "item.sophisticatedstorage.pickup_upgrade.tooltip": "",
+  "item.sophisticatedstorage.advanced_pickup_upgrade.tooltip": "",
+  "item.sophisticatedstorage.magnet_upgrade.tooltip": "",
+  "item.sophisticatedstorage.advanced_magnet_upgrade.tooltip": "",
+  "item.sophisticatedstorage.auto_smelting_upgrade.tooltip": "",
+  "item.sophisticatedstorage.auto_smoking_upgrade.tooltip": "",
+  "item.sophisticatedstorage.auto_blasting_upgrade.tooltip": "",
+  "item.sophisticatedstorage.stack_upgrade_tier_1.tooltip": "",
+  "item.sophisticatedstorage.stack_upgrade_omega_tier.tooltip": "",
+  "item.sophisticatedstorage.stack_downgrade_tier_1.tooltip": "",
+  "item.sophisticatedstorage.pump_upgrade.tooltip": "",
+  "item.sophisticatedstorage.advanced_pump_upgrade.tooltip": "",
+  "item.sophisticatedstorage.compression_upgrade.tooltip": "",
+  "item.sophisticatedstorage.hopper_upgrade.tooltip": "",
+  "item.sophisticatedstorage.advanced_hopper_upgrade.tooltip": "",
+  "item.sophisticatedstorage.infinity_upgrade.tooltip": "",
+  "item.sophisticatedstorage.survival_infinity_upgrade.tooltip": ""
+}

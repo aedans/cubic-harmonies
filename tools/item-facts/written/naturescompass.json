@@ -81,32 +81,6 @@
         ]
       },
       {
-        "line": "Sneak-right-click to stop a search or hide the result on the HUD",
-        "proof": [
-          {
-            "file": "com/chaosthedude/naturescompass/items/NaturesCompassItem.java",
-            "quote": "this.setState(player.getItemInHand(hand), null, CompassState.INACTIVE, player);"
-          },
-          {
-            "file": "com/chaosthedude/naturescompass/client/NaturesCompassOverlay.java",
-            "quote": "if (compass.getState(stack) == CompassState.SEARCHING) {"
-          }
-        ]
-      },
-      {
-        "line": "After a find, Search for Next skips the patch already found and looks for another",
-        "proof": [
-          {
-            "file": "com/chaosthedude/naturescompass/items/NaturesCompassItem.java",
-            "quote": "public void searchForNextBiome(ServerLevel level, Player player, BlockPos pos, ItemStack stack) {"
-          },
-          {
-            "file": "com/chaosthedude/naturescompass/util/BiomeSearchWorker.java",
-            "quote": "} else if (this.connectionsCheckSampleIndex >= this.connectionsCheckSamples) {"
-          }
-        ]
-      },
-      {
         "line": "Teleport moves you to the found spot if you're op or have the teleport permission",
         "proof": [
           {
@@ -120,15 +94,6 @@
           {
             "file": "com/chaosthedude/naturescompass/network/TeleportPacket.java",
             "quote": "} else if (natureCompass.getState(stack) == CompassState.FOUND) {"
-          }
-        ]
-      },
-      {
-        "line": "In singleplayer with cheats on, Teleport works too",
-        "proof": [
-          {
-            "file": "com/chaosthedude/naturescompass/util/PlayerUtils.java",
-            "quote": "return ((ServerLevelData)levelData).isAllowCommands();"
           }
         ]
       }

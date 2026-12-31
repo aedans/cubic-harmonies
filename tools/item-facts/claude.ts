@@ -42,6 +42,16 @@ export const readUsage = async (): Promise<Usage> => {
   }
 }
 
+// One question with no tools, for work that needs no files.
+export const ask = async (system: string, input: string): Promise<{ text: string; cost: number }> => {
+  const asked = run('claude', [...ALONE, '--no-session-persistence', '--model', MODEL, '--effort', 'high', '--tools', '', '--output-format', 'json', '--system-prompt', system],
+    { timeout: MOST_MS, maxBuffer: 1e8 })
+  asked.child.stdin?.end(input)
+  const said = parseJson((await asked).stdout), text = fields(said).get('result')
+  if (typeof text !== 'string' || fields(said).get('is_error')) throw new Error(String(text))
+  return { text, cost: numberAt(said, 'total_cost_usd') }
+}
+
 export const claude = (): Claude => {
   const running = new Set<ChildProcess>()
   let stopped = false

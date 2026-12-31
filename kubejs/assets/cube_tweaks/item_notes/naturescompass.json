@@ -12,10 +12,7 @@
         "Hold it and right-click to open the search screen",
         "Pick a biome on the screen to start searching for it",
         "Hold it in either hand to see the search and its result on the HUD",
-        "Sneak-right-click to stop a search or hide the result on the HUD",
-        "After a find, Search for Next skips the patch already found and looks for another",
-        "Teleport moves you to the found spot if you're op or have the teleport permission",
-        "In singleplayer with cheats on, Teleport works too"
+        "Teleport moves you to the found spot if you're op or have the teleport permission"
       ]
     }
   ]

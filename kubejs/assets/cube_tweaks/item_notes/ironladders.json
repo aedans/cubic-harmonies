@@ -41,8 +41,7 @@
         "Connected ladders are stacked in a column facing the same way, with no gap",
         "Only metal ladders react, other blocks ignore it",
         "Hidden attachments still work: sensors still read and lit ladders still glow",
-        "While held in the main hand, left-clicking a metal ladder won't break it",
-        "It uses no dust or charges"
+        "While held in the main hand, left-clicking a metal ladder won't break it"
       ]
     },
     {
@@ -54,11 +53,10 @@
         "Light level 13, or more if the ladder already glows brighter"
       ],
       "use": [
-        "Click glowstone dust onto the tool: right-click adds 1, left-click adds as much as fits",
         "Hold it and right-click a metal ladder to light it, using 1 dust (free in creative)",
+        "Click glowstone dust onto the tool: right-click adds 1, left-click adds as much as fits",
         "Shift-right-click a lit ladder to turn its light off",
-        "Turning the light off returns the dust to the tool, or drops it if the tool is full",
-        "Breaking a lit ladder drops the dust it holds"
+        "Turning the light off returns the dust to the tool, or drops it if the tool is full"
       ]
     },
     {
@@ -86,11 +84,9 @@
       ],
       "use": [
         "Hold the tool and right-click a ladder to add a sensor, using 1 stored redstone",
-        "Shift-right-click a sensor ladder to remove it and return its redstone to the tool",
-        "If the tool already holds 99, the redstone drops on the ground instead",
         "Click redstone and the tool together in inventory to store up to 99 redstone",
-        "Only things climbing the ladder count; the strongest sets the signal",
-        "Turns on as something climbs and off within 1 second after the last leaves"
+        "Shift-right-click a sensor ladder to remove it and return its redstone to the tool",
+        "Only things climbing the ladder count; the strongest sets the signal"
       ]
     },
     {
@@ -105,8 +101,7 @@
         "Shift + scroll switches models; Shift-right-click in the air picks the next one",
         "Right-click a ladder to give it the tool's model, or normal if none is set",
         "Hold the tool in your main hand, then left-click a ladder without Shift to reset it",
-        "Shift-right-click applies it up and down until a gap or a ladder facing another way",
-        "Shift-left-click resets those ladders to normal"
+        "Shift-right-click applies it up and down until a gap or a ladder facing another way"
       ]
     }
   ]

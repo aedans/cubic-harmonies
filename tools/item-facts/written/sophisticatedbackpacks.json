@@ -84,66 +84,6 @@
             "quote": "return (Boolean)this.upgrade.getOrDefault(ModCoreDataComponents.MATCH_EFFECT_DURATION, true);"
           }
         ]
-      },
-      {
-        "line": "Filters wait for a condition; Healing and Regeneration default to below 75% health",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "filterAttribute.condition().test(livingEntity, filterAttribute.value())"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "} else if (effect == MobEffects.HEAL || effect == MobEffects.REGENERATION) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyCondition.java",
-            "quote": "le.getHealth() / le.getMaxHealth() < v, 0.75F),"
-          }
-        ]
-      },
-      {
-        "line": "Potions and milk work on mobs too, but most food only works on players",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "public static boolean shouldApplyPotionEffectsTo(LivingEntity le, ItemStack potionStack, boolean matchAllEffects, boolean matchEffectAmplifier) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "(le, potionStack, matchAllEffects, matchEffectAmplifier) -> le instanceof Player"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "(le, potionStack, matchAllEffects, matchEffectAmplifier) -> true,"
-          }
-        ]
-      },
-      {
-        "line": "Splash potions are thrown at the target instead of drunk",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "stack -> stack.getItem() == Items.SPLASH_POTION,"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "thrownPotion.setItem(stack);"
-          }
-        ]
-      },
-      {
-        "line": "Its entity setting picks players, other mobs, or both, and starts on both",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "return (EntityMatch)this.upgrade.getOrDefault(ModCoreDataComponents.ENTITY_MATCH, EntityMatch.PLAYERS_AND_ENTITIES);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "return !(livingEntity instanceof Player);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -165,21 +105,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Takes 4 items for a 2x2 recipe, or 9 for a 3x3 recipe",
-        "proof": [
-          {
-            "file": "CompactingUpgradeWrapper.java",
-            "quote": ": Optional.of(new CompactingUpgradeWrapper.CompactingDefinition(compactingResult, width * height));"
-          },
-          {
-            "file": "CompactingUpgradeWrapper.java",
-            "quote": "return getVanillaCompactingDefinition(stack, 3, 3);"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Put it in a backpack's upgrade slot to pack items in that backpack",
@@ -187,15 +113,6 @@
           {
             "file": "CompactingUpgradeWrapper.java",
             "quote": "this.compactSlotAndQueued(this.storageWrapper.getInventoryHandler(), slot);"
-          }
-        ]
-      },
-      {
-        "line": "Tries the 9-item recipe first, then the 4-item one",
-        "proof": [
-          {
-            "file": "CompactingUpgradeWrapper.java",
-            "quote": "if (!upgradeItem.shouldCompactThreeByThree()"
           }
         ]
       },
@@ -214,15 +131,6 @@
           {
             "file": "CompactingUpgradeWrapper.java",
             "quote": "public void onAfterInsert(IItemHandlerSimpleInserter inventoryHandler, int slot) {"
-          }
-        ]
-      },
-      {
-        "line": "If there's no room for the compressed item, it waits until space opens up",
-        "proof": [
-          {
-            "file": "CompactingUpgradeWrapper.java",
-            "quote": "this.slotsToCompact.add(fullSlot);"
           }
         ]
       }
@@ -267,6 +175,23 @@
     "numbers": [],
     "use": [
       {
+        "line": "Point at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
+        "proof": [
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
+            "quote": "public static final KeyMapping INVENTORY_INTERACTION_KEYBIND = new KeyMapping("
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
+            "quote": "PacketDistributor.sendToServer(new InventoryInteractionPayload(pos, blockraytraceresult.getDirection()), new CustomPacketPayload[0]);"
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/InventoryInteractionPayload.java",
+            "quote": "if (InventoryInteractionHelper.tryInventoryInteraction(payload.pos, player.level(), backpack, payload.face, player)"
+          }
+        ]
+      },
+      {
         "line": "Put it in a backpack's upgrade slot",
         "proof": [
           {
@@ -297,49 +222,11 @@
         ]
       },
       {
-        "line": "Inventory mode ignores the filter slots and deposits what the target already holds",
+        "line": "Sneak right-click an inventory block to deposit items into it",
         "proof": [
           {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/deposit/DepositUpgradeWrapper.java",
-            "quote": "if (this.filterLogic.getDepositFilterType() == DepositFilterType.INVENTORY) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/deposit/DepositFilterLogic.java",
-            "quote": "for (ItemStackKey filterStack : this.inventoryFilterStacks) {"
-          }
-        ]
-      },
-      {
-        "line": "Labels in its filter match by item or by mod, in allow and block modes",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/SophisticatedLabelMixin.java",
-            "quote": "Labels work in the filters of Sophisticated Storage's and Backpacks' upgrades (see {@link Labels}), whether they match"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/SophisticatedLabelMixin.java",
-            "quote": "return Labels.isLabel(filter) ? Labels.matches(filter, stack) : original.call(logic, stack, filter);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/deposit/DepositFilterLogic.java",
-            "quote": "return super.matchesFilter(stack);"
-          }
-        ]
-      },
-      {
-        "line": "Point at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "public static final KeyMapping INVENTORY_INTERACTION_KEYBIND = new KeyMapping("
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "PacketDistributor.sendToServer(new InventoryInteractionPayload(pos, blockraytraceresult.getDirection()), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/InventoryInteractionPayload.java",
-            "quote": "if (InventoryInteractionHelper.tryInventoryInteraction(payload.pos, player.level(), backpack, payload.face, player)"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.advanced_deposit_upgrade.tooltip\": \"Deposits items from backpack into sneak right clicked inventory\\nHas more filtering options\""
           }
         ]
       }
@@ -412,19 +299,6 @@
         ]
       },
       {
-        "line": "Filter slots take only food, one of each kind",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "s -> s.getFoodProperties(null) != null"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "return stack.isEmpty() || this.doesNotContain(stack) && FilterLogic.this.isItemValid.test(stack);"
-          }
-        ]
-      },
-      {
         "line": "Foods in the filter are never eaten, unless the filter is an allow list",
         "proof": [
           {
@@ -443,45 +317,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
             "quote": "private boolean emptyAllowListMatchesEverything = false;"
-          }
-        ]
-      },
-      {
-        "line": "Any eats whenever you're not full",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "if (feedAtHungerLevel == HungerLevel.ANY) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "return hungerLevel == 0 ? false : this.tryFeedingFoodFromStorage(level, hungerLevel, player)"
-          }
-        ]
-      },
-      {
-        "line": "Half (default) eats once half a food's value is missing; Full waits for all of it",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "this.upgrade.getOrDefault(ModCoreDataComponents.FEED_AT_HUNGER_LEVEL, HungerLevel.HALF)"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "return (feedAtHungerLevel == HungerLevel.HALF ? nutrition / 2 : nutrition) <= hungerLevel;"
-          }
-        ]
-      },
-      {
-        "line": "When hurt, it eats matching food even when not hungry, until full; on by default",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "this.isHungryEnoughForFood(hungerLevel, stack, player) || this.shouldFeedImmediatelyWhenHurt() && hungerLevel > 0 && isHurt"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "this.upgrade.getOrDefault(ModCoreDataComponents.FEED_IMMEDIATELY_WHEN_HURT, true)"
           }
         ]
       }
@@ -541,19 +376,6 @@
         ]
       },
       {
-        "line": "Input filters items going in, Output filters items coming out",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/filter/FilterUpgradeWrapper.java",
-            "quote": "return direction != Direction.INPUT && direction != Direction.BOTH ? Optional.empty() : Optional.of(this.getFilterLogic());"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/filter/FilterUpgradeWrapper.java",
-            "quote": "return direction != Direction.OUTPUT && direction != Direction.BOTH ? Optional.empty() : Optional.of(this.getFilterLogic());"
-          }
-        ]
-      },
-      {
         "line": "Allow list passes only listed items; Block list stops them and passes the rest",
         "proof": [
           {
@@ -563,49 +385,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
             "quote": "return this.isAllowList() ? ContentsFilterType.ALLOW : ContentsFilterType.BLOCK;"
-          }
-        ]
-      },
-      {
-        "line": "Storage mode passes only items the backpack already holds or remembers",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "for (ItemStackKey filterStack : this.getInventoryHandler.get().getSlotTracker().getFullStacks()) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return this.memorySettings.matchesFilter(stack);"
-          }
-        ]
-      },
-      {
-        "line": "Matches by item, by mod, or by tag",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "if (primaryMatch == PrimaryMatch.MOD) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "return this.getPrimaryMatch() == PrimaryMatch.TAGS"
-          }
-        ]
-      },
-      {
-        "line": "Toggle keys for the first five upgrade slots switch their upgrade on or off",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "public static final Map<Integer, KeyMapping> UPGRADE_SLOT_TOGGLE_KEYBINDS = Map.of("
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/UpgradeTogglePayload.java",
-            "quote": "upgradeWrapper.setEnabled(!upgradeWrapper.isEnabled());"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/filter/FilterUpgradeWrapper.java",
-            "quote": "if (!this.isEnabled()) {"
           }
         ]
       }
@@ -643,24 +422,6 @@
     ],
     "use": [
       {
-        "line": "Install it in an upgrade slot of a backpack",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
-            "quote": "default UpgradeSlotChangeResult canAddUpgradeTo(IStorageWrapper storageWrapper, ItemStack upgradeStack, boolean firstLevelStorage, boolean isClientSide) {"
-          }
-        ]
-      },
-      {
-        "line": "Put music discs in its slots. Other items are refused",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/jukebox/JukeboxUpgradeWrapper.java",
-            "quote": "return stack.isEmpty() || DiscHandlerRegistry.isSupported(stack);"
-          }
-        ]
-      },
-      {
         "line": "Its settings tab has Play and Stop buttons",
         "proof": [
           {
@@ -674,15 +435,11 @@
         ]
       },
       {
-        "line": "Shuffle, when on, plays the discs in a random order, otherwise in slot order",
+        "line": "Install it in an upgrade slot of a backpack",
         "proof": [
           {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/jukebox/JukeboxUpgradeWrapper.java",
-            "quote": "for (int i = 0; i < this.discInventory.getSlots(); i++) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/jukebox/JukeboxUpgradeWrapper.java",
-            "quote": "Collections.shuffle(this.playlist);"
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
+            "quote": "default UpgradeSlotChangeResult canAddUpgradeTo(IStorageWrapper storageWrapper, ItemStack upgradeStack, boolean firstLevelStorage, boolean isClientSide) {"
           }
         ]
       },
@@ -767,19 +524,6 @@
         ]
       },
       {
-        "line": "Each captured mob blocks a rectangle of backpack slots until it's released",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/mobcatcher/CapturedMob.java",
-            "quote": "return x >= left && x < left + this.width && y >= top && y < top + this.height;"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/mobcatcher/MobCatcherStorage.java",
-            "quote": "return getCapturedMobs(backpackWrapper).stream().anyMatch(mob -> mob.occupiesSlot(slot, columns));"
-          }
-        ]
-      },
-      {
         "line": "Release a captured mob from the open backpack screen",
         "proof": [
           {
@@ -798,15 +542,11 @@
         ]
       },
       {
-        "line": "Swapping it for a non-advanced upgrade fails if a hostile or over-18-slot mob is inside",
+        "line": "Sneak right-click a mob to capture it into the backpack's slots",
         "proof": [
           {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/mobcatcher/MobCatcherUpgradeItem.java",
-            "quote": "MobCatcherStorage.canFitBasicTier(backpackWrapper, (Integer)Config.SERVER.mobCatcherUpgrade.basicMaxSlotCost.get())"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/mobcatcher/MobCatcherStorage.java",
-            "quote": "return getCapturedMobs(backpackWrapper).stream().allMatch(mob -> !mob.hostile() && mob.slotCost() <= maxSlotCost);"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.advanced_mob_catcher_upgrade.tooltip\": \"Captures passive and hostile mobs into backpack storage slots with sneak right-click\""
           }
         ]
       }
@@ -887,45 +627,6 @@
             "quote": "? !this.isTagMatch(stack)"
           }
         ]
-      },
-      {
-        "line": "Storage ignores the filter slots and takes items the backpack holds or remembers",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "} else if (!this.shouldFilterByStorage()) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "for (ItemStackKey filterStack : this.getInventoryHandler.get().getSlotTracker().getFullStacks()) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return this.memorySettings.matchesFilter(stack);"
-          }
-        ]
-      },
-      {
-        "line": "{key.sophisticatedbackpacks.toggle_upgrade_1} switches the upgrade in slot 1 on or off",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "0, BACKPACK_TOGGLE_UPGRADE_1, 1, BACKPACK_TOGGLE_UPGRADE_2"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/UpgradeTogglePayload.java",
-            "quote": "upgradeWrapper.setEnabled(!upgradeWrapper.isEnabled());"
-          }
-        ]
-      },
-      {
-        "line": "Items the backpack doesn't take are picked up as normal",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/common/CommonEventHandler.java",
-            "quote": "if (remainingStackSimulated.get().getCount() != itemEntity.getItem().getCount()) {"
-          }
-        ]
       }
     ],
     "changes": [
@@ -995,28 +696,6 @@
         ]
       },
       {
-        "line": "Filled items come from that backpack, so it has to hold them",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
-            "quote": "IItemHandler extractFromHandler = this.storageWrapper.getInventoryForUpgradeProcessing();"
-          }
-        ]
-      },
-      {
-        "line": "Each filter slot matches one exact item: mod, tag and label matching don't apply",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
-            "quote": "InventoryHelper.iterate(this.filterLogic.getFilterHandler(), (slot, filter) -> {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/util/InventoryHelper.java",
-            "quote": "if (ItemStack.isSameItemSameComponents(stack, filter)) {"
-          }
-        ]
-      },
-      {
         "line": "Each filter slot picks a target: anywhere, main hand, off hand, or hotbar 1 to 9",
         "proof": [
           {
@@ -1026,19 +705,6 @@
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
             "quote": "TOOLBAR_9("
-          }
-        ]
-      },
-      {
-        "line": "Main hand, off hand and hotbar targets fill only an empty slot or the same item",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
-            "quote": "if (contents.isEmpty()) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
-            "quote": "} else if (ItemStack.isSameItemSameComponents(contents, stackToAdd)) {"
           }
         ]
       },
@@ -1060,19 +726,11 @@
         ]
       },
       {
-        "line": "The item you were holding goes into the backpack, or your inventory if it has no room",
+        "line": "Middle-click a block to pick it from the backpack",
         "proof": [
           {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
-            "quote": "&& !inventoryHandler.insertItem(selectedItem, true).isEmpty()) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
-            "quote": "player.getInventory().add(selectedItem);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/refill/RefillUpgradeWrapper.java",
-            "quote": "inventoryHandler.insertItem(selectedItem, false);"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.advanced_refill_upgrade.tooltip\": \"Keeps refilling stack of selected items in player's inventory\\nAllows for more precise target slot selection\\nAlso allows middle click picking blocks from backpack\""
           }
         ]
       }
@@ -1104,6 +762,19 @@
     "numbers": [],
     "use": [
       {
+        "line": "Aim at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
+        "proof": [
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
+            "quote": "public static final KeyMapping INVENTORY_INTERACTION_KEYBIND = new KeyMapping("
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
+            "quote": "PacketDistributor.sendToServer(new InventoryInteractionPayload(pos, blockraytraceresult.getDirection()), new CustomPacketPayload[0]);"
+          }
+        ]
+      },
+      {
         "line": "Put it in an upgrade slot of a backpack you carry",
         "proof": [
           {
@@ -1113,23 +784,6 @@
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/InventoryInteractionPayload.java",
             "quote": "PlayerInventoryProvider.get()"
-          }
-        ]
-      },
-      {
-        "line": "Allow moves only the items in its filter slots",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/restock/RestockUpgradeWrapper.java",
-            "quote": "Collections.singletonList(this.filterLogic)"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "(slot, filter) -> this.stackMatchesFilter(stack, filter), () -> false, returnValue -> returnValue"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return this.isAllowList() ? ContentsFilterType.ALLOW : ContentsFilterType.BLOCK;"
           }
         ]
       },
@@ -1147,45 +801,11 @@
         ]
       },
       {
-        "line": "Storage ignores the filter slots and moves items the backpack holds or has remembered",
+        "line": "Sneak right-click an inventory block to restock from it",
         "proof": [
           {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return super.matchesFilter(stack);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "for (ItemStackKey filterStack : this.getInventoryHandler.get().getSlotTracker().getFullStacks()) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return this.memorySettings.matchesFilter(stack);"
-          }
-        ]
-      },
-      {
-        "line": "Aim at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "public static final KeyMapping INVENTORY_INTERACTION_KEYBIND = new KeyMapping("
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "PacketDistributor.sendToServer(new InventoryInteractionPayload(pos, blockraytraceresult.getDirection()), new CustomPacketPayload[0]);"
-          }
-        ]
-      },
-      {
-        "line": "Takes every item that passes the filter and fits, not a set amount",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/restock/RestockUpgradeWrapper.java",
-            "quote": "InventoryHelper.transfer("
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/util/InventoryHelper.java",
-            "quote": "while (countToTransfer > 0) {"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.advanced_restock_upgrade.tooltip\": \"Restocks backpack from sneak right clicked inventory\\nHas more filtering options\""
           }
         ]
       }
@@ -1232,23 +852,6 @@
         ]
       },
       {
-        "line": "Left-click a block with a tool in hand to swap in a backpack tool that mines it faster",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/common/CommonEventHandler.java",
-            "quote": "private void onBlockClick(LeftClickBlock event) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
-            "quote": "if (bestSpeed.get() < destroySpeed) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
-            "quote": "return (!state.requiresCorrectToolForDrops() || stack.isCorrectToolForDrops(state))"
-          }
-        ]
-      },
-      {
         "line": "Left-click a mob while holding a tool to swap in a backpack sword, or an axe if none",
         "proof": [
           {
@@ -1262,19 +865,6 @@
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
             "quote": "return !bestAxe.get().isEmpty()"
-          }
-        ]
-      },
-      {
-        "line": "Set its filter to limit the tool in your hand and the tools it can swap in",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
-            "quote": "if (!this.filterLogic.matchesFilter(stack)) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
-            "quote": "&& this.filterLogic.matchesFilter(mainHandItem)"
           }
         ]
       },
@@ -1298,19 +888,18 @@
             "quote": "translUpgradeButton(\"do_not_swap_weapon\")"
           }
         ]
-      }
-    ],
-    "changes": [
+      },
       {
-        "line": "Filters also accept labels, which match by item or by mod",
+        "line": "Also swaps in wrench-like tools for the block or entity you're looking at",
         "proof": [
           {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "if (primaryMatch == PrimaryMatch.MOD) {"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.advanced_tool_swapper_upgrade.tooltip\": \"Automatically swaps item in player's hand for the one effective on the block/entity when these are left clicked.\\nHas filter options and enables swapping wrench like tools for block/entity player is looking at with %s\""
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "Whether it has the Tool Swap settings tab and the key swap (swapToolOnKeyPress): its registration with the two flags is not shown. The game text names a Tool Swap settings tab and the key, but the code here does not confirm that",
       "Tool Swap key on mobs: EntityToolSwapPayload's handler is not shown, so pressing the key at a mob is not confirmed",
@@ -1458,23 +1047,6 @@
         ]
       },
       {
-        "line": "By default a potion or food must match its filter exactly, duration and level included",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "if (matchAllEffects && matchEffectDuration && matchEffectAmplifier) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "return ItemStack.isSameItemSameComponents(filter, stack);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "return (Boolean)this.upgrade.getOrDefault(ModCoreDataComponents.MATCH_EFFECT_DURATION, true);"
-          }
-        ]
-      },
-      {
         "line": "Filters wait for a condition; Healing and Regeneration default to below 75% health",
         "proof": [
           {
@@ -1488,49 +1060,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyCondition.java",
             "quote": "le.getHealth() / le.getMaxHealth() < v, 0.75F),"
-          }
-        ]
-      },
-      {
-        "line": "Potions and milk work on mobs too, but most food only works on players",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "public static boolean shouldApplyPotionEffectsTo(LivingEntity le, ItemStack potionStack, boolean matchAllEffects, boolean matchEffectAmplifier) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "(le, potionStack, matchAllEffects, matchEffectAmplifier) -> le instanceof Player"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "(le, potionStack, matchAllEffects, matchEffectAmplifier) -> true,"
-          }
-        ]
-      },
-      {
-        "line": "Splash potions are thrown at the target instead of drunk",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "stack -> stack.getItem() == Items.SPLASH_POTION,"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "thrownPotion.setItem(stack);"
-          }
-        ]
-      },
-      {
-        "line": "Its entity setting picks players, other mobs, or both, and starts on both",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "return (EntityMatch)this.upgrade.getOrDefault(ModCoreDataComponents.ENTITY_MATCH, EntityMatch.PLAYERS_AND_ENTITIES);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/alchemy/AlchemyUpgradeWrapper.java",
-            "quote": "return !(livingEntity instanceof Player);"
           }
         ]
       }
@@ -1561,58 +1090,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Right-click it, in hand or placed down, to open its inventory",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackItem.java",
-            "quote": "public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackBlock.java",
-            "quote": "public InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {"
-          }
-        ]
-      },
-      {
-        "line": "Press {key.sophisticatedbackpacks.open_backpack} to open the first backpack found on you",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "PacketDistributor.sendToServer(new BackpackOpenPayload(), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/BackpackOpenPayload.java",
-            "quote": "findAndOpenFirstBackpack(player);"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click a block to place it, facing you",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackItem.java",
-            "quote": "if (player == null || !player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackItem.java",
-            "quote": "Direction direction = player.getDirection().getOpposite();"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click a placed backpack with an empty hand to pick it up, contents kept",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackBlock.java",
-            "quote": "if (player.isShiftKeyDown() && heldItem.isEmpty()) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackBlock.java",
-            "quote": "ItemStack backpack = blockEntity.getBackpackWrapper().getBackpack().copy();"
-          }
-        ]
-      },
-      {
         "line": "Right-click items to stash as many as fit inside a backpack",
         "proof": [
           {
@@ -1635,6 +1112,19 @@
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/ClientEventHandler.java",
             "quote": "private static void registerBackpackLayer() {"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click a block to place it, facing you",
+        "proof": [
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackItem.java",
+            "quote": "if (player == null || !player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/backpack/BackpackItem.java",
+            "quote": "Direction direction = player.getDirection().getOpposite();"
           }
         ]
       }
@@ -1707,27 +1197,6 @@
         ]
       },
       {
-        "line": "Its slot's toggle key switches it on or off; off pauses cooking and fuel",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "0, BACKPACK_TOGGLE_UPGRADE_1, 1, BACKPACK_TOGGLE_UPGRADE_2,"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "PacketDistributor.sendToServer(new UpgradeTogglePayload(slotKeybind.getKey()), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/UpgradeTogglePayload.java",
-            "quote": "upgradeWrapper.setEnabled(!upgradeWrapper.isEnabled());"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/cooking/CookingUpgradeWrapper.java",
-            "quote": "this.cookingLogic.pause();"
-          }
-        ]
-      },
-      {
         "line": "Shares a per-backpack limit with the Smelting and Smoking Upgrades",
         "proof": [
           {
@@ -1769,17 +1238,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Takes 4 matching items for each compressed variant made",
-        "proof": [
-          {
-            "file": "CompactingUpgradeWrapper.java",
-            "quote": ": Optional.of(new CompactingUpgradeWrapper.CompactingDefinition(compactingResult, width * height));"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Put it in a backpack's upgrade slot to pack items in that backpack",
@@ -1800,15 +1259,6 @@
         ]
       },
       {
-        "line": "Packs items as they're inserted into the backpack",
-        "proof": [
-          {
-            "file": "CompactingUpgradeWrapper.java",
-            "quote": "public void onAfterInsert(IItemHandlerSimpleInserter inventoryHandler, int slot) {"
-          }
-        ]
-      },
-      {
         "line": "If there's no room for the compressed item, it waits until space opens up",
         "proof": [
           {
@@ -1816,23 +1266,18 @@
             "quote": "this.slotsToCompact.add(fullSlot);"
           }
         ]
-      }
-    ],
-    "changes": [
+      },
       {
-        "line": "Filter slots also take Classic Pipes labels, when Classic Pipes is installed",
+        "line": "Only works for items that have a 2x2 compressed recipe",
         "proof": [
           {
-            "file": "Labels.java",
-            "quote": "private static final boolean LABELS = ModList.get().isLoaded(\"classicpipes\");"
-          },
-          {
-            "file": "SophisticatedLabelMixin.java",
-            "quote": "return Labels.isLabel(filter) ? Labels.matches(filter, stack) : original.call(logic, stack, filter);"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.compacting_upgrade.tooltip\": \"Compacts items into their compressed variants\\nOnly 2x2 recipes\""
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "How many filter slots it has: the default is set where the item is registered, not shown",
       "Whether an empty filter packs everything: depends on emptyAllowListMatchesEverything and the allow or block setting, neither shown",
@@ -1859,19 +1304,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
             "quote": "default UpgradeSlotChangeResult canAddUpgradeTo(IStorageWrapper storageWrapper"
-          }
-        ]
-      },
-      {
-        "line": "Place ingredients in its grid, as on a crafting table",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/crafting/CraftingUpgradeWrapper.java",
-            "quote": "new StatefulComponentItemHandler(upgrade, ModCoreDataComponents.LENIENT_CONTAINER.get(), 9)"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/crafting/CraftingUpgradeContainer.java",
-            "quote": "int i = row * CraftingUpgradeContainer.this.craftMatrix.getWidth() + col;"
           }
         ]
       },
@@ -1930,6 +1362,23 @@
     "numbers": [],
     "use": [
       {
+        "line": "Point at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
+        "proof": [
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
+            "quote": "public static final KeyMapping INVENTORY_INTERACTION_KEYBIND = new KeyMapping("
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
+            "quote": "PacketDistributor.sendToServer(new InventoryInteractionPayload(pos, blockraytraceresult.getDirection()), new CustomPacketPayload[0]);"
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/InventoryInteractionPayload.java",
+            "quote": "if (InventoryInteractionHelper.tryInventoryInteraction(payload.pos, player.level(), backpack, payload.face, player)"
+          }
+        ]
+      },
+      {
         "line": "Put it in a backpack's upgrade slot",
         "proof": [
           {
@@ -1973,36 +1422,11 @@
         ]
       },
       {
-        "line": "Labels in its filter match by item or by mod, in allow and block modes",
+        "line": "Sneak-right-click an inventory block to deposit into it",
         "proof": [
           {
-            "file": "pack/java/cubetweaks/mixin/SophisticatedLabelMixin.java",
-            "quote": "Labels work in the filters of Sophisticated Storage's and Backpacks' upgrades (see {@link Labels}), whether they match"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/SophisticatedLabelMixin.java",
-            "quote": "return Labels.isLabel(filter) ? Labels.matches(filter, stack) : original.call(logic, stack, filter);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/deposit/DepositFilterLogic.java",
-            "quote": "return super.matchesFilter(stack);"
-          }
-        ]
-      },
-      {
-        "line": "Point at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "public static final KeyMapping INVENTORY_INTERACTION_KEYBIND = new KeyMapping("
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "PacketDistributor.sendToServer(new InventoryInteractionPayload(pos, blockraytraceresult.getDirection()), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/InventoryInteractionPayload.java",
-            "quote": "if (InventoryInteractionHelper.tryInventoryInteraction(payload.pos, player.level(), backpack, payload.face, player)"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.deposit_upgrade.tooltip\": \"Deposits items from backpack into sneak right clicked inventory\""
           }
         ]
       }
@@ -2063,6 +1487,15 @@
             "quote": "if (upgradeWrapper.canBeDisabled()) {"
           }
         ]
+      },
+      {
+        "line": "Also keeps it from falling into the void",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.everlasting_upgrade.tooltip\": \"Backpack becomes indestructible\\nCan't despawn or fall into void\""
+          }
+        ]
       }
     ],
     "changes": [],
@@ -2115,32 +1548,6 @@
         ]
       },
       {
-        "line": "With the filter empty and not an allow list, it eats any food in the backpack",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "this.getFilterHandler().hasOnlyEmptyFilters()"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "Collections.emptySet(), this.allowListDefault, false, false, PrimaryMatch.ITEM, true"
-          }
-        ]
-      },
-      {
-        "line": "Filter slots take only food, one of each kind",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "s -> s.getFoodProperties(null) != null"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "return stack.isEmpty() || this.doesNotContain(stack) && FilterLogic.this.isItemValid.test(stack);"
-          }
-        ]
-      },
-      {
         "line": "Foods in the filter are never eaten, unless the filter is an allow list",
         "proof": [
           {
@@ -2159,32 +1566,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
             "quote": "private boolean emptyAllowListMatchesEverything = false;"
-          }
-        ]
-      },
-      {
-        "line": "Any eats whenever you're not full",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "if (feedAtHungerLevel == HungerLevel.ANY) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "return hungerLevel == 0 ? false : this.tryFeedingFoodFromStorage(level, hungerLevel, player)"
-          }
-        ]
-      },
-      {
-        "line": "Half (default) eats once half a food's value is missing; Full waits for all of it",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "this.upgrade.getOrDefault(ModCoreDataComponents.FEED_AT_HUNGER_LEVEL, HungerLevel.HALF)"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/feeding/FeedingUpgradeWrapper.java",
-            "quote": "return (feedAtHungerLevel == HungerLevel.HALF ? nutrition / 2 : nutrition) <= hungerLevel;"
           }
         ]
       },
@@ -2240,19 +1621,6 @@
         ]
       },
       {
-        "line": "Its Direction button sets Input, Output or Both; Both is the default",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/filter/FilterUpgradeTab.java",
-            "quote": "button -> this.getContainer().setDirection(this.getContainer().getDirection().next()),"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/filter/FilterUpgradeWrapper.java",
-            "quote": "return (Direction)this.upgrade.getOrDefault(ModCoreDataComponents.DIRECTION, Direction.BOTH);"
-          }
-        ]
-      },
-      {
         "line": "Input filters items going in, Output filters items coming out",
         "proof": [
           {
@@ -2290,53 +1658,9 @@
             "quote": "return this.memorySettings.matchesFilter(stack);"
           }
         ]
-      },
-      {
-        "line": "Matches by item, by mod, or by tag",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "if (primaryMatch == PrimaryMatch.MOD) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "return this.getPrimaryMatch() == PrimaryMatch.TAGS"
-          }
-        ]
-      },
-      {
-        "line": "Toggle keys for the first five upgrade slots switch their upgrade on or off",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "public static final Map<Integer, KeyMapping> UPGRADE_SLOT_TOGGLE_KEYBINDS = Map.of("
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/UpgradeTogglePayload.java",
-            "quote": "upgradeWrapper.setEnabled(!upgradeWrapper.isEnabled());"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/filter/FilterUpgradeWrapper.java",
-            "quote": "if (!this.isEnabled()) {"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "With Classic Pipes installed, its labels go in filter slots and match as in a pipe",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/pipes/Labels.java",
-            "quote": "Classic Pipes' labels, and this mod's, in other mods' item filters: a label there matches what it does in a pipe's"
-          },
-          {
-            "file": "pack/java/cubetweaks/pipes/Labels.java",
-            "quote": "private static final boolean LABELS = ModList.get().isLoaded(\"classicpipes\");"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Number of filter slots: the value comes from a config supplier (filterSlotCount) that is not shown",
       "How many filter upgrades fit in one backpack: the limit config is not shown",
@@ -2449,15 +1773,6 @@
         ]
       },
       {
-        "line": "Put a music disc in its slot. Other items are refused",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/jukebox/JukeboxUpgradeWrapper.java",
-            "quote": "return stack.isEmpty() || DiscHandlerRegistry.isSupported(stack);"
-          }
-        ]
-      },
-      {
         "line": "Its settings tab has Play and Stop buttons",
         "proof": [
           {
@@ -2467,6 +1782,15 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/jukebox/JukeboxUpgradeTab.java",
             "quote": "private static final ButtonDefinition STOP = new ButtonDefinition("
+          }
+        ]
+      },
+      {
+        "line": "Put a music disc in its slot. Other items are refused",
+        "proof": [
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/jukebox/JukeboxUpgradeWrapper.java",
+            "quote": "return stack.isEmpty() || DiscHandlerRegistry.isSupported(stack);"
           }
         ]
       }
@@ -2539,19 +1863,6 @@
         ]
       },
       {
-        "line": "Each captured mob blocks a rectangle of backpack slots until it's released",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/mobcatcher/CapturedMob.java",
-            "quote": "return x >= left && x < left + this.width && y >= top && y < top + this.height;"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/mobcatcher/MobCatcherStorage.java",
-            "quote": "return getCapturedMobs(backpackWrapper).stream().anyMatch(mob -> mob.occupiesSlot(slot, columns));"
-          }
-        ]
-      },
-      {
         "line": "Release a captured mob from the open backpack screen",
         "proof": [
           {
@@ -2570,11 +1881,11 @@
         ]
       },
       {
-        "line": "Advanced Mob Catcher Upgrade can replace it even with mobs inside",
+        "line": "Sneak-right-click a passive mob to capture it into the backpack",
         "proof": [
           {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/mobcatcher/MobCatcherUpgradeItem.java",
-            "quote": "upgradeStackToPut.getItem() instanceof MobCatcherUpgradeItem mobCatcherUpgradeItem && mobCatcherUpgradeItem.isAdvanced()"
+            "file": "en_us.json",
+            "quote": "\"item.sophisticatedbackpacks.mob_catcher_upgrade.tooltip\": \"Captures passive mobs into backpack storage slots with sneak right-click\""
           }
         ]
       }
@@ -2640,19 +1951,6 @@
         ]
       },
       {
-        "line": "Block takes items that match no filter slot (or tag, in tag mode)",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "this.getFilterHandler(), (slot, filter) -> !this.stackMatchesFilter(stack, filter), () -> true, returnValue -> !returnValue"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "? !this.isTagMatch(stack)"
-          }
-        ]
-      },
-      {
         "line": "Storage ignores the filter slots and takes items the backpack holds or remembers",
         "proof": [
           {
@@ -2668,45 +1966,9 @@
             "quote": "return this.memorySettings.matchesFilter(stack);"
           }
         ]
-      },
-      {
-        "line": "{key.sophisticatedbackpacks.toggle_upgrade_1} switches the upgrade in slot 1 on or off",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "0, BACKPACK_TOGGLE_UPGRADE_1, 1, BACKPACK_TOGGLE_UPGRADE_2"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/UpgradeTogglePayload.java",
-            "quote": "upgradeWrapper.setEnabled(!upgradeWrapper.isEnabled());"
-          }
-        ]
-      },
-      {
-        "line": "Items the backpack doesn't take are picked up as normal",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/common/CommonEventHandler.java",
-            "quote": "if (remainingStackSimulated.get().getCount() != itemEntity.getItem().getCount()) {"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "With Classic Pipes loaded, a label in a filter slot matches what it does in a pipe",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/SophisticatedLabelMixin.java",
-            "quote": "return Labels.isLabel(filter) ? Labels.matches(filter, stack) : original.call(logic, stack, filter);"
-          },
-          {
-            "file": "pack/java/cubetweaks/pipes/Labels.java",
-            "quote": "private static final boolean LABELS = ModList.get().isLoaded(\"classicpipes\");"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "The item registration that maps pickup_upgrade to PickupUpgradeItem, and its filter slot count, are not in the code shown",
       "How many filter slots it has: the filterSlotCount value passed to PickupUpgradeItem is not shown",
@@ -2804,66 +2066,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Put it in an upgrade slot of a backpack you carry",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/restock/RestockUpgradeWrapper.java",
-            "quote": "super(backpackWrapper, upgrade, upgradeSaveHandler);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/InventoryInteractionPayload.java",
-            "quote": "PlayerInventoryProvider.get()"
-          }
-        ]
-      },
-      {
-        "line": "Allow moves only the items in its filter slots",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/restock/RestockUpgradeWrapper.java",
-            "quote": "Collections.singletonList(this.filterLogic)"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "(slot, filter) -> this.stackMatchesFilter(stack, filter), () -> false, returnValue -> returnValue"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return this.isAllowList() ? ContentsFilterType.ALLOW : ContentsFilterType.BLOCK;"
-          }
-        ]
-      },
-      {
-        "line": "Block moves everything except those items, or everything if the slots are empty",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "(slot, filter) -> !this.stackMatchesFilter(stack, filter), () -> true, returnValue -> !returnValue"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "hasOnlyEmptyFilters()"
-          }
-        ]
-      },
-      {
-        "line": "Storage ignores the filter slots and moves items the backpack holds or has remembered",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return super.matchesFilter(stack);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "for (ItemStackKey filterStack : this.getInventoryHandler.get().getSlotTracker().getFullStacks()) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/ContentsFilterLogic.java",
-            "quote": "return this.memorySettings.matchesFilter(stack);"
-          }
-        ]
-      },
-      {
         "line": "Aim at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
         "proof": [
           {
@@ -2877,15 +2079,28 @@
         ]
       },
       {
-        "line": "Takes every item that passes the filter and fits, not a set amount",
+        "line": "Put it in an upgrade slot of a backpack you carry",
         "proof": [
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/restock/RestockUpgradeWrapper.java",
-            "quote": "InventoryHelper.transfer("
+            "quote": "super(backpackWrapper, upgrade, upgradeSaveHandler);"
           },
           {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/util/InventoryHelper.java",
-            "quote": "while (countToTransfer > 0) {"
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/InventoryInteractionPayload.java",
+            "quote": "PlayerInventoryProvider.get()"
+          }
+        ]
+      },
+      {
+        "line": "Block moves everything except those items, or everything if the slots are empty",
+        "proof": [
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
+            "quote": "(slot, filter) -> !this.stackMatchesFilter(stack, filter), () -> true, returnValue -> !returnValue"
+          },
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
+            "quote": "hasOnlyEmptyFilters()"
           }
         ]
       }
@@ -2932,58 +2147,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Install a Sleeping Upgrade in a backpack, then open it from your inventory",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "context.getType() == BackpackContext.ContextType.ITEM_BACKPACK"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "&& getUpgrade(menu.getStorageWrapper()).filter(value -> value == upgrade).isPresent()"
-          }
-        ]
-      },
-      {
-        "line": "Aim at a nearby surface and click Place Sleeping Bag in the Sleeping Upgrade tab",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingUpgradeTab.java",
-            "quote": "state(0, Component.translatable(\"sleeping.sophisticatedbackpacks.deploy\"))"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "message(player, SleepingBagService.Message.LOOK_AT_GROUND);"
-          }
-        ]
-      },
-      {
-        "line": "The backpack is set down there too, with the bag beside it",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "level.setBlock(backpackPos, carried.state(), 16)"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "BlockPos head = backpack.relative(adjacent);"
-          }
-        ]
-      },
-      {
-        "line": "Or set a backpack down, open it, and click Place Sleeping Bag in its tab",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "if (context.getType() == BackpackContext.ContextType.BLOCK_BACKPACK) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "togglePlaced(player, context.getBackpackPosition(player), null);"
-          }
-        ]
-      },
-      {
         "line": "Right-click the bag to sleep. Needs solid blocks under both halves and room to get up",
         "proof": [
           {
@@ -3001,32 +2164,15 @@
         ]
       },
       {
-        "line": "Only one sleeper at a time, and players can't break or pack it while occupied",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagBlock.java",
-            "quote": "if (SleepingBagService.isOccupied(level, value)) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "if (isOccupied(level, deployment.get())) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "} else if (isOccupied(level, value)) {"
-          }
-        ]
-      },
-      {
-        "line": "Sleeping in it doesn't set your respawn point",
+        "line": "Install a Sleeping Upgrade in a backpack, then open it from your inventory",
         "proof": [
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "attempt.head().pos().equals(event.getNewSpawn())"
+            "quote": "context.getType() == BackpackContext.ContextType.ITEM_BACKPACK"
           },
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "event.setCanceled(true);"
+            "quote": "&& getUpgrade(menu.getStorageWrapper()).filter(value -> value == upgrade).isPresent()"
           }
         ]
       },
@@ -3040,6 +2186,19 @@
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
             "quote": "return packBackpack(player, backpackPos);"
+          }
+        ]
+      },
+      {
+        "line": "Sleeping in it doesn't set your respawn point",
+        "proof": [
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
+            "quote": "attempt.head().pos().equals(event.getNewSpawn())"
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
+            "quote": "event.setCanceled(true);"
           }
         ]
       }
@@ -3069,19 +2228,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Put it in a backpack's upgrade slots; only one fits in each backpack",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingUpgradeItem.java",
-            "quote": "return storageWrapper instanceof IBackpackWrapper;"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingUpgradeItem.java",
-            "quote": "return Math.min(1, super.getUpgradesInGroupPerStorage(storageType));"
-          }
-        ]
-      },
-      {
         "line": "Open your backpack, look at open ground, and press the upgrade's action button",
         "proof": [
           {
@@ -3103,11 +2249,15 @@
         ]
       },
       {
-        "line": "Setting it down places the backpack, which leaves your inventory in survival",
+        "line": "Put it in a backpack's upgrade slots; only one fits in each backpack",
         "proof": [
           {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "carried.stack().shrink(1);"
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingUpgradeItem.java",
+            "quote": "return storageWrapper instanceof IBackpackWrapper;"
+          },
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingUpgradeItem.java",
+            "quote": "return Math.min(1, super.getUpgradesInGroupPerStorage(storageType));"
           }
         ]
       },
@@ -3146,53 +2296,6 @@
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
             "quote": "level.getBlockState(head.below()).isFaceSturdy(level, head.below(), Direction.UP)"
-          }
-        ]
-      },
-      {
-        "line": "Right-click the bag to sleep in it; while someone sleeps, it can't be packed or broken",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagBlock.java",
-            "quote": "public InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagBlock.java",
-            "quote": "SleepingBagService.startSleeping(player, value.head());"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "} else if (isOccupied(level, value)) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "if (isOccupied(level, deployment.get())) {"
-          }
-        ]
-      },
-      {
-        "line": "Pack the bag before taking the upgrade out, since it can't be removed while set down",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingUpgradeItem.java",
-            "quote": ".filter(SleepingUpgradeWrapper::isDeployed)"
-          }
-        ]
-      },
-      {
-        "line": "{key.sophisticatedbackpacks.inventory_interaction} packs it, if key interaction is on",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingBagService.java",
-            "quote": "boolean keyEnabled = getUpgrade(backpack.getStorageWrapper()).filter(SleepingUpgradeWrapper::isKeyInteractionEnabled).isPresent();"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/sleeping/SleepingUpgradeWrapper.java",
-            "quote": "return (Boolean)this.upgrade.getOrDefault(ModDataComponents.SLEEPING_KEY_INTERACTION, false);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "} else if (INVENTORY_INTERACTION_KEYBIND.consumeClick()) {"
           }
         ]
       }
@@ -3275,19 +2378,6 @@
             "quote": "private final ItemStack upgrade;"
           }
         ]
-      },
-      {
-        "line": "Switched off, smelting pauses",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/cooking/CookingUpgradeWrapper.java",
-            "quote": "if (!enabled) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/cooking/CookingUpgradeWrapper.java",
-            "quote": "this.cookingLogic.pause();"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -3315,20 +2405,20 @@
     "numbers": [],
     "use": [
       {
-        "line": "Put it in a backpack's upgrade slot",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
-            "quote": "InventoryHelper.iterate(storageWrapper.getUpgradeHandler(), (slot, stack) -> {"
-          }
-        ]
-      },
-      {
         "line": "Put the items to smith in its three slots",
         "proof": [
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/smithing/SmithingUpgradeWrapper.java",
             "quote": "this.inventory = new StatefulComponentItemHandler(upgrade, (DataComponentType)ModCoreDataComponents.LENIENT_CONTAINER.get(), 3) {"
+          }
+        ]
+      },
+      {
+        "line": "Put it in a backpack's upgrade slot",
+        "proof": [
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
+            "quote": "InventoryHelper.iterate(storageWrapper.getUpgradeHandler(), (slot, stack) -> {"
           }
         ]
       },
@@ -3375,15 +2465,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Put it in a backpack's upgrade slot, then open its upgrade tab",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
-            "quote": "default UpgradeSlotChangeResult canAddUpgradeTo(IStorageWrapper storageWrapper"
-          }
-        ]
-      },
-      {
         "line": "Put food in the input slot, which takes only items with a smoking recipe",
         "proof": [
           {
@@ -3401,6 +2482,15 @@
         ]
       },
       {
+        "line": "Put it in a backpack's upgrade slot, then open its upgrade tab",
+        "proof": [
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
+            "quote": "default UpgradeSlotChangeResult canAddUpgradeTo(IStorageWrapper storageWrapper"
+          }
+        ]
+      },
+      {
         "line": "Put coal or other fuel in the fuel slot. Smoked food comes out of the output slot",
         "proof": [
           {
@@ -3414,27 +2504,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/cooking/CookingLogic.java",
             "quote": "public static final int COOK_OUTPUT_SLOT = 2;"
-          }
-        ]
-      },
-      {
-        "line": "Its slot's toggle key switches it on or off; off pauses cooking and fuel",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "0, BACKPACK_TOGGLE_UPGRADE_1, 1, BACKPACK_TOGGLE_UPGRADE_2,"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/client/KeybindHandler.java",
-            "quote": "PacketDistributor.sendToServer(new UpgradeTogglePayload(slotKeybind.getKey()), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/network/UpgradeTogglePayload.java",
-            "quote": "upgradeWrapper.setEnabled(!upgradeWrapper.isEnabled());"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/cooking/CookingUpgradeWrapper.java",
-            "quote": "this.cookingLogic.pause();"
           }
         ]
       },
@@ -3604,23 +2673,6 @@
             "quote": "return isMultiplierHighEnough(storageWrapper, multiplierWhenRemoved, -1);"
           }
         ]
-      },
-      {
-        "line": "A tank or battery holding more than its base capacity can block adding or removing it",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/battery/BatteryUpgradeWrapper.java",
-            "quote": "return (int)Math.ceil((double)((float)this.energyStored / (float)this.upgradeItem.getMaxEnergyBase(this.storageWrapper)));"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
-            "quote": "return (int)Math.ceil((double)((float)this.contents.getAmount() / (float)this.upgradeItem.getBaseCapacity(this.storageWrapper)));"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/stack/StackUpgradeItem.java",
-            "quote": "if ((double)stackableContentsUpgrade.getMinimumMultiplierRequired() > effectiveMultiplier) {"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -3705,23 +2757,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/stack/StackUpgradeItem.java",
             "quote": "return isMultiplierHighEnough(storageWrapper, multiplierWhenRemoved, -1);"
-          }
-        ]
-      },
-      {
-        "line": "A tank or battery holding more than its base capacity can block adding or removing it",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/battery/BatteryUpgradeWrapper.java",
-            "quote": "return (int)Math.ceil((double)((float)this.energyStored / (float)this.upgradeItem.getMaxEnergyBase(this.storageWrapper)));"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
-            "quote": "return (int)Math.ceil((double)((float)this.contents.getAmount() / (float)this.upgradeItem.getBaseCapacity(this.storageWrapper)));"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/stack/StackUpgradeItem.java",
-            "quote": "if ((double)stackableContentsUpgrade.getMinimumMultiplierRequired() > effectiveMultiplier) {"
           }
         ]
       }
@@ -3809,15 +2844,6 @@
         ]
       },
       {
-        "line": "The result appears in its output slot",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/blockconverter/BlockConverterRecipeContainer.java",
-            "quote": "this.outputSlot = new BlockConverterRecipeContainer.ResultSlot(worldPosCallable);"
-          }
-        ]
-      },
-      {
         "line": "Refill input, when turned on, takes more of that item from the backpack",
         "proof": [
           {
@@ -3831,15 +2857,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/blockconverter/BlockConverterRecipeContainer.java",
             "quote": "ItemStack extracted = this.upgradeContainer.getUpgradeWrapper().extractFromStorage(inputStack.copyWithCount(inputCount), false);"
-          }
-        ]
-      },
-      {
-        "line": "It can't be turned off",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/blockconverter/BlockConverterUpgradeWrapper.java",
-            "quote": "public boolean canBeDisabled() {"
           }
         ]
       }
@@ -3892,6 +2909,23 @@
     ],
     "use": [
       {
+        "line": "Put a fluid container in one of its first two slots to fill or empty it",
+        "proof": [
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
+            "quote": "public static final int INPUT_SLOT = 0;"
+          },
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
+            "quote": "public static final int OUTPUT_SLOT = 1;"
+          },
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeConfig.java",
+            "quote": "Cooldown between fill/drain actions done on fluid containers in tank slots."
+          }
+        ]
+      },
+      {
         "line": "Put it in a backpack's upgrade slot",
         "proof": [
           {
@@ -3919,67 +2953,11 @@
         ]
       },
       {
-        "line": "Put a fluid container in one of its first two slots to fill or empty it",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
-            "quote": "public static final int INPUT_SLOT = 0;"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
-            "quote": "public static final int OUTPUT_SLOT = 1;"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeConfig.java",
-            "quote": "Cooldown between fill/drain actions done on fluid containers in tank slots."
-          }
-        ]
-      },
-      {
-        "line": "Moves fluid in or out of a container at most once a second by default",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
-            "quote": "this.cooldownTime = level.getGameTime() + (long)((Integer)this.upgradeItem.getTankUpgradeConfig().autoFillDrainContainerCooldown.get()).intValue();"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeConfig.java",
-            "quote": ".defineInRange(\"autoFillDrainContainerCooldown\", 20, 1, 100);"
-          }
-        ]
-      },
-      {
         "line": "Holds one kind of fluid at a time; a different fluid is refused",
         "proof": [
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
             "quote": "FluidStack.isSameFluidSameComponents(resource, this.contents)"
-          }
-        ]
-      },
-      {
-        "line": "A stack upgrade can't be removed if the fluid wouldn't fit the smaller tank",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
-            "quote": "return (int)Math.ceil((double)((float)this.contents.getAmount() / (float)this.upgradeItem.getBaseCapacity(this.storageWrapper)));"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/stack/StackUpgradeItem.java",
-            "quote": "if (slotx != ignoreUpgradeSlot && wrapper instanceof IStackableContentsUpgrade) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/stack/StackUpgradeItem.java",
-            "quote": "return isMultiplierHighEnough(storageWrapper, multiplierWhenRemoved, -1);"
-          }
-        ]
-      },
-      {
-        "line": "It can't be turned off",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeWrapper.java",
-            "quote": "public boolean canBeDisabled() {"
           }
         ]
       }
@@ -4009,19 +2987,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Put it in a backpack's upgrade slot. Only one Tool Swapper fits per backpack",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeItem.java",
-            "quote": "ToolSwapperUpgradeItem.class::isInstance, 0"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
-            "quote": "if (conflictDefinition.maxConflictingAllowed() == 0 && conflictDefinition.isConflictingItem.test(upgradeStack.getItem())) {"
-          }
-        ]
-      },
-      {
         "line": "Left-click a block with a tool in hand to swap in a backpack tool that mines it faster",
         "proof": [
           {
@@ -4035,6 +3000,19 @@
           {
             "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
             "quote": "return (!state.requiresCorrectToolForDrops() || stack.isCorrectToolForDrops(state))"
+          }
+        ]
+      },
+      {
+        "line": "Put it in a backpack's upgrade slot. Only one Tool Swapper fits per backpack",
+        "proof": [
+          {
+            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeItem.java",
+            "quote": "ToolSwapperUpgradeItem.class::isInstance, 0"
+          },
+          {
+            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
+            "quote": "if (conflictDefinition.maxConflictingAllowed() == 0 && conflictDefinition.isConflictingItem.test(upgradeStack.getItem())) {"
           }
         ]
       },
@@ -4067,40 +3045,9 @@
             "quote": "&& this.filterLogic.matchesFilter(mainHandItem)"
           }
         ]
-      },
-      {
-        "line": "Settings tab: Do Not Swap Tools stops block swaps; Do Not Swap Weapon stops mob swaps",
-        "proof": [
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
-            "quote": "if (!player.isCreative() && !player.isSpectator() && toolSwapMode != ToolSwapMode.NO_SWAP) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeWrapper.java",
-            "quote": "if (!this.shouldSwapWeapon()) {"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeTab.java",
-            "quote": "translUpgradeButton(\"do_not_swap_tools\")"
-          },
-          {
-            "file": "sophisticatedbackpacks/net/p3pp3rf1y/sophisticatedbackpacks/upgrades/toolswapper/ToolSwapperUpgradeTab.java",
-            "quote": "translUpgradeButton(\"do_not_swap_weapon\")"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Filters also accept labels, which match by item or by mod",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
-            "quote": "if (primaryMatch == PrimaryMatch.MOD) {"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether it has the Tool Swap settings tab and the key swap (swapToolOnKeyPress): its registration with the two flags is not shown, so the settings tab and filter buttons may not be on this upgrade",
       "Tool Swap key on mobs: EntityToolSwapPayload's handler is not shown, so pressing the key at a mob is not confirmed",
@@ -4143,45 +3090,6 @@
         ]
       },
       {
-        "line": "Void Always (the default) deletes each match as it goes in",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "this.setVoidOverflowDefaultOrLoadFromNbt(VoidType.ALWAYS);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "return this.voidType == VoidType.ALWAYS && this.filterLogic.matchesFilter(stack) ? ItemStack.EMPTY : stack;"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeTab.java",
-            "quote": "TranslationHelper.INSTANCE.translUpgradeButton(\"void_always\")"
-          }
-        ]
-      },
-      {
-        "line": "Void Slot Overflow deletes a match only if the storage already holds that item",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "return this.hasSlotOverflowMatch(inventoryHandler, stack) ? ItemStack.EMPTY : stack;"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "return this.voidType == VoidType.SLOT_OVERFLOW && this.filterLogic.matchesFilter(stack) ? ItemStack.EMPTY : stack;"
-          }
-        ]
-      },
-      {
-        "line": "Void Storage Overflow deletes matches only once the whole storage is full",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "return this.voidType == VoidType.STORAGE_OVERFLOW && this.filterLogic.matchesFilter(stack) ? ItemStack.EMPTY : stack;"
-          }
-        ]
-      },
-      {
         "line": "Allow list (the default) deletes matches; an empty filter deletes nothing by item or mod",
         "proof": [
           {
@@ -4212,40 +3120,6 @@
           {
             "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/FilterLogic.java",
             "quote": "this.setAttributes(contents -> contents.setAllowList(isAllowList));"
-          }
-        ]
-      },
-      {
-        "line": "The left button, when on, deletes matches put in a storage slot in Void Always",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "if (this.shouldWorkInGUI() && !this.shouldVoidOverflow()) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeTab.java",
-            "quote": "new Position(this.x + 3, this.y + 24),"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/common/gui/StorageInventorySlot.java",
-            "quote": ".forEach(u -> u.onSlotChange(handler, slot));"
-          }
-        ]
-      },
-      {
-        "line": "Fluids follow the same mode; a fluid slot takes the fluid of a container on the cursor",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "if (this.getVoidType() != voidType) {"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/voiding/VoidUpgradeWrapper.java",
-            "quote": "return this.filterLogic.isAllowList() == matchesFilter;"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/pump/FluidFilterContainer.java",
-            "quote": "FluidStack containedFluid = getContainedFluid(carried);"
           }
         ]
       }

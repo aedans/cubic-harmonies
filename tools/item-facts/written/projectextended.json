@@ -30,32 +30,6 @@
     ],
     "use": [
       {
-        "line": "Right-click it to open, then move items in and out of its slots",
-        "proof": [
-          {
-            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
-            "quote": "player.openMenu(barrel, pos);"
-          }
-        ]
-      },
-      {
-        "line": "Opening it angers piglins within 16 blocks that can see you",
-        "proof": [
-          {
-            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
-            "quote": "PiglinAi.angerNearbyPiglins(player, true);"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/entity/monster/piglin/PiglinAi.java",
-            "quote": "List<Piglin> list = player.level().getEntitiesOfClass(Piglin.class, player.getBoundingBox().inflate(16.0));"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/entity/monster/piglin/PiglinAi.java",
-            "quote": "filter(p_34881_ -> !angerOnlyIfCanSee || BehaviorUtils.canSee(p_34881_, player))"
-          }
-        ]
-      },
-      {
         "line": "Left-click it with a Philosopher's Stone in your main hand to turn its front to face you",
         "proof": [
           {
@@ -69,19 +43,6 @@
           {
             "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
             "quote": "level.setBlockAndUpdate(pos, (BlockState)level.getBlockState(pos).setValue(FACING, player.getDirection().getOpposite()));"
-          }
-        ]
-      },
-      {
-        "line": "Put a comparator next to it to read how full it is",
-        "proof": [
-          {
-            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
-            "quote": "public boolean hasAnalogOutputSignal(@NotNull BlockState state) {"
-          },
-          {
-            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
-            "quote": "return ItemHandlerHelper.calcRedstoneFromInventory((IItemHandler)WorldHelper.getCapability(level, ItemHandler.BLOCK, pos, null));"
           }
         ]
       }
@@ -187,28 +148,15 @@
         ]
       },
       {
-        "line": "Normal, Channeling and Shockwave bring it back after it hits or lands",
+        "line": "Riptide dashes you along your aim on release instead of throwing",
         "proof": [
           {
             "file": "dev/freimer/projectextended/common/items/PETrident.java",
-            "quote": "if (mode.providesLoyalty) {"
+            "quote": "player.push(xVelocity * velocityModifier, yVelocity * velocityModifier, zVelocity * velocityModifier);"
           },
           {
-            "file": "vanilla/net/minecraft/world/entity/projectile/ThrownTrident.java",
-            "quote": "if (this.inGroundTime > 4) {"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/entity/projectile/ThrownTrident.java",
-            "quote": "if (i > 0 && (this.dealtDamage || this.isNoPhysics()) && entity != null) {"
-          }
-        ]
-      },
-      {
-        "line": "Channeling strikes lightning where it hits, 1 bolt plus 1 per charge",
-        "proof": [
-          {
-            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
-            "quote": "this.trySummonLightning(serverLevel, this.charge + 1, result.getLocation()"
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "player.startAutoSpinAttack(20, getAttackDamage(stack), stack);"
           }
         ]
       },
@@ -222,19 +170,6 @@
           {
             "file": "dev/freimer/projectextended/common/items/PETrident.java",
             "quote": "CHANNELING -> matterTier > 0 || level.isThundering();"
-          }
-        ]
-      },
-      {
-        "line": "Riptide dashes you along your aim on release instead of throwing",
-        "proof": [
-          {
-            "file": "dev/freimer/projectextended/common/items/PETrident.java",
-            "quote": "player.push(xVelocity * velocityModifier, yVelocity * velocityModifier, zVelocity * velocityModifier);"
-          },
-          {
-            "file": "dev/freimer/projectextended/common/items/PETrident.java",
-            "quote": "player.startAutoSpinAttack(20, getAttackDamage(stack), stack);"
           }
         ]
       },
@@ -261,23 +196,6 @@
           {
             "file": "dev/freimer/projectextended/common/items/PETrident.java",
             "quote": "case RIPTIDE, SHOCKWAVE -> matterTier > 0 || entity != null && entity.isInWaterOrRain();"
-          }
-        ]
-      },
-      {
-        "line": "Shockwave hits hostile mobs near the hit, 1 block out plus 1 per charge",
-        "proof": [
-          {
-            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
-            "quote": "int distance = charge + 1;"
-          },
-          {
-            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
-            "quote": "for (Entity entity : level.getEntities(thrower, this.getBoundingBox().inflate(distance), SLAY_MOB)) {"
-          },
-          {
-            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
-            "quote": "entity instanceof Enemy;"
           }
         ]
       }

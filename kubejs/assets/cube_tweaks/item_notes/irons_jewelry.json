@@ -14,15 +14,10 @@
         "irons_jewelry:jewelcrafting_station"
       ],
       "purpose": "Crafts jewelry from materials you put in its slots, using a chosen pattern",
-      "numbers": [
-        "Up to 10 input slots, one per part the pattern needs"
-      ],
       "use": [
         "Place it, then right-click it to open the station",
         "Pick a pattern, the jewelry design to make, from the list on the left",
-        "Hover an empty slot to see the materials it accepts and the count it needs",
         "Fill each slot with a material it accepts, at least the count it needs",
-        "The jewelry appears in the result slot once the slots are filled correctly",
         "Taking the result uses up the materials the pattern needs"
       ]
     },
@@ -33,9 +28,7 @@
       "purpose": "Worn in a necklace slot, it gives its attribute bonuses",
       "use": [
         "Attribute bonuses only work in a necklace slot, not in any other slot",
-        "Hold Shift over it to see each part and the material in it",
-        "Putting it on removes the effect its immunity bonus names, once",
-        "Piglin neutral bonuses count from any worn jewelry, in any slot"
+        "Putting it on removes the effect its immunity bonus names, once"
       ]
     },
     {
@@ -46,7 +39,6 @@
       "use": [
         "Hold it in either hand and right-click to learn the pattern",
         "Learning uses up the Artisan Scroll, except in creative",
-        "If you already know the pattern, the scroll is kept",
         "Learn a pattern not unlocked by default before a Jewelcrafting Station will make it"
       ]
     },
@@ -57,9 +49,7 @@
       "purpose": "Worn in a ring slot, it gives its attribute bonuses",
       "use": [
         "Attribute bonuses only work in a ring slot, not in any other slot",
-        "Hold Shift over it to see each part and the material in it",
-        "Putting it on removes the effect its immunity bonus names, once",
-        "Piglin neutral bonuses count from any worn jewelry, in any slot"
+        "Putting it on removes the effect its immunity bonus names, once"
       ]
     }
   ]

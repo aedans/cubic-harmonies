@@ -1,0 +1,170 @@
+{
+  "iron_activator_track": [
+    "abandoned_activator_track",
+    "electric_activator_track",
+    "high_speed_activator_track",
+    "high_speed_electric_activator_track",
+    "reinforced_activator_track",
+    "strap_iron_activator_track"
+  ],
+  "iron_booster_track": [
+    "abandoned_booster_track",
+    "electric_booster_track",
+    "high_speed_booster_track",
+    "high_speed_electric_booster_track",
+    "reinforced_booster_track",
+    "strap_iron_booster_track"
+  ],
+  "iron_buffer_stop_track": [
+    "abandoned_buffer_stop_track",
+    "electric_buffer_stop_track",
+    "reinforced_buffer_stop_track",
+    "strap_iron_buffer_stop_track"
+  ],
+  "iron_control_track": [
+    "abandoned_control_track",
+    "electric_control_track",
+    "reinforced_control_track",
+    "strap_iron_control_track"
+  ],
+  "iron_coupler_track": [
+    "abandoned_coupler_track",
+    "electric_coupler_track",
+    "reinforced_coupler_track",
+    "strap_iron_coupler_track"
+  ],
+  "iron_delayed_locking_track": [
+    "abandoned_delayed_locking_track",
+    "electric_delayed_locking_track",
+    "high_speed_delayed_locking_track",
+    "high_speed_electric_delayed_locking_track",
+    "reinforced_delayed_locking_track",
+    "strap_iron_delayed_locking_track"
+  ],
+  "iron_detector_track": [
+    "abandoned_detector_track",
+    "electric_detector_track",
+    "high_speed_detector_track",
+    "high_speed_electric_detector_track",
+    "reinforced_detector_track",
+    "strap_iron_detector_track"
+  ],
+  "iron_disembarking_track": [
+    "abandoned_disembarking_track",
+    "electric_disembarking_track",
+    "reinforced_disembarking_track",
+    "strap_iron_disembarking_track"
+  ],
+  "iron_dumping_track": [
+    "abandoned_dumping_track",
+    "electric_dumping_track",
+    "reinforced_dumping_track",
+    "strap_iron_dumping_track"
+  ],
+  "iron_embarking_track": [
+    "abandoned_embarking_track",
+    "electric_embarking_track",
+    "reinforced_embarking_track",
+    "strap_iron_embarking_track"
+  ],
+  "iron_gated_track": [
+    "abandoned_gated_track",
+    "electric_gated_track",
+    "reinforced_gated_track",
+    "strap_iron_gated_track"
+  ],
+  "iron_junction_track": [
+    "abandoned_junction_track",
+    "electric_junction_track",
+    "high_speed_electric_junction_track",
+    "high_speed_junction_track",
+    "reinforced_junction_track",
+    "strap_iron_junction_track"
+  ],
+  "iron_launcher_track": [
+    "abandoned_launcher_track",
+    "electric_launcher_track",
+    "reinforced_launcher_track",
+    "strap_iron_launcher_track"
+  ],
+  "iron_locking_track": [
+    "abandoned_locking_track",
+    "electric_locking_track",
+    "high_speed_electric_locking_track",
+    "high_speed_locking_track",
+    "reinforced_locking_track",
+    "strap_iron_locking_track"
+  ],
+  "iron_locomotive_track": [
+    "abandoned_locomotive_track",
+    "electric_locomotive_track",
+    "high_speed_electric_locomotive_track",
+    "high_speed_locomotive_track",
+    "reinforced_locomotive_track",
+    "strap_iron_locomotive_track"
+  ],
+  "iron_messenger_track": [
+    "abandoned_messenger_track",
+    "electric_messenger_track",
+    "high_speed_electric_messenger_track",
+    "high_speed_messenger_track",
+    "reinforced_messenger_track",
+    "strap_iron_messenger_track"
+  ],
+  "iron_one_way_track": [
+    "abandoned_one_way_track",
+    "electric_one_way_track",
+    "reinforced_one_way_track",
+    "strap_iron_one_way_track"
+  ],
+  "iron_routing_track": [
+    "abandoned_routing_track",
+    "electric_routing_track",
+    "reinforced_routing_track",
+    "strap_iron_routing_track"
+  ],
+  "iron_throttle_track": [
+    "abandoned_throttle_track",
+    "electric_throttle_track",
+    "high_speed_electric_throttle_track",
+    "high_speed_throttle_track",
+    "reinforced_throttle_track",
+    "strap_iron_throttle_track"
+  ],
+  "iron_turnout_track": [
+    "abandoned_turnout_track",
+    "electric_turnout_track",
+    "high_speed_electric_turnout_track",
+    "high_speed_turnout_track",
+    "reinforced_turnout_track",
+    "strap_iron_turnout_track"
+  ],
+  "iron_whistle_track": [
+    "abandoned_whistle_track",
+    "electric_whistle_track",
+    "high_speed_electric_whistle_track",
+    "high_speed_whistle_track",
+    "reinforced_whistle_track",
+    "strap_iron_whistle_track"
+  ],
+  "iron_wye_track": [
+    "abandoned_wye_track",
+    "electric_wye_track",
+    "high_speed_electric_wye_track",
+    "high_speed_wye_track",
+    "reinforced_wye_track",
+    "strap_iron_wye_track"
+  ],
+  "high_speed_track": [
+    "high_speed_electric_track"
+  ],
+  "high_speed_transition_track": [
+    "high_speed_electric_transition_track"
+  ],
+  "steel_crowbar": [
+    "iron_crowbar"
+  ],
+  "steel_spike_maul": [
+    "diamond_spike_maul"
+  ]
+}

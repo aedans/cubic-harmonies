@@ -9,11 +9,8 @@
         "Holds 104 stacks of items"
       ],
       "use": [
-        "Right-click it to open its inventory",
-        "Opening it angers nearby piglins",
-        "Breaking it drops everything inside",
-        "Pipes can add and take items from any side",
-        "Blocks beside it that send EMC out can fill its store, up to 1000 EMC"
+        "Blocks beside it that send EMC out can fill its store, up to 1000 EMC",
+        "Pipes can add and take items from any side"
       ]
     },
     {
@@ -28,9 +25,7 @@
         "Right-click the air to turn mode effects on or off. Those work in the hotbar or offhand",
         "Hold it and press {key.projecte.mode} to cycle modes. Harvest mode fires nothing",
         "Press {key.projecte.fire_projectile} to shoot by mode: snowball, fire or Swiftwolf",
-        "A fire shot hurts a mob only if an Arcana in your main inventory can pay 32 EMC",
-        "Swiftwolf hits cost 64 EMC on a mob or 768 on a block, from your main inventory",
-        "Ignition mode: {key.projecte.extra_function} lights empty air 30 blocks to each side"
+        "A fire shot hurts a mob only if an Arcana in your main inventory can pay 32 EMC"
       ]
     },
     {
@@ -44,12 +39,8 @@
       "use": [
         "In your main hand, left-click anywhere for 10 arrows in a spread; right-click for one",
         "Press {key.projecte.mode} with it in a hand to turn auto-fire on or off",
-        "With auto-fire on, it keeps shooting while it sits in your inventory",
         "Each arrow needs EMC from your fuel and Klein Stars, or it won't fire",
-        "Homing arrows lock onto the nearest mob within 8 blocks of them",
-        "Put it in a Dark Matter Pedestal, and it fires there even with auto-fire off",
-        "Every 2 seconds, the pedestal fires 3 arrows if a mob is within 4 blocks",
-        "The pedestal only runs on ticks it can pay for, in EMC and FE"
+        "Put it in a Dark Matter Pedestal, and it fires there even with auto-fire off"
       ]
     },
     {
@@ -61,16 +52,10 @@
         "Reaches item drops within 7 blocks of you"
       ],
       "use": [
-        "Works from any slot in your inventory, not just the hotbar",
         "Right-click to switch it on or off; aimed at a water or lava source, it removes that",
+        "Works from any slot in your inventory, not just the hotbar",
         "Items are pulled only if some of them fit in your inventory",
-        "In an Alchemical Chest, an active band pulls items within 5 blocks into it",
-        "Inside an Alchemical Bag in your main inventory, it sends your pickups into the bag",
-        "Hold it and right-click a pedestal to place it, then empty-hand right-click to start",
-        "In a pedestal: ignores its own switch, pulls within 4 blocks into a touching inventory"
-      ],
-      "changes": [
-        "In a Dark Matter Pedestal, it only works on ticks the pedestal can pay EMC and power for"
+        "Hold it and right-click a pedestal to place it, then empty-hand right-click to start"
       ]
     },
     {
@@ -83,14 +68,9 @@
       ],
       "use": [
         "Hold it in the hotbar or offhand and press {key.projecte.mode} to turn it on or off",
-        "It feeds you only when hungry, and switches itself off when it runs short of EMC",
         "Right-click an empty Dark Matter Pedestal with it to put it inside",
         "Right-click the pedestal with an empty hand to switch it on or off",
-        "Once on, it feeds hungry players within 4 blocks",
-        "Its feeding timer is shared with Life Stone"
-      ],
-      "changes": [
-        "In a pedestal, it skips ticks the pedestal can't pay for from its EMC and power"
+        "Once on, it feeds hungry players within 4 blocks"
       ]
     },
     {
@@ -104,13 +84,8 @@
       "use": [
         "Right-click a block face to dig a 3x3 shaft straight in from it",
         "Press {key.projecte.charge} to dig deeper, or Shift with it to dig shallower",
-        "Digging stops at the first block the lens and your fuel can't pay for",
         "Bedrock and blocks with hardness 50 or more are skipped",
-        "Press {key.projecte.fire_projectile} to fire a blast where you look",
-        "Blasts stop growing at charge 3, so charges above that only dig deeper"
-      ],
-      "changes": [
-        "Each block dug costs 25 EMC, where ProjectE's costs 8"
+        "Press {key.projecte.fire_projectile} to fire a blast where you look"
       ]
     },
     {
@@ -123,16 +98,9 @@
       ],
       "use": [
         "Keep the block above it clear, since the light there sets how fast it makes EMC",
-        "Right-click it to open its screen",
-        "Fuel in the upgrading slot upgrades once stored EMC covers the gap to the next fuel",
-        "A Klein Star in the upgrading slot charges from stored EMC until it's full",
-        "Fuel that can still upgrade or an unfilled Klein Star stops EMC reaching blocks beside it",
-        "Blocks beside it that hold EMC, like relays and condensers, take the EMC it makes",
         "Put an item in the lock slot to upgrade into, if it's worth more EMC than the fuel",
+        "Fuel in the upgrading slot upgrades once stored EMC covers the gap to the next fuel",
         "Upgrades also need power: connect a pipe, cable or conduit to any side"
-      ],
-      "changes": [
-        "Each fuel upgrade also needs power, on top of its EMC; making EMC still needs none"
       ]
     },
     {
@@ -145,15 +113,9 @@
       ],
       "use": [
         "Put an item with EMC on your cursor, then click the top-left slot to lock it",
-        "Click the top-left slot again to clear the lock",
-        "Put a block that sends EMC beside it: it takes EMC from neighbors only while locked",
-        "Connect a power cable or pipe: without power it sells and makes nothing",
         "Put items with EMC in the grid to sell them; the locked item isn't sold",
-        "Made items go in the same grid; take them out before it fills"
-      ],
-      "changes": [
-        "Unlike ProjectE's, it needs power to sell each item and to make each locked item",
-        "Skips input its power can't pay for and sells the next item it can"
+        "Put a block that sends EMC beside it: it takes EMC from neighbors only while locked",
+        "Connect a power cable or pipe: without power it sells and makes nothing"
       ]
     },
     {
@@ -166,14 +128,9 @@
       ],
       "use": [
         "Put an item with EMC on your cursor, then click the top-left slot to lock it",
-        "Click the top-left slot again to clear the lock",
-        "Put a block that sends EMC beside it: it takes EMC from neighbors only while locked",
-        "Connect a power cable or pipe: without power it sells and makes nothing",
         "Put items with EMC in the left grid to sell them",
-        "Made items go in the right grid; take them out before it fills"
-      ],
-      "changes": [
-        "Unlike ProjectE's, it needs power to sell each stack and to make each locked item"
+        "Put a block that sends EMC beside it: it takes EMC from neighbors only while locked",
+        "Connect a power cable or pipe: without power it sells and makes nothing"
       ]
     },
     {
@@ -188,7 +145,6 @@
         "Hold it and right-click a block; the hole runs straight into that block, away from you",
         "Press {key.projecte.charge} to raise its charge, or Shift with it to lower it",
         "It spends its own stored EMC first, then Klein Stars and fuel items in your inventory",
-        "Stops at the first block it can't pay for, leaving the rest of the hole unbroken",
         "Skips bedrock and anything as hard as obsidian or harder, which stay in place"
       ]
     },
@@ -220,9 +176,6 @@
         "Press {key.projecte.charge} to add a charge, or Shift and press it to remove one",
         "Charged, right-click a stripped log to break the logs around you",
         "Charged, the same click also hits matching blocks in a square around it"
-      ],
-      "changes": [
-        "Takes enchantments like other gear, but not Unbreaking, since it never wears out"
       ]
     },
     {
@@ -236,11 +189,9 @@
       "use": [
         "Right-click to open it, then put items to smelt in the input slot",
         "Put fuel in the fuel slot, or a Klein Star to burn EMC instead",
-        "Anti-Matter Relay MK1, MK2 or MK3 can also feed it EMC to burn",
         "A chest above feeds both the input and fuel slots, and a chest below takes the output"
       ],
       "changes": [
-        "Ores and raw ores always give twice as many, instead of ProjectE's chance to double",
         "Burning EMC needs FE piped in by a cable, pipe or conduit. Without it, only fuel burns"
       ]
     },
@@ -255,8 +206,7 @@
       "use": [
         "Right-click a block to mine a cube into it; with no charge, it does nothing",
         "Press {key.projecte.charge} to add a charge, or Shift and press it to remove one",
-        "With charge, its hits ignore armor",
-        "Breaks Dark Matter blocks, such as the Dark Matter Pedestal, almost instantly"
+        "With charge, its hits ignore armor"
       ],
       "changes": [
         "Takes enchantments like other gear, but not Unbreaking, since it never wears out"
@@ -289,12 +239,8 @@
       ],
       "use": [
         "Hold an item and right-click the empty pedestal to place one inside",
-        "Repair Talisman and Archangel's Smite work inside it, once it's switched on",
         "Right-click it with an empty hand to switch its item on or off, when the item allows",
-        "Turning on a redstone signal toggles its item on or off",
-        "Hitting or breaking it drops the item inside",
-        "A comparator reads 15 when its item is on, 10 when off, 5 for other items",
-        "Its item only runs on ticks the pedestal can pay for"
+        "Hitting or breaking it drops the item inside"
       ],
       "changes": [
         "Pipes, cables and conduits can push power into it, on top of its EMC"
@@ -309,8 +255,8 @@
         "Mining speed 14 on blocks it can harvest, 38 at 2 charge"
       ],
       "use": [
-        "Hold it and press {key.projecte.mode} to cycle: single, 3 tall, 3 wide or 3 deep",
         "Break a block to mine the shape around it, skipping any you can't harvest",
+        "Hold it and press {key.projecte.mode} to cycle: single, 3 tall, 3 wide or 3 deep",
         "Right-click an ore to mine connected ore of the same block, reaching farther with charge",
         "Hold it and press {key.projecte.charge} to raise charge up to 2; hold Shift to lower"
       ],
@@ -328,9 +274,8 @@
       ],
       "use": [
         "Right-click a block or the air to shear all mobs in range, with each drop doubled",
-        "At charge 1 or 2, right-click a leaf to clear leaves 5 or 10 blocks around you",
-        "A dispenser shears a shearable mob or full beehive in the block it faces",
-        "Hold it and press {key.projecte.charge} to raise charge up to 2; hold Shift to lower"
+        "Hold it and press {key.projecte.charge} to raise charge up to 2; hold Shift to lower",
+        "At charge 1 or 2, right-click a leaf to clear leaves 5 or 10 blocks around you"
       ],
       "changes": [
         "Takes enchantments and books, but not Unbreaking, since it never wears out"
@@ -346,7 +291,6 @@
       ],
       "use": [
         "Right-click grass, dirt or similar blocks with air above to make a path",
-        "At charge 1 or 2, blocks within 1 or 2 that could also become paths do too",
         "At charge 1 or 2, right-clicking other blocks digs soft ones in a 3x3 or 5x5 patch",
         "Hold it and press {key.projecte.charge} to raise charge up to 2; hold Shift to lower"
       ],
@@ -364,8 +308,8 @@
       ],
       "use": [
         "Hold it and press {key.projecte.charge} to add a charge, up to 2; Shift-press removes one",
-        "Each charge adds damage to every hit; charged hits also add 1 + charge that ignores armor",
-        "Press {key.projecte.extra_function} at full attack cooldown to sweep nearby hostile mobs"
+        "Press {key.projecte.extra_function} at full attack cooldown to sweep nearby hostile mobs",
+        "Each charge adds damage to every hit; charged hits also add 1 + charge that ignores armor"
       ],
       "changes": [
         "Takes most sword enchantments, from the enchanting table or books, but not Unbreaking"
@@ -382,13 +326,9 @@
       "use": [
         "Hold it and press {key.projecte.fire_projectile} to shoot water",
         "Right-click a block to place water on the face you clicked, or fill a tank",
-        "A shot turns lava within 3 blocks into obsidian or cobblestone",
-        "In ultrawarm dimensions such as the Nether, it won't shoot or place water",
         "Keep it in your hotbar, offhand or a Curios slot to walk on water; sneak to sink",
-        "Put it in a Dark Matter Pedestal, then empty-hand click it to start rain"
-      ],
-      "changes": [
-        "The pedestal skips it on any tick it can't pay for in EMC and FE"
+        "Put it in a Dark Matter Pedestal, then empty-hand click it to start rain",
+        "In ultrawarm dimensions such as the Nether, it won't shoot or place water"
       ]
     },
     {
@@ -404,9 +344,6 @@
         "Press {key.projecte.boots_toggle} to turn step assist on or off. It starts off",
         "Hold jump to rise. In the air, forward speeds you up and back slows you",
         "Each worn piece cuts 18% to 27% of most incoming damage. All four together cut 90%"
-      ],
-      "changes": [
-        "Takes enchantments like any other armor"
       ]
     },
     {
@@ -422,9 +359,6 @@
         "Walk on lava without sinking. Sneak to sink into it",
         "Its feeding shares a cooldown with the Body Stone",
         "Each worn piece cuts 18% to 27% of most incoming damage. All four together cut 90%"
-      ],
-      "changes": [
-        "Takes enchantments like any other armor"
       ]
     },
     {
@@ -441,9 +375,6 @@
         "Walk on water without sinking. Sneak to sink into it",
         "Each worn piece cuts 18% to 27% of most incoming damage. All four together cut 90%",
         "Its healing shares a cooldown with the Soul Stone"
-      ],
-      "changes": [
-        "Takes enchantments like any other armor"
       ]
     },
     {
@@ -457,7 +388,6 @@
       "use": [
         "Only works worn in the leggings slot, not carried in your inventory",
         "Sneak in the air to fall faster, except for a quarter second after a jump",
-        "Sneaking pushes mobs and flying projectiles within 3.5 blocks away, not your own",
         "Sneak while falling to hurt living things around your landing spot"
       ]
     },
@@ -467,18 +397,10 @@
       ],
       "purpose": "Turns items in your inventory into EMC, then into a chosen target item",
       "use": [
-        "Once switched on, it works from any inventory slot, and in an Alchemical Bag or Chest",
-        "Its target cycles iron, gold, diamond, Dark Matter, then Red Matter",
         "Its 3x3 grid is a filter: up to nine items, and only items with EMC fit",
-        "With an empty grid it takes stackable items worth less EMC than the target",
-        "Whitelist mode takes only grid items, tools and armor too; an empty grid takes nothing",
-        "Each time its EMC covers a target item, that item goes into the inventory it's in",
-        "If there is no room, the EMC waits in the gem until there is",
-        "Switching off returns unconverted items, and wipes its stored EMC if any return"
-      ],
-      "changes": [
-        "Taking in and making items costs power from your items; it stops when that runs out",
-        "In a bag, the owner's items pay; in a chest, the block under it does"
+        "Switching off returns unconverted items, and wipes its stored EMC if any return",
+        "Sneak and right-click the air to turn it on or off",
+        "Right-click the air to choose which items it takes"
       ]
     },
     {
@@ -490,17 +412,9 @@
         "Reaches crops 5 blocks sideways and 3 blocks up or down from you"
       ],
       "use": [
-        "Keep it in your hotbar or offhand; it does nothing in the main inventory",
         "Hold it and right-click a block to plant seeds on top of blocks within 8 sideways",
-        "Seeds and bone meal must be in your hotbar or main inventory, not the offhand",
-        "Hold it, then Shift-right-click a block to bone meal plants 15 blocks sideways, same layer",
-        "Needs one stack of 4 or more bone meal, and uses up to 4 per click",
-        "Runs on its EMC, then on fuel and Klein Stars you carry, then switches off",
-        "Hold it and right-click a pedestal to place it, then empty-hand right-click to start",
-        "In a pedestal: ignores its own switch, grows and harvests within 4 blocks"
-      ],
-      "changes": [
-        "In a Dark Matter Pedestal, it only works on ticks the pedestal can pay EMC and power for"
+        "Keep it in your hotbar or offhand; it does nothing in the main inventory",
+        "Seeds and bone meal must be in your hotbar or main inventory, not the offhand"
       ]
     },
     {
@@ -513,7 +427,6 @@
       ],
       "use": [
         "Press {key.projecte.fire_projectile} to fire a blast where you look",
-        "Right-clicking also fires one",
         "Press {key.projecte.charge} to raise the blast size, or Shift with it to lower it",
         "Takes EMC from the lens first, then from fuel items and Klein Stars you carry"
       ]
@@ -528,15 +441,8 @@
       ],
       "use": [
         "Hold it and press {key.projecte.mode} to switch it on or off",
-        "It switches off when its EMC and the fuel in your inventory both run out",
-        "Keep it in your hotbar or offhand. On, it burns 6.4 EMC a second",
         "Right-click a flammable block to light it, on or off",
-        "Hold it and press {key.projecte.fire_projectile} to shoot fire, on or off",
-        "A fire shot hurts a mob only if an Ignition Ring in your main inventory can pay 32 EMC",
-        "In a Dark Matter Pedestal, every 2 seconds, mobs within 4 blocks take 3 damage"
-      ],
-      "changes": [
-        "A pedestal runs this only on ticks it can pay for, from its stored EMC and power"
+        "Keep it in your hotbar or offhand. On, it burns 6.4 EMC a second"
       ]
     },
     {
@@ -573,14 +479,7 @@
       ],
       "use": [
         "Hold it in the hotbar or offhand and press {key.projecte.mode} to turn it on or off",
-        "Switches itself off when it runs short of EMC, even at full health",
-        "Right-click an empty Dark Matter Pedestal with it to put it inside",
-        "Right-click the pedestal with an empty hand to switch it on or off",
-        "Once on, it heals hurt players and feeds hungry ones within 4 blocks",
-        "Its healing timer is shared with Soul Stone, and its feeding timer with Body Stone"
-      ],
-      "changes": [
-        "In a pedestal, it skips ticks the pedestal can't pay for from its EMC and power"
+        "Once on, it heals hurt players and feeds hungry ones within 4 blocks"
       ]
     },
     {
@@ -594,12 +493,7 @@
       "use": [
         "Hold it, press {key.projecte.extra_function}, and put a Klein Star in the left slot",
         "Right slot takes the block to place. Empty, extension modes copy the clicked block",
-        "Press {key.projecte.mode} to cycle modes, and {key.projecte.charge} to raise charge",
-        "Shift with {key.projecte.charge} lowers charge, and with it the reach",
-        "Creation places against the face you click, or 2 blocks ahead when you click air",
-        "Extension adds blocks in front of blocks like the one you click, spreading sideways",
-        "Transmutation changes blocks like the clicked one open in front, spreading sideways",
-        "Classic modes act on a flat square; Pillar fills a 3-wide column away from the face"
+        "Press {key.projecte.mode} to cycle modes, and {key.projecte.charge} to raise charge"
       ],
       "changes": [
         "Each block also takes power from the items you carry, and isn't placed if they can't pay"
@@ -615,11 +509,8 @@
       ],
       "use": [
         "Right-click it with Flint and Steel, a Fire Charge or an Ignition Ring to set it off",
-        "A Ring of Arcana set to Ignition mode works the same way",
         "Redstone power next to it, or a burning arrow that hits it, sets it off at once",
-        "A dispenser holding it sets one off in front of it, using one up",
-        "Once set off, it explodes 1 second later",
-        "Caught in another blast, it explodes only 0.1 to 0.3 seconds later"
+        "Once set off, it explodes 1 second later"
       ]
     },
     {
@@ -632,11 +523,8 @@
       ],
       "use": [
         "Right-click it with Flint and Steel, a Fire Charge or an Ignition Ring to set it off",
-        "A Ring of Arcana set to Ignition mode works the same way",
         "Redstone power next to it, or a burning arrow that hits it, sets it off at once",
-        "A dispenser holding it sets one off in front of it, using one up",
-        "Once set off, it explodes 1 second later",
-        "Caught in another blast, it explodes only 0.1 to 0.3 seconds later"
+        "Once set off, it explodes 1 second later"
       ]
     },
     {
@@ -650,14 +538,9 @@
       "use": [
         "Hold it and right-click a block to transmute the area around that block",
         "Press {key.projecte.mode} to switch between cube, panel and line",
-        "Press {key.projecte.charge} to raise the charge, or hold Shift and press it to lower it",
-        "Panel is a flat slice on the face you click, and Line runs the way you're facing",
-        "Sneak-click to target a water or lava source between you and the block",
-        "Press {key.projecte.extra_function} to open a 3x3 crafting grid you can use anywhere",
-        "Press {key.projecte.fire_projectile} to shoot a randomizer that swaps the mob it hits"
+        "Press {key.projecte.charge} to raise the charge, or hold Shift and press it to lower it"
       ],
       "changes": [
-        "Each changed block costs the EMC of what it becomes, plus a flat fee, from your items",
         "If your items can't cover the whole area, nothing changes"
       ]
     },
@@ -670,13 +553,9 @@
         "Passes up to 1280 EMC a second, from a store of 100000"
       ],
       "use": [
-        "Right-click it to open its screen",
         "Put items with EMC in its input slots: ones that hold EMC drain into it",
         "Plain items burn for EMC one per tick, from the burn slot",
-        "Burning plain items needs power, so connect a power pipe or cable to it",
-        "Put an item with EMC in the slot on the right to charge it from its store",
-        "Pipes or hoppers on its sides fill the input, ones above or below take out full items",
-        "A comparator reads how full its EMC store is"
+        "Burning plain items needs power, so connect a power pipe or cable to it"
       ],
       "changes": [
         "Items that hold EMC drain without power, while plain items wait for it"
@@ -707,12 +586,9 @@
       ],
       "use": [
         "Right-click to open it, then put items to smelt in the input slot",
-        "Put fuel in the fuel slot, or a Klein Star to burn EMC instead",
-        "Anti-Matter Relay MK1, MK2 or MK3 can also feed it EMC to burn",
-        "A chest above feeds both the input and fuel slots, and a chest below takes the output"
+        "Put fuel in the fuel slot, or a Klein Star to burn EMC instead"
       ],
       "changes": [
-        "Ores and raw ores always give three times as many, instead of ProjectE's chance to double",
         "Burning EMC needs FE piped in by a cable, pipe or conduit. Without it, only fuel burns"
       ]
     },
@@ -726,13 +602,8 @@
       ],
       "use": [
         "{key.projecte.charge} raises the charge up to 4; Shift with it lowers it by one",
-        "With charge, each hit also does 1 plus the charge in damage that armor doesn't block",
         "{key.projecte.extra_function} on a full attack bar hits nearby monsters for 1000 damage",
-        "{key.projecte.mode} toggles the aura between monsters and all living things, players too",
-        "Right-click a block to strip, till, scrape or wax off; with charge, nearby blocks too",
-        "With charge, right-click leaves or a stripped log to break every log or leaf near you",
-        "Right-click the air to shear nearby mobs; charge widens the reach",
-        "A dispenser facing a shearable mob or a full beehive shears it"
+        "{key.projecte.mode} toggles the aura between monsters and all living things, players too"
       ],
       "changes": [
         "Takes enchantments and enchanted books like other gear; ProjectE's don't",
@@ -746,10 +617,7 @@
       "purpose": "Red Matter morningstar that mines in shapes and breaks matter blocks instantly",
       "use": [
         "{key.projecte.charge} raises the charge up to 4; Shift with it lowers it by one",
-        "With charge, each hit also does 1 plus the charge in damage that armor doesn't block",
         "{key.projecte.mode} cycles the mining shape: single, tall, wide, then long",
-        "Tall also mines above and below, wide the blocks beside, long two blocks deeper",
-        "With charge, right-click a block to mine nearby blocks it can harvest",
         "Right-click an ore to mine its vein; more charge reaches further"
       ],
       "changes": [
@@ -767,7 +635,6 @@
       ],
       "use": [
         "Hold it and press {key.projecte.charge} to add a charge, up to 3; Shift-press removes one",
-        "Each charge adds damage to every hit; charged hits also add 1 + charge that ignores armor",
         "Press {key.projecte.extra_function} at full attack cooldown to sweep nearby hostile mobs",
         "Press {key.projecte.mode} to toggle the sweep between hostile mobs and all living things"
       ],
@@ -785,14 +652,9 @@
       ],
       "use": [
         "Hold it in the hotbar or offhand and press {key.projecte.mode} to turn it on or off",
-        "It heals you only when hurt, and switches itself off when it runs short of EMC",
         "Right-click an empty Dark Matter Pedestal with it to put it inside",
         "Right-click the pedestal with an empty hand to switch it on or off",
-        "Once on, it heals hurt players within 4 blocks",
         "Its healing timer is shared with Life Stone"
-      ],
-      "changes": [
-        "In a pedestal, it skips ticks the pedestal can't pay for from its EMC and power"
       ]
     },
     {
@@ -804,18 +666,10 @@
         "The shield reaches about 5 blocks out from you"
       ],
       "use": [
-        "Keep it in the hotbar, offhand or a Curios slot for flight and the shield to run",
-        "Right-click in the air to turn the shield on or off, even while flying",
         "Double-tap jump to fly, until its EMC and your fuel run out",
         "In either hand, press {key.projecte.fire_projectile} to shoot a bolt where you look",
-        "A bolt that hits a block calls lightning there, and one that hits a mob throws it up",
-        "Bolts that hit need EMC or fuel from the first gale in your hotbar or main inventory",
-        "Put it in a Dark Matter Pedestal, then right-click it with an empty hand",
-        "Once on, it strikes each mob within 4 blocks about every 3.5 seconds"
-      ],
-      "changes": [
-        "Flying costs far more EMC than in the original mod",
-        "In a Dark Matter Pedestal, strikes pause while it can't pay EMC and power"
+        "Keep it in the hotbar, offhand or a Curios slot for flight and the shield to run",
+        "Bolts that hit need EMC or fuel from the first gale in your hotbar or main inventory"
       ]
     },
     {
@@ -825,15 +679,9 @@
       "purpose": "Turns items into EMC and EMC back into items, using power from the block it sits on",
       "use": [
         "Place it against the block that powers it, then right-click it to open the menu",
-        "Put an item in the bottom-right slot to turn it into EMC",
         "Put a Klein Star in an input slot to charge it with your EMC",
         "Put a known item in the lock slot on the right to pin it as the first output",
-        "Taking an output item takes its EMC from your stock",
-        "Put an item in the bottom-left slot to unlearn it; it returns when you close the menu"
-      ],
-      "changes": [
-        "Each time you open it, its power comes from the block it's placed against",
-        "Shift-clicks pay from the table's power: outputs stay put, sales leave leftover items"
+        "Taking an output item takes its EMC from your stock"
       ]
     },
     {
@@ -843,16 +691,9 @@
       "purpose": "Opens the transmutation menu from your hand, with no table to place",
       "use": [
         "Right-click with it in either hand to open the menu",
-        "Put an item in the bottom-right slot to turn it into EMC",
         "Put a Klein Star in an input slot to charge it with your EMC",
         "Put a known item in the lock slot on the right to pin it as the first output",
-        "Taking an output item takes its EMC from your stock",
-        "Put an item in the bottom-left slot to unlearn it; it returns when you close the menu",
-        "The menu closes if the tablet leaves the hand you opened it from"
-      ],
-      "changes": [
-        "Shift-clicking an output pays from the menu's power, and stays put if it can't",
-        "Shift-clicking to sell can leave some items behind if the menu's power is short"
+        "Taking an output item takes its EMC from your stock"
       ]
     },
     {
@@ -860,20 +701,12 @@
         "projecte:void_ring"
       ],
       "purpose": "Teleports you to the block you look at, up to 64 blocks away",
-      "numbers": [
-        "Reaches 64 blocks, or 32 blocks ahead if you look at open air"
-      ],
       "use": [
         "Hold it and press {key.projecte.extra_function} to teleport, once every half second",
-        "You land on the block's low corner, not on top of it",
         "While on, it pulls items within 7 blocks to you, if at least some of them fit",
-        "In an Alchemical Chest, while on, it pulls items within 5 blocks into the chest",
-        "In a Dark Matter Pedestal, it pulls items within 4 blocks into a container beside it",
-        "Turns items from your inventory into EMC, and that EMC back into items"
-      ],
-      "changes": [
-        "Each item it absorbs or condenses costs power: your items, or the block under a chest",
-        "A pedestal runs this only on ticks it can pay for, from its stored EMC and power"
+        "Turns items from your inventory into EMC, and that EMC back into items",
+        "Sneak and right-click the air to turn it on or off",
+        "Right-click the air to choose which items it takes"
       ]
     },
     {
@@ -884,14 +717,9 @@
       "use": [
         "Right-click a block to place lava on the face you clicked, or fill a tank, paid in EMC",
         "Hold it and press {key.projecte.fire_projectile} to shoot lava, using EMC only on landing",
-        "A shot places lava where it lands, or sets a mob on fire for 5 seconds",
         "A shot that lands needs the amulet in your hotbar or inventory, not the offhand",
-        "Its EMC comes from the amulet, then your fuel and Klein Stars; with none, nothing happens",
         "Keep it in your hotbar, offhand or a Curios slot to walk on lava; sneak to sink",
-        "Put it in a Dark Matter Pedestal, then empty-hand click it to stop rain and thunder"
-      ],
-      "changes": [
-        "The pedestal skips it on any tick it can't pay for in EMC and FE"
+        "Right-click cauldrons to fill them"
       ]
     },
     {
@@ -903,7 +731,6 @@
         "104 slots, in 8 rows of 13"
       ],
       "use": [
-        "Right-click it to open its storage",
         "Items with a bag effect only work while a white bag is in your inventory",
         "A Black Hole Band or Void Ring inside counts for suction while it's active"
       ]
@@ -913,18 +740,11 @@
         "projecte:zero_ring"
       ],
       "purpose": "Freezes water and lays snow around you, and freezes wider on right-click",
-      "numbers": [
-        "Right-click freezes 3 blocks out, plus 1 block for each charge"
-      ],
       "use": [
-        "Hold it and press {key.projecte.mode} to turn it on or off",
-        "Keep it in your hotbar or offhand to freeze within 3 blocks. It costs no EMC",
         "Right-click freezes the area at once. Always-on freezing is slow and random",
+        "Hold it and press {key.projecte.mode} to turn it on or off",
         "Hold it and press {key.projecte.charge} to raise its charge. Shift-press to lower it",
-        "In a Dark Matter Pedestal, every 2 seconds it freezes within 4 blocks and puts out fire"
-      ],
-      "changes": [
-        "A pedestal runs this only on ticks it can pay for, from its stored EMC and power"
+        "Keep it in your hotbar or offhand to freeze within 3 blocks. It costs no EMC"
       ]
     }
   ]

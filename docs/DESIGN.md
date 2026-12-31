@@ -517,8 +517,8 @@ keep this order:
 4. **Pack changes**, under Shift and in teal: what would surprise someone who knows the original mod. If it only matters
    for using the item, it goes in 3.
 
-Ours goes below the mod's own text, which stays. Where that text is wrong or unclear, override its lang key instead of
-adding a line that disagrees with it. Keep a line under 80 characters where you can, with no full stop at the end, and
+A note replaces the mod's own description, which `tools/item-facts/hide.ts` sets to nothing in our language files, so a
+note has to say anything useful that it did. Live values, like stored FE, stay. Keep a line under 80 characters where you can, with no full stop at the end, and
 to about five under Shift.
 
 ultracube-tweaks draws them from `kubejs/assets/cube_tweaks/item_notes/`, a file per mod (its README has the format).

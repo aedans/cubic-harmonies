@@ -234,15 +234,6 @@
             "quote": "if (block instanceof MetalLadderBlock && level.getBlockEntity(pos) instanceof MetalLadderBlockEntity be) {"
           }
         ]
-      },
-      {
-        "line": "It uses no dust or charges",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
-            "quote": "public class CasingToolItem extends Item implements ContextTooltipItem, BlockHitInteractiveItem {"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -277,23 +268,6 @@
     ],
     "use": [
       {
-        "line": "Click glowstone dust onto the tool: right-click adds 1, left-click adds as much as fits",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
-            "quote": "if (button == 1) {"
-          },
-          {
-            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
-            "quote": "Mth.clamp(current + value, 0, this.maxSavedCharges())"
-          },
-          {
-            "file": "com/nine/ironladders/mixin/feature/inventory/common/AbstractContainerMenuMixin.java",
-            "quote": "item.onClickWith(carried, hovered, button, clickType == ClickType.QUICK_MOVE)"
-          }
-        ]
-      },
-      {
         "line": "Hold it and right-click a metal ladder to light it, using 1 dust (free in creative)",
         "proof": [
           {
@@ -307,6 +281,23 @@
           {
             "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
             "quote": "this.changeCharges(stack, -1);"
+          }
+        ]
+      },
+      {
+        "line": "Click glowstone dust onto the tool: right-click adds 1, left-click adds as much as fits",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
+            "quote": "if (button == 1) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
+            "quote": "Mth.clamp(current + value, 0, this.maxSavedCharges())"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/inventory/common/AbstractContainerMenuMixin.java",
+            "quote": "item.onClickWith(carried, hovered, button, clickType == ClickType.QUICK_MOVE)"
           }
         ]
       },
@@ -337,19 +328,6 @@
           {
             "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
             "quote": "Block.popResource(level, pos, new ItemStack(this.chargeItem()));"
-          }
-        ]
-      },
-      {
-        "line": "Breaking a lit ladder drops the dust it holds",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
-            "quote": "be.addToDrop(this.chargeItem(), 1);"
-          },
-          {
-            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
-            "quote": "for (ItemStack stack : be.getStacksToDrop()) {"
           }
         ]
       }
@@ -501,32 +479,6 @@
         ]
       },
       {
-        "line": "Shift-right-click a sensor ladder to remove it and return its redstone to the tool",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
-            "quote": "} else if (be.hasItem(this.chargeItem())) {"
-          },
-          {
-            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
-            "quote": "this.changeCharges(stack, 1);"
-          }
-        ]
-      },
-      {
-        "line": "If the tool already holds 99, the redstone drops on the ground instead",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
-            "quote": "if (currentCharges < this.maxSavedCharges() && !creative) {"
-          },
-          {
-            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
-            "quote": "Block.popResource(level, pos, new ItemStack(this.chargeItem()));"
-          }
-        ]
-      },
-      {
         "line": "Click redstone and the tool together in inventory to store up to 99 redstone",
         "proof": [
           {
@@ -544,6 +496,19 @@
         ]
       },
       {
+        "line": "Shift-right-click a sensor ladder to remove it and return its redstone to the tool",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "} else if (be.hasItem(this.chargeItem())) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "this.changeCharges(stack, 1);"
+          }
+        ]
+      },
+      {
         "line": "Only things climbing the ladder count; the strongest sets the signal",
         "proof": [
           {
@@ -553,19 +518,6 @@
           {
             "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
             "quote": "signal = Math.max(signal, this.getSignalFromEntity(living));"
-          }
-        ]
-      },
-      {
-        "line": "Turns on as something climbs and off within 1 second after the last leaves",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
-            "quote": "level.scheduleTick(pos, this, 20);"
-          },
-          {
-            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
-            "quote": "boolean shouldBeActive = signal > 0;"
           }
         ]
       }
@@ -667,15 +619,6 @@
           {
             "file": "com/nine/ironladders/common/util/PositionUtils.java",
             "quote": "if (target == null) {"
-          }
-        ]
-      },
-      {
-        "line": "Shift-left-click resets those ladders to normal",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
-            "quote": "applyMultipleStyle(level, pos, null);"
           }
         ]
       }

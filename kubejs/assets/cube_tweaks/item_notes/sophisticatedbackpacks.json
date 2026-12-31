@@ -12,11 +12,7 @@
         "Put it in an item storage's upgrade slot, then open its settings tab",
         "Put a potion, food or milk in each filter slot, no two the same",
         "Keep the matching items in the storage; it takes them from there",
-        "By default a potion or food must match its filter exactly, duration and level included",
-        "Filters wait for a condition; Healing and Regeneration default to below 75% health",
-        "Potions and milk work on mobs too, but most food only works on players",
-        "Splash potions are thrown at the target instead of drunk",
-        "Its entity setting picks players, other mobs, or both, and starts on both"
+        "By default a potion or food must match its filter exactly, duration and level included"
       ]
     },
     {
@@ -24,15 +20,10 @@
         "sophisticatedbackpacks:advanced_compacting_upgrade"
       ],
       "purpose": "Packs 4 or 9 matching items into one compressed variant inside the backpack",
-      "numbers": [
-        "Takes 4 items for a 2x2 recipe, or 9 for a 3x3 recipe"
-      ],
       "use": [
         "Put it in a backpack's upgrade slot to pack items in that backpack",
-        "Tries the 9-item recipe first, then the 4-item one",
         "Set filter slots to choose which items get packed; others are left alone",
-        "Packs items as they're inserted into the backpack",
-        "If there's no room for the compressed item, it waits until space opens up"
+        "Packs items as they're inserted into the backpack"
       ],
       "changes": [
         "Filter slots also take Classic Pipes labels, when Classic Pipes is installed"
@@ -40,22 +31,19 @@
     },
     {
       "items": [
-        "sophisticatedbackpacks:advanced_deposit_upgrade",
-        "sophisticatedbackpacks:deposit_upgrade"
+        "sophisticatedbackpacks:advanced_deposit_upgrade"
       ],
       "purpose": "Moves items from the backpack into an inventory you point at",
       "use": [
+        "Point at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
         "Put it in a backpack's upgrade slot",
         "Filter slots set what goes in: allow takes matches, block takes non-matches",
-        "Inventory mode ignores the filter slots and deposits what the target already holds",
-        "Labels in its filter match by item or by mod, in allow and block modes",
-        "Point at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}"
+        "Sneak right-click an inventory block to deposit items into it"
       ]
     },
     {
       "items": [
-        "sophisticatedbackpacks:advanced_feeding_upgrade",
-        "sophisticatedbackpacks:feeding_upgrade"
+        "sophisticatedbackpacks:advanced_feeding_upgrade"
       ],
       "purpose": "Eats food from the backpack when you're hungry or hurt",
       "numbers": [
@@ -64,12 +52,8 @@
       "use": [
         "Put it in a backpack's upgrade slot",
         "With the filter empty and not an allow list, it eats any food in the backpack",
-        "Filter slots take only food, one of each kind",
         "Foods in the filter are never eaten, unless the filter is an allow list",
-        "In an allow list, it eats only the foods in the filter, and an empty one eats nothing",
-        "Any eats whenever you're not full",
-        "Half (default) eats once half a food's value is missing; Full waits for all of it",
-        "When hurt, it eats matching food even when not hungry, until full; on by default"
+        "In an allow list, it eats only the foods in the filter, and an empty one eats nothing"
       ]
     },
     {
@@ -80,11 +64,7 @@
       "use": [
         "Put it in a backpack's upgrade slot, then fill its filter slots on the Adv. Filter tab",
         "Its Direction button sets Input, Output or Both; Both is the default",
-        "Input filters items going in, Output filters items coming out",
-        "Allow list passes only listed items; Block list stops them and passes the rest",
-        "Storage mode passes only items the backpack already holds or remembers",
-        "Matches by item, by mod, or by tag",
-        "Toggle keys for the first five upgrade slots switch their upgrade on or off"
+        "Allow list passes only listed items; Block list stops them and passes the rest"
       ]
     },
     {
@@ -96,10 +76,8 @@
         "Holds 12 discs"
       ],
       "use": [
-        "Install it in an upgrade slot of a backpack",
-        "Put music discs in its slots. Other items are refused",
         "Its settings tab has Play and Stop buttons",
-        "Shuffle, when on, plays the discs in a random order, otherwise in slot order",
+        "Install it in an upgrade slot of a backpack",
         "Repeat all loops the discs, one replays the current one, no repeat stops at the end"
       ]
     },
@@ -111,10 +89,9 @@
       "use": [
         "Goes in a backpack's upgrade slot, and only one Mob Catcher fits per backpack",
         "Capturing needs an empty block of backpack slots big enough for the mob",
-        "Each captured mob blocks a rectangle of backpack slots until it's released",
         "Release a captured mob from the open backpack screen",
         "Release every mob before taking the upgrade out of the backpack",
-        "Swapping it for a non-advanced upgrade fails if a hostile or over-18-slot mob is inside"
+        "Sneak right-click a mob to capture it into the backpack's slots"
       ]
     },
     {
@@ -126,10 +103,7 @@
         "Put it in an upgrade slot of a backpack",
         "Its tab button switches between Allow, Block and Storage",
         "Allow takes items that match a filter slot (or tag, in tag mode)",
-        "Block takes items that match no filter slot (or tag, in tag mode)",
-        "Storage ignores the filter slots and takes items the backpack holds or remembers",
-        "{key.sophisticatedbackpacks.toggle_upgrade_1} switches the upgrade in slot 1 on or off",
-        "Items the backpack doesn't take are picked up as normal"
+        "Block takes items that match no filter slot (or tag, in tag mode)"
       ],
       "changes": [
         "With Classic Pipes loaded, a label in a filter slot matches what it does in a pipe"
@@ -145,12 +119,9 @@
       ],
       "use": [
         "Put it in a backpack, then set its filter slots to the items to keep stocked",
-        "Filled items come from that backpack, so it has to hold them",
-        "Each filter slot matches one exact item: mod, tag and label matching don't apply",
         "Each filter slot picks a target: anywhere, main hand, off hand, or hotbar 1 to 9",
-        "Main hand, off hand and hotbar targets fill only an empty slot or the same item",
         "Picking a block puts up to a full stack of its item in your hand, filter or not",
-        "The item you were holding goes into the backpack, or your inventory if it has no room"
+        "Middle-click a block to pick it from the backpack"
       ]
     },
     {
@@ -159,29 +130,22 @@
       ],
       "purpose": "Moves items from an inventory you aim at into your backpack, if they match its filter",
       "use": [
-        "Put it in an upgrade slot of a backpack you carry",
-        "Allow moves only the items in its filter slots",
-        "Block moves everything except those items, or everything if the slots are empty",
-        "Storage ignores the filter slots and moves items the backpack holds or has remembered",
         "Aim at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
-        "Takes every item that passes the filter and fits, not a set amount"
+        "Put it in an upgrade slot of a backpack you carry",
+        "Block moves everything except those items, or everything if the slots are empty",
+        "Sneak right-click an inventory block to restock from it"
       ]
     },
     {
       "items": [
-        "sophisticatedbackpacks:advanced_tool_swapper_upgrade",
-        "sophisticatedbackpacks:tool_swapper_upgrade"
+        "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
       ],
       "purpose": "Swaps a better tool from its backpack into your hand when you left-click a block or mob",
       "use": [
         "Put it in a backpack's upgrade slot. Only one Tool Swapper fits per backpack",
-        "Left-click a block with a tool in hand to swap in a backpack tool that mines it faster",
         "Left-click a mob while holding a tool to swap in a backpack sword, or an axe if none",
-        "Set its filter to limit the tool in your hand and the tools it can swap in",
-        "Settings tab: Do Not Swap Tools stops block swaps; Do Not Swap Weapon stops mob swaps"
-      ],
-      "changes": [
-        "Filters also accept labels, which match by item or by mod"
+        "Settings tab: Do Not Swap Tools stops block swaps; Do Not Swap Weapon stops mob swaps",
+        "Also swaps in wrench-like tools for the block or entity you're looking at"
       ]
     },
     {
@@ -207,11 +171,7 @@
         "Put it in an item storage's upgrade slot, then open its settings tab",
         "Put a potion, food or milk in each filter slot, no two the same",
         "Keep the matching items in the storage; it takes them from there",
-        "By default a potion or food must match its filter exactly, duration and level included",
-        "Filters wait for a condition; Healing and Regeneration default to below 75% health",
-        "Potions and milk work on mobs too, but most food only works on players",
-        "Splash potions are thrown at the target instead of drunk",
-        "Its entity setting picks players, other mobs, or both, and starts on both"
+        "Filters wait for a condition; Healing and Regeneration default to below 75% health"
       ]
     },
     {
@@ -220,12 +180,9 @@
       ],
       "purpose": "Carries its own inventory of items and upgrades, and can be placed as a block",
       "use": [
-        "Right-click it, in hand or placed down, to open its inventory",
-        "Press {key.sophisticatedbackpacks.open_backpack} to open the first backpack found on you",
-        "Shift-right-click a block to place it, facing you",
-        "Shift-right-click a placed backpack with an empty hand to pick it up, contents kept",
         "Right-click items to stash as many as fit inside a backpack",
-        "Put it in the chest armor slot to wear it"
+        "Put it in the chest armor slot to wear it",
+        "Shift-right-click a block to place it, facing you"
       ]
     },
     {
@@ -237,7 +194,6 @@
         "Put it in a backpack's upgrade slot, then open its upgrade tab",
         "Put ore or metal in the input slot, which takes only items with a blasting recipe",
         "Put coal or other fuel in the fuel slot. Blasted items come out of the output slot",
-        "Its slot's toggle key switches it on or off; off pauses cooking and fuel",
         "Shares a per-backpack limit with the Smelting and Smoking Upgrades"
       ]
     },
@@ -246,17 +202,11 @@
         "sophisticatedbackpacks:compacting_upgrade"
       ],
       "purpose": "Packs 4 matching items into one compressed variant inside the backpack",
-      "numbers": [
-        "Takes 4 matching items for each compressed variant made"
-      ],
       "use": [
         "Put it in a backpack's upgrade slot to pack items in that backpack",
         "Set filter slots to choose which items get packed; others are left alone",
-        "Packs items as they're inserted into the backpack",
-        "If there's no room for the compressed item, it waits until space opens up"
-      ],
-      "changes": [
-        "Filter slots also take Classic Pipes labels, when Classic Pipes is installed"
+        "If there's no room for the compressed item, it waits until space opens up",
+        "Only works for items that have a 2x2 compressed recipe"
       ]
     },
     {
@@ -266,9 +216,21 @@
       "purpose": "Gives a crafting table in the backpack's upgrade tab",
       "use": [
         "Put it in a backpack's upgrade slot, then open its upgrade tab",
-        "Place ingredients in its grid, as on a crafting table",
         "Crafted items go into the backpack first, when shift-click into storage is on (default)",
         "Refill, off by default, restocks used-up ingredients from the backpack or inventory"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:deposit_upgrade"
+      ],
+      "purpose": "Moves items from the backpack into an inventory you point at",
+      "use": [
+        "Point at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
+        "Put it in a backpack's upgrade slot",
+        "Filter slots set what goes in: allow takes matches, block takes non-matches",
+        "Inventory mode ignores the filter slots and deposits what the target already holds",
+        "Sneak-right-click an inventory block to deposit into it"
       ]
     },
     {
@@ -278,7 +240,23 @@
       "purpose": "Keeps a backpack on the ground from despawning, burning or blowing up",
       "use": [
         "Put it in an upgrade slot; only one per backpack",
-        "Can't be switched off, so the upgrade toggle keys do nothing to it"
+        "Can't be switched off, so the upgrade toggle keys do nothing to it",
+        "Also keeps it from falling into the void"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:feeding_upgrade"
+      ],
+      "purpose": "Eats food from the backpack when you're hungry or hurt",
+      "numbers": [
+        "Carried, it feeds only you. Placed, it feeds players within 3 blocks"
+      ],
+      "use": [
+        "Put it in a backpack's upgrade slot",
+        "Foods in the filter are never eaten, unless the filter is an allow list",
+        "In an allow list, it eats only the foods in the filter, and an empty one eats nothing",
+        "When hurt, it eats matching food even when not hungry, until full; on by default"
       ]
     },
     {
@@ -288,15 +266,9 @@
       "purpose": "Decides which items pipes can put in or take out of the backpack",
       "use": [
         "Put it in a backpack's upgrade slot, then fill its filter slots",
-        "Its Direction button sets Input, Output or Both; Both is the default",
         "Input filters items going in, Output filters items coming out",
         "Allow list passes only listed items; Block list stops them and passes the rest",
-        "Storage mode passes only items the backpack already holds or remembers",
-        "Matches by item, by mod, or by tag",
-        "Toggle keys for the first five upgrade slots switch their upgrade on or off"
-      ],
-      "changes": [
-        "With Classic Pipes installed, its labels go in filter slots and match as in a pipe"
+        "Storage mode passes only items the backpack already holds or remembers"
       ]
     },
     {
@@ -321,8 +293,8 @@
       ],
       "use": [
         "Install it in an upgrade slot of a backpack",
-        "Put a music disc in its slot. Other items are refused",
-        "Its settings tab has Play and Stop buttons"
+        "Its settings tab has Play and Stop buttons",
+        "Put a music disc in its slot. Other items are refused"
       ]
     },
     {
@@ -336,10 +308,9 @@
       "use": [
         "Goes in a backpack's upgrade slot, and only one Mob Catcher fits per backpack",
         "Capturing needs an empty block of backpack slots big enough for the mob",
-        "Each captured mob blocks a rectangle of backpack slots until it's released",
         "Release a captured mob from the open backpack screen",
         "Release every mob before taking the upgrade out of the backpack",
-        "Advanced Mob Catcher Upgrade can replace it even with mobs inside"
+        "Sneak-right-click a passive mob to capture it into the backpack"
       ]
     },
     {
@@ -351,13 +322,7 @@
         "Put it in an upgrade slot of a backpack",
         "Its tab button switches between Allow, Block and Storage",
         "Allow takes items that match a filter slot (or tag, in tag mode)",
-        "Block takes items that match no filter slot (or tag, in tag mode)",
-        "Storage ignores the filter slots and takes items the backpack holds or remembers",
-        "{key.sophisticatedbackpacks.toggle_upgrade_1} switches the upgrade in slot 1 on or off",
-        "Items the backpack doesn't take are picked up as normal"
-      ],
-      "changes": [
-        "With Classic Pipes loaded, a label in a filter slot matches what it does in a pipe"
+        "Storage ignores the filter slots and takes items the backpack holds or remembers"
       ]
     },
     {
@@ -380,12 +345,9 @@
       ],
       "purpose": "Moves items from an inventory you aim at into your backpack, if they match its filter",
       "use": [
-        "Put it in an upgrade slot of a backpack you carry",
-        "Allow moves only the items in its filter slots",
-        "Block moves everything except those items, or everything if the slots are empty",
-        "Storage ignores the filter slots and moves items the backpack holds or has remembered",
         "Aim at an inventory block and press {key.sophisticatedbackpacks.inventory_interaction}",
-        "Takes every item that passes the filter and fits, not a set amount"
+        "Put it in an upgrade slot of a backpack you carry",
+        "Block moves everything except those items, or everything if the slots are empty"
       ],
       "changes": [
         "A Label in a filter slot matches by item or by mod"
@@ -397,14 +359,10 @@
       ],
       "purpose": "Lays a bed roll on the ground beside a backpack with a Sleeping Upgrade to sleep in",
       "use": [
-        "Install a Sleeping Upgrade in a backpack, then open it from your inventory",
-        "Aim at a nearby surface and click Place Sleeping Bag in the Sleeping Upgrade tab",
-        "The backpack is set down there too, with the bag beside it",
-        "Or set a backpack down, open it, and click Place Sleeping Bag in its tab",
         "Right-click the bag to sleep. Needs solid blocks under both halves and room to get up",
-        "Only one sleeper at a time, and players can't break or pack it while occupied",
-        "Sleeping in it doesn't set your respawn point",
-        "On a placed backpack, press the tab's button again to pick the bag up"
+        "Install a Sleeping Upgrade in a backpack, then open it from your inventory",
+        "On a placed backpack, press the tab's button again to pick the bag up",
+        "Sleeping in it doesn't set your respawn point"
       ]
     },
     {
@@ -413,14 +371,10 @@
       ],
       "purpose": "Sets a sleeping bag down beside the backpack, to sleep in",
       "use": [
-        "Put it in a backpack's upgrade slots; only one fits in each backpack",
         "Open your backpack, look at open ground, and press the upgrade's action button",
-        "Setting it down places the backpack, which leaves your inventory in survival",
+        "Put it in a backpack's upgrade slots; only one fits in each backpack",
         "Set the bag beside a placed backpack, facing side first; the same action packs it away",
-        "Needs two open spots, one beside the backpack, on solid ground, no water or lava",
-        "Right-click the bag to sleep in it; while someone sleeps, it can't be packed or broken",
-        "Pack the bag before taking the upgrade out, since it can't be removed while set down",
-        "{key.sophisticatedbackpacks.inventory_interaction} packs it, if key interaction is on"
+        "Needs two open spots, one beside the backpack, on solid ground, no water or lava"
       ]
     },
     {
@@ -434,8 +388,7 @@
       "use": [
         "Put it in an upgrade slot, then open its tab",
         "Put items in the input slot and fuel in the fuel slot; results go to the output slot",
-        "It smelts only what's in its own tab, not the backpack's slots",
-        "Switched off, smelting pauses"
+        "It smelts only what's in its own tab, not the backpack's slots"
       ]
     },
     {
@@ -444,8 +397,8 @@
       ],
       "purpose": "Gives three slots that take any item, for smithing inside the backpack",
       "use": [
-        "Put it in a backpack's upgrade slot",
         "Put the items to smith in its three slots",
+        "Put it in a backpack's upgrade slot",
         "Items in its slots are saved on the upgrade, so they move with it",
         "It can't be turned off"
       ]
@@ -456,10 +409,9 @@
       ],
       "purpose": "Smokes food in the backpack, using its own fuel slot",
       "use": [
-        "Put it in a backpack's upgrade slot, then open its upgrade tab",
         "Put food in the input slot, which takes only items with a smoking recipe",
+        "Put it in a backpack's upgrade slot, then open its upgrade tab",
         "Put coal or other fuel in the fuel slot. Smoked food comes out of the output slot",
-        "Its slot's toggle key switches it on or off; off pauses cooking and fuel",
         "Shares a per-backpack limit with the Smelting and Blasting Upgrades"
       ]
     },
@@ -486,8 +438,7 @@
         "Put it in an upgrade slot of a backpack or storage, including fluid storage",
         "Stacks with other stack upgrades, so their sizes multiply together",
         "Adding it fails while a slot holds more full stacks than the new limit allows",
-        "Taking it out fails while a slot holds more full stacks than the limit without it allows",
-        "A tank or battery holding more than its base capacity can block adding or removing it"
+        "Taking it out fails while a slot holds more full stacks than the limit without it allows"
       ]
     },
     {
@@ -502,8 +453,7 @@
         "Put it in an upgrade slot of a backpack or storage, including fluid storage",
         "Stacks with other stack upgrades, so their sizes multiply together",
         "Adding it fails while a slot holds more full stacks than the new limit allows",
-        "Taking it out fails while a slot holds more full stacks than the limit without it allows",
-        "A tank or battery holding more than its base capacity can block adding or removing it"
+        "Taking it out fails while a slot holds more full stacks than the limit without it allows"
       ]
     },
     {
@@ -521,9 +471,7 @@
         "Put it in a backpack's upgrade slot",
         "Put the item to convert in its one input slot; it's saved on the upgrade",
         "Pick a recipe for that item; the pick is saved on the upgrade",
-        "The result appears in its output slot",
-        "Refill input, when turned on, takes more of that item from the backpack",
-        "It can't be turned off"
+        "Refill input, when turned on, takes more of that item from the backpack"
       ]
     },
     {
@@ -535,14 +483,23 @@
         "Holds 4000 mB per backpack row by default, more with stack upgrades"
       ],
       "use": [
+        "Put a fluid container in one of its first two slots to fill or empty it",
         "Put it in a backpack's upgrade slot",
         "Takes the place of two columns of the backpack's item slots",
         "A backpack takes at most two tank upgrades; a third is refused",
-        "Put a fluid container in one of its first two slots to fill or empty it",
-        "Moves fluid in or out of a container at most once a second by default",
-        "Holds one kind of fluid at a time; a different fluid is refused",
-        "A stack upgrade can't be removed if the fluid wouldn't fit the smaller tank",
-        "It can't be turned off"
+        "Holds one kind of fluid at a time; a different fluid is refused"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:tool_swapper_upgrade"
+      ],
+      "purpose": "Swaps a better tool from its backpack into your hand when you left-click a block or mob",
+      "use": [
+        "Left-click a block with a tool in hand to swap in a backpack tool that mines it faster",
+        "Put it in a backpack's upgrade slot. Only one Tool Swapper fits per backpack",
+        "Left-click a mob while holding a tool to swap in a backpack sword, or an axe if none",
+        "Set its filter to limit the tool in your hand and the tools it can swap in"
       ]
     },
     {
@@ -552,13 +509,8 @@
       "purpose": "Deletes the items and fluids its filter selects as they enter the storage",
       "use": [
         "Put it in a storage's upgrade slot, then set its filter by item, mod or tag",
-        "Void Always (the default) deletes each match as it goes in",
-        "Void Slot Overflow deletes a match only if the storage already holds that item",
-        "Void Storage Overflow deletes matches only once the whole storage is full",
         "Allow list (the default) deletes matches; an empty filter deletes nothing by item or mod",
-        "A deny list deletes everything the filter doesn't match; if empty, everything",
-        "The left button, when on, deletes matches put in a storage slot in Void Always",
-        "Fluids follow the same mode; a fluid slot takes the fluid of a container on the cursor"
+        "A deny list deletes everything the filter doesn't match; if empty, everything"
       ],
       "changes": [
         "With Classic Pipes installed, a label in a filter slot matches what it does in a pipe"

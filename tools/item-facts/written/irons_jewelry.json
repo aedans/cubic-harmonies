@@ -36,17 +36,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Up to 10 input slots, one per part the pattern needs",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
-            "quote": "int ingredientCount = Math.min(10, ((PatternDefinition)this.currentPattern.value()).partTemplate().size());"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Place it, then right-click it to open the station",
@@ -79,19 +69,6 @@
         ]
       },
       {
-        "line": "Hover an empty slot to see the materials it accepts and the count it needs",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationScreen.java",
-            "quote": "&& !this.hoveredSlot.hasItem()"
-          },
-          {
-            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationScreen.java",
-            "quote": "tooltip.add(Component.literal(String.format(\" (0/%s)\", part.materialCost())).withStyle(ChatFormatting.RED));"
-          }
-        ]
-      },
-      {
         "line": "Fill each slot with a material it accepts, at least the count it needs",
         "proof": [
           {
@@ -101,15 +78,6 @@
           {
             "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
             "quote": "((PartDefinition)ingredient.part().value()).canUseMaterial(material.get())"
-          }
-        ]
-      },
-      {
-        "line": "The jewelry appears in the result slot once the slots are filled correctly",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
-            "quote": "if (jewelryData.isValid()) {"
           }
         ]
       },
@@ -157,37 +125,11 @@
         ]
       },
       {
-        "line": "Hold Shift over it to see each part and the material in it",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
-            "quote": "if (ClientEvents.isIsShiftKeyDown()) {"
-          },
-          {
-            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
-            "quote": "shiftTooltip.addAll(getShiftDescription((PatternDefinition)jewelryData.pattern().value(), jewelryData.parts(), Optional.empty()));"
-          }
-        ]
-      },
-      {
         "line": "Putting it on removes the effect its immunity bonus names, once",
         "proof": [
           {
             "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
             "quote": "data -> data.forBonuses(BonusTypeRegistry.EFFECT_IMMUNITY_BONUS.get(), Holder.class, (bonus, param) -> slotContext.entity().removeEffect(param))"
-          }
-        ]
-      },
-      {
-        "line": "Piglin neutral bonuses count from any worn jewelry, in any slot",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
-            "quote": "Utils.getEquippedBonuses(player).stream().map(BonusInstance::bonusType).anyMatch(bonus -> bonus instanceof PiglinNeutralBonusType);"
-          },
-          {
-            "file": "io/redspace/ironsjewelry/utils/Utils.java",
-            "quote": "inv.findCurios(JewelryData::has)"
           }
         ]
       }
@@ -242,19 +184,6 @@
         ]
       },
       {
-        "line": "If you already know the pattern, the scroll is kept",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
-            "quote": "if (!playerData.isLearned(pattern)) {"
-          },
-          {
-            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
-            "quote": "return super.use(pLevel, pPlayer, pUsedHand);"
-          }
-        ]
-      },
-      {
         "line": "Learn a pattern not unlocked by default before a Jewelcrafting Station will make it",
         "proof": [
           {
@@ -305,37 +234,11 @@
         ]
       },
       {
-        "line": "Hold Shift over it to see each part and the material in it",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
-            "quote": "if (ClientEvents.isIsShiftKeyDown()) {"
-          },
-          {
-            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
-            "quote": "shiftTooltip.addAll(getShiftDescription((PatternDefinition)jewelryData.pattern().value(), jewelryData.parts(), Optional.empty()));"
-          }
-        ]
-      },
-      {
         "line": "Putting it on removes the effect its immunity bonus names, once",
         "proof": [
           {
             "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
             "quote": "data -> data.forBonuses(BonusTypeRegistry.EFFECT_IMMUNITY_BONUS.get(), Holder.class, (bonus, param) -> slotContext.entity().removeEffect(param))"
-          }
-        ]
-      },
-      {
-        "line": "Piglin neutral bonuses count from any worn jewelry, in any slot",
-        "proof": [
-          {
-            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
-            "quote": "Utils.getEquippedBonuses(player).stream().map(BonusInstance::bonusType).anyMatch(bonus -> bonus instanceof PiglinNeutralBonusType);"
-          },
-          {
-            "file": "io/redspace/ironsjewelry/utils/Utils.java",
-            "quote": "inv.findCurios(JewelryData::has)"
           }
         ]
       }

@@ -26,42 +26,6 @@
     ],
     "use": [
       {
-        "line": "Right-click it to open its inventory",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/AlchemicalChest.java",
-            "quote": "player.openMenu(chest, pos);"
-          }
-        ]
-      },
-      {
-        "line": "Opening it angers nearby piglins",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/AlchemicalChest.java",
-            "quote": "PiglinAi.angerNearbyPiglins(player, true);"
-          }
-        ]
-      },
-      {
-        "line": "Breaking it drops everything inside",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/BlockDirection.java",
-            "quote": "WorldHelper.dropInventory(handler, level, pos);"
-          }
-        ]
-      },
-      {
-        "line": "Pipes can add and take items from any side",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/AlchBlockEntityChest.java",
-            "quote": "public static final ICapabilityProvider<AlchBlockEntityChest, Direction, IItemHandler> INVENTORY_PROVIDER = (chest, side) -> chest.inventory;"
-          }
-        ]
-      },
-      {
         "line": "Blocks beside it that send EMC out can fill its store, up to 1000 EMC",
         "proof": [
           {
@@ -71,6 +35,15 @@
           {
             "file": "moze_intel/projecte/gameObjs/block_entities/EmcBlockEntity.java",
             "quote": "IEmcStorage theirEmcStorage = WorldHelper.getCapability(level, PECapabilities.EMC_STORAGE_CAPABILITY, pos.relative(dir), dir.getOpposite());"
+          }
+        ]
+      },
+      {
+        "line": "Pipes can add and take items from any side",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/gameObjs/block_entities/AlchBlockEntityChest.java",
+            "quote": "public static final ICapabilityProvider<AlchBlockEntityChest, Direction, IItemHandler> INVENTORY_PROVIDER = (chest, side) -> chest.inventory;"
           }
         ]
       }
@@ -190,32 +163,6 @@
             "quote": "for (ItemStack s : player.getInventory().items) {"
           }
         ]
-      },
-      {
-        "line": "Swiftwolf hits cost 64 EMC on a mob or 768 on a block, from your main inventory",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntitySWRGProjectile.java",
-            "quote": "ItemPE.consumeFuel(player, found, 768L, true)"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntitySWRGProjectile.java",
-            "quote": "ItemPE.consumeFuel(player, found, 64L, true)"
-          }
-        ]
-      },
-      {
-        "line": "Ignition mode: {key.projecte.extra_function} lights empty air 30 blocks to each side",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Arcana.java",
-            "quote": "this.igniteNear(player, level, 30, 5, 3);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Arcana.java",
-            "quote": "if (level.isEmptyBlock(pos)) {"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -292,37 +239,11 @@
         ]
       },
       {
-        "line": "With auto-fire on, it keeps shooting while it sits in your inventory",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
-            "quote": "if (!level.isClientSide && this.getMode(stack) && entity instanceof LivingEntity living) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
-            "quote": "fireArrow(stack, level, living, 1.0F);"
-          }
-        ]
-      },
-      {
         "line": "Each arrow needs EMC from your fuel and Klein Stars, or it won't fire",
         "proof": [
           {
             "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
             "quote": "if (!(shooter instanceof Player player && !consumeFuel(player, ring, IEMCProxy.INSTANCE.getValue(Items.ARROW), true))) {"
-          }
-        ]
-      },
-      {
-        "line": "Homing arrows lock onto the nearest mob within 8 blocks of them",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityHomingArrow.java",
-            "quote": "List<Mob> candidates = this.level().getEntitiesOfClass(Mob.class, this.getBoundingBox().inflate(8.0));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityHomingArrow.java",
-            "quote": "candidates.sort(Comparator.comparingDouble(this::distanceToSqr));"
           }
         ]
       },
@@ -336,40 +257,6 @@
           {
             "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
             "quote": "if (!level.isClientSide && ProjectEConfig.server.cooldown.pedestal.archangel.get() != -1) {"
-          }
-        ]
-      },
-      {
-        "line": "Every 2 seconds, the pedestal fires 3 arrows if a mob is within 4 blocks",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
-            "quote": "if (pedestal.getActivityCooldown() == 0) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
-            "quote": "if (!level.getEntitiesOfClass(Mob.class, pedestal.getEffectBounds()).isEmpty()) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
-            "quote": "for (int i = 0; i < 3; i++) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
-          },
-          {
-            "file": "moze_intel/projecte/config/ServerConfig.java",
-            "quote": "defineInRange(\"archangel\", 40, -1, Integer.MAX_VALUE)"
-          }
-        ]
-      },
-      {
-        "line": "The pedestal only runs on ticks it can pay for, in EMC and FE",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "if (blockEntity instanceof DMPedestalBlockEntity pedestal && blockEntity instanceof FueledPedestal fueled && !Pedestals.pay(pedestal, fueled, stack)) {"
           }
         ]
       }
@@ -410,15 +297,6 @@
     ],
     "use": [
       {
-        "line": "Works from any slot in your inventory, not just the hotbar",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slot, boolean isHeld)"
-          }
-        ]
-      },
-      {
         "line": "Right-click to switch it on or off; aimed at a water or lava source, it removes that",
         "proof": [
           {
@@ -436,37 +314,20 @@
         ]
       },
       {
+        "line": "Works from any slot in your inventory, not just the hotbar",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
+            "quote": "public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slot, boolean isHeld)"
+          }
+        ]
+      },
+      {
         "line": "Items are pulled only if some of them fit in your inventory",
         "proof": [
           {
             "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
             "quote": "ItemHelper.simulateFit(player.getInventory().items, item.getItem()) < item.getItem().getCount()"
-          }
-        ]
-      },
-      {
-        "line": "In an Alchemical Chest, an active band pulls items within 5 blocks into it",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "AABB aabb = new AABB(pos).inflate(5.0);"
-          }
-        ]
-      },
-      {
-        "line": "Inside an Alchemical Bag in your main inventory, it sends your pickups into the bag",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/events/PlayerEvents.java",
-            "quote": "ItemStack bag = AlchemicalBag.getFirstBagWithSuctionItem(player, player.getInventory().items);"
-          },
-          {
-            "file": "moze_intel/projecte/events/PlayerEvents.java",
-            "quote": "ItemStack remainder = ItemHandlerHelper.insertItemStacked(handler, stack, false);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/AlchemicalBag.java",
-            "quote": "(Boolean)ring.getOrDefault(PEDataComponentTypes.ACTIVE, false)) {"
           }
         ]
       },
@@ -482,36 +343,9 @@
             "quote": "pedestal.setActive(level, pos, !pedestal.getActive());"
           }
         ]
-      },
-      {
-        "line": "In a pedestal: ignores its own switch, pulls within 4 blocks into a touching inventory",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "Vec3 target = pos.getCenter();"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "inv = WorldHelper.getCapability(level, ItemHandler.BLOCK, pos.relative(dir), dir);"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "In a Dark Matter Pedestal, it only works on ticks the pedestal can pay EMC and power for",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether it pulls from a Curios ring slot: the code that ticks curio slots isn't shown",
       "How much EMC and power a Dark Matter Pedestal needs per tick: the Pedestals class the mixin calls isn't shown",
@@ -566,23 +400,6 @@
         ]
       },
       {
-        "line": "It feeds you only when hungry, and switches itself off when it runs short of EMC",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BodyStone.java",
-            "quote": "if (consumeFuel(player, stack, 64L, false)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BodyStone.java",
-            "quote": "stack.set(PEDataComponentTypes.ACTIVE, false);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/PlayerHelper.java",
-            "quote": "return player.getFoodData().needsFood() && checkCooldown(player, (Item)PEItems.BODY_STONE.get(), ProjectEConfig.server.cooldown.player.feed);"
-          }
-        ]
-      },
-      {
         "line": "Right-click an empty Dark Matter Pedestal with it to put it inside",
         "proof": [
           {
@@ -612,32 +429,9 @@
             "quote": "if (player.getFoodData().needsFood()) {"
           }
         ]
-      },
-      {
-        "line": "Its feeding timer is shared with Life Stone",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/PlayerHelper.java",
-            "quote": "return player.getFoodData().needsFood() && checkCooldown(player, (Item)PEItems.BODY_STONE.get(), ProjectEConfig.server.cooldown.player.feed);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/LifeStone.java",
-            "quote": "if (PlayerHelper.checkFeedCooldown(player)) {"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "In a pedestal, it skips ticks the pedestal can't pay for from its EMC and power",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether consumeFuel takes EMC every tick the stone is on, and from which items: ItemPE.consumeFuel isn't shown",
       "How the pedestal gets its EMC and power, and how much it holds: EmcBlockEntity and Pedestals aren't shown"
@@ -716,19 +510,6 @@
         ]
       },
       {
-        "line": "Digging stops at the first block the lens and your fuel can't pay for",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/DestructionCatalyst.java",
-            "quote": "if (!consumeFuel(player, stack, 8L, true)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
-            "quote": "long consume = EMCHelper.consumePlayerFuel(player, amount - current);"
-          }
-        ]
-      },
-      {
         "line": "Bedrock and blocks with hardness 50 or more are skipped",
         "proof": [
           {
@@ -749,44 +530,9 @@
             "quote": "ent.shootFromRotation(player, player.getXRot(), player.getYRot(), 0.0F, 1.5F, 1.0F);"
           }
         ]
-      },
-      {
-        "line": "Blasts stop growing at charge 3, so charges above that only dig deeper",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/CataliticLens.java",
-            "quote": "return ((HyperkineticLens)PEItems.HYPERKINETIC_LENS.get()).shootProjectile(player, stack, hand);"
-          },
-          {
-            "file": "moze_intel/projecte/api/capabilities/item/IItemCharge.java",
-            "quote": "return Mth.clamp((Integer)stack.getOrDefault(PEDataComponents.CHARGE, 0), 0, this.getNumCharges(stack));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/HyperkineticLens.java",
-            "quote": "public int getNumCharges(@NotNull ItemStack stack) {\n      return 3;\n   }"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/HyperkineticLens.java",
-            "quote": "HyperkineticLens.ExplosiveLensCharge charge = HyperkineticLens.ExplosiveLensCharge.BY_ID.apply(this.getCharge(stack));"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Each block dug costs 25 EMC, where ProjectE's costs 8",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/DestructionCatalystMixin.java",
-            "quote": "return EmcCosts.catalyst();"
-          },
-          {
-            "file": "pack/java/cubetweaks/EmcCosts.java",
-            "quote": "private static final long CATALYST_DEFAULT = 25;"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "What the blast does to mobs and players: Explosion.explode, which NovaExplosion extends, isn't shown",
       "Which blocks have hardness 50 or more, so which ones are skipped: the block settings aren't shown"
@@ -832,11 +578,15 @@
         ]
       },
       {
-        "line": "Right-click it to open its screen",
+        "line": "Put an item in the lock slot to upgrade into, if it's worth more EMC than the fuel",
         "proof": [
           {
-            "file": "moze_intel/projecte/gameObjs/blocks/Collector.java",
-            "quote": "player.openMenu(collector, pos);"
+            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
+            "quote": "ItemStack result = lock.isEmpty() ? fuelUpgrade : lock.copy();"
+          },
+          {
+            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
+            "quote": "if (upgradeCost >= 0L && this.getStoredEmc() >= upgradeCost) {"
           }
         ]
       },
@@ -850,62 +600,6 @@
           {
             "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
             "quote": "long upgradeCost = IEMCProxy.INSTANCE.getValue(result) - IEMCProxy.INSTANCE.getValue(upgrading);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "if (upgradeCost >= 0L && this.getStoredEmc() >= upgradeCost) {"
-          }
-        ]
-      },
-      {
-        "line": "A Klein Star in the upgrading slot charges from stored EMC until it's full",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "if (emcHolder.getNeededEmc(upgrading) > 0L) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "long actualInserted = emcHolder.insertEmc(upgrading, Math.min(this.getStoredEmc(), this.emcGen), IEmcStorage.EmcAction.EXECUTE);"
-          }
-        ]
-      },
-      {
-        "line": "Fuel that can still upgrade or an unfilled Klein Star stops EMC reaching blocks beside it",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "if (!fuelUpgrade.isEmpty()) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "if (this.hasChargeableItem) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "this.sendToAllAcceptors(level, pos, toSend);"
-          }
-        ]
-      },
-      {
-        "line": "Blocks beside it that hold EMC, like relays and condensers, take the EMC it makes",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/EmcBlockEntity.java",
-            "quote": "WorldHelper.getCapability(level, PECapabilities.EMC_STORAGE_CAPABILITY, pos.relative(dir), dir.getOpposite());"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/registries/PEBlockEntityTypes.java",
-            "quote": ".with(PECapabilities.EMC_STORAGE_CAPABILITY, (be, side) -> be)"
-          }
-        ]
-      },
-      {
-        "line": "Put an item in the lock slot to upgrade into, if it's worth more EMC than the fuel",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "ItemStack result = lock.isEmpty() ? fuelUpgrade : lock.copy();"
           },
           {
             "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
@@ -931,25 +625,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Each fuel upgrade also needs power, on top of its EMC; making EMC still needs none",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CollectorMK1BlockEntity.java",
-            "quote": "this.forceExtractEmc(upgradeCost, IEmcStorage.EmcAction.EXECUTE);"
-          },
-          {
-            "file": "pack/java/projectfe/job/PaidJobSite.java",
-            "quote": "A block entity that only accepts power to pay for its next job."
-          },
-          {
-            "file": "pack/java/projectfe/job/MachineCapabilities.java",
-            "quote": "PEBlockEntityTypes.COLLECTOR::get,"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Which items are fuel, and their order: the contents of the Collector Fuels tag aren't shown; FuelMapper.loadMap sorts them by EMC value",
       "How much power an upgrade takes, what the power is called, and whether charging a Klein Star also takes it: the pack's mixin on this block entity and the power classes (Powers, PowerUse) aren't shown",
@@ -1012,15 +688,15 @@
         ]
       },
       {
-        "line": "Click the top-left slot again to clear the lock",
+        "line": "Put items with EMC in the grid to sell them; the locked item isn't sold",
         "proof": [
           {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserBlockEntity.java",
-            "quote": "this.lockInfo = null;"
+            "file": "moze_intel/projecte/gameObjs/container/CondenserContainer.java",
+            "quote": "Predicate<ItemStack> validator = s -> SlotPredicates.HAS_EMC.test(s) && !this.blockEntity.isStackEqualToLock(s);"
           },
           {
-            "file": "moze_intel/projecte/gameObjs/container/CondenserContainer.java",
-            "quote": "if (slot == 0) {"
+            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserBlockEntity.java",
+            "quote": "if (!stack.isEmpty() && !this.isStackEqualToLock(stack)) {"
           }
         ]
       },
@@ -1057,58 +733,9 @@
             "quote": "return original.call(condenser, stack) || !Condensers.saleIsPaid(condenser, IEMCProxy.INSTANCE.getSellValue(stack), 1);"
           }
         ]
-      },
-      {
-        "line": "Put items with EMC in the grid to sell them; the locked item isn't sold",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/CondenserContainer.java",
-            "quote": "Predicate<ItemStack> validator = s -> SlotPredicates.HAS_EMC.test(s) && !this.blockEntity.isStackEqualToLock(s);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserBlockEntity.java",
-            "quote": "if (!stack.isEmpty() && !this.isStackEqualToLock(stack)) {"
-          }
-        ]
-      },
-      {
-        "line": "Made items go in the same grid; take them out before it fills",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserBlockEntity.java",
-            "quote": "protected ItemStackHandler createOutput() {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserBlockEntity.java",
-            "quote": "ItemHandlerHelper.insertItemStacked(this.outputInventory, lockInfo.createStack(), false);"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Unlike ProjectE's, it needs power to sell each item and to make each locked item",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/CondenserBlockEntityMixin.java",
-            "quote": "return original.call(condenser, stack) || !Condensers.saleIsPaid(condenser, IEMCProxy.INSTANCE.getSellValue(stack), 1);"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/CondenserBlockEntityMixin.java",
-            "quote": "return original.call(condenser) && Condensers.isPaid((BlockEntity) (Object) this, pt$nextItem());"
-          }
-        ]
-      },
-      {
-        "line": "Skips input its power can't pay for and sells the next item it can",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/CondenserBlockEntityMixin.java",
-            "quote": "return original.call(condenser, stack) || !Condensers.saleIsPaid(condenser, IEMCProxy.INSTANCE.getSellValue(stack), 1);"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How much power each sale and each made item costs: Costs and the rates in ProjectFeConfig aren't shown",
       "Which power the machines use and which cables or pipes carry it: ProjectFeConfig.power and the cable mods aren't shown",
@@ -1175,15 +802,15 @@
         ]
       },
       {
-        "line": "Click the top-left slot again to clear the lock",
+        "line": "Put items with EMC in the left grid to sell them",
         "proof": [
           {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserBlockEntity.java",
-            "quote": "this.lockInfo = null;"
+            "file": "moze_intel/projecte/gameObjs/container/CondenserMK2Container.java",
+            "quote": "this.addSlot(new ValidatedSlot(input, j + i * 6, 12 + j * 18, 26 + i * 18, validator));"
           },
           {
-            "file": "moze_intel/projecte/gameObjs/container/CondenserContainer.java",
-            "quote": "if (slot == 0) {"
+            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserMK2BlockEntity.java",
+            "quote": "this.forceInsertEmc(IEMCProxy.INSTANCE.getSellValue(stack) * stack.getCount(), IEmcStorage.EmcAction.EXECUTE);"
           }
         ]
       },
@@ -1220,49 +847,9 @@
             "quote": "return input.isEmpty() || Condensers.saleIsPaid(condenser, IEMCProxy.INSTANCE.getSellValue(input), input.getCount());"
           }
         ]
-      },
-      {
-        "line": "Put items with EMC in the left grid to sell them",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/CondenserMK2Container.java",
-            "quote": "this.addSlot(new ValidatedSlot(input, j + i * 6, 12 + j * 18, 26 + i * 18, validator));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserMK2BlockEntity.java",
-            "quote": "this.forceInsertEmc(IEMCProxy.INSTANCE.getSellValue(stack) * stack.getCount(), IEmcStorage.EmcAction.EXECUTE);"
-          }
-        ]
-      },
-      {
-        "line": "Made items go in the right grid; take them out before it fills",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/CondenserMK2Container.java",
-            "quote": "this.addSlot(new ValidatedSlot(output, j + i * 6, 138 + j * 18, 26 + i * 18, SlotPredicates.ALWAYS_FALSE));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/CondenserMK2BlockEntity.java",
-            "quote": "tag.put(\"output\", this.getOutput().serializeNBT(registries));"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Unlike ProjectE's, it needs power to sell each stack and to make each locked item",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/CondenserMK2BlockEntityMixin.java",
-            "quote": "return input.isEmpty() || Condensers.saleIsPaid(condenser, IEMCProxy.INSTANCE.getSellValue(input), input.getCount());"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/CondenserMK2BlockEntityMixin.java",
-            "quote": "return original.call(condenser) && Condensers.isPaid((BlockEntity) (Object) this, pt$nextItem());"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How much power each sale and each made item costs: Costs and the rates in ProjectFeConfig aren't shown",
       "Which power the machines use and which cables or pipes carry it: ProjectFeConfig.power and the cable mods aren't shown",
@@ -1343,15 +930,6 @@
           {
             "file": "moze_intel/projecte/utils/EMCHelper.java",
             "quote": "if (!metRequirement && FuelMapper.isStackFuel(stack)) {"
-          }
-        ]
-      },
-      {
-        "line": "Stops at the first block it can't pay for, leaving the rest of the hole unbroken",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/DestructionCatalyst.java",
-            "quote": "if (!consumeFuel(player, stack, 8L, true)) {"
           }
         ]
       },
@@ -1594,25 +1172,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Takes enchantments like other gear, but not Unbreaking, since it never wears out",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterGearEnchantingMixin.java",
-            "quote": "but not for Unbreaking, since they never wear out."
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterGearEnchantingMixin.java",
-            "quote": "private boolean uct$enchantable(boolean original) {"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterGearEnchantingMixin.java",
-            "quote": "@Mixin({PETool.class, PEAxe.class, PEHoe.class, PEPickaxe.class, PEShears.class, PEShovel.class, PESword.class, PEArmor.class})"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": []
   },
   "dm_furnace": {
@@ -1680,19 +1240,6 @@
         ]
       },
       {
-        "line": "Anti-Matter Relay MK1, MK2 or MK3 can also feed it EMC to burn",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/furnace/MatterFurnaces.java",
-            "quote": "Dark and Red Matter Furnaces can burn EMC, from relays or a Klein Star in their fuel slot, instead of fuel"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/registries/PEBlockEntityTypes.java",
-            "quote": ".serverTicker(RelayMK1BlockEntity::tickServer)"
-          }
-        ]
-      },
-      {
         "line": "A chest above feeds both the input and fuel slots, and a chest below takes the output",
         "proof": [
           {
@@ -1707,23 +1254,6 @@
       }
     ],
     "changes": [
-      {
-        "line": "Ores and raw ores always give twice as many, instead of ProjectE's chance to double",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterFurnaceYieldMixin.java",
-            "quote": "private float uct$noDoubling(float original) {"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterFurnaceYieldMixin.java",
-            "quote": "a guaranteed multiplier on ores and raw ores, in place of ProjectE's chance to double"
-          },
-          {
-            "file": "pack/java/cubetweaks/MatterFurnaceYields.java",
-            "quote": "private static final double DARK_MATTER_DEFAULT = 2;"
-          }
-        ]
-      },
       {
         "line": "Burning EMC needs FE piped in by a cable, pipe or conduit. Without it, only fuel burns",
         "proof": [
@@ -1822,23 +1352,6 @@
           {
             "file": "moze_intel/projecte/gameObjs/items/tools/PEHammer.java",
             "quote": "ToolHelper.attackWithCharge(stack, damaged, damager, 1.0F);"
-          }
-        ]
-      },
-      {
-        "line": "Breaks Dark Matter blocks, such as the Dark Matter Pedestal, almost instantly",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEHammer.java",
-            "quote": "return ToolHelper.canMatterMine(this.matterType, state.getBlock()) ? 1200000.0F : super.getDestroySpeed(stack, state);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "return block instanceof IMatterBlock matterBlock && matterBlock.getMatterType().getMatterTier() <= matterType.getMatterTier();"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "return EnumMatterType.DARK_MATTER;"
           }
         ]
       }
@@ -1999,19 +1512,6 @@
         ]
       },
       {
-        "line": "Repair Talisman and Archangel's Smite work inside it, once it's switched on",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/RepairTalisman.java",
-            "quote": "public class RepairTalisman extends ItemPE implements IAlchBagItem, IAlchChestItem, IPedestalItem, ICapabilityAware {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/ArchangelSmite.java",
-            "quote": "public class ArchangelSmite extends PEToggleItem implements IPedestalItem {"
-          }
-        ]
-      },
-      {
         "line": "Right-click it with an empty hand to switch its item on or off, when the item allows",
         "proof": [
           {
@@ -2025,19 +1525,6 @@
         ]
       },
       {
-        "line": "Turning on a redstone signal toggles its item on or off",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "if (ped != null && ped.previousRedstoneState != hasSignal) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "ped.setActive(level, pos, !ped.getActive());"
-          }
-        ]
-      },
-      {
         "line": "Hitting or breaking it drops the item inside",
         "proof": [
           {
@@ -2047,28 +1534,6 @@
           {
             "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
             "quote": "level.addFreshEntity(new ItemEntity(level, pos.getX(), pos.getY() + 0.8, pos.getZ(), stack));"
-          }
-        ]
-      },
-      {
-        "line": "A comparator reads 15 when its item is on, 10 when off, 5 for other items",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "return pedestal.getActive() ? 15 : 10;"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "if (stack.getCapability(PECapabilities.PEDESTAL_ITEM_CAPABILITY) != null) {"
-          }
-        ]
-      },
-      {
-        "line": "Its item only runs on ticks the pedestal can pay for",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "} else if (pedestalItem.updateInPedestal(stack, level, pos, pedestal)) {"
           }
         ]
       }
@@ -2136,6 +1601,23 @@
     ],
     "use": [
       {
+        "line": "Break a block to mine the shape around it, skipping any you can't harvest",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/gameObjs/items/tools/PEPickaxe.java",
+            "quote": "ToolHelper.digBasedOnMode(stack, level, pos, living, Item::getPlayerPOVHitResult, this.getMode(stack));"
+          },
+          {
+            "file": "moze_intel/projecte/utils/ToolHelper.java",
+            "quote": "pos.equals(result.getBlockPos())"
+          },
+          {
+            "file": "moze_intel/projecte/utils/ToolHelper.java",
+            "quote": "state.getDestroySpeed(level, digPos) != -1.0F && stack.isCorrectToolForDrops(state)"
+          }
+        ]
+      },
+      {
         "line": "Hold it and press {key.projecte.mode} to cycle: single, 3 tall, 3 wide or 3 deep",
         "proof": [
           {
@@ -2161,23 +1643,6 @@
           {
             "file": "moze_intel/projecte/utils/ToolHelper.java",
             "quote": "case LONGSHOT -> BlockPos.betweenClosed(pos, pos.relative(sideHit.getOpposite(), 2));"
-          }
-        ]
-      },
-      {
-        "line": "Break a block to mine the shape around it, skipping any you can't harvest",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEPickaxe.java",
-            "quote": "ToolHelper.digBasedOnMode(stack, level, pos, living, Item::getPlayerPOVHitResult, this.getMode(stack));"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "pos.equals(result.getBlockPos())"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "state.getDestroySpeed(level, digPos) != -1.0F && stack.isCorrectToolForDrops(state)"
           }
         ]
       },
@@ -2299,52 +1764,6 @@
         ]
       },
       {
-        "line": "At charge 1 or 2, right-click a leaf to clear leaves 5 or 10 blocks around you",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEShears.java",
-            "quote": "if (state.is(BlockTags.LEAVES)) {"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "int horizontalRadius = 5 * charge;"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "player.getBoundingBox().inflate(horizontalRadius, verticalRadius, horizontalRadius)"
-          }
-        ]
-      },
-      {
-        "line": "A dispenser shears a shearable mob or full beehive in the block it faces",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/PECore.java",
-            "quote": "registerDispenseBehavior(new ShearsDispenseItemBehavior(), PEItems.DARK_MATTER_SHEARS, PEItems.RED_MATTER_SHEARS, PEItems.RED_MATTER_KATAR);"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "BlockPos blockpos = blockSource.pos().relative(blockSource.state().getValue(DispenserBlock.FACING));"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "if (blockstate.is(BlockTags.BEEHIVES, p_202454_ -> p_202454_.hasProperty(BeehiveBlock.HONEY_LEVEL) && p_202454_.getBlock() instanceof BeehiveBlock)) {"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "int i = blockstate.getValue(BeehiveBlock.HONEY_LEVEL);"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "if (i >= 5) {"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "if (livingentity instanceof IShearable shearable && shearable.isShearable(null, stack, level, pos)) {"
-          }
-        ]
-      },
-      {
         "line": "Hold it and press {key.projecte.charge} to raise charge up to 2; hold Shift to lower",
         "proof": [
           {
@@ -2358,6 +1777,23 @@
           {
             "file": "moze_intel/projecte/gameObjs/registries/PEItems.java",
             "quote": "properties -> new PEShears(EnumMatterType.DARK_MATTER, 2, properties)"
+          }
+        ]
+      },
+      {
+        "line": "At charge 1 or 2, right-click a leaf to clear leaves 5 or 10 blocks around you",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/gameObjs/items/tools/PEShears.java",
+            "quote": "if (state.is(BlockTags.LEAVES)) {"
+          },
+          {
+            "file": "moze_intel/projecte/utils/ToolHelper.java",
+            "quote": "int horizontalRadius = 5 * charge;"
+          },
+          {
+            "file": "moze_intel/projecte/utils/ToolHelper.java",
+            "quote": "player.getBoundingBox().inflate(horizontalRadius, verticalRadius, horizontalRadius)"
           }
         ]
       }
@@ -2445,23 +1881,6 @@
           {
             "file": "vanilla/net/minecraft/world/item/ShovelItem.java",
             "quote": ".put(Blocks.DIRT, Blocks.DIRT_PATH.defaultBlockState())"
-          }
-        ]
-      },
-      {
-        "line": "At charge 1 or 2, blocks within 1 or 2 that could also become paths do too",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "for (BlockPos newPos : toolAOEData.getTargetPositions(pos, side, charge)) {"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "return WorldHelper.horizontalPositionsAround(pos, radius);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "modifiedState == state.getToolModifiedState(adjustedContext, action, true)"
           }
         ]
       },
@@ -2583,6 +2002,23 @@
         ]
       },
       {
+        "line": "Press {key.projecte.extra_function} at full attack cooldown to sweep nearby hostile mobs",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
+            "quote": "PECapabilities.EXTRA_FUNCTION_ITEM_CAPABILITY, IExtraFunction::doExtraFunction"
+          },
+          {
+            "file": "moze_intel/projecte/gameObjs/items/tools/PESword.java",
+            "quote": "if (player.getAttackStrengthScale(0.0F) == 1.0F) {"
+          },
+          {
+            "file": "moze_intel/projecte/utils/ToolHelper.java",
+            "quote": "SLAY_MOB = entity -> !entity.isSpectator() && entity instanceof Enemy;"
+          }
+        ]
+      },
+      {
         "line": "Each charge adds damage to every hit; charged hits also add 1 + charge that ignores armor",
         "proof": [
           {
@@ -2600,23 +2036,6 @@
           {
             "file": "moze_intel/projecte/utils/ToolHelper.java",
             "quote": "event.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(CHARGE_MODIFIER_ID, charge, Operation.ADD_VALUE)"
-          }
-        ]
-      },
-      {
-        "line": "Press {key.projecte.extra_function} at full attack cooldown to sweep nearby hostile mobs",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
-            "quote": "PECapabilities.EXTRA_FUNCTION_ITEM_CAPABILITY, IExtraFunction::doExtraFunction"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PESword.java",
-            "quote": "if (player.getAttackStrengthScale(0.0F) == 1.0F) {"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "SLAY_MOB = entity -> !entity.isSpectator() && entity instanceof Enemy;"
           }
         ]
       }
@@ -2705,32 +2124,6 @@
         ]
       },
       {
-        "line": "A shot turns lava within 3 blocks into obsidian or cobblestone",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityWaterProjectile.java",
-            "quote": "for (BlockPos pos : WorldHelper.positionsAround(this.blockPosition(), 3)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityWaterProjectile.java",
-            "quote": "Block block = fluidState.isSource() ? Blocks.OBSIDIAN : Blocks.COBBLESTONE;"
-          }
-        ]
-      },
-      {
-        "line": "In ultrawarm dimensions such as the Nether, it won't shoot or place water",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/EvertideAmulet.java",
-            "quote": "if (!ProjectEConfig.server.items.opEvertide.get() && level.dimensionType().ultraWarm()) {"
-          },
-          {
-            "file": "moze_intel/projecte/utils/WorldHelper.java",
-            "quote": "if (checkWaterVaporize && level.dimensionType().ultraWarm() && fluid.is(FluidTags.WATER)) {"
-          }
-        ]
-      },
-      {
         "line": "Keep it in your hotbar, offhand or a Curios slot to walk on water; sneak to sink",
         "proof": [
           {
@@ -2759,19 +2152,22 @@
             "quote": "worldInfo.setRaining(true);"
           }
         ]
-      }
-    ],
-    "changes": [
+      },
       {
-        "line": "The pedestal skips it on any tick it can't pay for in EMC and FE",
+        "line": "In ultrawarm dimensions such as the Nether, it won't shoot or place water",
         "proof": [
           {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "if (blockEntity instanceof DMPedestalBlockEntity pedestal && blockEntity instanceof FueledPedestal fueled && !Pedestals.pay(pedestal, fueled, stack)) {"
+            "file": "moze_intel/projecte/gameObjs/items/EvertideAmulet.java",
+            "quote": "if (!ProjectEConfig.server.items.opEvertide.get() && level.dimensionType().ultraWarm()) {"
+          },
+          {
+            "file": "moze_intel/projecte/utils/WorldHelper.java",
+            "quote": "if (checkWaterVaporize && level.dimensionType().ultraWarm() && fluid.is(FluidTags.WATER)) {"
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "How the pedestal gets its EMC and FE, and what a tick costs: Pedestals.pay and EmcBlockEntity are not shown"
     ]
@@ -2879,17 +2275,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Takes enchantments like any other armor",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/armor/PEArmor.java",
-            "quote": "public boolean isEnchantable(@NotNull ItemStack stack) {"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": []
   },
   "gem_chestplate": {
@@ -2995,17 +2381,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Takes enchantments like any other armor",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/armor/PEArmor.java",
-            "quote": "public boolean isEnchantable(@NotNull ItemStack stack) {"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether lava damage counts as fire damage depends on the vanilla is_fire damage tag, which isn't shown"
     ]
@@ -3118,17 +2494,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Takes enchantments like any other armor",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/armor/PEArmor.java",
-            "quote": "public boolean isEnchantable(@NotNull ItemStack stack) {"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": []
   },
   "gem_leggings": {
@@ -3184,23 +2550,6 @@
         ]
       },
       {
-        "line": "Sneaking pushes mobs and flying projectiles within 3.5 blocks away, not your own",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/WorldHelper.java",
-            "quote": "return entity instanceof Projectile ? !entity.onGround() : entity instanceof Mob;"
-          },
-          {
-            "file": "moze_intel/projecte/utils/WorldHelper.java",
-            "quote": "if (level.isClientSide() && owner == null || owner != null && player.getUUID().equals(owner.getUUID())) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/armor/GemLegs.java",
-            "quote": "WorldHelper.repelEntitiesSWRG(level, player.getBoundingBox().inflate(3.5), player);"
-          }
-        ]
-      },
-      {
         "line": "Sneak while falling to hurt living things around your landing spot",
         "proof": [
           {
@@ -3242,109 +2591,11 @@
     "numbers": [],
     "use": [
       {
-        "line": "Once switched on, it works from any inventory slot, and in an Alchemical Bag or Chest",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (!level.isClientSide && entity instanceof Player player) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (!(Boolean)gem.getOrDefault(PEDataComponentTypes.ACTIVE, false)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "return !player.level().isClientSide && this.condense(stack, inv);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (!level.isClientSide && (Boolean)stack.getOrDefault(PEDataComponentTypes.ACTIVE, false)) {"
-          }
-        ]
-      },
-      {
-        "line": "Its target cycles iron, gold, diamond, Dark Matter, then Red Matter",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "case IRON -> GOLD;"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "case DARK_MATTER -> RED_MATTER;"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "case RED_MATTER -> IRON;"
-          }
-        ]
-      },
-      {
         "line": "Its 3x3 grid is a filter: up to nine items, and only items with EMC fit",
         "proof": [
           {
             "file": "moze_intel/projecte/gameObjs/container/EternalDensityContainer.java",
             "quote": "this.addSlot(new SlotGhost(this.inventory, j + i * 3, 62 + j * 18, 26 + i * 18, SlotPredicates.HAS_EMC));"
-          }
-        ]
-      },
-      {
-        "line": "With an empty grid it takes stackable items worth less EMC than the target",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/components/GemData.java",
-            "quote": "public static final GemData EMPTY = new GemData(false, Collections.emptySet(), Collections.emptyList());"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (!stack.isStackable()) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (emcValue != 0L && emcValue < targetEmc && emcValue <= emcRoomFor) {"
-          }
-        ]
-      },
-      {
-        "line": "Whitelist mode takes only grid items, tools and armor too; an empty grid takes nothing",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (!stack.isStackable()) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (!gemData.isWhitelist() || !gemData.whitelistMatches(stack)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (gemData.isWhitelist() == filtered) {"
-          },
-          {
-            "file": "moze_intel/projecte/components/GemData.java",
-            "quote": "return !stack.isEmpty() && this.whitelist.contains(stack);"
-          }
-        ]
-      },
-      {
-        "line": "Each time its EMC covers a target item, that item goes into the inventory it's in",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "long toInsert = originalGemEmc / targetEmc;"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "ItemStack remaining = ItemHandlerHelper.insertItemStacked(inv, stackToInsert, false);"
-          }
-        ]
-      },
-      {
-        "line": "If there is no room, the EMC waits in the gem until there is",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/GemEternalDensity.java",
-            "quote": "if (remaining.getCount() == stackToInsert.getCount()) {"
           }
         ]
       },
@@ -3364,40 +2615,51 @@
             "quote": "stack.set(PEDataComponentTypes.STORED_EMC, 0L);"
           }
         ]
-      }
-    ],
-    "changes": [
+      },
       {
-        "line": "Taking in and making items costs power from your items; it stops when that runs out",
+        "line": "Sneak and right-click the air to turn it on or off",
         "proof": [
           {
-            "file": "pack/java/projectfe/mixin/projecte/GemEternalDensityMixin.java",
-            "quote": "PowerSource source = entity instanceof Player player ? PowerSource.player(player) : PowerSource.NOTHING;"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.1\": \"Condenses items on the go\""
           },
           {
-            "file": "pack/java/projectfe/mixin/projecte/GemEternalDensityMixin.java",
-            "quote": "return original.call(inv, slot, (int) PowerSources.affordableCount(ScopedPowerSource.current(), emcValue, amount), simulate);"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.3\": \"Press %1$s to change target\""
           },
           {
-            "file": "pack/java/projectfe/mixin/projecte/GemEternalDensityMixin.java",
-            "quote": "PowerSources.payUpTo(ScopedPowerSource.current(), Cost.change(emcValue, copy.getCount()));"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.4\": \"Interact (%1$s) to set up blacklist/whitelist\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.5\": \"Hold %1$s and interact (%2$s) with the air to toggle\""
           }
         ]
       },
       {
-        "line": "In a bag, the owner's items pay; in a chest, the block under it does",
+        "line": "Right-click the air to choose which items it takes",
         "proof": [
           {
-            "file": "pack/java/projectfe/mixin/projecte/GemEternalDensityMixin.java",
-            "quote": "return ScopedPowerSource.with(PowerSource.player(player), () -> original.call(gem, stack, inv));"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.1\": \"Condenses items on the go\""
           },
           {
-            "file": "pack/java/projectfe/mixin/projecte/GemEternalDensityMixin.java",
-            "quote": "return ScopedPowerSource.with(PowerSource.placedOn(level, pos, Direction.UP), () -> original.call(gem, stack, inv));"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.3\": \"Press %1$s to change target\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.4\": \"Interact (%1$s) to set up blacklist/whitelist\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.5\": \"Hold %1$s and interact (%2$s) with the air to toggle\""
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "What power is, and how much each carried item gives: PowerUse, Powers and PowerStore aren't shown"
     ]
@@ -3429,15 +2691,6 @@
     ],
     "use": [
       {
-        "line": "Keep it in your hotbar or offhand; it does nothing in the main inventory",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "hotBarOrOffHand(slot) && entity instanceof Player player"
-          }
-        ]
-      },
-      {
         "line": "Hold it and right-click a block to plant seeds on top of blocks within 8 sideways",
         "proof": [
           {
@@ -3459,6 +2712,15 @@
         ]
       },
       {
+        "line": "Keep it in your hotbar or offhand; it does nothing in the main inventory",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
+            "quote": "hotBarOrOffHand(slot) && entity instanceof Player player"
+          }
+        ]
+      },
+      {
         "line": "Seeds and bone meal must be in your hotbar or main inventory, not the offhand",
         "proof": [
           {
@@ -3470,96 +2732,9 @@
             "quote": "for (ItemStack stack : player.getInventory().items) {"
           }
         ]
-      },
-      {
-        "line": "Hold it, then Shift-right-click a block to bone meal plants 15 blocks sideways, same layer",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "if (ctx.isSecondaryUseActive()) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "for (BlockPos currentPos : WorldHelper.horizontalPositionsAround(pos, 15)) {"
-          },
-          {
-            "file": "moze_intel/projecte/utils/WorldHelper.java",
-            "quote": "return positionsAround(pos, horizontalRadius, 0, horizontalRadius);"
-          }
-        ]
-      },
-      {
-        "line": "Needs one stack of 4 or more bone meal, and uses up to 4 per click",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "if (count < 4) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "stack.shrink(Math.min(4 - alreadyRemoved, successfulTargets));"
-          }
-        ]
-      },
-      {
-        "line": "Runs on its EMC, then on fuel and Klein Stars you carry, then switches off",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "if (!hasEmc(player, stack, 64L, true)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
-            "quote": "long consume = EMCHelper.consumePlayerFuel(player, amount - current);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "stack.set(PEDataComponentTypes.ACTIVE, false);"
-          }
-        ]
-      },
-      {
-        "line": "Hold it and right-click a pedestal to place it, then empty-hand right-click to start",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "pedestal.getInventory().setStackInSlot(0, stack.split(1));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "pedestal.setActive(level, pos, !pedestal.getActive());"
-          }
-        ]
-      },
-      {
-        "line": "In a pedestal: ignores its own switch, grows and harvests within 4 blocks",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "if (!level.isClientSide && ProjectEConfig.server.cooldown.pedestal.harvest.get() != -1) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/HarvestGoddess.java",
-            "quote": "WorldHelper.growNearbyRandomly(true, level, pedestal.getEffectBounds(), null);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "In a Dark Matter Pedestal, it only works on ticks the pedestal can pay EMC and power for",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How much EMC and power a Dark Matter Pedestal needs per tick: the Pedestals class the mixin calls isn't shown",
       "How to switch it on: no right-click switch is shown, and whether {key.projecte.mode} works depends on the mode capability, which isn't shown"
@@ -3601,15 +2776,6 @@
           {
             "file": "moze_intel/projecte/gameObjs/items/HyperkineticLens.java",
             "quote": "ent.shootFromRotation(player, player.getXRot(), player.getYRot(), 0.0F, 1.5F, 1.0F);"
-          }
-        ]
-      },
-      {
-        "line": "Right-clicking also fires one",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/HyperkineticLens.java",
-            "quote": "this.shootProjectile(player, stack, hand);"
           }
         ]
       },
@@ -3689,19 +2855,15 @@
         ]
       },
       {
-        "line": "It switches off when its EMC and the fuel in your inventory both run out",
+        "line": "Right-click a flammable block to light it, on or off",
         "proof": [
           {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Ignition.java",
-            "quote": "if (!hasEmc(player, stack, 64L, true)) {"
+            "file": "moze_intel/projecte/utils/WorldHelper.java",
+            "quote": "if (!state.isFlammable(level, pos, side)) {"
           },
           {
             "file": "moze_intel/projecte/gameObjs/items/rings/Ignition.java",
-            "quote": "stack.set(PEDataComponentTypes.ACTIVE, false);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
-            "quote": "long consume = EMCHelper.consumePlayerFuel(player, amount - current);"
+            "quote": "return WorldHelper.igniteBlock(ctx);"
           }
         ]
       },
@@ -3717,79 +2879,9 @@
             "quote": "removeEmc(stack, 0.32F);"
           }
         ]
-      },
-      {
-        "line": "Right-click a flammable block to light it, on or off",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/WorldHelper.java",
-            "quote": "if (!state.isFlammable(level, pos, side)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Ignition.java",
-            "quote": "return WorldHelper.igniteBlock(ctx);"
-          }
-        ]
-      },
-      {
-        "line": "Hold it and press {key.projecte.fire_projectile} to shoot fire, on or off",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
-            "quote": "PECapabilities.PROJECTILE_SHOOTER_ITEM_CAPABILITY, IProjectileShooter::shootProjectile"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Ignition.java",
-            "quote": "EntityFireProjectile fire = new EntityFireProjectile(player, false, level);"
-          }
-        ]
-      },
-      {
-        "line": "A fire shot hurts a mob only if an Ignition Ring in your main inventory can pay 32 EMC",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityFireProjectile.java",
-            "quote": "ItemPE.consumeFuel(player, found, 32L, true)"
-          },
-          {
-            "file": "moze_intel/projecte/utils/PlayerHelper.java",
-            "quote": "for (ItemStack s : player.getInventory().items) {"
-          }
-        ]
-      },
-      {
-        "line": "In a Dark Matter Pedestal, every 2 seconds, mobs within 4 blocks take 3 damage",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Ignition.java",
-            "quote": "living.hurt(fire, 3.0F);"
-          },
-          {
-            "file": "moze_intel/projecte/config/ServerConfig.java",
-            "quote": "defineInRange(\"ignition\", 40, -1, Integer.MAX_VALUE)"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "A pedestal runs this only on ticks it can pay for, from its stored EMC and power",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "@WrapOperation(method = \"tickServer\""
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether the mode key reaches this ring: its MODE_CHANGER capability registration isn't shown, only PEToggleItem.changeMode",
       "How a Dark Matter Pedestal turns on: the code that calls its setActive isn't shown"
@@ -3984,37 +3076,6 @@
         ]
       },
       {
-        "line": "Switches itself off when it runs short of EMC, even at full health",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/LifeStone.java",
-            "quote": "if (consumeFuel(player, stack, 128L, false)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/LifeStone.java",
-            "quote": "stack.set(PEDataComponentTypes.ACTIVE, false);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click an empty Dark Matter Pedestal with it to put it inside",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "pedestal.getInventory().setStackInSlot(0, stack.split(1));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click the pedestal with an empty hand to switch it on or off",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "pedestal.setActive(level, pos, !pedestal.getActive());"
-          }
-        ]
-      },
-      {
         "line": "Once on, it heals hurt players and feeds hungry ones within 4 blocks",
         "proof": [
           {
@@ -4030,36 +3091,9 @@
             "quote": "if (player.getFoodData().needsFood()) {"
           }
         ]
-      },
-      {
-        "line": "Its healing timer is shared with Soul Stone, and its feeding timer with Body Stone",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/PlayerHelper.java",
-            "quote": "return player.getHealth() < player.getMaxHealth() && checkCooldown(player, (Item)PEItems.SOUL_STONE.get(), ProjectEConfig.server.cooldown.player.heal);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/PlayerHelper.java",
-            "quote": "return player.getFoodData().needsFood() && checkCooldown(player, (Item)PEItems.BODY_STONE.get(), ProjectEConfig.server.cooldown.player.feed);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/LifeStone.java",
-            "quote": "if (PlayerHelper.checkHealCooldown(player)) {"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "In a pedestal, it skips ticks the pedestal can't pay for from its EMC and power",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether consumeFuel takes EMC every tick the stone is on, and from which items: ItemPE.consumeFuel isn't shown",
       "How the pedestal gets its EMC and power, and how much it holds: EmcBlockEntity and Pedestals aren't shown"
@@ -4169,87 +3203,6 @@
             "quote": "case PILLAR -> CREATION;"
           }
         ]
-      },
-      {
-        "line": "Shift with {key.projecte.charge} lowers charge, and with it the reach",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/api/capabilities/item/IItemCharge.java",
-            "quote": "if (player.isSecondaryUseActive()) {"
-          },
-          {
-            "file": "moze_intel/projecte/api/capabilities/item/IItemCharge.java",
-            "quote": "stack.set(PEDataComponents.CHARGE, currentCharge - 1);"
-          }
-        ]
-      },
-      {
-        "line": "Creation places against the face you click, or 2 blocks ahead when you click air",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "Vec3 targVec = PlayerHelper.getLookTarget(player, 2.0);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "BlockPos offsetPos = startingPos.relative(facing);"
-          }
-        ]
-      },
-      {
-        "line": "Extension adds blocks in front of blocks like the one you click, spreading sideways",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "if (mode == MercurialEye.MercurialEyeMode.EXTENSION) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "if (facing.getAxis() != e.getAxis()) {"
-          }
-        ]
-      },
-      {
-        "line": "Transmutation changes blocks like the clicked one open in front, spreading sideways",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "} else if (mode == MercurialEye.MercurialEyeMode.TRANSMUTATION) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "if (!offsetStatex.isFaceSturdy(level, offsetPosx, facing)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "hit = this.doBlockPlace(player, level, checkState, posx, newState, eye, startingBlockEmc, newBlockEmc, drops, context);"
-          }
-        ]
-      },
-      {
-        "line": "Classic modes act on a flat square; Pillar fills a 3-wide column away from the face",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "} else if (mode == MercurialEye.MercurialEyeMode.EXTENSION_CLASSIC) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "} else if (mode == MercurialEye.MercurialEyeMode.TRANSMUTATION_CLASSIC) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "} else if (mode == MercurialEye.MercurialEyeMode.PILLAR) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/MercurialEye.java",
-            "quote": "AABB bounds = this.getBounds(startingPos, facing, 1, 3 * charge + 2);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/WorldHelper.java",
-            "quote": "return depth == 0 ? box : box.expandTowards(depth * -direction.getStepX(), depth * -direction.getStepY(), depth * -direction.getStepZ());"
-          }
-        ]
       }
     ],
     "changes": [
@@ -4337,19 +3290,6 @@
         ]
       },
       {
-        "line": "A Ring of Arcana set to Ignition mode works the same way",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Arcana.java",
-            "quote": "if (this.getMode(ctx.getItemInHand()) == Arcana.ArcanaMode.IGNITION) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Arcana.java",
-            "quote": "InteractionResult result = WorldHelper.igniteBlock(ctx);"
-          }
-        ]
-      },
-      {
         "line": "Redstone power next to it, or a burning arrow that hits it, sets it off at once",
         "proof": [
           {
@@ -4363,23 +3303,6 @@
         ]
       },
       {
-        "line": "A dispenser holding it sets one off in front of it, using one up",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/ProjectETNT.java",
-            "quote": "ProjectETNT.this.createAndAddEntity(source.level(), blockpos, null);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/ProjectETNT.java",
-            "quote": "stack.shrink(1);"
-          },
-          {
-            "file": "moze_intel/projecte/PECore.java",
-            "quote": "DispenserBlock.registerBehavior(PEBlocks.NOVA_CATACLYSM, ((ProjectETNT)PEBlocks.NOVA_CATACLYSM.getBlock()).createDispenseItemBehavior());"
-          }
-        ]
-      },
-      {
         "line": "Once set off, it explodes 1 second later",
         "proof": [
           {
@@ -4389,19 +3312,6 @@
           {
             "file": "vanilla/net/minecraft/world/entity/item/PrimedTnt.java",
             "quote": "this.setFuse(80);"
-          }
-        ]
-      },
-      {
-        "line": "Caught in another blast, it explodes only 0.1 to 0.3 seconds later",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/ProjectETNT.java",
-            "quote": "tnt.setFuse((short)(level.random.nextInt(fuse / 4) + fuse / 8));"
-          },
-          {
-            "file": "moze_intel/projecte/utils/NovaExplosion.java",
-            "quote": "state.onExplosionHit(this.level, pos, this, (stack, position) -> allDrops.add(stack));"
           }
         ]
       }
@@ -4465,19 +3375,6 @@
         ]
       },
       {
-        "line": "A Ring of Arcana set to Ignition mode works the same way",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Arcana.java",
-            "quote": "if (this.getMode(ctx.getItemInHand()) == Arcana.ArcanaMode.IGNITION) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Arcana.java",
-            "quote": "InteractionResult result = WorldHelper.igniteBlock(ctx);"
-          }
-        ]
-      },
-      {
         "line": "Redstone power next to it, or a burning arrow that hits it, sets it off at once",
         "proof": [
           {
@@ -4491,23 +3388,6 @@
         ]
       },
       {
-        "line": "A dispenser holding it sets one off in front of it, using one up",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/ProjectETNT.java",
-            "quote": "ProjectETNT.this.createAndAddEntity(source.level(), blockpos, null);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/ProjectETNT.java",
-            "quote": "stack.shrink(1);"
-          },
-          {
-            "file": "moze_intel/projecte/PECore.java",
-            "quote": "DispenserBlock.registerBehavior(PEBlocks.NOVA_CATALYST, ((ProjectETNT)PEBlocks.NOVA_CATALYST.getBlock()).createDispenseItemBehavior());"
-          }
-        ]
-      },
-      {
         "line": "Once set off, it explodes 1 second later",
         "proof": [
           {
@@ -4517,19 +3397,6 @@
           {
             "file": "vanilla/net/minecraft/world/entity/item/PrimedTnt.java",
             "quote": "this.setFuse(80);"
-          }
-        ]
-      },
-      {
-        "line": "Caught in another blast, it explodes only 0.1 to 0.3 seconds later",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/ProjectETNT.java",
-            "quote": "tnt.setFuse((short)(level.random.nextInt(fuse / 4) + fuse / 8));"
-          },
-          {
-            "file": "moze_intel/projecte/utils/NovaExplosion.java",
-            "quote": "state.onExplosionHit(this.level, pos, this, (stack, position) -> allDrops.add(stack));"
           }
         ]
       }
@@ -4613,94 +3480,9 @@
             "quote": "stack.set(PEDataComponents.CHARGE, currentCharge + 1);"
           }
         ]
-      },
-      {
-        "line": "Panel is a flat slice on the face you click, and Line runs the way you're facing",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/PhilosophersStone.java",
-            "quote": "yield WorldHelper.horizontalPositionsAround(pos, charge);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/PhilosophersStone.java",
-            "quote": "yield WorldHelper.positionsAround(pos, charge, 0, 0);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/PhilosophersStone.java",
-            "quote": "switch (horizontalDirection.getAxis()) {"
-          }
-        ]
-      },
-      {
-        "line": "Sneak-click to target a water or lava source between you and the block",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/PhilosophersStone.java",
-            "quote": "isSneaking ? Fluid.SOURCE_ONLY : Fluid.NONE"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/PhilosophersStone.java",
-            "quote": "if (isSneaking && player != null) {"
-          }
-        ]
-      },
-      {
-        "line": "Press {key.projecte.extra_function} to open a 3x3 crafting grid you can use anywhere",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
-            "quote": "case EXTRA_FUNCTION:"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/PhilosophersStone.java",
-            "quote": "player.openMenu(new PhilosophersStone.ContainerProvider(stack));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/container/PhilosStoneContainer.java",
-            "quote": "public boolean stillValid(@NotNull Player player) {"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/inventory/CraftingMenu.java",
-            "quote": "new TransientCraftingContainer(this, 3, 3)"
-          }
-        ]
-      },
-      {
-        "line": "Press {key.projecte.fire_projectile} to shoot a randomizer that swaps the mob it hits",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
-            "quote": "case FIRE_PROJECTILE:"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/PhilosophersStone.java",
-            "quote": "EntityMobRandomizer ent = new EntityMobRandomizer(player, level);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityMobRandomizer.java",
-            "quote": "Mob randomized = EntityRandomizerHelper.getRandomEntity(level, ent);"
-          }
-        ]
       }
     ],
     "changes": [
-      {
-        "line": "Each changed block costs the EMC of what it becomes, plus a flat fee, from your items",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/item/WorldTransmutations.java",
-            "quote": "each changed block only pays for being made: the flat fee plus the result"
-          },
-          {
-            "file": "pack/java/projectfe/item/WorldTransmutations.java",
-            "quote": "totalEmc = saturatedAdd(totalEmc, IEMCProxy.INSTANCE.getValue(result.getBlock()));"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/PhilosophersStoneMixin.java",
-            "quote": "Cost cost = WorldTransmutations.cost(changes.values());"
-          }
-        ]
-      },
       {
         "line": "If your items can't cover the whole area, nothing changes",
         "proof": [
@@ -4748,15 +3530,6 @@
     ],
     "use": [
       {
-        "line": "Right-click it to open its screen",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Relay.java",
-            "quote": "player.openMenu(relay, pos);"
-          }
-        ]
-      },
-      {
         "line": "Put items with EMC in its input slots: ones that hold EMC drain into it",
         "proof": [
           {
@@ -4796,41 +3569,6 @@
           {
             "file": "pack/java/projectfe/mixin/projecte/RelayMK1BlockEntityMixin.java",
             "quote": "return emc > 0 && !PaidJobs.isPaid(relay, Cost.one(emc)) ? 0 : emc;"
-          }
-        ]
-      },
-      {
-        "line": "Put an item with EMC in the slot on the right to charge it from its store",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/RelayMK1Container.java",
-            "quote": "this.addSlot(new ValidatedSlot(output, 0, 127, 43, SlotPredicates.EMC_HOLDER));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/RelayMK1BlockEntity.java",
-            "quote": "long actualSent = emcHolder.insertEmc(chargeable, relay.getAvailableCharge(), IEmcStorage.EmcAction.EXECUTE);"
-          }
-        ]
-      },
-      {
-        "line": "Pipes or hoppers on its sides fill the input, ones above or below take out full items",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/RelayMK1BlockEntity.java",
-            "quote": "return side.getAxis().isVertical() ? relay.automationOutput : relay.automationInput;"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/RelayMK1BlockEntity.java",
-            "quote": "return emcHolder != null && emcHolder.getNeededEmc(stack) > 0L ? ItemStack.EMPTY : super.extractItem(slot, amount, simulate);"
-          }
-        ]
-      },
-      {
-        "line": "A comparator reads how full its EMC store is",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Relay.java",
-            "quote": "return relay == null ? 0 : MathUtils.scaleToRedstone(relay.getStoredEmc(), relay.getMaximumEmc());"
           }
         ]
       }
@@ -5004,56 +3742,9 @@
             "quote": "Dark and Red Matter Furnaces can burn EMC, from relays or a Klein Star in their fuel slot, instead of fuel"
           }
         ]
-      },
-      {
-        "line": "Anti-Matter Relay MK1, MK2 or MK3 can also feed it EMC to burn",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/furnace/MatterFurnaces.java",
-            "quote": "Dark and Red Matter Furnaces can burn EMC, from relays or a Klein Star in their fuel slot, instead of fuel"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/registries/PEBlockEntityTypes.java",
-            "quote": ".serverTicker(RelayMK1BlockEntity::tickServer)"
-          }
-        ]
-      },
-      {
-        "line": "A chest above feeds both the input and fuel slots, and a chest below takes the output",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMFurnaceBlockEntity.java",
-            "quote": "IItemHandler targetInv = (IItemHandler)(SlotPredicates.FURNACE_FUEL.test(extractTest) ? this.fuelInv : this.inputInventory);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMFurnaceBlockEntity.java",
-            "quote": "this.pushTarget = BlockCapabilityCache.create(ItemHandler.BLOCK, serverLevel, this.worldPosition.below(), Direction.UP);"
-          }
-        ]
       }
     ],
     "changes": [
-      {
-        "line": "Ores and raw ores always give three times as many, instead of ProjectE's chance to double",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterFurnaceYieldMixin.java",
-            "quote": "private float uct$noDoubling(float original) {"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterFurnaceYieldMixin.java",
-            "quote": "a guaranteed multiplier on ores and raw ores, in place of ProjectE's chance to double"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/MatterFurnaceYieldMixin.java",
-            "quote": "EnumMatterType type = (Object) this instanceof RMFurnaceBlockEntity ? EnumMatterType.RED_MATTER : EnumMatterType.DARK_MATTER;"
-          },
-          {
-            "file": "pack/java/cubetweaks/MatterFurnaceYields.java",
-            "quote": "private static final double RED_MATTER_DEFAULT = 3;"
-          }
-        ]
-      },
       {
         "line": "Burning EMC needs FE piped in by a cable, pipe or conduit. Without it, only fuel burns",
         "proof": [
@@ -5134,23 +3825,6 @@
         ]
       },
       {
-        "line": "With charge, each hit also does 1 plus the charge in damage that armor doesn't block",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEKatar.java",
-            "quote": "ToolHelper.attackWithCharge(stack, damaged, damager, 1.0F);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "dmg = PEDamageTypes.BYPASS_ARMOR_PLAYER_ATTACK.source(player);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "totalDmg = baseDmg + charge;"
-          }
-        ]
-      },
-      {
         "line": "{key.projecte.extra_function} on a full attack bar hits nearby monsters for 1000 damage",
         "proof": [
           {
@@ -5185,74 +3859,6 @@
           {
             "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
             "quote": "PECapabilities.MODE_CHANGER_ITEM_CAPABILITY, IModeChanger::changeMode"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a block to strip, till, scrape or wax off; with charge, nearby blocks too",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEKatar.java",
-            "quote": "ToolHelper.stripLogsAOE(context, blockState, 0L),"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEKatar.java",
-            "quote": "(ctx, state) -> ToolHelper.tillAOE(ctx, state, 0L),"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "for (BlockPos newPos : toolAOEData.getTargetPositions(pos, side, charge)) {"
-          }
-        ]
-      },
-      {
-        "line": "With charge, right-click leaves or a stripped log to break every log or leaf near you",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEKatar.java",
-            "quote": "ToolHelper.clearTagAOE(ctx.getLevel(), ctx.getPlayer(), ctx.getHand(), ctx.getItemInHand(), 0L, BlockTags.LOGS)"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "for (BlockPos pos : WorldHelper.getPositionsInBox(player.getBoundingBox().inflate(horizontalRadius, verticalRadius, horizontalRadius))) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-click the air to shear nearby mobs; charge widens the reach",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEKatar.java",
-            "quote": "return ItemHelper.actionResultFromType(ToolHelper.shearEntityAOE(player, hand, 0L), player.getItemInHand(hand));"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "int offset = (int)Math.pow(2.0, 2 + getCharge(stack));"
-          }
-        ]
-      },
-      {
-        "line": "A dispenser facing a shearable mob or a full beehive shears it",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/PECore.java",
-            "quote": "registerDispenseBehavior(new ShearsDispenseItemBehavior(), PEItems.DARK_MATTER_SHEARS, PEItems.RED_MATTER_SHEARS, PEItems.RED_MATTER_KATAR);"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "|| tryShearLivingEntity(serverlevel, blockpos, item)"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "if (livingentity instanceof IShearable shearable && shearable.isShearable(null, stack, level, pos)) {"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "int i = blockstate.getValue(BeehiveBlock.HONEY_LEVEL);"
-          },
-          {
-            "file": "vanilla/net/minecraft/core/dispenser/ShearsDispenseItemBehavior.java",
-            "quote": "if (i >= 5) {"
           }
         ]
       }
@@ -5333,23 +3939,6 @@
         ]
       },
       {
-        "line": "With charge, each hit also does 1 plus the charge in damage that armor doesn't block",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/tools/PEMorningStar.java",
-            "quote": "ToolHelper.attackWithCharge(stack, damaged, damager, 1.0F);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "dmg = PEDamageTypes.BYPASS_ARMOR_PLAYER_ATTACK.source(player);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "totalDmg = baseDmg + charge;"
-          }
-        ]
-      },
-      {
         "line": "{key.projecte.mode} cycles the mining shape: single, tall, wide, then long",
         "proof": [
           {
@@ -5363,36 +3952,6 @@
           {
             "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
             "quote": "PECapabilities.MODE_CHANGER_ITEM_CAPABILITY, IModeChanger::changeMode"
-          }
-        ]
-      },
-      {
-        "line": "Tall also mines above and below, wide the blocks beside, long two blocks deeper",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "case TALLSHOT -> BlockPos.betweenClosed(pos.below(), pos.above());"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "case WIDESHOT -> {"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "case LONGSHOT -> BlockPos.betweenClosed(pos, pos.relative(sideHit.getOpposite(), 2));"
-          }
-        ]
-      },
-      {
-        "line": "With charge, right-click a block to mine nearby blocks it can harvest",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "AABB box = affectDepth ? WorldHelper.getBroadDeepBox(pos, sideHit, charge) : WorldHelper.getFlatYBox(pos, charge);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "if (!state.isAir() && state.getDestroySpeed(level, newPos) != -1.0F && stack.isCorrectToolForDrops(state)) {"
           }
         ]
       },
@@ -5504,27 +4063,6 @@
         ]
       },
       {
-        "line": "Each charge adds damage to every hit; charged hits also add 1 + charge that ignores armor",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "totalDmg = baseDmg + charge;"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "dmg = PEDamageTypes.BYPASS_ARMOR_PLAYER_ATTACK.source(player);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "damaged.hurt(dmg, totalDmg);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/ToolHelper.java",
-            "quote": "event.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(CHARGE_MODIFIER_ID, charge, Operation.ADD_VALUE)"
-          }
-        ]
-      },
-      {
         "line": "Press {key.projecte.extra_function} at full attack cooldown to sweep nearby hostile mobs",
         "proof": [
           {
@@ -5631,23 +4169,6 @@
         ]
       },
       {
-        "line": "It heals you only when hurt, and switches itself off when it runs short of EMC",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SoulStone.java",
-            "quote": "if (consumeFuel(player, stack, 64L, false)) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SoulStone.java",
-            "quote": "stack.set(PEDataComponentTypes.ACTIVE, false);"
-          },
-          {
-            "file": "moze_intel/projecte/utils/PlayerHelper.java",
-            "quote": "return player.getHealth() < player.getMaxHealth() && checkCooldown(player, (Item)PEItems.SOUL_STONE.get(), ProjectEConfig.server.cooldown.player.heal);"
-          }
-        ]
-      },
-      {
         "line": "Right-click an empty Dark Matter Pedestal with it to put it inside",
         "proof": [
           {
@@ -5666,19 +4187,6 @@
         ]
       },
       {
-        "line": "Once on, it heals hurt players within 4 blocks",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SoulStone.java",
-            "quote": "ent -> !ent.isSpectator() && ent.getHealth() < ent.getMaxHealth()"
-          }
-        ]
-      },
-      {
         "line": "Its healing timer is shared with Life Stone",
         "proof": [
           {
@@ -5692,17 +4200,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "In a pedestal, it skips ticks the pedestal can't pay for from its EMC and power",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether consumeFuel takes EMC every tick the stone is on, and from which items: ItemPE.consumeFuel isn't shown",
       "How the pedestal gets its EMC and power, and how much it holds: EmcBlockEntity and Pedestals aren't shown"
@@ -5739,40 +4237,6 @@
     ],
     "use": [
       {
-        "line": "Keep it in the hotbar, offhand or a Curios slot for flight and the shield to run",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
-            "quote": "return slot < Inventory.getSelectionSize() || slot == 40;"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SWRG.java",
-            "quote": "if (hotBarOrOffHand(slot) && entity instanceof Player player) {"
-          },
-          {
-            "file": "moze_intel/projecte/integration/curios/CurioItemCapability.java",
-            "quote": "this.getStack().inventoryTick(context.entity().level(), context.entity(), 40, false);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click in the air to turn the shield on or off, even while flying",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SWRG.java",
-            "quote": "this.changeMode(player, stack, oldMode, oldMode.next());"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SWRG.java",
-            "quote": "case OFF -> SHIELD;"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SWRG.java",
-            "quote": "case SHIELDED_FLIGHT -> FLIGHT;"
-          }
-        ]
-      },
-      {
         "line": "Double-tap jump to fly, until its EMC and your fuel run out",
         "proof": [
           {
@@ -5803,19 +4267,19 @@
         ]
       },
       {
-        "line": "A bolt that hits a block calls lightning there, and one that hits a mob throws it up",
+        "line": "Keep it in the hotbar, offhand or a Curios slot for flight and the shield to run",
         "proof": [
           {
-            "file": "moze_intel/projecte/gameObjs/entity/EntitySWRGProjectile.java",
-            "quote": "lightning.moveTo(pos.getCenter());"
+            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
+            "quote": "return slot < Inventory.getSelectionSize() || slot == 40;"
           },
           {
-            "file": "moze_intel/projecte/gameObjs/entity/EntitySWRGProjectile.java",
-            "quote": "e.knockback(5.0, -this.getDeltaMovement().x() * 0.25, -this.getDeltaMovement().z() * 0.25);"
+            "file": "moze_intel/projecte/gameObjs/items/rings/SWRG.java",
+            "quote": "if (hotBarOrOffHand(slot) && entity instanceof Player player) {"
           },
           {
-            "file": "moze_intel/projecte/gameObjs/entity/EntitySWRGProjectile.java",
-            "quote": "e.setDeltaMovement(e.getDeltaMovement().multiply(1.0, 3.0, 1.0));"
+            "file": "moze_intel/projecte/integration/curios/CurioItemCapability.java",
+            "quote": "this.getStack().inventoryTick(context.entity().level(), context.entity(), 40, false);"
           }
         ]
       },
@@ -5835,70 +4299,9 @@
             "quote": "if (!found.isEmpty() && ItemPE.consumeFuel(player, found, 768L, true)) {"
           }
         ]
-      },
-      {
-        "line": "Put it in a Dark Matter Pedestal, then right-click it with an empty hand",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "} else if (!stack.isEmpty() && item.isEmpty()) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "if (stack.isEmpty() && !item.isEmpty()) {"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "pedestal.setActive(level, pos, !pedestal.getActive());"
-          }
-        ]
-      },
-      {
-        "line": "Once on, it strikes each mob within 4 blocks about every 3.5 seconds",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/SWRG.java",
-            "quote": "Mob.class, pedestal.getEffectBounds(), ent -> !ent.isSpectator()"
-          },
-          {
-            "file": "moze_intel/projecte/config/ServerConfig.java",
-            "quote": "defineInRange(\"swrg\", 70, -1, Integer.MAX_VALUE)"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Flying costs far more EMC than in the original mod",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/EmcCosts.java",
-            "quote": "private static final double SWRG_FLIGHT_DEFAULT = 5;"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/SWRGMixin.java",
-            "quote": "@ModifyConstant(method = \"tick\", constant = @Constant(floatValue = 0.32F, ordinal = 1))"
-          }
-        ]
-      },
-      {
-        "line": "In a Dark Matter Pedestal, strikes pause while it can't pay EMC and power",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "its item only works on ticks the pedestal can pay for, in EMC from its store and power from its"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "if (blockEntity instanceof DMPedestalBlockEntity pedestal && blockEntity instanceof FueledPedestal fueled && !Pedestals.pay(pedestal, fueled, stack)) {"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether double-tap jump starts flight: that is Minecraft's own creative flight toggle, and no code above shows the double-tap.",
       "How much EMC and power a Dark Matter Pedestal spends per strike: Pedestals.pay and Pedestals.pendingJob aren't shown."
@@ -5938,19 +4341,6 @@
         ]
       },
       {
-        "line": "Put an item in the bottom-right slot to turn it into EMC",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/TransmutationContainer.java",
-            "quote": "this.addSlot(new SlotConsume(this.transmutationInventory, 9, 107, 97));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/container/slots/transmutation/SlotConsume.java",
-            "quote": "this.inv.addEmc(BigInteger.valueOf(IEMCProxy.INSTANCE.getSellValue(stack)).multiply(BigInteger.valueOf(stack.getCount())));"
-          }
-        ]
-      },
-      {
         "line": "Put a Klein Star in an input slot to charge it with your EMC",
         "proof": [
           {
@@ -5984,53 +4374,9 @@
             "quote": "this.inv.removeEmc(bigEmcValue);"
           }
         ]
-      },
-      {
-        "line": "Put an item in the bottom-left slot to unlearn it; it returns when you close the menu",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/TransmutationContainer.java",
-            "quote": "this.addSlot(this.unlearn = new SlotUnlearn(this.transmutationInventory, 10, 89, 97));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/container/slots/transmutation/SlotUnlearn.java",
-            "quote": "this.inv.handleUnlearn(stack.copy());"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/container/TransmutationContainer.java",
-            "quote": "player.getInventory().placeItemBackInInventory(this.unlearn.getItem());"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Each time you open it, its power comes from the block it's placed against",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationStoneMixin.java",
-            "quote": "PoweredMenus.poweredByTable(player, level, pos, state.getValue(DirectionalBlock.FACING));"
-          }
-        ]
-      },
-      {
-        "line": "Shift-clicks pay from the table's power: outputs stay put, sales leave leftover items",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationContainerMixin.java",
-            "quote": "if (TableTakes.payForEmc(inventory, emc, itemEmc)) {"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationContainerMixin.java",
-            "quote": "return unpaid.get() ? stack : original.call(handler, stack, simulate);"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationContainerMixin.java",
-            "quote": "original.call(slot, TableSales.leftAfterSelling(stack, count));"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Powers.of, Costs and PowerUse.TABLES aren't shown, so how much power a table's block gives, and at what rate, is unknown"
     ]
@@ -6061,19 +4407,6 @@
         ]
       },
       {
-        "line": "Put an item in the bottom-right slot to turn it into EMC",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/TransmutationContainer.java",
-            "quote": "this.addSlot(new SlotConsume(this.transmutationInventory, 9, 107, 97));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/container/slots/transmutation/SlotConsume.java",
-            "quote": "this.inv.addEmc(BigInteger.valueOf(IEMCProxy.INSTANCE.getSellValue(stack)).multiply(BigInteger.valueOf(stack.getCount())));"
-          }
-        ]
-      },
-      {
         "line": "Put a Klein Star in an input slot to charge it with your EMC",
         "proof": [
           {
@@ -6107,66 +4440,9 @@
             "quote": "this.inv.removeEmc(bigEmcValue);"
           }
         ]
-      },
-      {
-        "line": "Put an item in the bottom-left slot to unlearn it; it returns when you close the menu",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/TransmutationContainer.java",
-            "quote": "this.addSlot(this.unlearn = new SlotUnlearn(this.transmutationInventory, 10, 89, 97));"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/container/slots/transmutation/SlotUnlearn.java",
-            "quote": "this.inv.handleUnlearn(stack.copy());"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/container/TransmutationContainer.java",
-            "quote": "player.getInventory().placeItemBackInInventory(this.unlearn.getItem());"
-          }
-        ]
-      },
-      {
-        "line": "The menu closes if the tablet leaves the hand you opened it from",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/container/PEHandContainer.java",
-            "quote": "return this.hand == null || !this.stack.isEmpty() && player.getItemInHand(this.hand).is(this.stack.getItem());"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Shift-clicking an output pays from the menu's power, and stays put if it can't",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationContainerMixin.java",
-            "quote": "if (TableTakes.payForEmc(inventory, emc, itemEmc)) {"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationContainerMixin.java",
-            "quote": "return unpaid.get() ? stack : original.call(handler, stack, simulate);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/TransmutationTablet.java",
-            "quote": "return new TransmutationContainer(windowId, playerInventory, this.hand, playerInventory.selected);"
-          }
-        ]
-      },
-      {
-        "line": "Shift-clicking to sell can leave some items behind if the menu's power is short",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationContainerMixin.java",
-            "quote": "// the client never sells, so it predicts from the synced power"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/TransmutationContainerMixin.java",
-            "quote": "original.call(slot, TableSales.leftAfterSelling(stack, count));"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Nothing sets a power source for the tablet's menu, and PoweredInventory's default isn't shown, so how much it can spend is unknown",
       "TableTakes and TableSales aren't shown, so the exact limits on shift-click payments and sales are unknown"
@@ -6186,17 +4462,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Reaches 64 blocks, or 32 blocks ahead if you look at open air",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/VoidRing.java",
-            "quote": "c = BlockPos.containing(PlayerHelper.getLookTarget(player, 32.0));"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Hold it and press {key.projecte.extra_function} to teleport, once every half second",
@@ -6216,54 +4482,11 @@
         ]
       },
       {
-        "line": "You land on the block's low corner, not on top of it",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/VoidRing.java",
-            "quote": "c = lookingAt.getBlockPos();"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/VoidRing.java",
-            "quote": "player.teleportTo(event.getTargetX(), event.getTargetY(), event.getTargetZ());"
-          }
-        ]
-      },
-      {
         "line": "While on, it pulls items within 7 blocks to you, if at least some of them fit",
         "proof": [
           {
             "file": "BlackHoleBand.java",
             "quote": "if (ItemHelper.simulateFit(player.getInventory().items, item.getItem()) < item.getItem().getCount()) {"
-          }
-        ]
-      },
-      {
-        "line": "In an Alchemical Chest, while on, it pulls items within 5 blocks into the chest",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "AABB aabb = new AABB(pos).inflate(5.0);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "IItemHandler handler = WorldHelper.getCapability(level, ItemHandler.BLOCK, pos, null);"
-          }
-        ]
-      },
-      {
-        "line": "In a Dark Matter Pedestal, it pulls items within 4 blocks into a container beside it",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "level.getEntitiesOfClass(ItemEntity.class, pedestal.getEffectBounds(), ent -> !ent.isSpectator() && ent.isAlive())"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/BlackHoleBand.java",
-            "quote": "inv = WorldHelper.getCapability(level, ItemHandler.BLOCK, pos.relative(dir), dir);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
           }
         ]
       },
@@ -6275,36 +4498,51 @@
             "quote": "this.condense(stack, new PlayerMainInvWrapper(player.getInventory()));"
           }
         ]
-      }
-    ],
-    "changes": [
+      },
       {
-        "line": "Each item it absorbs or condenses costs power: your items, or the block under a chest",
+        "line": "Sneak and right-click the air to turn it on or off",
         "proof": [
           {
-            "file": "pack/java/projectfe/mixin/projecte/GemEternalDensityMixin.java",
-            "quote": "each item it absorbs into EMC and each item it condenses into costs power"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.1\": \"Condenses items on the go\""
           },
           {
-            "file": "pack/java/projectfe/mixin/projecte/GemEternalDensityMixin.java",
-            "quote": "PowerSource.placedOn(level, pos, Direction.UP)"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.3\": \"Press %1$s to change target\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.4\": \"Interact (%1$s) to set up blacklist/whitelist\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.5\": \"Hold %1$s and interact (%2$s) with the air to toggle\""
           }
         ]
       },
       {
-        "line": "A pedestal runs this only on ticks it can pay for, from its stored EMC and power",
+        "line": "Right-click the air to choose which items it takes",
         "proof": [
           {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.1\": \"Condenses items on the go\""
           },
           {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "@WrapOperation(method = \"tickServer\""
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.3\": \"Press %1$s to change target\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.4\": \"Interact (%1$s) to set up blacklist/whitelist\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.gem_density.5\": \"Hold %1$s and interact (%2$s) with the air to toggle\""
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "How it turns on or off: GemEternalDensity's use and mode code aren't shown",
       "Which items it absorbs and makes: GemEternalDensity.condense and the GemMode values aren't shown"
@@ -6365,19 +4603,6 @@
         ]
       },
       {
-        "line": "A shot places lava where it lands, or sets a mob on fire for 5 seconds",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityLavaProjectile.java",
-            "quote": "WorldHelper.placeFluid(player, this.level(), result.getBlockPos(), result.getDirection(), Fluids.LAVA, false);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/entity/EntityLavaProjectile.java",
-            "quote": "ent.igniteForSeconds(5.0F);"
-          }
-        ]
-      },
-      {
         "line": "A shot that lands needs the amulet in your hotbar or inventory, not the offhand",
         "proof": [
           {
@@ -6387,23 +4612,6 @@
           {
             "file": "moze_intel/projecte/utils/PlayerHelper.java",
             "quote": "for (ItemStack s : player.getInventory().items) {"
-          }
-        ]
-      },
-      {
-        "line": "Its EMC comes from the amulet, then your fuel and Klein Stars; with none, nothing happens",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
-            "quote": "long current = getEmc(stack);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
-            "quote": "long consume = EMCHelper.consumePlayerFuel(player, amount - current);"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/ItemPE.java",
-            "quote": "if (consume == -1L) {"
           }
         ]
       },
@@ -6421,38 +4629,28 @@
         ]
       },
       {
-        "line": "Put it in a Dark Matter Pedestal, then empty-hand click it to stop rain and thunder",
+        "line": "Right-click cauldrons to fill them",
         "proof": [
           {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "pedestal.getInventory().setStackInSlot(0, stack.split(1));"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.volcanite.1\": \"Press %1$s to fire a lava projectile\""
           },
           {
-            "file": "moze_intel/projecte/gameObjs/blocks/Pedestal.java",
-            "quote": "if (stack.isEmpty() && !item.isEmpty()) {"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.volcanite.2\": \"Acts as infinitely full lava bucket\""
           },
           {
-            "file": "moze_intel/projecte/gameObjs/items/VolcaniteAmulet.java",
-            "quote": "worldInfo.setRaining(false);"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.volcanite.3\": \"Interact with tanks and cauldrons to fill them\""
           },
           {
-            "file": "moze_intel/projecte/gameObjs/items/VolcaniteAmulet.java",
-            "quote": "worldInfo.setThundering(false);"
+            "file": "en_us.json",
+            "quote": "\"tooltip.projecte.volcanite.4\": \"All operations cost 32 EMC!\""
           }
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "The pedestal skips it on any tick it can't pay for in EMC and FE",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "if (blockEntity instanceof DMPedestalBlockEntity pedestal && blockEntity instanceof FueledPedestal fueled && !Pedestals.pay(pedestal, fueled, stack)) {"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether it protects against fire: VolcaniteAmulet implements IFireProtector, but the class that checks it is not shown",
       "How the pedestal gets its EMC and FE, and what a tick costs: Pedestals.pay and EmcBlockEntity are not shown"
@@ -6484,15 +4682,6 @@
       }
     ],
     "use": [
-      {
-        "line": "Right-click it to open its storage",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/AlchemicalBag.java",
-            "quote": "player.openMenu(new AlchemicalBag.ContainerProvider(player.getItemInHand(hand), hand), buf -> {"
-          }
-        ]
-      },
       {
         "line": "Items with a bag effect only work while a white bag is in your inventory",
         "proof": [
@@ -6541,48 +4730,8 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Right-click freezes 3 blocks out, plus 1 block for each charge",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Zero.java",
-            "quote": "int offset = 3 + this.getCharge(stack);"
-          },
-          {
-            "file": "moze_intel/projecte/api/capabilities/item/IItemCharge.java",
-            "quote": "return Mth.clamp((Integer)stack.getOrDefault(PEDataComponents.CHARGE, 0), 0, this.getNumCharges(stack));"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
-      {
-        "line": "Hold it and press {key.projecte.mode} to turn it on or off",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
-            "quote": "PECapabilities.MODE_CHANGER_ITEM_CAPABILITY, IModeChanger::changeMode"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/PEToggleItem.java",
-            "quote": "stack.set(PEDataComponentTypes.ACTIVE, !isActive);"
-          }
-        ]
-      },
-      {
-        "line": "Keep it in your hotbar or offhand to freeze within 3 blocks. It costs no EMC",
-        "proof": [
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Zero.java",
-            "quote": "hotBarOrOffHand(slot) && (Boolean)stack.getOrDefault(PEDataComponentTypes.ACTIVE, false)"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/items/rings/Zero.java",
-            "quote": "WorldHelper.freezeInBoundingBox(level, player.getBoundingBox().inflate(3.0), player, true);"
-          }
-        ]
-      },
       {
         "line": "Right-click freezes the area at once. Always-on freezing is slow and random",
         "proof": [
@@ -6593,6 +4742,19 @@
           {
             "file": "moze_intel/projecte/gameObjs/items/rings/Zero.java",
             "quote": "WorldHelper.freezeInBoundingBox(level, player.getBoundingBox().inflate(offset), player, false);"
+          }
+        ]
+      },
+      {
+        "line": "Hold it and press {key.projecte.mode} to turn it on or off",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/network/packets/to_server/KeyPressPKT.java",
+            "quote": "PECapabilities.MODE_CHANGER_ITEM_CAPABILITY, IModeChanger::changeMode"
+          },
+          {
+            "file": "moze_intel/projecte/gameObjs/items/rings/PEToggleItem.java",
+            "quote": "stack.set(PEDataComponentTypes.ACTIVE, !isActive);"
           }
         ]
       },
@@ -6614,42 +4776,20 @@
         ]
       },
       {
-        "line": "In a Dark Matter Pedestal, every 2 seconds it freezes within 4 blocks and puts out fire",
+        "line": "Keep it in your hotbar or offhand to freeze within 3 blocks. It costs no EMC",
         "proof": [
           {
             "file": "moze_intel/projecte/gameObjs/items/rings/Zero.java",
-            "quote": "WorldHelper.freezeInBoundingBox(level, aabb, null, false);"
+            "quote": "hotBarOrOffHand(slot) && (Boolean)stack.getOrDefault(PEDataComponentTypes.ACTIVE, false)"
           },
           {
             "file": "moze_intel/projecte/gameObjs/items/rings/Zero.java",
-            "quote": "ent.clearFire();"
-          },
-          {
-            "file": "moze_intel/projecte/config/ServerConfig.java",
-            "quote": "defineInRange(\"zero\", 40, -1, Integer.MAX_VALUE)"
-          },
-          {
-            "file": "moze_intel/projecte/gameObjs/block_entities/DMPedestalBlockEntity.java",
-            "quote": "return new AABB(this.worldPosition).inflate(4.0);"
+            "quote": "WorldHelper.freezeInBoundingBox(level, player.getBoundingBox().inflate(3.0), player, true);"
           }
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "A pedestal runs this only on ticks it can pay for, from its stored EMC and power",
-        "proof": [
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "!Pedestals.pay(pedestal, fueled, stack)"
-          },
-          {
-            "file": "pack/java/projectfe/mixin/projecte/DMPedestalBlockEntityMixin.java",
-            "quote": "@WrapOperation(method = \"tickServer\""
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": []
   }
 }

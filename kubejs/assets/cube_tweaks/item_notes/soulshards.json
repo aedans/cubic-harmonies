@@ -14,21 +14,11 @@
         "soulshards:soul_cage"
       ],
       "purpose": "Spawns the mob its Soul Shard is bound to, paying FE for each one",
-      "numbers": [
-        "Waves of 2 to 6 mobs, 2 to 10 seconds apart, set by the shard's tier"
-      ],
       "use": [
         "Right-click an empty Soul Cage with a bound Soul Shard to put the shard in",
         "Feed it FE from any side, up to two waves' worth; it never gives FE back",
         "Under 16 souls, the cage spawns nothing",
-        "Tiers 1 and 2 need a player within 16 blocks of the cage",
-        "Tiers 1 to 3 spawn mobs only in light of 8 or less at the cage",
-        "At 256 souls, a redstone signal stops the cage spawning",
-        "Stops spawning once 32 of its cage-born mobs are within 16 blocks each way"
-      ],
-      "changes": [
-        "A wave waits until the cage holds FE for the whole wave",
-        "Outside its mob's home dimension, a cage runs at half speed"
+        "Tiers 1 to 3 spawn mobs only in light of 8 or less at the cage"
       ]
     },
     {
@@ -36,17 +26,11 @@
         "soulshards:soul_shard"
       ],
       "purpose": "Collects souls from the mob it's bound to, which a Soul Cage can spawn",
-      "numbers": [
-        "1 soul per kill, plus 1 per Soul Stealer level in your main hand"
-      ],
       "use": [
-        "Keep it in your offhand, or in the hotbar when your offhand holds no shard",
         "A blank shard binds to the next mob you kill, and only that mob adds souls",
-        "Mobs a Soul Cage spawned, bosses and fake-player kills give no souls",
-        "Right-click a spawner of the bound mob to take 48 souls, which destroys the spawner",
+        "Keep it in your offhand, or in the hotbar when your offhand holds no shard",
         "Right-click an empty Soul Cage with a bound Soul Shard to put the shard in",
-        "Two shards bound to the same mob combine in an anvil, adding their souls",
-        "Tiers 1 to 5 start at 16, 48, 96, 160 and 256 souls"
+        "Right-click a spawner of the bound mob to take 48 souls, which destroys the spawner"
       ]
     },
     {

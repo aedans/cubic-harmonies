@@ -13,17 +13,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "One passenger at a time",
-        "proof": [
-          {
-            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/vehicle/ChestBoat.java",
-            "quote": "protected int getMaxPassengers() {"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Hold it and right-click water or land to set it down in clear space",
@@ -61,19 +51,6 @@
           {
             "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
             "quote": "(Integer)stack.getOrDefault(net.p3pp3rf1y.sophisticatedstorage.init.ModDataComponents.TANK_HEIGHT, 1) == 1;"
-          }
-        ]
-      },
-      {
-        "line": "Breaking it spills its items unless the storage is packed or a shulker box",
-        "proof": [
-          {
-            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageBoat.java",
-            "quote": "this.getStorageHolder().onDestroy();"
-          },
-          {
-            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
-            "quote": "if (!this.isLinkedStorage() && !this.isShulkerBox() && !(storageItem.getItem() instanceof TankBlockItem) && !this.isPacked(storageItem)) {"
           }
         ]
       }
@@ -129,19 +106,6 @@
           {
             "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
             "quote": "(Integer)stack.getOrDefault(net.p3pp3rf1y.sophisticatedstorage.init.ModDataComponents.TANK_HEIGHT, 1) == 1;"
-          }
-        ]
-      },
-      {
-        "line": "Breaking it spills its items unless the storage is packed or a shulker box",
-        "proof": [
-          {
-            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageMinecart.java",
-            "quote": "this.getStorageHolder().onDestroy();"
-          },
-          {
-            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
-            "quote": "if (!this.isLinkedStorage() && !this.isShulkerBox() && !(storageItem.getItem() instanceof TankBlockItem) && !this.isPacked(storageItem)) {"
           }
         ]
       }

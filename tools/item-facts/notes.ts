@@ -11,6 +11,8 @@ type Note = { items: string[]; purpose: string; numbers?: string[]; use?: string
 
 const HERE = import.meta.dirname
 const WRITTEN = join(HERE, 'written')
+// Items that differ from a written one only in what they're made of, like Railcraft's reinforced tracks.
+const KIN = join(HERE, 'kin')
 const NOTES = join(HERE, '../../kubejs/assets/cube_tweaks/item_notes')
 // Older versions of a mod's results, like railcraft-unfixed, have a dash.
 const MOD = /^[a-z0-9_]+$/
@@ -26,12 +28,18 @@ const readWritten = (path: string): Written => new Map([...fields(parse(path))].
 
 const linesOf = (lines: Line[]): string[] | undefined => lines.length ? lines.map(({ line }) => line) : undefined
 
-const noteOf = (mod: string, [id, { purpose, numbers, use, changes }]: [string, Tooltip]): Note =>
-  ({ items: [`${mod}:${id}`], purpose: purpose.line, numbers: linesOf(numbers), use: linesOf(use), changes: linesOf(changes) })
+const kinOf = (mod: string): Map<string, string[]> => {
+  const path = join(KIN, `${mod}.json`)
+  return new Map([...fields(existsSync(path) ? parse(path) : undefined)].map(([id, others]) => [id, texts(others) ?? []]))
+}
+
+const noteOf = (mod: string, kin: Map<string, string[]>, [id, { purpose, numbers, use, changes }]: [string, Tooltip]): Note =>
+  ({ items: [id, ...kin.get(id) ?? []].map(item => `${mod}:${item}`), purpose: purpose.line, numbers: linesOf(numbers), use: linesOf(use), changes: linesOf(changes) })
 
 // Items that say the same share a note.
 export const notesOf = (mod: string, written: Written): Note[] => {
-  const alike = Map.groupBy([...written].map(entry => noteOf(mod, entry)), ({ items, ...rest }) => JSON.stringify(rest))
+  const kin = kinOf(mod)
+  const alike = Map.groupBy([...written].map(entry => noteOf(mod, kin, entry)), ({ items, ...rest }) => JSON.stringify(rest))
   return [...alike.values()].flatMap(([first, ...others]) => first ? [{ ...first, items: [first, ...others].flatMap(({ items }) => items) }] : [])
 }
 

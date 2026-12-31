@@ -67,19 +67,6 @@
             "quote": "this.openSettings(player);"
           }
         ]
-      },
-      {
-        "line": "A bound custom key works from your inventory unless its binding needs the wand held",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/LeftClickableTool.java",
-            "quote": "(!k.requireEquipped() || isEquipped)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
-            "quote": "LeftClickableTool.getCustomBindingListFor(itemStack, key, isMouse, player)"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -142,24 +129,6 @@
         ]
       },
       {
-        "line": "Charges a powered tool in that slot from its FE",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockBreakerT2BE.java",
-            "quote": "this.chargeItemStack(this.getMachineHandler().getStackInSlot(0));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click it to open its screen",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "this.openMenu(player, blockPos);"
-          }
-        ]
-      },
-      {
         "line": "Its redstone mode decides when it starts breaking",
         "proof": [
           {
@@ -167,48 +136,9 @@
             "quote": "if (this.isActiveRedstone() && this.canRun() && this.blockBreakingTracker.isEmpty()) {"
           }
         ]
-      },
-      {
-        "line": "Put a block's item in its filter to skip that block",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockBreakerT2BE.java",
-            "quote": "return this.isStackValidFilter(blockItemStack);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/FilterableBE.java",
-            "quote": "this.getFilterData().filterCache.put(key, !this.getFilterData().allowlist);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockBreakerT2BE.java",
-            "quote": "public FilterData filterData = new FilterData(false, false, 0);"
-          }
-        ]
-      },
-      {
-        "line": "With allowlist on, only blocks matching its filter are broken",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/FilterableBE.java",
-            "quote": "this.getFilterData().filterCache.put(key, this.getFilterData().allowlist);"
-          }
-        ]
       }
     ],
     "changes": [
-      {
-        "line": "Charges FE for each tick it mines, so a faster tool or Efficiency saves FE",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/BlockBreakerT1BEMixin.java",
-            "quote": "breaker.extractEnergy(Reach.cost(MachineCosts.breakerTick(), (BlockEntity) (Object) this, blockPos), false);"
-          },
-          {
-            "file": "pack/kubejs/client_scripts/enchanting_info.js",
-            "quote": "Pays by how long a block takes, so a faster tool or Efficiency saves FE."
-          }
-        ]
-      },
       {
         "line": "Farther blocks cost more FE, and it pauses until it holds enough for its farthest reach",
         "proof": [
@@ -308,65 +238,6 @@
         ]
       },
       {
-        "line": "Set its area to choose the spots; by default that's the one block in front",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockPlacerT2BE.java",
-            "quote": "public AreaAffectingData areaAffectingData = new AreaAffectingData((Direction)this.getBlockState().getValue(BlockStateProperties.FACING));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/util/interfacehelpers/AreaAffectingData.java",
-            "quote": "public double xRadius = 0.0;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/util/interfacehelpers/AreaAffectingData.java",
-            "quote": "this.xOffset = facing.getNormal().getX();"
-          }
-        ]
-      },
-      {
-        "line": "It fills the nearest spots first, one block a second by default",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockPlacerT2BE.java",
-            "quote": ".sorted(Comparator.comparingDouble(x -> x.distSqr(this.getBlockPos())))"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockPlacerT1BE.java",
-            "quote": "BlockPos blockPos = this.positionsToPlace.remove(0);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/BaseMachineBE.java",
-            "quote": "protected int tickSpeed = 20;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/BaseMachineBE.java",
-            "quote": "this.operationTicks = this.tickSpeed;"
-          }
-        ]
-      },
-      {
-        "line": "By default, a spot is skipped if a listed filter item is the block one step beyond it",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockPlacerT2BE.java",
-            "quote": ".getBlockState(blockPos.relative(this.getDirectionValue()))"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockPlacerT2BE.java",
-            "quote": "return this.isStackValidFilter(blockItemStack);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/util/interfacehelpers/FilterData.java",
-            "quote": "public boolean allowlist = false;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/FilterableBE.java",
-            "quote": "return this.getFilterData().allowlist;"
-          }
-        ]
-      },
-      {
         "line": "Right-click to open its screen; a Ferricore Wrench or Machine Settings Copier won't",
         "proof": [
           {
@@ -376,19 +247,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
             "quote": "this.openMenu(player, blockPos);"
-          }
-        ]
-      },
-      {
-        "line": "It places as the player who placed it",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "baseMachineBE.setPlacedBy(player.getUUID());"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/BaseMachineBE.java",
-            "quote": "return this.placedByUUID == null ? defaultFakePlayerProfile : new GameProfile(this.placedByUUID"
           }
         ]
       }
@@ -408,19 +266,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blockentities/BlockPlacerT2BE.java",
             "quote": "return this.hasEnoughPower(this.getStandardEnergyCost());"
-          }
-        ]
-      },
-      {
-        "line": "Its FE store holds two of its farthest blocks' worth, not the original 100,000",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/BlockPlacerT2BEMixin.java",
-            "quote": "Two blocks' worth of FE at the farthest it reaches, in place of Just Dire Things' 100,000, which made the machine a"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/BlockPlacerT2BEMixin.java",
-            "quote": "return Buffers.of(Reach.of((BlockEntity) (Object) this, areaAffectingData).farthestCost(MachineCosts.placer()));"
           }
         ]
       }
@@ -482,15 +327,6 @@
         ]
       },
       {
-        "line": "Right-click to open its screen, except with a Ferricore Wrench or Machine Settings Copier",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "if (!(itemStack.getItem() instanceof MachineSettingsCopier) && !(itemStack.getItem() instanceof FerricoreWrench)) {"
-          }
-        ]
-      },
-      {
         "line": "Needs FE for its whole area on both sides before each swap, or it does nothing",
         "proof": [
           {
@@ -513,69 +349,16 @@
         ]
       },
       {
-        "line": "Listed filter blocks are skipped, or with allowlist on, the only ones swapped",
+        "line": "Right-click to open its screen, except with a Ferricore Wrench or Machine Settings Copier",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/FilterableBE.java",
-            "quote": "return this.getFilterData().allowlist;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/FilterableBE.java",
-            "quote": "return !this.getFilterData().allowlist;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT2BE.java",
-            "quote": "return this.isStackValidFilter(blockItemStack);"
-          }
-        ]
-      },
-      {
-        "line": "Unbreakable blocks, and blocks inside both areas, stay put",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
-            "quote": "if (blockState.getDestroySpeed(serverLevel, blockPos) < 0.0F) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT2BE.java",
-            "quote": "} else if (this.isInBothAreas(blockPos)) {"
-          }
-        ]
-      },
-      {
-        "line": "Entities in its area can swap too, if its settings turn that on",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
-            "quote": "if (!this.swap_entity_type.equals(BlockSwapperT1BE.SWAP_ENTITY_TYPE.NONE)) {"
+            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
+            "quote": "if (!(itemStack.getItem() instanceof MachineSettingsCopier) && !(itemStack.getItem() instanceof FerricoreWrench)) {"
           }
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "FE per block depends on its distance from the swapper on that side",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/BlockSwapperT2BEMixin.java",
-            "quote": "cost += Reach.cost(MachineCosts.swapper(), this, pos);"
-          }
-        ]
-      },
-      {
-        "line": "Its FE buffer is two full-area swaps, not a fixed 100,000 FE",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/BlockSwapperT2BEMixin.java",
-            "quote": "Two swaps of the whole area, in place of Just Dire Things' 100,000"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/BlockSwapperT2BEMixin.java",
-            "quote": "return Buffers.of(uct$areaCost());"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How two swappers get paired: the caller of handleConnection isn't shown",
       "Whether it needs a redstone signal, and how often it swaps: isActiveRedstone and the redstone mode code aren't shown",
@@ -666,15 +449,6 @@
         ]
       },
       {
-        "line": "The potion only loads while the bow is enabled",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
-            "quote": "if (!toggleableTool.getEnabled(itemStack)) {"
-          }
-        ]
-      },
-      {
         "line": "Each potion arrow also costs 1 durability",
         "proof": [
           {
@@ -688,27 +462,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
             "quote": "POTIONARROW(Ability.SettingType.TOGGLE, 1, 50, Ability.UseType.PASSIVE, Ability.BindingType.CUSTOM_ONLY, Registration.UPGRADE_POTIONARROW),"
-          }
-        ]
-      },
-      {
-        "line": "Harmful effects hit the mob struck, half as long; beneficial ones only reach you",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/JustDireArrow.java",
-            "quote": "Math.max(mobeffectinstance.mapDuration(p_268168_ -> p_268168_ / 2), 1)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/JustDireArrow.java",
-            "quote": "((MobEffect)mobeffectinstance.getEffect().value()).getCategory() != MobEffectCategory.BENEFICIAL"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/JustDireArrow.java",
-            "quote": "|| living.is(this.getOwner())"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
-            "quote": "new JustDireArrow(level, livingEntity, stack, itemStack)"
           }
         ]
       }
@@ -737,25 +490,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Holds 10,000 FE, which mining and abilities use instead of durability",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/PoweredItem.java",
-            "quote": "return 10000;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/JustDireThings.java",
-            "quote": "capacity = poweredItem.getMaxEnergy();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
-            "quote": "energyStorage.extractEnergy(finalEnergyCost, false);"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Each of its nine abilities has its own Upgrade item, which goes in the tool",
@@ -788,6 +523,23 @@
         ]
       },
       {
+        "line": "Right-click to use Ore Scanner or Lawnmower, once they're turned on",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
+            "quote": "this.useAbility(level, player, hand);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "AbilityMethods::scanForOreScanner,"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "AbilityMethods::lawnmower,"
+          }
+        ]
+      },
+      {
         "line": "Under 50 FE it mines very slowly and loses its attack damage and speed",
         "proof": [
           {
@@ -809,99 +561,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
             "quote": "event.setNewSpeed(0.1F);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click to use Ore Scanner or Lawnmower, once they're turned on",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
-            "quote": "this.useAbility(level, player, hand);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "AbilityMethods::scanForOreScanner,"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "AbilityMethods::lawnmower,"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a leaf block to break nearby leaves like it, up to 192 at once",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "AbilityMethods::leafbreaker,"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "tag.equals(BlockTags.LEAVES)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "maxBreak = 192;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "Helpers.findLikeBlocks(pLevel, pState, pPos, maxBreak, 2)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
-            "quote": "this.useOnAbility(pContext);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a block to strip, flatten or douse it, as an axe or shovel does",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePaxel.java",
-            "quote": "state.getToolModifiedState(p_40529_, ItemAbilities.AXE_STRIP, false)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePaxel.java",
-            "quote": "blockstate.getToolModifiedState(context, ItemAbilities.SHOVEL_FLATTEN, false)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePaxel.java",
-            "quote": "blockstate.getToolModifiedState(context, ItemAbilities.SHOVEL_DOUSE, false)"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click a block to set the Drop Teleport target",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
-            "quote": "pContext.getPlayer().isShiftKeyDown() && this.bindDrops(pContext)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "toggleableTool.canUseAbility(pStack, Ability.DROPTELEPORT)"
-          }
-        ]
-      },
-      {
-        "line": "With Smelter on, mined drops are smelted; Drop Teleport sends them to the bound block",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/BlockEvents.java",
-            "quote": "toggleableTool.mineBlocksAbility(itemStack, event.getPlayer().level(), event.getPos(), event.getPlayer());"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/BlockEvents.java",
-            "quote": "AbilityMethods.handleDrops(itemStack, serverLevel, spawnAt, player, breakPos, newDrops, event.getState(), event.getDroppedExperience());"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "toggleableTool.canUseAbility(pStack, Ability.SMELTER)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "toggleableTool.canUseAbility(pStack, Ability.DROPTELEPORT)"
           }
         ]
       }
@@ -964,45 +623,11 @@
         ]
       },
       {
-        "line": "Right-click it to open the screen, where you pick the click type and target",
+        "line": "Feed it FE from any side, like a generator or an Energy Transmitter",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "this.openMenu(player, blockPos);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/ClickerT1BE.java",
-            "quote": "public ClickerT1BE.CLICK_TARGET clickTarget = ClickerT1BE.CLICK_TARGET.BLOCK;"
-          }
-        ]
-      },
-      {
-        "line": "Left-click mode hits mobs; a sword that can sweep also hits the mobs beside them",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/ClickerT1BEMixin.java",
-            "quote": "if (clickType != UCT$LEFT_CLICK) {"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/ClickerT1BEMixin.java",
-            "quote": "ClickerHits.sweep(clicker, server, player, mob, box, price);"
-          },
-          {
-            "file": "pack/java/cubetweaks/ClickerHits.java",
-            "quote": "if (!sweeps(weapon)) {"
-          }
-        ]
-      },
-      {
-        "line": "Hold mode keeps the click down for up to 60 seconds, set on the screen",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/ClickerT2Screen.java",
-            "quote": "1200,\n         Component.translatable(\"justdirethings.screen.click-hold-for\"),"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/ClickerT1BE.java",
-            "quote": "public int maxHoldTicks = 1;"
+            "file": "com/direwolf20/justdirethings/JustDireThings.java",
+            "quote": "be instanceof PoweredMachineBE ? (IEnergyStorage)be.getData(Registration.ENERGYSTORAGE_MACHINES) : null"
           }
         ]
       },
@@ -1026,45 +651,6 @@
             "quote": "this.getRedstoneControlData().pulsed = true;"
           }
         ]
-      },
-      {
-        "line": "Feed it FE from any side, like a generator or an Energy Transmitter",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/JustDireThings.java",
-            "quote": "be instanceof PoweredMachineBE ? (IEnergyStorage)be.getData(Registration.ENERGYSTORAGE_MACHINES) : null"
-          }
-        ]
-      },
-      {
-        "line": "A powered tool or armor in its slot gets charged from the clicker's FE",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/ClickerT2BE.java",
-            "quote": "this.chargeItemStack(this.getClickStack());"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/PoweredMachineBE.java",
-            "quote": "int acceptedEnergy = slotEnergy.receiveEnergy(5000, true);"
-          }
-        ]
-      },
-      {
-        "line": "Filter slots list blocks, buckets, spawn eggs and creature catchers to click or skip",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/ClickerT2BE.java",
-            "quote": "return this.isStackValidFilter(blockItemStack);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/FilterableBE.java",
-            "quote": "if (stack.getItem() instanceof SpawnEggItem) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/FilterableBE.java",
-            "quote": "stack.getItem() instanceof CreatureCatcher creatureCatcher"
-          }
-        ]
       }
     ],
     "changes": [
@@ -1082,23 +668,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blockentities/ClickerT2BE.java",
             "quote": "return this.hasEnoughPower(this.getStandardEnergyCost());"
-          }
-        ]
-      },
-      {
-        "line": "Sweep hits on other mobs take FE too, and stop when the Clicker runs out",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/ClickerHits.java",
-            "quote": "Hits the mobs beside {@code aimedAt}, for vanilla's sweep damage, as far as the Clicker's FE goes."
-          },
-          {
-            "file": "pack/java/cubetweaks/ClickerHits.java",
-            "quote": "int price = MachineCosts.clickerSweep();"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/ClickerT2BEMixin.java",
-            "quote": "+ ClickerHits.mostSweepFe(clicker.getClickStack());"
           }
         ]
       }
@@ -1332,23 +901,6 @@
         ]
       },
       {
-        "line": "In a Fuel Canister it counts as burn speed 2, averaged with the fuel already there",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
-            "quote": "fuelMultiplier = coalBlock.getBurnSpeedMultiplier();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
-            "quote": "currentBurnSpeedMultiplier = calculateBurnSpeed(currentFuel, currentBurnSpeedMultiplier, totalNewFuel, fuelMultiplier);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
-            "quote": "return (currentFuelLevel * currentBurnSpeedMultiplier + newFuelLevel * newFuelMultiplier) / totalFuel;"
-          }
-        ]
-      },
-      {
         "line": "Right-click a Pocket Generator held in your main hand to open its fuel slot",
         "proof": [
           {
@@ -1366,19 +918,19 @@
         ]
       },
       {
-        "line": "In a Pocket Generator it also gives FE twice as fast",
+        "line": "In a Fuel Canister it counts as burn speed 2, averaged with the fuel already there",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/items/PocketGenerator.java",
-            "quote": "this.setFuelMultiplier(itemStack, coalBlock.getBurnSpeedMultiplier());"
+            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
+            "quote": "fuelMultiplier = coalBlock.getBurnSpeedMultiplier();"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/items/PocketGenerator.java",
-            "quote": "this.setFuelMultiplier(itemStack, 1);"
+            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
+            "quote": "currentBurnSpeedMultiplier = calculateBurnSpeed(currentFuel, currentBurnSpeedMultiplier, totalNewFuel, fuelMultiplier);"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/items/PocketGenerator.java",
-            "quote": "return (Integer)Config.POCKET_GENERATOR_BURN_SPEED_MULTIPLIER.get() * this.getFuelMultiplier(itemStack);"
+            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
+            "quote": "return (currentFuelLevel * currentBurnSpeedMultiplier + newFuelLevel * newFuelMultiplier) / totalFuel;"
           }
         ]
       }
@@ -1468,6 +1020,23 @@
         ]
       },
       {
+        "line": "Filter items make it drop each one in turn, and wait until all are in its slots",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT2BE.java",
+            "quote": "if (!this.getFilteredList().isEmpty()) {"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT2BE.java",
+            "quote": "this.slotsToDropList.add(machineSlot);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT2BE.java",
+            "quote": "if (!foundThisOne) {"
+          }
+        ]
+      },
+      {
         "line": "The drop spot starts at the block it faces. X, Y and Z move it up to 9 blocks",
         "proof": [
           {
@@ -1487,108 +1056,9 @@
             "quote": "this.getAreaAffectingData().xOffset = Math.max(-9, Math.min(xo, 9));"
           }
         ]
-      },
-      {
-        "line": "The direction button sets which way the items fly out",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/DropperT2Screen.java",
-            "quote": "PacketDistributor.sendToServer(new DirectionSettingPayload(this.direction), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT1BE.java",
-            "quote": "Direction.values()[this.direction],"
-          }
-        ]
-      },
-      {
-        "line": "Redstone mode: always, while powered, while unpowered, or on each pulse",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT1BE.java",
-            "quote": "if (this.getRedstoneControlData().redstoneMode.equals(MiscHelpers.RedstoneMode.IGNORED)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT1BE.java",
-            "quote": "return !this.getRedstoneControlData().receivingRedstone;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT1BE.java",
-            "quote": "return this.getRedstoneControlData().receivingRedstone;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT1BE.java",
-            "quote": "MiscHelpers.RedstoneMode.PULSE) && this.getRedstoneControlData().pulsed) {"
-          }
-        ]
-      },
-      {
-        "line": "Filter items make it drop each one in turn, and wait until all are in its slots",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT2BE.java",
-            "quote": "if (!this.getFilteredList().isEmpty()) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT2BE.java",
-            "quote": "this.slotsToDropList.add(machineSlot);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/DropperT2BE.java",
-            "quote": "if (!foundThisOne) {"
-          }
-        ]
-      },
-      {
-        "line": "Compare NBT makes filter slots match the full item data, not just the type",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/util/ItemStackKey.java",
-            "quote": "this.dataComponents = compareNBT ? stack.getComponentsPatch() : DataComponentPatch.EMPTY;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/DropperT2Screen.java",
-            "quote": "this.filterData.compareNBT = !this.filterData.compareNBT;"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Each drop costs more the farther its spot is from the block it faces",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/DropperT2BEMixin.java",
-            "quote": "return Reach.cost(MachineCosts.dropper(), dropper, pos);"
-          },
-          {
-            "file": "pack/java/cubetweaks/Reach.java",
-            "quote": "pos.subtract(machine.getBlockPos()).distManhattan(frontOf(machine))"
-          },
-          {
-            "file": "pack/java/cubetweaks/Reach.java",
-            "quote": "return base * (1 + steps);"
-          }
-        ]
-      },
-      {
-        "line": "Holds only a small FE buffer, not the original 100,000",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/DropperT2BEMixin.java",
-            "quote": "return Buffers.of(uct$dropCost());"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/DropperT2BEMixin.java",
-            "quote": "Two drops' worth of FE, in place of Just Dire Things' 100,000"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/PoweredMachineBE.java",
-            "quote": "return 100000;"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "The exact FE buffer size: Buffers.of is not shown, so only the comment's two drops' worth is known",
       "What sets receivingRedstone and pulsed, so what counts as powered or a pulse: RedstoneControlledBE.evaluateRedstone is not shown",
@@ -1616,17 +1086,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Holds up to 500,000 FE",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
-            "quote": "return 500000;"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Wear it in the chest slot; its passive abilities only run there",
@@ -1655,6 +1115,23 @@
         ]
       },
       {
+        "line": "Press the toggle tool key to switch its abilities on or off",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/client/KeyBindings.java",
+            "quote": "public static KeyMapping toggleTool = createBinding(\"toggle_tool\", 86);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "PacketDistributor.sendToServer(new ToggleToolPayload(\"enabled\"), new CustomPacketPayload[0]);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "this.getEnabled(itemStack) && getSetting(itemStack, toolAbility.getName());"
+          }
+        ]
+      },
+      {
         "line": "Press the key bound to Invulnerability while the chestplate is in your inventory",
         "proof": [
           {
@@ -1678,78 +1155,9 @@
             "quote": "if (customBindAbilities.contains(ability) && ability.action != null) {"
           }
         ]
-      },
-      {
-        "line": "Press the toggle tool key to switch its abilities on or off",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/client/KeyBindings.java",
-            "quote": "public static KeyMapping toggleTool = createBinding(\"toggle_tool\", 86);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
-            "quote": "PacketDistributor.sendToServer(new ToggleToolPayload(\"enabled\"), new CustomPacketPayload[0]);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "this.getEnabled(itemStack) && getSetting(itemStack, toolAbility.getName());"
-          }
-        ]
-      },
-      {
-        "line": "Extinguish and Flight run on their own while it's worn and its abilities are on",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "for (Ability ability : this.getPassiveTickAbilities(itemStack)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "AbilityMethods::extinguish,"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "AbilityMethods::flight,"
-          }
-        ]
-      },
-      {
-        "line": "Elytra flight costs FE each second, and stops when FE runs too low",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
-            "quote": "if (nextFlightTick % 20 == 0) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
-            "quote": "Helpers.damageTool(stack, entity, Ability.ELYTRA);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
-            "quote": "toggleableTool.canUseAbilityAndDurability(elytraStack, Ability.ELYTRA);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Helpers.java",
-            "quote": "stack.hurtAndBreak(ability.getFeCost(), player, LivingEntity.getSlotForHand(InteractionHand.MAIN_HAND));"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Hits drain FE instead of wearing down durability, so hits never break it",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/PoweredWearMixin.java",
-            "quote": "PoweredWear.pay(stack, amount, entity)"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/PoweredWearMixin.java",
-            "quote": "cir.setReturnValue(0);"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How an Upgrade item gets installed on the chestplate: the install code (ABILITY_UPGRADE_INSTALLS) isn't shown",
       "The screen that binds Invulnerability to a key, and which binding mode it sets, isn't shown; only mode 2 fires from a key",
@@ -1805,19 +1213,6 @@
         ]
       },
       {
-        "line": "Void Shift fires on the same right-click",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "ability.useType == Ability.UseType.USE || ability.useType == Ability.UseType.USE_COOLDOWN"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "AbilityMethods::voidShift"
-          }
-        ]
-      },
-      {
         "line": "Right-click a block to use Eclipse Gate on it, unless you're sneaking",
         "proof": [
           {
@@ -1839,15 +1234,15 @@
         ]
       },
       {
-        "line": "Shift-right-click opens its settings",
+        "line": "Void Shift fires on the same right-click",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/BaseToggleableTool.java",
-            "quote": "if (!level.isClientSide && player.isShiftKeyDown()) {"
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "ability.useType == Ability.UseType.USE || ability.useType == Ability.UseType.USE_COOLDOWN"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/BaseToggleableTool.java",
-            "quote": "this.openSettings(player);"
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "AbilityMethods::voidShift"
           }
         ]
       },
@@ -1865,28 +1260,15 @@
         ]
       },
       {
-        "line": "A bound custom key works from your inventory unless its binding needs the wand held",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/LeftClickableTool.java",
-            "quote": "(!k.requireEquipped() || isEquipped)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
-            "quote": "LeftClickableTool.getCustomBindingListFor(itemStack, key, isMouse, player)"
-          }
-        ]
-      },
-      {
-        "line": "Its abilities draw FE, so keep it charged",
+        "line": "Shift-right-click opens its settings",
         "proof": [
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/BaseToggleableTool.java",
-            "quote": "energyStorage.extractEnergy(finalEnergyCost, false);"
+            "quote": "if (!level.isClientSide && player.isShiftKeyDown()) {"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/items/EclipsegateWand.java",
-            "quote": "return 100000;"
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/BaseToggleableTool.java",
+            "quote": "this.openSettings(player);"
           }
         ]
       }
@@ -1996,49 +1378,6 @@
             "quote": "Helpers.damageTool(pStack, pContext.getPlayer(), Ability.ECLIPSEGATE);"
           }
         ]
-      },
-      {
-        "line": "You walk straight through a gate",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/EclipseGateBlock.java",
-            "quote": ".noCollission()"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/EclipseGateBlock.java",
-            "quote": "public VoxelShape getCollisionShape(BlockState pState, BlockGetter pLevel, BlockPos pPos, CollisionContext pContext) {"
-          }
-        ]
-      },
-      {
-        "line": "Breaking a gate early loses the block it hid",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/EclipseGateBE.java",
-            "quote": "public void setRemoved() {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/EclipseGateBE.java",
-            "quote": "this.setRealBlock(this.sourceBlock);"
-          }
-        ]
-      },
-      {
-        "line": "Placed by hand, it turns into air after 5 seconds",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/EclipseGateBE.java",
-            "quote": "public BlockState sourceBlock;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/EclipseGateBE.java",
-            "quote": "if (realBlock == null) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/EclipseGateBlock.java",
-            "quote": "return new EclipseGateBE(pos, state);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -2108,19 +1447,6 @@
         ]
       },
       {
-        "line": "Shift + right-click opens its settings",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
-            "quote": "if (!level.isClientSide && player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
-            "quote": "this.openSettings(player);"
-          }
-        ]
-      },
-      {
         "line": "Ore Miner has no key: it works on ore you break, once Upgrade: Ore Miner is installed",
         "proof": [
           {
@@ -2132,23 +1458,22 @@
             "quote": "return this.hasAbility(toolAbility) && hasUpgrade(itemStack, toolAbility) && this.getEnabled(itemStack) && getSetting(itemStack, toolAbility.getName());"
           }
         ]
-      }
-    ],
-    "changes": [
+      },
       {
-        "line": "Ore Miner costs 2 durability per block, where the original mod charges 1",
+        "line": "Shift + right-click opens its settings",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "OREMINER(Ability.SettingType.TOGGLE, 1, 50, Ability.UseType.PASSIVE, Ability.BindingType.CUSTOM_ONLY, Registration.UPGRADE_OREMINER),"
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
+            "quote": "if (!level.isClientSide && player.isShiftKeyDown()) {"
           },
           {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "return BLOCK_ABILITIES.contains(ability) ? get(BLOCK_DURABILITY, BLOCK_DURABILITY_DEFAULT) : original;"
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BasePickaxe.java",
+            "quote": "this.openSettings(player);"
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "What the Ore Scanner shows and how far it reaches: ThingFinder.discover and AbilityMethods.scanFor's client side are not shown in full",
       "Whether Shift + right-click also runs the Ore Scanner: BasePickaxe.use calls useAbility without checking Shift, and useAbility is not shown",
@@ -2174,6 +1499,36 @@
     },
     "numbers": [],
     "use": [
+      {
+        "line": "Right-click other blocks to rotate them clockwise, where they allow it",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
+            "quote": "rotatedState = state.rotate(level, pos, Rotation.CLOCKWISE_90);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
+            "quote": "if (rotatedState.equals(state)) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click a machine to turn it to the next side; its screen won't open",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
+            "quote": "int nextDirectionIndex = (currentDirectionIndex + 1) % directions.size();"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
+            "quote": "rotatedState = baseMachineBlock.direRotate(state, level, pos, Rotation.CLOCKWISE_90);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
+            "quote": "if (!(itemStack.getItem() instanceof MachineSettingsCopier) && !(itemStack.getItem() instanceof FerricoreWrench)) {"
+          }
+        ]
+      },
       {
         "line": "Right-click a Simple or Advanced Swapper to store it in the wrench",
         "proof": [
@@ -2205,92 +1560,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
             "quote": "ServerLevel partnerLevel = this.level.getServer().getLevel(globalPos.dimension());"
-          }
-        ]
-      },
-      {
-        "line": "A swapper of the other kind empties the wrench without linking",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
-            "quote": "if (!this.isValidPartner(partnerBE)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
-            "quote": "return blockEntity.getClass() == this.getClass();"
-          }
-        ]
-      },
-      {
-        "line": "Store a linked swapper, then right-click its partner to unlink the pair",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
-            "quote": "if (this.isPartnerNodeConnected(globalPos)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
-            "quote": "this.removePartnerConnection();"
-          }
-        ]
-      },
-      {
-        "line": "Right-click the stored swapper again, or Shift + right-click the air, to clear it",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/BlockSwapperT1BE.java",
-            "quote": "else if (globalPos.equals(this.getGlobalPos())) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
-            "quote": "if (!level.isClientSide() && player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
-            "quote": "removeBoundTo(itemstack);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a machine to turn it to the next side; its screen won't open",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "int nextDirectionIndex = (currentDirectionIndex + 1) % directions.size();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
-            "quote": "rotatedState = baseMachineBlock.direRotate(state, level, pos, Rotation.CLOCKWISE_90);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "if (!(itemStack.getItem() instanceof MachineSettingsCopier) && !(itemStack.getItem() instanceof FerricoreWrench)) {"
-          }
-        ]
-      },
-      {
-        "line": "A machine's area turns with it while the area is still at its default",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "areaAffectingBE.handleRotate((Direction)blockState.getValue(BlockStateProperties.FACING), (Direction)newState.getValue(BlockStateProperties.FACING));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/AreaAffectingBE.java",
-            "quote": "if (areaAffectingData.equals(defaultData)) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-click other blocks to rotate them clockwise, where they allow it",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
-            "quote": "rotatedState = state.rotate(level, pos, Rotation.CLOCKWISE_90);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
-            "quote": "if (rotatedState.equals(state)) {"
           }
         ]
       }
@@ -2363,19 +1632,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/FluidCanister.java",
             "quote": "if (!blockState.isAir() && !canBeReplaced) {"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click a fluid source to place beside it rather than scooping it",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FluidCanister.java",
-            "quote": "if (player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FluidCanister.java",
-            "quote": "blockstate.getBlock() instanceof LiquidBlock && !player.isShiftKeyDown()"
           }
         ]
       },
@@ -2459,23 +1715,6 @@
     ],
     "use": [
       {
-        "line": "By default it places only in the block its front faces, toward you when placed",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/util/interfacehelpers/AreaAffectingData.java",
-            "quote": "public double xRadius = 0.0;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/util/interfacehelpers/AreaAffectingData.java",
-            "quote": "this.xOffset = facing.getNormal().getX();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "context.getNearestLookingDirection().getOpposite()"
-          }
-        ]
-      },
-      {
         "line": "Right-click with a filled bucket or canister to pour its fluid into the tank",
         "proof": [
           {
@@ -2489,15 +1728,11 @@
         ]
       },
       {
-        "line": "Right-click with an empty bucket or canister to fill it from the tank",
+        "line": "Feed it FE on any side",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/blocks/FluidPlacerT2.java",
-            "quote": "if (fluidHandlerItem.getFluidInTank(0).isEmpty()) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/FluidPlacerT2.java",
-            "quote": "FluidStack testStack = cap.drain(fluidHandlerItem.getTankCapacity(0), FluidAction.SIMULATE);"
+            "file": "com/direwolf20/justdirethings/JustDireThings.java",
+            "quote": "be instanceof PoweredMachineBE ? (IEnergyStorage)be.getData(Registration.ENERGYSTORAGE_MACHINES) : null"
           }
         ]
       },
@@ -2513,62 +1748,6 @@
             "quote": "if (!this.isStackValid(placeStack)) {"
           }
         ]
-      },
-      {
-        "line": "Feed it FE on any side",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/JustDireThings.java",
-            "quote": "be instanceof PoweredMachineBE ? (IEnergyStorage)be.getData(Registration.ENERGYSTORAGE_MACHINES) : null"
-          }
-        ]
-      },
-      {
-        "line": "On High, it places while a redstone signal is on; on Pulse, once per signal",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/RedstoneControlledBE.java",
-            "quote": "} else if (this.getRedstoneControlData().redstoneMode.equals(MiscHelpers.RedstoneMode.HIGH)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/RedstoneControlledBE.java",
-            "quote": "} else if (this.getRedstoneControlData().redstoneMode.equals(MiscHelpers.RedstoneMode.PULSE) && this.getRedstoneControlData().pulsed) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/FluidPlacerT1BE.java",
-            "quote": "return !this.canPlace() ? true : !this.isActiveRedstone() && !this.redstoneControlData.redstoneMode.equals(MiscHelpers.RedstoneMode.PULSE);"
-          }
-        ]
-      },
-      {
-        "line": "It fills the nearest free spots first, up to 20 blocks a second",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/FluidPlacerT2BE.java",
-            "quote": ".sorted(Comparator.comparingDouble(x -> x.distSqr(this.getBlockPos())))"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/FluidPlacerT1BE.java",
-            "quote": "BlockPos blockPos = this.positionsToPlace.removeFirst();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/FluidPlacerT1BE.java",
-            "quote": "this.doFluidPlace();"
-          }
-        ]
-      },
-      {
-        "line": "Its filter checks the block just past each spot, in the direction it faces",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/FluidPlacerT2BE.java",
-            "quote": "blockPos.relative(this.getDirectionValue())"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/FluidPlacerT2BE.java",
-            "quote": "return this.isStackValidFilter(blockItemStack);"
-          }
-        ]
       }
     ],
     "changes": [
@@ -2582,27 +1761,6 @@
           {
             "file": "pack/java/cubetweaks/mixin/FluidPlacerT2BEMixin.java",
             "quote": "return Reach.of((BlockEntity) (Object) this, areaAffectingData).farthestCost(MachineCosts.fluidPlacer());"
-          }
-        ]
-      },
-      {
-        "line": "Holds two fluid placements' worth of FE at its farthest reach, not 100,000",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/FluidPlacerT2BEMixin.java",
-            "quote": "return Buffers.of(Reach.of((BlockEntity) (Object) this, areaAffectingData).farthestCost(MachineCosts.fluidPlacer()));"
-          },
-          {
-            "file": "pack/java/cubetweaks/Buffers.java",
-            "quote": "return Math.max(1, TICKS * perTick);"
-          },
-          {
-            "file": "pack/java/cubetweaks/Buffers.java",
-            "quote": "public static final int TICKS = 2;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/PoweredMachineBE.java",
-            "quote": "return 100000;"
           }
         ]
       }
@@ -2656,24 +1814,6 @@
     ],
     "use": [
       {
-        "line": "Right-click to open its one slot",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
-            "quote": "player.openMenu("
-          }
-        ]
-      },
-      {
-        "line": "The menu checks that it's still in your main hand",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/FuelCanisterContainer.java",
-            "quote": "return playerIn.getMainHandItem().equals(this.fuelCanisterItemstack);"
-          }
-        ]
-      },
-      {
         "line": "Put in fuel that leaves nothing behind, like Primal Coal",
         "proof": [
           {
@@ -2704,36 +1844,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
             "quote": "return (currentFuelLevel * currentBurnSpeedMultiplier + newFuelLevel * newFuelMultiplier) / totalFuel;"
-          }
-        ]
-      },
-      {
-        "line": "The average is rounded to a whole 1x or 2x when it burns",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FuelCanister.java",
-            "quote": "return (int)Math.round(burnSpeed);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/GeneratorT1BE.java",
-            "quote": "this.fuelBurnMultiplier = FuelCanister.getBurnSpeedMultiplier(fuelStack);"
-          }
-        ]
-      },
-      {
-        "line": "At 2x, a generator makes twice the FE a tick and burns the fuel twice as fast",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/GeneratorT1BE.java",
-            "quote": "return this.getFePerFuelTick() * this.getBurnSpeedMultiplier();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/GeneratorT1BE.java",
-            "quote": "return (Integer)Config.GENERATOR_T1_BURN_SPEED_MULTIPLIER.get() * this.fuelBurnMultiplier;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/GeneratorT1BE.java",
-            "quote": "this.maxBurn = (int)(Math.floor(burnTime) / this.getBurnSpeedMultiplier());"
           }
         ]
       },
@@ -2788,27 +1898,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Placed goo starts dead, so it does nothing until it's revived",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Base.java",
-            "quote": "this.registerDefaultState((BlockState)((BlockState)this.stateDefinition.any()).setValue(ALIVE, false));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Item.java",
-            "quote": "? this.getBlock().getStateForPlacement(context)"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/Block.java",
-            "quote": "return this.defaultBlockState();"
-          },
-          {
-            "file": "pack/config/justdirethings-server.toml",
-            "quote": "goo_can_die = true"
-          }
-        ]
-      },
-      {
         "line": "Right-click dead goo holding a Tier 1 revival item to revive it, using up one",
         "proof": [
           {
@@ -2830,15 +1919,23 @@
         ]
       },
       {
-        "line": "Only living goo starts spreads, and each side it can change has its own timer",
+        "line": "Placed goo starts dead, so it does nothing until it's revived",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/GooBlockBE_Base.java",
-            "quote": "if (sideCounter == -1 && (Boolean)this.getBlockState().getValue(GooBlock_Base.ALIVE)) {"
+            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Base.java",
+            "quote": "this.registerDefaultState((BlockState)((BlockState)this.stateDefinition.any()).setValue(ALIVE, false));"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/GooBlockBE_Base.java",
-            "quote": "this.sidedCounters.put(direction, -1);"
+            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Item.java",
+            "quote": "? this.getBlock().getStateForPlacement(context)"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/Block.java",
+            "quote": "return this.defaultBlockState();"
+          },
+          {
+            "file": "pack/config/justdirethings-server.toml",
+            "quote": "goo_can_die = true"
           }
         ]
       },
@@ -2908,27 +2005,6 @@
     ],
     "use": [
       {
-        "line": "Placed goo starts dead, so it does nothing until it's revived",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Base.java",
-            "quote": "this.registerDefaultState((BlockState)((BlockState)this.stateDefinition.any()).setValue(ALIVE, false));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Item.java",
-            "quote": "? this.getBlock().getStateForPlacement(context)"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/Block.java",
-            "quote": "return this.defaultBlockState();"
-          },
-          {
-            "file": "pack/config/justdirethings-server.toml",
-            "quote": "goo_can_die = true"
-          }
-        ]
-      },
-      {
         "line": "Right-click dead goo holding a Tier 2 revival item to revive it, using up one",
         "proof": [
           {
@@ -2950,15 +2026,23 @@
         ]
       },
       {
-        "line": "Only living goo starts spreads, and each side it can change has its own timer",
+        "line": "Placed goo starts dead, so it does nothing until it's revived",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/GooBlockBE_Base.java",
-            "quote": "if (sideCounter == -1 && (Boolean)this.getBlockState().getValue(GooBlock_Base.ALIVE)) {"
+            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Base.java",
+            "quote": "this.registerDefaultState((BlockState)((BlockState)this.stateDefinition.any()).setValue(ALIVE, false));"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/GooBlockBE_Base.java",
-            "quote": "this.sidedCounters.put(direction, -1);"
+            "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Item.java",
+            "quote": "? this.getBlock().getStateForPlacement(context)"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/Block.java",
+            "quote": "return this.defaultBlockState();"
+          },
+          {
+            "file": "pack/config/justdirethings-server.toml",
+            "quote": "goo_can_die = true"
           }
         ]
       },
@@ -3064,15 +2148,6 @@
             "quote": "itemStack.shrink(1);"
           }
         ]
-      },
-      {
-        "line": "Dead goo starts no new conversions until it's revived",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/GooBlockBE_Base.java",
-            "quote": "if (sideCounter == -1 && (Boolean)this.getBlockState().getValue(GooBlock_Base.ALIVE)) {"
-          }
-        ]
       }
     ],
     "changes": [
@@ -3165,15 +2240,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blocks/gooblocks/GooBlock_Base.java",
             "quote": "itemStack.shrink(1);"
-          }
-        ]
-      },
-      {
-        "line": "Dead goo starts no new conversions until it's revived",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/GooBlockBE_Base.java",
-            "quote": "if (sideCounter == -1 && (Boolean)this.getBlockState().getValue(GooBlock_Base.ALIVE)) {"
           }
         ]
       }
@@ -3301,40 +2367,6 @@
         ]
       },
       {
-        "line": "Compare NBT (right side): filters also match enchantments and names, not just the item",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/InventoryHolderScreen.java",
-            "quote": "this.addRenderableWidget(ToggleButtonFactory.COMPARENBTBUTTON(this.getGuiLeft() + 152, this.topSectionTop + 22, this.compareNBT, b -> {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/util/ItemStackKey.java",
-            "quote": "this.dataComponents = compareNBT ? stack.getComponentsPatch() : DataComponentPatch.EMPTY;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/slots/InventoryHolderSlot.java",
-            "quote": "ItemStackKey key = new ItemStackKey(currentStack, this.inventoryHolderBE.compareNBT);"
-          }
-        ]
-      },
-      {
-        "line": "Compare Counts (right side): a filtered slot holds only as many as its filter",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/InventoryHolderScreen.java",
-            "quote": "this.addRenderableWidget(ToggleButtonFactory.COMPARECOUNTSBUTTON(this.getGuiLeft() + 134, this.topSectionTop + 4, this.compareCounts, b -> {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/slots/InventoryHolderSlot.java",
-            "quote": "return this.inventoryHolderBE.compareCounts ? this.getFilterStackSize() : super.getMaxStackSize();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/slots/InventoryHolderSlot.java",
-            "quote": "return filterStack.isEmpty() ? super.getMaxStackSize() : filterStack.getCount();"
-          }
-        ]
-      },
-      {
         "line": "Automated Filter Only (left): automation puts items only into matching filter slots",
         "proof": [
           {
@@ -3348,40 +2380,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blockentities/InventoryHolderBE.java",
             "quote": "return stack.isEmpty() ? !this.automatedFiltersOnly : key.equals(new ItemStackKey(stack, this.compareNBT));"
-          }
-        ]
-      },
-      {
-        "line": "Automated Compare Counts (left): automation fills filtered slots only up to their count",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/InventoryHolderScreen.java",
-            "quote": "this.addRenderableWidget(ToggleButtonFactory.COMPARECOUNTSBUTTON(this.getGuiLeft() + 26, this.topSectionTop + 4, this.automatedCompareCounts, b -> {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/InventoryHolderBE.java",
-            "quote": "return stack.isEmpty() ? -1 : stack.getCount();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/capabilities/InventoryHolderItemHandler.java",
-            "quote": "Math.min(allowedAmt, stack.getMaxStackSize());"
-          }
-        ]
-      },
-      {
-        "line": "Automation takes only what's above a filter's count, if Automated Compare Counts is on",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/capabilities/InventoryHolderItemHandler.java",
-            "quote": "int amountAllowed = this.inventoryHolderBE.allowedExtractAmount(slot, amount);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/InventoryHolderBE.java",
-            "quote": "} else if (this.automatedCompareCounts) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/InventoryHolderBE.java",
-            "quote": "return amountDesired > amountHad ? 0 : Math.min(amount, amountHad - amountDesired);"
           }
         ]
       }
@@ -3409,31 +2407,6 @@
     },
     "numbers": [],
     "use": [
-      {
-        "line": "Shift-right-click it off a machine to pick what's copied. All four start on",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "if (level.isClientSide() && player.isShiftKeyDown())"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "ModScreens.openMachineSettingsCopierScreen(itemstack);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "return (Boolean)itemStack.getOrDefault(JustDireDataComponents.COPY_AREA_SETTINGS, true);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "return (Boolean)itemStack.getOrDefault(JustDireDataComponents.COPY_REDSTONE_SETTINGS, true);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/network/handler/CopyMachineSettingsPacket.java",
-            "quote": "MachineSettingsCopier.setSettings(itemStack, payload.area(), payload.offset(), payload.filter(), payload.redstone());"
-          }
-        ]
-      },
       {
         "line": "Hold it and Shift-right-click a machine to copy the toggled settings from it",
         "proof": [
@@ -3469,32 +2442,27 @@
         ]
       },
       {
-        "line": "Area and offset paste only onto machines with an area",
+        "line": "Shift-right-click it off a machine to pick what's copied. All four start on",
         "proof": [
           {
             "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "if (blockEntity instanceof AreaAffectingBE areaAffectingBE) {"
+            "quote": "if (level.isClientSide() && player.isShiftKeyDown())"
           },
           {
             "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "areaAffectingBE.loadAreaOnly(compoundTag);"
+            "quote": "ModScreens.openMachineSettingsCopierScreen(itemstack);"
           },
           {
             "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "areaAffectingBE.loadOffsetOnly(compoundTag);"
-          }
-        ]
-      },
-      {
-        "line": "Filter and redstone paste only onto machines with a filter or redstone control",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "if (getCopyFilter(itemStack) && blockEntity instanceof FilterableBE filterableBE) {"
+            "quote": "return (Boolean)itemStack.getOrDefault(JustDireDataComponents.COPY_AREA_SETTINGS, true);"
           },
           {
             "file": "com/direwolf20/justdirethings/common/items/MachineSettingsCopier.java",
-            "quote": "if (getCopyRedstone(itemStack) && blockEntity instanceof RedstoneControlledBE redstoneControlledBE) {"
+            "quote": "return (Boolean)itemStack.getOrDefault(JustDireDataComponents.COPY_REDSTONE_SETTINGS, true);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/network/handler/CopyMachineSettingsPacket.java",
+            "quote": "MachineSettingsCopier.setSettings(itemStack, payload.area(), payload.offset(), payload.filter(), payload.redstone());"
           }
         ]
       },
@@ -3568,37 +2536,6 @@
         ]
       },
       {
-        "line": "Any of its six sides can connect to a pipe or hopper",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/JustDireThings.java",
-            "quote": "}, new Block[]{(Block)Registration.PlayerAccessor.get()});"
-          }
-        ]
-      },
-      {
-        "line": "Right-click to open its screen",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "this.openMenu(player, blockPos);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/PlayerAccessor.java",
-            "quote": "public void openMenu(Player player, BlockPos blockPos) {"
-          }
-        ]
-      },
-      {
-        "line": "With a Ferricore Wrench or Machine Settings Copier in hand, right-click won't open it",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "if (!(itemStack.getItem() instanceof MachineSettingsCopier) && !(itemStack.getItem() instanceof FerricoreWrench)) {"
-          }
-        ]
-      },
-      {
         "line": "Each side starts on the main inventory; its screen can switch it to armor or offhand",
         "proof": [
           {
@@ -3612,19 +2549,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/network/handler/PlayerAccessorPacket.java",
             "quote": "playerAccessorBE.updateSidedInventory(Direction.values()[payload.direction()], payload.accessType());"
-          }
-        ]
-      },
-      {
-        "line": "Main inventory and offhand sides accept any item",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/handlers/PlayerHandler.java",
-            "quote": "} else if (this.inventoryType.equals(PlayerHandler.InventoryType.Inventory)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/handlers/PlayerHandler.java",
-            "quote": "return this.inventoryType.equals(PlayerHandler.InventoryType.Offhand);"
           }
         ]
       },
@@ -3646,15 +2570,11 @@
         ]
       },
       {
-        "line": "Works while its owner is in any dimension",
+        "line": "With a Ferricore Wrench or Machine Settings Copier in hand, right-click won't open it",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/blockentities/PlayerAccessorBE.java",
-            "quote": "} else if (Config.PLAYER_ACCESSOR_DIMENSIONAL_BLACKLISTING.isFalse()) {"
-          },
-          {
-            "file": "pack/config/justdirethings-server.toml",
-            "quote": "player_accessor_dimensional_blacklisting = false"
+            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
+            "quote": "if (!(itemStack.getItem() instanceof MachineSettingsCopier) && !(itemStack.getItem() instanceof FerricoreWrench)) {"
           }
         ]
       }
@@ -3696,23 +2616,6 @@
     ],
     "use": [
       {
-        "line": "Right-click a Polymorphic Fluid source to take it in; other fluids aren't taken",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWand.java",
-            "quote": "BlockHitResult blockhitresult = getPlayerPOVHitResult(level, player, Fluid.SOURCE_ONLY);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWand.java",
-            "quote": "FluidContainingItem.pickupFluid(level, player, itemStack, blockhitresult)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/JustDireThings.java",
-            "quote": "return stack.is((FluidType)Registration.POLYMORPHIC_FLUID_TYPE.get());"
-          }
-        ]
-      },
-      {
         "line": "Right-click in the air to run Polymorph Random",
         "proof": [
           {
@@ -3730,32 +2633,19 @@
         ]
       },
       {
-        "line": "Left-click a mob in your main hand to run Polymorph Random, if bound to left-click",
+        "line": "Right-click a Polymorphic Fluid source to take it in; other fluids aren't taken",
         "proof": [
           {
             "file": "com/direwolf20/justdirethings/common/items/PolymorphicWand.java",
-            "quote": "public boolean onLeftClickEntity(ItemStack stack, Player player, Entity entity) {"
+            "quote": "BlockHitResult blockhitresult = getPlayerPOVHitResult(level, player, Fluid.SOURCE_ONLY);"
           },
           {
             "file": "com/direwolf20/justdirethings/common/items/PolymorphicWand.java",
-            "quote": "toggleableTool.useAbility(player.level(), player, InteractionHand.MAIN_HAND, false);"
+            "quote": "FluidContainingItem.pickupFluid(level, player, itemStack, blockhitresult)"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/LeftClickableTool.java",
-            "quote": "if (getBindingMode(stack, Ability.byName(abilityName)) == 1) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-clicking a mob won't interact with it while the wand is in hand",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
-            "quote": "if (itemStack.getItem() instanceof PolymorphicWand || itemStack.getItem() instanceof PolymorphicWandV2) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
-            "quote": "event.setCanceled(true);"
+            "file": "com/direwolf20/justdirethings/JustDireThings.java",
+            "quote": "return stack.is((FluidType)Registration.POLYMORPHIC_FLUID_TYPE.get());"
           }
         ]
       },
@@ -3782,19 +2672,6 @@
           {
             "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
             "quote": "KeyBindings.toggleTool.consumeClick()"
-          }
-        ]
-      },
-      {
-        "line": "A bound custom key works from your inventory unless its binding needs the wand held",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/LeftClickableTool.java",
-            "quote": "(!k.requireEquipped() || isEquipped)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
-            "quote": "LeftClickableTool.getCustomBindingListFor(itemStack, key, isMouse, player)"
           }
         ]
       }
@@ -3837,6 +2714,19 @@
     ],
     "use": [
       {
+        "line": "Right-click runs the polymorph abilities; they're bound to right-click by default",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "if ((rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0 || !rightClick && leftClickAbilities.contains(ability))"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/LeftClickableTool.java",
+            "quote": "return (Integer)stack.getOrDefault((Supplier)JustDireDataComponents.ABILITY_BINDING_MODES.get(ability), 0);"
+          }
+        ]
+      },
+      {
         "line": "Right-click a Polymorphic Fluid source to fill 1,000 mB at a time",
         "proof": [
           {
@@ -3850,19 +2740,6 @@
           {
             "file": "com/direwolf20/justdirethings/JustDireThings.java",
             "quote": "return stack.is((FluidType)Registration.POLYMORPHIC_FLUID_TYPE.get());"
-          }
-        ]
-      },
-      {
-        "line": "With no room for 1,000 mB, a right-click on the fluid runs abilities instead",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/FluidContainingItem.java",
-            "quote": "if (filledAmt == 1000) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWandV2.java",
-            "quote": "return super.use(level, player, hand);"
           }
         ]
       },
@@ -3884,58 +2761,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/LeftClickableTool.java",
             "quote": "&& (Integer)stack.get((Supplier)JustDireDataComponents.ABILITY_BINDING_MODES.get(Ability.byName(k.abilityName()))) == 2"
-          }
-        ]
-      },
-      {
-        "line": "Right-click runs the polymorph abilities; they're bound to right-click by default",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "if ((rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0 || !rightClick && leftClickAbilities.contains(ability))"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/LeftClickableTool.java",
-            "quote": "return (Integer)stack.getOrDefault((Supplier)JustDireDataComponents.ABILITY_BINDING_MODES.get(ability), 0);"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click a mob within 4 blocks to save it as the target",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWandV2.java",
-            "quote": "MiscTools.getEntityLookedAt(player, 4.0) instanceof LivingEntity livingEntity"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWandV2.java",
-            "quote": "savePolymorphTarget(itemStack, player, livingEntity);"
-          }
-        ]
-      },
-      {
-        "line": "Only mobs can be saved, and some types are refused, with chat saying so",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWandV2.java",
-            "quote": "interactionTarget instanceof Mob && !interactionTarget.getType().is(JustDireEntityTags.POLYMORPHIC_TARGET_DENY)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWandV2.java",
-            "quote": "justdirethings.invalidpolymorphentity"
-          }
-        ]
-      },
-      {
-        "line": "Left-click a mob with the wand in your main hand to use abilities bound to left-click",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWandV2.java",
-            "quote": "public boolean onLeftClickEntity(ItemStack stack, Player player, Entity entity) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PolymorphicWandV2.java",
-            "quote": "toggleableTool.useAbility(player.level(), player, InteractionHand.MAIN_HAND, false);"
           }
         ]
       },
@@ -3981,29 +2806,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Holds 100,000 FE, enough for 100 shots",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGun.java",
-            "quote": "return (Integer)Config.PORTAL_GUN_V1_RF_CAPACITY.get();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGun.java",
-            "quote": "if (!PoweredItem.consumeEnergy(itemStack, (Integer)Config.PORTAL_GUN_V1_RF_COST.get())) {"
-          },
-          {
-            "file": "pack/config/justdirethings-server.toml",
-            "quote": "portal_gun_v1_rf_capacity = 100000"
-          },
-          {
-            "file": "pack/config/justdirethings-server.toml",
-            "quote": "portal_gun_v1_rf_cost = 1000"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Hold it in either hand: left-click fires one side's portal, right-click the other",
@@ -4053,36 +2856,6 @@
         ]
       },
       {
-        "line": "Portals stay open until a new shot replaces them",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/PortalEntity.java",
-            "quote": "if (this.isAdvanced && this.expirationTime > 0) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/PortalProjectile.java",
-            "quote": "this.clearMatchingPortal(server);"
-          }
-        ]
-      },
-      {
-        "line": "Players, mobs and dropped items that enter one portal come out of the other",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/PortalEntity.java",
-            "quote": "AABB boundingBox = this.getBoundingBox();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/PortalEntity.java",
-            "quote": "this.teleport(entity);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/PortalEntity.java",
-            "quote": "!entity.getType().is(EntityTypes.TELEPORTING_NOT_SUPPORTED);"
-          }
-        ]
-      },
-      {
         "line": "Shift and right-click closes all your portals, in every dimension",
         "proof": [
           {
@@ -4096,23 +2869,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/PortalGun.java",
             "quote": "for (ServerLevel serverLevel : server.getAllLevels()) {"
-          }
-        ]
-      },
-      {
-        "line": "A shot uses energy even if it misses or can't open a portal",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGun.java",
-            "quote": "if (!PoweredItem.consumeEnergy(itemStack, (Integer)Config.PORTAL_GUN_V1_RF_COST.get())) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGun.java",
-            "quote": "PortalProjectile projectile = new PortalProjectile(level, player, getUUID(itemStack), isPrimaryType, false);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/PortalProjectile.java",
-            "quote": "if (!overlaps) {"
           }
         ]
       }
@@ -4162,19 +2918,6 @@
     ],
     "use": [
       {
-        "line": "Hold it in either hand and press the toggle key to open the radial menu",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
-            "quote": "mc.setScreen(new AdvPortalRadialMenu(portalGun));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
-            "quote": "return offHand.getItem() instanceof PortalGunV2 ? offHand : ItemStack.EMPTY;"
-          }
-        ]
-      },
-      {
         "line": "Choose a favorite in the radial menu, then right-click to fire a portal to it",
         "proof": [
           {
@@ -4188,24 +2931,15 @@
         ]
       },
       {
-        "line": "An empty favorite slot fires nothing; save a spot in it first",
+        "line": "Hold it in either hand and press the toggle key to open the radial menu",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
-            "quote": "if (portalDestination != null && !portalDestination.equals(NBTHelpers.PortalDestination.EMPTY)) {"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click fires to where you stood on your last shot; needs one shot first",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
-            "quote": "NBTHelpers.PortalDestination portalDestination = player.isShiftKeyDown() ? getPrevious(itemStack) : getSelectedFavorite(itemStack);"
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "mc.setScreen(new AdvPortalRadialMenu(portalGun));"
           },
           {
             "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
-            "quote": "setPrevious(player, itemStack);"
+            "quote": "return offHand.getItem() instanceof PortalGunV2 ? offHand : ItemStack.EMPTY;"
           }
         ]
       },
@@ -4227,19 +2961,6 @@
         ]
       },
       {
-        "line": "If the tank has no room for 1,000 mB, that click does nothing",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
-            "quote": "if (filledAmt == 1000) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
-            "quote": "return InteractionResultHolder.fail(itemStack);"
-          }
-        ]
-      },
-      {
         "line": "Each shot needs FE and Portal Fluid, and chat says which is short",
         "proof": [
           {
@@ -4253,27 +2974,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
             "quote": "justdirethings.lowenergy"
-          }
-        ]
-      },
-      {
-        "line": "Up to 12 favorites; an empty slot in the edit screen starts at where you stand",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PortalGunV2.java",
-            "quote": "public static final int MAX_FAVORITES = 12;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/AdvPortalEditMenu.java",
-            "quote": "if (portalDestination == null || portalDestination.equals(NBTHelpers.PortalDestination.EMPTY)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/AdvPortalEditMenu.java",
-            "quote": "Vec3 position = player.position();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/screens/AdvPortalRadialMenu.java",
-            "quote": "Minecraft.getInstance().setScreen(new AdvPortalEditMenu(this.portalGun, this.slotSelected));"
           }
         ]
       }
@@ -4317,24 +3017,6 @@
     ],
     "use": [
       {
-        "line": "Right-click to open its one slot",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PotionCanister.java",
-            "quote": "player.openMenu("
-          }
-        ]
-      },
-      {
-        "line": "The slot takes only potions",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/PotionCanisterContainer.java",
-            "quote": "return stack.getItem() instanceof PotionItem;"
-          }
-        ]
-      },
-      {
         "line": "Put in a potion: it adds 250 mB if the canister is empty or holds that kind, with room",
         "proof": [
           {
@@ -4348,24 +3030,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/PotionCanister.java",
             "quote": "addPotionAmount(canister, 250);"
-          }
-        ]
-      },
-      {
-        "line": "An accepted potion leaves a glass bottle in the slot to take out",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/PotionCanister.java",
-            "quote": "handler.setStackInSlot(0, new ItemStack(Items.GLASS_BOTTLE));"
-          }
-        ]
-      },
-      {
-        "line": "The menu checks that it's still in your main hand",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/containers/PotionCanisterContainer.java",
-            "quote": "return playerIn.getMainHandItem().equals(this.potionCanister);"
           }
         ]
       },
@@ -4450,40 +3114,23 @@
     ],
     "use": [
       {
-        "line": "Right-click it to open its screen. By default it watches the one block in front",
+        "line": "Its target: blocks, air, hostile mobs, animals, adult or baby animals, players, items",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "this.openMenu(player, blockPos);"
+            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
+            "quote": "public static enum SENSE_TARGET {"
           },
           {
-            "file": "com/direwolf20/justdirethings/util/interfacehelpers/AreaAffectingData.java",
-            "quote": "this.xOffset = facing.getNormal().getX();"
+            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
+            "quote": "if (this.sense_target.equals(SensorT1BE.SENSE_TARGET.HOSTILE) && !(entity instanceof Monster)) {"
           },
           {
-            "file": "com/direwolf20/justdirethings/util/interfacehelpers/AreaAffectingData.java",
-            "quote": "public double xRadius = 0.0;"
+            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
+            "quote": "&& !(entity instanceof Animal)) {"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT2BE.java",
-            "quote": "public AreaAffectingData areaAffectingData = new AreaAffectingData((Direction)this.getBlockState().getValue(BlockStateProperties.FACING));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click it with a Ferricore Wrench to turn it; a default area turns too",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/FerricoreWrench.java",
-            "quote": "rotatedState = baseMachineBlock.direRotate(state, level, pos, Rotation.CLOCKWISE_90);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/baseblocks/BaseMachineBlock.java",
-            "quote": "areaAffectingBE.handleRotate((Direction)blockState.getValue(BlockStateProperties.FACING), (Direction)newState.getValue(BlockStateProperties.FACING));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/AreaAffectingBE.java",
-            "quote": "if (areaAffectingData.equals(defaultData)) {"
+            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
+            "quote": "this.sense_target.equals(SensorT1BE.SENSE_TARGET.CHILD) && entity instanceof Animal animal && !animal.isBaby()"
           }
         ]
       },
@@ -4505,48 +3152,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
             "quote": "if (this.canSense()) {"
-          }
-        ]
-      },
-      {
-        "line": "A skipped scan still empties the buffer, so FE too slow for one scan may never scan",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT2BE.java",
-            "quote": "int cost = this.getEnergyCost();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT2BE.java",
-            "quote": "return this.extractEnergy(cost, false) >= cost;"
-          },
-          {
-            "file": "vanilla/net/neoforged/neoforge/energy/EnergyStorage.java",
-            "quote": "int energyExtracted = Math.min(this.energy, Math.min(this.maxExtract, toExtract));"
-          },
-          {
-            "file": "vanilla/net/neoforged/neoforge/energy/EnergyStorage.java",
-            "quote": "this.energy -= energyExtracted;"
-          }
-        ]
-      },
-      {
-        "line": "Its target: blocks, air, hostile mobs, animals, adult or baby animals, players, items",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
-            "quote": "public static enum SENSE_TARGET {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
-            "quote": "if (this.sense_target.equals(SensorT1BE.SENSE_TARGET.HOSTILE) && !(entity instanceof Monster)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
-            "quote": "&& !(entity instanceof Animal)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
-            "quote": "this.sense_target.equals(SensorT1BE.SENSE_TARGET.CHILD) && entity instanceof Animal animal && !animal.isBaby()"
           }
         ]
       },
@@ -4587,61 +3192,9 @@
             "quote": "return blockState.isAir();"
           }
         ]
-      },
-      {
-        "line": "It scans once a second by default, and can be set from every 0.05 to every 60 seconds",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/BaseMachineBE.java",
-            "quote": "protected int tickSpeed = 20;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT1BE.java",
-            "quote": "if (this.canRun()) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/network/handler/TickSpeedPacket.java",
-            "quote": "baseMachineContainer.baseMachineBE.setTickSpeed(Math.min(Math.max(payload.tickSpeed(), (Integer)Config.MINIMUM_MACHINE_TICK_SPEED.get()), 1200));"
-          },
-          {
-            "file": "pack/config/justdirethings-server.toml",
-            "quote": "minimum_machine_tick_speed = 1"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "FE per scan rises with how far the area reaches from the block in front, not its size",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/SensorT2BEMixin.java",
-            "quote": "@ModifyReturnValue(method = \"getEnergyCost\", at = @At(\"RETURN\"))"
-          },
-          {
-            "file": "pack/java/cubetweaks/Reach.java",
-            "quote": "return base + perStep * (x.farthestFrom(front.getX()) + y.farthestFrom(front.getY()) + z.farthestFrom(front.getZ()));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/SensorT2BE.java",
-            "quote": "return width * height * depth * this.getStandardEnergyCost();"
-          }
-        ]
-      },
-      {
-        "line": "Its FE buffer is sized from a scan's cost, not the mod's 100,000",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/SensorT2BEMixin.java",
-            "quote": "return Buffers.of(Reach.of((BlockEntity) (Object) this, areaAffectingData).farthestCost(MachineCosts.sensor()));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blockentities/basebe/PoweredMachineBE.java",
-            "quote": "return 100000;"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Which screen controls set the target, count, comparison, strong signal, area and tick speed: SensorT2Container's screen class isn't shown, though setSensorSettings, setAreaSettings and TickSpeedPacket are",
       "Which filter slots the screen shows and how the items get into them: BaseMachineContainer, which adds the machine's slots, isn't shown",
@@ -4687,15 +3240,6 @@
     ],
     "use": [
       {
-        "line": "Keep it in your inventory to get the rolls",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/resources/TimeCrystal.java",
-            "quote": "public void inventoryTick(@NotNull ItemStack itemStack, @NotNull Level world, @NotNull Entity entity, int itemSlot, boolean isSelected) {"
-          }
-        ]
-      },
-      {
         "line": "A worn chestplate with Upgrade: Time Protection turned on blocks a roll, if it can pay",
         "proof": [
           {
@@ -4721,23 +3265,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
             "quote": "TIMEPROTECTION(Ability.SettingType.SLIDER, 1, 5000, Ability.UseType.PASSIVE, Ability.BindingType.CUSTOM_ONLY, Registration.UPGRADE_TIMEPROTECTION)"
-          }
-        ]
-      },
-      {
-        "line": "If a paradox pulls it in, the paradox collapses and the crystal is used up",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/ParadoxEntity.java",
-            "quote": "if (itemStack.is((Item)Registration.TimeCrystal.get())) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/ParadoxEntity.java",
-            "quote": "this.collapse();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/entities/ParadoxEntity.java",
-            "quote": "item.discard();"
           }
         ]
       }
@@ -4807,36 +3334,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/blocks/resources/TimeCrystalBuddingBlock.java",
             "quote": "return stage == 2 && level.dimension() == Level.END ? 3 : -1;"
-          }
-        ]
-      },
-      {
-        "line": "At stage 3 it grows clusters into empty air or full water on any of its six faces",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/resources/TimeCrystalBuddingBlock.java",
-            "quote": "private static final Direction[] DIRECTIONS = Direction.values();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/resources/TimeCrystalBuddingBlock.java",
-            "quote": "if (canClusterGrowAtState(blockstate)) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/BuddingAmethystBlock.java",
-            "quote": "return state.isAir() || state.is(Blocks.WATER) && state.getFluidState().getAmount() == 8;"
-          }
-        ]
-      },
-      {
-        "line": "Growing on a face with a cluster makes it the next size, up to Time Crystal Cluster",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/resources/TimeCrystalBuddingBlock.java",
-            "quote": "blockstate.is((Block)Registration.TimeCrystalCluster_Small.get()) && blockstate.getValue(AmethystClusterBlock.FACING) == direction"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/blocks/resources/TimeCrystalBuddingBlock.java",
-            "quote": "block = (Block)Registration.TimeCrystalCluster.get();"
           }
         ]
       },
@@ -4912,19 +3409,6 @@
     ],
     "use": [
       {
-        "line": "Right-click a Time Fluid source block to take 1000 mB into the wand, if it has room",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
-            "quote": "if (blockstate1.getBlock() instanceof TimeFluidBlock timeFluidBlock) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
-            "quote": "if (filledAmt == 1000) {"
-          }
-        ]
-      },
-      {
         "line": "Hold it and right-click a block to speed it up for 30 seconds",
         "proof": [
           {
@@ -4942,6 +3426,19 @@
         ]
       },
       {
+        "line": "Right-click a Time Fluid source block to take 1000 mB into the wand, if it has room",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
+            "quote": "if (blockstate1.getBlock() instanceof TimeFluidBlock timeFluidBlock) {"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
+            "quote": "if (filledAmt == 1000) {"
+          }
+        ]
+      },
+      {
         "line": "Right-click the same block again to double its speed and add more time",
         "proof": [
           {
@@ -4955,23 +3452,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
             "quote": "int moreTime = timeExisted / 2;"
-          }
-        ]
-      },
-      {
-        "line": "Uses FE and Time Fluid from the wand, more the faster it goes",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
-            "quote": "int cost = calculateFluidCost(player, (int)accelRate);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
-            "quote": "PoweredItem.consumeEnergy(itemStack, feCost);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/TimeWand.java",
-            "quote": "FluidContainingItem.consumeFluid(itemStack, cost);"
           }
         ]
       },
@@ -5027,6 +3507,19 @@
     ],
     "use": [
       {
+        "line": "Hold right-click with a bound one in either hand, then let go to teleport",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/TotemOfDeathRecall.java",
+            "quote": "ItemStack itemStack = player.getItemInHand(hand);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/TotemOfDeathRecall.java",
+            "quote": "player.teleportTo(targetLevel, position.x(), position.y(), position.z(), new HashSet(), player.getYRot(), player.getXRot());"
+          }
+        ]
+      },
+      {
         "line": "Keep the unbound one in your main inventory or hotbar, not offhand or armor",
         "proof": [
           {
@@ -5049,41 +3542,11 @@
         ]
       },
       {
-        "line": "Hold right-click with a bound one in either hand, then let go to teleport",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/TotemOfDeathRecall.java",
-            "quote": "ItemStack itemStack = player.getItemInHand(hand);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/TotemOfDeathRecall.java",
-            "quote": "player.teleportTo(targetLevel, position.x(), position.y(), position.z(), new HashSet(), player.getYRot(), player.getXRot());"
-          }
-        ]
-      },
-      {
         "line": "The teleport uses it up",
         "proof": [
           {
             "file": "com/direwolf20/justdirethings/common/items/TotemOfDeathRecall.java",
             "quote": "stack.shrink(1);"
-          }
-        ]
-      },
-      {
-        "line": "If your chestplate's Death Protection is ready, it saves you instead and the totem stays",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "int currentCooldown = ToggleableTool.getAnyCooldown(chestplate, Ability.DEATHPROTECTION);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "player.setHealth(10.0F);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "ItemStack totemStack = findTotem(player);"
           }
         ]
       }
@@ -5130,6 +3593,15 @@
     ],
     "use": [
       {
+        "line": "Right-click while you're below full health to heal",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
+          }
+        ]
+      },
+      {
         "line": "Needs to be installed in a Blazegold, Celestigem or Eclipse Alloy Sword",
         "proof": [
           {
@@ -5147,15 +3619,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloySword.java",
             "quote": "this.registerAbility(Ability.CAUTERIZEWOUNDS, new AbilityParams(1, 1, 1, 1, 0, 1200));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click while you're below full health to heal",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
           }
         ]
       },
@@ -5214,19 +3677,6 @@
     ],
     "use": [
       {
-        "line": "Needs to be installed in an Eclipse Alloy Helmet",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "!ability.requiresUpgrade() ? true"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyHelmet.java",
-            "quote": "this.registerAbility(Ability.DEBUFFREMOVER, new AbilityParams(1, 1, 1, 1, 0, 400));"
-          }
-        ]
-      },
-      {
         "line": "Its custom key removes each harmful effect on you, and stops when the helmet runs out",
         "proof": [
           {
@@ -5236,6 +3686,19 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
             "quote": "player.removeEffect(mobEffectHolder);"
+          }
+        ]
+      },
+      {
+        "line": "Needs to be installed in an Eclipse Alloy Helmet",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "!ability.requiresUpgrade() ? true"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyHelmet.java",
+            "quote": "this.registerAbility(Ability.DEBUFFREMOVER, new AbilityParams(1, 1, 1, 1, 0, 400));"
           }
         ]
       },
@@ -5295,23 +3758,6 @@
     ],
     "use": [
       {
-        "line": "Needs to be installed in a Celestigem or Eclipse Alloy Leggings",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "!ability.requiresUpgrade() ? true"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemLeggings.java",
-            "quote": "this.registerAbility(Ability.DECOY, new AbilityParams(1, 1, 1, 1, 200, 2400));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyLeggings.java",
-            "quote": "this.registerAbility(Ability.DECOY, new AbilityParams(1, 1, 1, 1, 200, 1200));"
-          }
-        ]
-      },
-      {
         "line": "Its custom key summons a decoy at your position, named after you",
         "proof": [
           {
@@ -5325,6 +3771,23 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
             "quote": "Ability.BindingType.CUSTOM_ONLY,"
+          }
+        ]
+      },
+      {
+        "line": "Needs to be installed in a Celestigem or Eclipse Alloy Leggings",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "!ability.requiresUpgrade() ? true"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemLeggings.java",
+            "quote": "this.registerAbility(Ability.DECOY, new AbilityParams(1, 1, 1, 1, 200, 2400));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyLeggings.java",
+            "quote": "this.registerAbility(Ability.DECOY, new AbilityParams(1, 1, 1, 1, 200, 1200));"
           }
         ]
       },
@@ -5363,23 +3826,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Needs to be installed in a Celestigem or Eclipse Alloy tool or sword",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "!ability.requiresUpgrade() ? true"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemAxe.java",
-            "quote": "this.registerAbility(Ability.DROPTELEPORT);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemSword.java",
-            "quote": "this.registerAbility(Ability.DROPTELEPORT);"
-          }
-        ]
-      },
-      {
         "line": "Sneak and right-click a block that holds items to bind the tool to it",
         "proof": [
           {
@@ -5397,15 +3843,19 @@
         ]
       },
       {
-        "line": "Sneak and right-click the same block and side again to unbind",
+        "line": "Needs to be installed in a Celestigem or Eclipse Alloy tool or sword",
         "proof": [
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "boundInventory.equals(newBind)"
+            "quote": "!ability.requiresUpgrade() ? true"
           },
           {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "removeBoundInventory(pStack);"
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemAxe.java",
+            "quote": "this.registerAbility(Ability.DROPTELEPORT);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemSword.java",
+            "quote": "this.registerAbility(Ability.DROPTELEPORT);"
           }
         ]
       },
@@ -5428,28 +3878,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
             "quote": "ItemStack mainHand = player.getMainHandItem();"
-          }
-        ]
-      },
-      {
-        "line": "Drops that don't fit drop on the ground as normal",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "Helpers.dropDrops(drops, serverLevel, pPos);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "itemEntityx.setItem(leftover);"
-          }
-        ]
-      },
-      {
-        "line": "Each stack that fits whole costs power or durability from the tool",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Helpers.java",
-            "quote": "damageTool(tool, player, Ability.DROPTELEPORT);"
           }
         ]
       }
@@ -5492,19 +3920,6 @@
     ],
     "use": [
       {
-        "line": "Needs to be installed in Eclipse Alloy Boots",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "!ability.requiresUpgrade() ? true"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
-            "quote": "this.registerAbility(Ability.EARTHQUAKE, new AbilityParams(1, 1, 1, 1, 200, 800));"
-          }
-        ]
-      },
-      {
         "line": "Its custom key slows only mobs standing on the ground, not players",
         "proof": [
           {
@@ -5514,6 +3929,19 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
             "quote": "level.getEntitiesOfClass(Mob.class, aabb, AbilityMethods::isValidEarthquake)"
+          }
+        ]
+      },
+      {
+        "line": "Needs to be installed in Eclipse Alloy Boots",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "!ability.requiresUpgrade() ? true"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
+            "quote": "this.registerAbility(Ability.EARTHQUAKE, new AbilityParams(1, 1, 1, 1, 200, 800));"
           }
         ]
       },
@@ -5553,6 +3981,19 @@
     "numbers": [],
     "use": [
       {
+        "line": "Wear the chestplate in the chest slot to glide with it",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "ItemStack chestItem = player.getItemBySlot(EquipmentSlot.CHEST);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemChestplate.java",
+            "quote": "public class CelestigemChestplate extends BaseChestplate implements PoweredTool {"
+          }
+        ]
+      },
+      {
         "line": "Needs to be installed in a Celestigem or Eclipse Alloy Chestplate",
         "proof": [
           {
@@ -5566,19 +4007,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
             "quote": "this.registerAbility(Ability.ELYTRA);"
-          }
-        ]
-      },
-      {
-        "line": "Wear the chestplate in the chest slot to glide with it",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "ItemStack chestItem = player.getItemBySlot(EquipmentSlot.CHEST);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemChestplate.java",
-            "quote": "public class CelestigemChestplate extends BaseChestplate implements PoweredTool {"
           }
         ]
       },
@@ -5605,25 +4033,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Gliding costs a tenth of the FE per second that the original mod does",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "private static final int ELYTRA_DEFAULT = 100;"
-          },
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "FE the Elytra ability uses for each second of gliding. Just Dire Things charges 1000."
-          },
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "return get(ELYTRA, ELYTRA_DEFAULT);"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How gliding starts from the air: the trigger is NeoForge's and isn't shown",
       "Durability an unpowered chestplate loses per second: not settled by the code shown",
@@ -5672,15 +4082,11 @@
         ]
       },
       {
-        "line": "Works with the bow anywhere in your inventory, not only in your hand",
+        "line": "Only a plain arrow becomes a Yondu Arrow, and other arrows leave it armed",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
-            "quote": "for (int i = 0; i < mc.player.getInventory().items.size(); i++) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
-            "quote": "for (int ix = mc.player.getInventory().items.size(); ix < mc.player.getInventory().items.size() + mc.player.getInventory().armor.size(); ix++) {"
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
+            "quote": "if (!arrowitem.equals(Items.ARROW)) {"
           }
         ]
       },
@@ -5698,11 +4104,15 @@
         ]
       },
       {
-        "line": "Only a plain arrow becomes a Yondu Arrow, and other arrows leave it armed",
+        "line": "Works with the bow anywhere in your inventory, not only in your hand",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
-            "quote": "if (!arrowitem.equals(Items.ARROW)) {"
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "for (int i = 0; i < mc.player.getInventory().items.size(); i++) {"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "for (int ix = mc.player.getInventory().items.size(); ix < mc.player.getInventory().items.size() + mc.player.getInventory().armor.size(); ix++) {"
           }
         ]
       }
@@ -5839,15 +4249,6 @@
         ]
       },
       {
-        "line": "Mining isn't slowed while you fly, with any tool",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
-            "quote": "targetSpeed *= 5.0F;"
-          }
-        ]
-      },
-      {
         "line": "Flight stops while the chestplate is turned off or its flight setting is off",
         "proof": [
           {
@@ -5887,21 +4288,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Flying costs less FE per tick than the original mod",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "private static final int FLIGHT_DEFAULT = 10;"
-          },
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "FE the Flight ability uses for each tick of flying. Just Dire Things charges 100."
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How the upgrade gets into the chestplate: the chestplate's upgrade slots aren't shown, only the Upgrade item class.",
       "How flying starts: the NeoForge creative-flight attribute and the player's flying state aren't shown.",
@@ -5989,23 +4376,6 @@
     ],
     "use": [
       {
-        "line": "Needs the upgrade installed in Blazegold, Celestigem or Eclipse Alloy Boots",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "Registration.UPGRADE_GROUNDSTOMP"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemBoots.java",
-            "quote": "this.registerAbility(Ability.GROUNDSTOMP, new AbilityParams(1, 3, 1, 3, 0, 200));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
-            "quote": "this.registerAbility(Ability.GROUNDSTOMP, new AbilityParams(1, 5, 1, 5, 0, 200));"
-          }
-        ]
-      },
-      {
         "line": "Bind it to a custom key in the tool settings, then press that key",
         "proof": [
           {
@@ -6019,11 +4389,11 @@
         ]
       },
       {
-        "line": "Knockback slider goes up to 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy",
+        "line": "Needs the upgrade installed in Blazegold, Celestigem or Eclipse Alloy Boots",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "double strength = ToggleableTool.getToolValue(itemStack, Ability.GROUNDSTOMP.getName());"
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "Registration.UPGRADE_GROUNDSTOMP"
           },
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemBoots.java",
@@ -6094,6 +4464,19 @@
     ],
     "use": [
       {
+        "line": "Works with the tool in your main hand, when you break a block",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "ItemStack stack = player.getMainHandItem();"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "if (this.canUseAbility(pStack, Ability.HAMMER)) {"
+          }
+        ]
+      },
+      {
         "line": "Needs the upgrade installed in a pickaxe, shovel, hoe or paxel",
         "proof": [
           {
@@ -6111,15 +4494,11 @@
         ]
       },
       {
-        "line": "Works with the tool in your main hand, when you break a block",
+        "line": "Right-click with a hoe to till the whole patch",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
-            "quote": "ItemStack stack = player.getMainHandItem();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "if (this.canUseAbility(pStack, Ability.HAMMER)) {"
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseHoe.java",
+            "quote": "toggleableTool.canUseAbility(useStack, Ability.HAMMER)) {"
           }
         ]
       },
@@ -6131,49 +4510,9 @@
             "quote": "getToolValue(pStack, Ability.HAMMER.getName()),"
           }
         ]
-      },
-      {
-        "line": "Right-click with a hoe to till the whole patch",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseHoe.java",
-            "quote": "toggleableTool.canUseAbility(useStack, Ability.HAMMER)) {"
-          }
-        ]
-      },
-      {
-        "line": "Each block it breaks costs durability on unpowered tools, FE on powered ones",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "return BLOCK_ABILITIES.contains(ability) ? get(BLOCK_DURABILITY, BLOCK_DURABILITY_DEFAULT) : original;"
-          },
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "return original;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "HAMMER(Ability.SettingType.CYCLE, 1, 50, Ability.UseType.PASSIVE, Ability.BindingType.CUSTOM_ONLY, Registration.UPGRADE_HAMMER),"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Unpowered tools lose 2 durability per block, where the original mod takes 1",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/AbilityCosts.java",
-            "quote": "private static final int BLOCK_DURABILITY_DEFAULT = 2;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
-            "quote": "HAMMER(Ability.SettingType.CYCLE, 1, 50, Ability.UseType.PASSIVE, Ability.BindingType.CUSTOM_ONLY, Registration.UPGRADE_HAMMER),"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "What the Hammer setting steps through: the CYCLE setting's handler isn't shown, so the sizes in between aren't confirmed.",
       "How the upgrade gets into a tool: the tools' upgrade slots aren't shown, only the Upgrade item class.",
@@ -6211,19 +4550,6 @@
     ],
     "use": [
       {
-        "line": "Works on the Celestigem Bow and Eclipse Alloy Bow",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemBow.java",
-            "quote": "this.registerAbility(Ability.HOMING);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyBow.java",
-            "quote": "this.registerAbility(Ability.HOMING);"
-          }
-        ]
-      },
-      {
         "line": "Enable the bow, aim at a mob, and shoot a plain arrow",
         "proof": [
           {
@@ -6233,6 +4559,19 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
             "quote": "LivingEntity aimedAtEntity = this.findAimedAtEntity(livingEntity, hostileOnly, justDireArrow);"
+          }
+        ]
+      },
+      {
+        "line": "Works on the Celestigem Bow and Eclipse Alloy Bow",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemBow.java",
+            "quote": "this.registerAbility(Ability.HOMING);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyBow.java",
+            "quote": "this.registerAbility(Ability.HOMING);"
           }
         ]
       },
@@ -6288,6 +4627,19 @@
     "numbers": [],
     "use": [
       {
+        "line": "Only the tool in your main hand, and only on blocks it's the right tool for",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "ItemStack stack = player.getMainHandItem();"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "if (stack.getItem() instanceof ToggleableTool toggleableTool && stack.isCorrectToolForDrops(event.getState())) {"
+          }
+        ]
+      },
+      {
         "line": "Works on the Eclipse Alloy Axe, Pickaxe, Shovel and Paxel only",
         "proof": [
           {
@@ -6309,19 +4661,6 @@
         ]
       },
       {
-        "line": "Only the tool in your main hand, and only on blocks it's the right tool for",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
-            "quote": "ItemStack stack = player.getMainHandItem();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
-            "quote": "if (stack.getItem() instanceof ToggleableTool toggleableTool && stack.isCorrectToolForDrops(event.getState())) {"
-          }
-        ]
-      },
-      {
         "line": "An instant break needs FE for the whole break, more for harder blocks and bigger breaks",
         "proof": [
           {
@@ -6335,19 +4674,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
             "quote": "PoweredItem.getAvailableEnergy(stack) >= rfCost"
-          }
-        ]
-      },
-      {
-        "line": "Efficiency on the tool lowers that cost",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "float discount = 0.1F * efficiency;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "rfCost -= (int)(rfCost * discount);"
           }
         ]
       },
@@ -6402,6 +4728,19 @@
     ],
     "use": [
       {
+        "line": "Has to be worn in the chest slot to make you invulnerable",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "ItemStack chestplate = player.getItemBySlot(EquipmentSlot.CHEST);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "if (chestplate.getItem() instanceof ToggleableTool toggleableTool && toggleableTool.hasAbility(Ability.INVULNERABILITY)) {"
+          }
+        ]
+      },
+      {
         "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy chestplates",
         "proof": [
           {
@@ -6419,19 +4758,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
             "quote": "this.registerAbility(Ability.INVULNERABILITY, new AbilityParams(1, 1, 1, 1, 200, 400));"
-          }
-        ]
-      },
-      {
-        "line": "Has to be worn in the chest slot to make you invulnerable",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "ItemStack chestplate = player.getItemBySlot(EquipmentSlot.CHEST);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "if (chestplate.getItem() instanceof ToggleableTool toggleableTool && toggleableTool.hasAbility(Ability.INVULNERABILITY)) {"
           }
         ]
       },
@@ -6516,6 +4842,23 @@
     ],
     "use": [
       {
+        "line": "Worn in the boots slot, each jump gets a push, bigger at a higher setting",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "ItemStack boots = player.getItemBySlot(EquipmentSlot.FEET);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "Ability.JUMPBOOST.action.execute(player.level(), player, boots);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "float speed = ToggleableTool.getToolValue(itemStack, Ability.JUMPBOOST.getName()) / 7.5F;"
+          }
+        ]
+      },
+      {
         "line": "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy boots",
         "proof": [
           {
@@ -6533,23 +4876,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
             "quote": "this.registerAbility(Ability.JUMPBOOST, new AbilityParams(1, 5, 1, 5));"
-          }
-        ]
-      },
-      {
-        "line": "Worn in the boots slot, each jump gets a push, bigger at a higher setting",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "ItemStack boots = player.getItemBySlot(EquipmentSlot.FEET);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "Ability.JUMPBOOST.action.execute(player.level(), player, boots);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "float speed = ToggleableTool.getToolValue(itemStack, Ability.JUMPBOOST.getName()) / 7.5F;"
           }
         ]
       },
@@ -6600,15 +4926,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Only the Eclipse Alloy Chestplate has the Lava Immunity ability",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
-            "quote": "this.registerAbility(Ability.LAVAIMMUNITY);"
-          }
-        ]
-      },
-      {
         "line": "Worn in the chest slot, it blocks lava and fire damage",
         "proof": [
           {
@@ -6618,6 +4935,15 @@
           {
             "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
             "quote": "toggleableTool.canUseAbilityAndDurability(chestplate, Ability.LAVAIMMUNITY)"
+          }
+        ]
+      },
+      {
+        "line": "Only the Eclipse Alloy Chestplate has the Lava Immunity ability",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
+            "quote": "this.registerAbility(Ability.LAVAIMMUNITY);"
           }
         ]
       },
@@ -6676,6 +5002,15 @@
     ],
     "use": [
       {
+        "line": "Right-click while holding it to break the lawnmowable blocks near your feet",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
+          }
+        ]
+      },
+      {
         "line": "Works on all four shovels and the Celestigem and Eclipse Alloy paxels",
         "proof": [
           {
@@ -6705,15 +5040,6 @@
         ]
       },
       {
-        "line": "Right-click while holding it to break the lawnmowable blocks near your feet",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
-          }
-        ]
-      },
-      {
         "line": "About 1 in 10 blocks it breaks costs the tool FE, or durability if unpowered",
         "proof": [
           {
@@ -6727,28 +5053,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/Helpers.java",
             "quote": "stack.hurtAndBreak(ability.getFeCost(), player, LivingEntity.getSlotForHand(InteractionHand.MAIN_HAND));"
-          }
-        ]
-      },
-      {
-        "line": "It stops once the tool can't pay for the next block",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "if (Helpers.testUseTool(itemStack, Ability.LAWNMOWER) < 0) {"
-          }
-        ]
-      },
-      {
-        "line": "Drops go through Smelter and Drop Teleport if the tool has them",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "toggleableTool.canUseAbility(pStack, Ability.SMELTER)"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "toggleableTool.canUseAbility(pStack, Ability.DROPTELEPORT)"
           }
         ]
       }
@@ -6825,40 +5129,6 @@
     ],
     "use": [
       {
-        "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/FerricoreAxe.java",
-            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldAxe.java",
-            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemAxe.java",
-            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyAxe.java",
-            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
-          }
-        ]
-      },
-      {
-        "line": "Works on the Celestigem and Eclipse Alloy paxels too",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemPaxel.java",
-            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyPaxel.java",
-            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
-          }
-        ]
-      },
-      {
         "line": "Right-click a leaf with the tool in hand to break it and the leaves like it nearby",
         "proof": [
           {
@@ -6897,6 +5167,40 @@
           {
             "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
             "quote": "toggleableTool.useOnAbility(useoncontext, itemStack, key, isMouse);"
+          }
+        ]
+      },
+      {
+        "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/FerricoreAxe.java",
+            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldAxe.java",
+            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemAxe.java",
+            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyAxe.java",
+            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
+          }
+        ]
+      },
+      {
+        "line": "Works on the Celestigem and Eclipse Alloy paxels too",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemPaxel.java",
+            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyPaxel.java",
+            "quote": "this.registerAbility(Ability.LEAFBREAKER);"
           }
         ]
       }
@@ -6945,19 +5249,6 @@
     ],
     "use": [
       {
-        "line": "Works on the Celestigem and Eclipse Alloy bows",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemBow.java",
-            "quote": "this.registerAbility(Ability.LINGERING);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyBow.java",
-            "quote": "this.registerAbility(Ability.LINGERING);"
-          }
-        ]
-      },
-      {
         "line": "Put a Potion Canister with potion in the bow, or there's nothing to linger",
         "proof": [
           {
@@ -6984,6 +5275,19 @@
           {
             "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
             "quote": "PacketDistributor.sendToServer(new ToggleToolPayload(\"enabled\"), new CustomPacketPayload[0]);"
+          }
+        ]
+      },
+      {
+        "line": "Works on the Celestigem and Eclipse Alloy bows",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemBow.java",
+            "quote": "this.registerAbility(Ability.LINGERING);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyBow.java",
+            "quote": "this.registerAbility(Ability.LINGERING);"
           }
         ]
       }
@@ -7034,6 +5338,15 @@
     ],
     "use": [
       {
+        "line": "Only counts while the helmet is worn on your head",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "ItemStack helmet = player.getItemBySlot(EquipmentSlot.HEAD);"
+          }
+        ]
+      },
+      {
         "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy helmets",
         "proof": [
           {
@@ -7051,15 +5364,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyHelmet.java",
             "quote": "this.registerAbility(Ability.MINDFOG);"
-          }
-        ]
-      },
-      {
-        "line": "Only counts while the helmet is worn on your head",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "ItemStack helmet = player.getItemBySlot(EquipmentSlot.HEAD);"
           }
         ]
       }
@@ -7102,23 +5406,6 @@
     ],
     "use": [
       {
-        "line": "Works on the Ferricore, Blazegold and Celestigem swords",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/FerricoreSword.java",
-            "quote": "this.registerAbility(Ability.MOBSCANNER);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldSword.java",
-            "quote": "this.registerAbility(Ability.MOBSCANNER);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemSword.java",
-            "quote": "this.registerAbility(Ability.MOBSCANNER);"
-          }
-        ]
-      },
-      {
         "line": "Right-click with it in hand to scan for mobs",
         "proof": [
           {
@@ -7145,6 +5432,23 @@
           {
             "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
             "quote": "toggleableTool.useAbility(player.level(), player, itemStack, key, isMouse);"
+          }
+        ]
+      },
+      {
+        "line": "Works on the Ferricore, Blazegold and Celestigem swords",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/FerricoreSword.java",
+            "quote": "this.registerAbility(Ability.MOBSCANNER);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldSword.java",
+            "quote": "this.registerAbility(Ability.MOBSCANNER);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemSword.java",
+            "quote": "this.registerAbility(Ability.MOBSCANNER);"
           }
         ]
       }
@@ -7178,6 +5482,15 @@
     "numbers": [],
     "use": [
       {
+        "line": "Only counts while the boots are on your feet",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "heldItem = player.getItemBySlot(EquipmentSlot.FEET);"
+          }
+        ]
+      },
+      {
         "line": "Works on the Celestigem and Eclipse Alloy boots",
         "proof": [
           {
@@ -7187,15 +5500,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
             "quote": "this.registerAbility(Ability.NEGATEFALLDAMAGE);"
-          }
-        ]
-      },
-      {
-        "line": "Only counts while the boots are on your feet",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "heldItem = player.getItemBySlot(EquipmentSlot.FEET);"
           }
         ]
       }
@@ -7227,6 +5531,15 @@
     "numbers": [],
     "use": [
       {
+        "line": "Only counts while the helmet is worn on your head",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/mixin/LightTextureMixin.java",
+            "quote": "ItemStack helmet = instance.getItemBySlot(EquipmentSlot.HEAD);"
+          }
+        ]
+      },
+      {
         "line": "Works on the Celestigem and Eclipse Alloy helmets",
         "proof": [
           {
@@ -7236,15 +5549,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyHelmet.java",
             "quote": "this.registerAbility(Ability.NIGHTVISION);"
-          }
-        ]
-      },
-      {
-        "line": "Only counts while the helmet is worn on your head",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/mixin/LightTextureMixin.java",
-            "quote": "ItemStack helmet = instance.getItemBySlot(EquipmentSlot.HEAD);"
           }
         ]
       }
@@ -7379,6 +5683,15 @@
     ],
     "use": [
       {
+        "line": "Nothing to press: it works as you break an ore the tool can harvest",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "if (this.canUseAbility(pStack, Ability.OREMINER) && Helpers.oreCondition.test(pState) && pStack.isCorrectToolForDrops(pState)) {"
+          }
+        ]
+      },
+      {
         "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy pickaxes",
         "proof": [
           {
@@ -7409,15 +5722,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyPaxel.java",
             "quote": "this.registerAbility(Ability.OREMINER);"
-          }
-        ]
-      },
-      {
-        "line": "Nothing to press: it works as you break an ore the tool can harvest",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "if (this.canUseAbility(pStack, Ability.OREMINER) && Helpers.oreCondition.test(pState) && pStack.isCorrectToolForDrops(pState)) {"
           }
         ]
       }
@@ -7462,22 +5766,17 @@
         }
       ]
     },
-    "numbers": [
+    "numbers": [],
+    "use": [
       {
-        "line": "Scans 10 blocks out in every direction, from the block you stand on",
+        "line": "Right-click with the tool to scan",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/client/renderactions/ThingFinder.java",
-            "quote": "int radius = 10;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/renderactions/ThingFinder.java",
-            "quote": "BlockPos playerPos = player.getOnPos();"
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
           }
         ]
-      }
-    ],
-    "use": [
+      },
       {
         "line": "Works on the Ferricore, Blazegold and Celestigem pickaxes, and the Celestigem Paxel",
         "proof": [
@@ -7496,15 +5795,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemPaxel.java",
             "quote": "this.registerAbility(Ability.ORESCANNER);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with the tool to scan",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
           }
         ]
       },
@@ -7544,22 +5834,17 @@
         }
       ]
     },
-    "numbers": [
+    "numbers": [],
+    "use": [
       {
-        "line": "Scans 10 blocks out in every direction, from the block you stand on",
+        "line": "Right-click with the tool to scan",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/client/renderactions/ThingFinder.java",
-            "quote": "int radius = 10;"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/client/renderactions/ThingFinder.java",
-            "quote": "BlockPos playerPos = player.getOnPos();"
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
           }
         ]
-      }
-    ],
-    "use": [
+      },
       {
         "line": "Works on the Eclipse Alloy Pickaxe and the Eclipse Alloy Paxel",
         "proof": [
@@ -7570,15 +5855,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyPaxel.java",
             "quote": "this.registerAbility(Ability.OREXRAY);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with the tool to scan",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
           }
         ]
       },
@@ -7716,6 +5992,19 @@
     ],
     "use": [
       {
+        "line": "Put Potion Canisters in the bow's slots, then shoot as normal",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
+            "quote": "if (itemHandler instanceof ComponentItemHandler componentItemHandler) {"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
+            "quote": "if (potionCanister.getItem() instanceof PotionCanister) {"
+          }
+        ]
+      },
+      {
         "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy bows",
         "proof": [
           {
@@ -7733,19 +6022,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyBow.java",
             "quote": "this.registerAbility(Ability.POTIONARROW);"
-          }
-        ]
-      },
-      {
-        "line": "Put Potion Canisters in the bow's slots, then shoot as normal",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
-            "quote": "if (itemHandler instanceof ComponentItemHandler componentItemHandler) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
-            "quote": "if (potionCanister.getItem() instanceof PotionCanister) {"
           }
         ]
       },
@@ -7827,11 +6103,15 @@
     ],
     "use": [
       {
-        "line": "A higher setting pushes harder",
+        "line": "Leggings must be switched on, with Run Speed on, or the push does nothing",
         "proof": [
           {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "float speed = ToggleableTool.getToolValue(itemStack, Ability.RUNSPEED.getName()) / 25.0F;"
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "return this.hasAbility(toolAbility) && hasUpgrade(itemStack, toolAbility) && this.getEnabled(itemStack) && getSetting(itemStack, toolAbility.getName());"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "(ability.useType == Ability.UseType.PASSIVE_TICK || ability.useType == Ability.UseType.PASSIVE_TICK_COOLDOWN)"
           }
         ]
       },
@@ -7854,19 +6134,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
             "quote": "speed /= 4.0F;"
-          }
-        ]
-      },
-      {
-        "line": "Leggings must be switched on, with Run Speed on, or the push does nothing",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "return this.hasAbility(toolAbility) && hasUpgrade(itemStack, toolAbility) && this.getEnabled(itemStack) && getSetting(itemStack, toolAbility.getName());"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "(ability.useType == Ability.UseType.PASSIVE_TICK || ability.useType == Ability.UseType.PASSIVE_TICK_COOLDOWN)"
           }
         ]
       }
@@ -7939,15 +6206,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/Helpers.java",
             "quote": "for (int i = 1; i < range; i++) {"
-          }
-        ]
-      },
-      {
-        "line": "Only falling blocks count, such as sand or gravel",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/Helpers.java",
-            "quote": "public static final Predicate<BlockState> fallingBlockCondition = s -> s.getBlock() instanceof FallingBlock;"
           }
         ]
       },
@@ -8136,6 +6394,19 @@
     "numbers": [],
     "use": [
       {
+        "line": "The sword has to be in your main hand when the mob dies",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "ItemStack mainHand = player.getMainHandItem();"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
+            "quote": "public static void LivingDropsEvent(LivingDropsEvent event) {"
+          }
+        ]
+      },
+      {
         "line": "Works on the Blazegold, Celestigem and Eclipse Alloy swords",
         "proof": [
           {
@@ -8149,19 +6420,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloySword.java",
             "quote": "this.registerAbility(Ability.SMOKER);"
-          }
-        ]
-      },
-      {
-        "line": "The sword has to be in your main hand when the mob dies",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "ItemStack mainHand = player.getMainHandItem();"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/events/LivingEntityEvents.java",
-            "quote": "public static void LivingDropsEvent(LivingDropsEvent event) {"
           }
         ]
       },
@@ -8263,6 +6521,15 @@
         ]
       },
       {
+        "line": "Works only while the bow is switched on",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
+            "quote": "if (!toggleableTool.getEnabled(itemStack)) {"
+          }
+        ]
+      },
+      {
         "line": "Works on the Blazegold, Celestigem and Eclipse Alloy bows",
         "proof": [
           {
@@ -8285,15 +6552,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
             "quote": "if (!arrowitem.equals(Items.ARROW)) {"
-          }
-        ]
-      },
-      {
-        "line": "Works only while the bow is switched on",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
-            "quote": "if (!toggleableTool.getEnabled(itemStack)) {"
           }
         ]
       }
@@ -8340,27 +6598,6 @@
     ],
     "use": [
       {
-        "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy boots",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/FerricoreBoots.java",
-            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldBoots.java",
-            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemBoots.java",
-            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
-            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
-          }
-        ]
-      },
-      {
         "line": "Only counts while the boots are worn",
         "proof": [
           {
@@ -8387,6 +6624,27 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
             "quote": "public class EclipseAlloyBoots extends BaseBoots implements PoweredTool {"
+          }
+        ]
+      },
+      {
+        "line": "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy boots",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/FerricoreBoots.java",
+            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldBoots.java",
+            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemBoots.java",
+            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
+            "quote": "this.registerAbility(Ability.STEPHEIGHT);"
           }
         ]
       }
@@ -8425,19 +6683,6 @@
     ],
     "use": [
       {
-        "line": "Works from a Blazegold, Celestigem or Eclipse Alloy helmet",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldHelmet.java",
-            "quote": "this.registerAbility(Ability.STUPEFY, new AbilityParams(1, 1, 1, 1, 100, 600));"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemHelmet.java",
-            "quote": "this.registerAbility(Ability.STUPEFY, new AbilityParams(1, 1, 1, 1, 100, 400));"
-          }
-        ]
-      },
-      {
         "line": "Press the key you bound to it while looking at a mob",
         "proof": [
           {
@@ -8447,6 +6692,19 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
             "quote": "if (entity instanceof Mob mob) {"
+          }
+        ]
+      },
+      {
+        "line": "Works from a Blazegold, Celestigem or Eclipse Alloy helmet",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldHelmet.java",
+            "quote": "this.registerAbility(Ability.STUPEFY, new AbilityParams(1, 1, 1, 1, 100, 600));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemHelmet.java",
+            "quote": "this.registerAbility(Ability.STUPEFY, new AbilityParams(1, 1, 1, 1, 100, 400));"
           }
         ]
       },
@@ -8645,6 +6903,15 @@
     ],
     "use": [
       {
+        "line": "It's a toggle; with it off, breaking a log breaks only that log",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "if (this.canUseAbility(pStack, Ability.TREEFELLER) && Helpers.logCondition.test(pState) && pStack.isCorrectToolForDrops(pState)) {"
+          }
+        ]
+      },
+      {
         "line": "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
         "proof": [
           {
@@ -8659,15 +6926,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemPaxel.java",
             "quote": "this.registerAbility(Ability.TREEFELLER);"
-          }
-        ]
-      },
-      {
-        "line": "It's a toggle; with it off, breaking a log breaks only that log",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
-            "quote": "if (this.canUseAbility(pStack, Ability.TREEFELLER) && Helpers.logCondition.test(pState) && pStack.isCorrectToolForDrops(pState)) {"
           }
         ]
       }
@@ -8796,15 +7054,6 @@
         ]
       },
       {
-        "line": "Works only while you're in water",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
-            "quote": "if (player.isInWater() && player.getAirSupply() < 0.5 * player.getMaxAirSupply()) {"
-          }
-        ]
-      },
-      {
         "line": "Refills your air to full once it drops below half",
         "proof": [
           {
@@ -8877,19 +7126,6 @@
           {
             "file": "com/direwolf20/justdirethings/common/items/interfaces/BaseToggleableTool.java",
             "quote": "this.useAbility(level, player, hand);"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click opens its settings screen",
-        "proof": [
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/BaseToggleableTool.java",
-            "quote": "if (!level.isClientSide && player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "com/direwolf20/justdirethings/common/items/interfaces/BaseToggleableTool.java",
-            "quote": "this.openSettings(player);"
           }
         ]
       },

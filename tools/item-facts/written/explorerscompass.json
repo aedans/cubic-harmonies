@@ -56,15 +56,6 @@
         ]
       },
       {
-        "line": "Search for Group looks for any structure in the selected one's group",
-        "proof": [
-          {
-            "file": "com/chaosthedude/explorerscompass/gui/ExplorersCompassScreen.java",
-            "quote": "new SearchPacket(key, ExplorersCompass.typeKeysToStructureKeys.get(key), this.player.blockPosition(), true)"
-          }
-        ]
-      },
-      {
         "line": "Hold it in either hand to see the search on the HUD, then coordinates and distance",
         "proof": [
           {
@@ -103,23 +94,6 @@
           {
             "file": "com/chaosthedude/explorerscompass/util/PlayerUtils.java",
             "quote": "return ((ServerLevelData)levelData).isAllowCommands();"
-          }
-        ]
-      },
-      {
-        "line": "Sneak-right-click to stop a search or forget the found structure",
-        "proof": [
-          {
-            "file": "com/chaosthedude/explorerscompass/items/ExplorersCompassItem.java",
-            "quote": "if (!player.isCrouching()) {"
-          },
-          {
-            "file": "com/chaosthedude/explorerscompass/items/ExplorersCompassItem.java",
-            "quote": "this.setInactive(player.getItemInHand(hand), player);"
-          },
-          {
-            "file": "com/chaosthedude/explorerscompass/items/ExplorersCompassItem.java",
-            "quote": "stack.remove(ExplorersCompass.STRUCTURE_ID_COMPONENT);"
           }
         ]
       }

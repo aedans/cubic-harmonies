@@ -21,33 +21,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Firing on a Peltier Element uses 80 FE a second",
-        "proof": [
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "(Double)Config.PELTIER_ENERGY_CONSUMPTION.get() * blockEntity.tier.getSpeedMultiplier() * blockEntity.type.peltierEnergyMultiplier()"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "blockEntity.litTicks = Math.max(blockEntity.litTicks - blockEntity.tier.getSpeedMultiplier(), 0.0F);"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/FurnaceType.java",
-            "quote": "return this == FURNACE ? 1 : 2;"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/FurnaceTier.java",
-            "quote": "case COPPER -> 2.0F;"
-          },
-          {
-            "file": "pack/config/tieredfurnaces-common.toml",
-            "quote": "consumptionPerTick = 1.0"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
@@ -113,33 +87,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Holds only 8 FE, so FE must keep arriving; the bufferCapacity setting is ignored",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/TieredFurnaceEnergyMixin.java",
-            "quote": "return Buffers.of(Mth.floor(Config.PELTIER_ENERGY_CONSUMPTION.get() * tier.getSpeedMultiplier() * type.peltierEnergyMultiplier()));"
-          },
-          {
-            "file": "pack/java/cubetweaks/Buffers.java",
-            "quote": "public static final int TICKS = 2;"
-          },
-          {
-            "file": "pack/java/cubetweaks/Buffers.java",
-            "quote": "return Math.max(1, TICKS * perTick);"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "this.energyStorage = new EnergyStorage(Config.getEnergyBufferCapacity(this.tier));"
-          },
-          {
-            "file": "pack/config/tieredfurnaces-common.toml",
-            "quote": "bufferCapacity = 400"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How FE gets into the kiln: the energy capability registration and which sides accept FE are not shown",
       "Which items it fires and how long each takes: the firing recipe data and its cookingTime values are not shown",
@@ -166,33 +114,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Firing on a Peltier Element uses 40 FE a second",
-        "proof": [
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "(Double)Config.PELTIER_ENERGY_CONSUMPTION.get() * blockEntity.tier.getSpeedMultiplier() * blockEntity.type.peltierEnergyMultiplier()"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "blockEntity.litTicks = Math.max(blockEntity.litTicks - blockEntity.tier.getSpeedMultiplier(), 0.0F);"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/FurnaceType.java",
-            "quote": "return this == FURNACE ? 1 : 2;"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/FurnaceTier.java",
-            "quote": "case BASE -> 1.0F;"
-          },
-          {
-            "file": "pack/config/tieredfurnaces-common.toml",
-            "quote": "consumptionPerTick = 1.0"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
@@ -258,33 +180,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Holds only 4 FE, so FE must keep arriving; the bufferCapacity setting is ignored",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/TieredFurnaceEnergyMixin.java",
-            "quote": "return Buffers.of(Mth.floor(Config.PELTIER_ENERGY_CONSUMPTION.get() * tier.getSpeedMultiplier() * type.peltierEnergyMultiplier()));"
-          },
-          {
-            "file": "pack/java/cubetweaks/Buffers.java",
-            "quote": "public static final int TICKS = 2;"
-          },
-          {
-            "file": "pack/java/cubetweaks/Buffers.java",
-            "quote": "return Math.max(1, TICKS * perTick);"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "this.energyStorage = new EnergyStorage(Config.getEnergyBufferCapacity(this.tier));"
-          },
-          {
-            "file": "pack/config/tieredfurnaces-common.toml",
-            "quote": "bufferCapacity = 400"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How FE gets into the kiln: the energy capability registration and which sides accept FE are not shown",
       "Which items it fires and how long each takes: the firing recipe data and its cookingTime values are not shown",
@@ -307,33 +203,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Uses 20 to 1000 FE a second while cooking, base Furnace to Netherite Blast Furnace",
-        "proof": [
-          {
-            "file": "pack/config/tieredfurnaces-common.toml",
-            "quote": "consumptionPerTick = 1.0"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "(Double)Config.PELTIER_ENERGY_CONSUMPTION.get() * blockEntity.tier.getSpeedMultiplier() * blockEntity.type.peltierEnergyMultiplier()"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/FurnaceType.java",
-            "quote": "return this == FURNACE ? 1 : 2;"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/FurnaceTier.java",
-            "quote": "case BASE -> 1.0F;"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/FurnaceTier.java",
-            "quote": "case NETHERITE -> 25.0F;"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Put it in the fuel slot, under the top slot",
@@ -345,27 +215,6 @@
           {
             "file": "vanilla/net/minecraft/world/inventory/AbstractFurnaceMenu.java",
             "quote": "this.addSlot(new Slot(container, 0, 56, 17));"
-          }
-        ]
-      },
-      {
-        "line": "Shift-click it from the inventory and it goes straight to the fuel slot",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/inventory/AbstractFurnaceMenu.java",
-            "quote": "if (this.canSmelt(itemstack1)) {"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/inventory/AbstractFurnaceMenu.java",
-            "quote": "} else if (this.isFuel(itemstack1)) {"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/inventory/AbstractTieredFurnaceMenu.java",
-            "quote": "return super.canSmelt(stack) || stack.is(TieredFurnaces.PELTIER_ELEMENT_ITEM) && (Double)Config.PELTIER_ENERGY_GENERATION.get() > 0.0;"
-          },
-          {
-            "file": "pack/config/tieredfurnaces-common.toml",
-            "quote": "generationPerTick = 0.0"
           }
         ]
       },
@@ -402,19 +251,6 @@
             "quote": "if (blockEntity.energyStorage.getEnergyStored() < consumedEnergy) {"
           }
         ]
-      },
-      {
-        "line": "It isn't used up: it stays in the fuel slot while the furnace cooks",
-        "proof": [
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "} else if (hasFuel && !fuelIsPeltierElement) {"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "fuel.shrink(1);"
-          }
-        ]
       }
     ],
     "changes": [
@@ -432,27 +268,6 @@
           {
             "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
             "quote": "this.energyStorage.extractEnergy(other.receiveEnergy(this.energyStorage.getEnergyStored(), false), false);"
-          }
-        ]
-      },
-      {
-        "line": "Holds only 2 ticks of its FE use, so one short tick resets the cook to zero",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/TieredFurnaceEnergyMixin.java",
-            "quote": "a buffer of two ticks of what a Peltier Element burns in it, in place of {@code bufferCapacity}."
-          },
-          {
-            "file": "pack/java/cubetweaks/Buffers.java",
-            "quote": "return Math.max(1, TICKS * perTick);"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "} else if (blockEntity.isLit() && canBurn(level.registryAccess(), recipe, blockEntity.items, maxStackSize, blockEntity)) {"
-          },
-          {
-            "file": "floris0106/tieredfurnaces/block/entity/AbstractTieredFurnaceBlockEntity.java",
-            "quote": "blockEntity.litDuration = 0;"
           }
         ]
       }

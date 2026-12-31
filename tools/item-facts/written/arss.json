@@ -26,6 +26,19 @@
     ],
     "use": [
       {
+        "line": "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
+        "proof": [
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "if (Arss.isWrench(itemStack)) {"
+          },
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
+            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
+          }
+        ]
+      },
+      {
         "line": "When placed, the back input is the side nearest you; output comes out the far side",
         "proof": [
           {
@@ -52,19 +65,6 @@
         ]
       },
       {
-        "line": "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
-          }
-        ]
-      },
-      {
         "line": "Compare outputs the back signal while the side signal is at least as high, else 0",
         "proof": [
           {
@@ -74,15 +74,6 @@
           {
             "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
             "quote": "ArssBlockStateProperties.AdderMode)state.getValue(ArssBlockStateProperties.ADDER_MODE)).compare()"
-          }
-        ]
-      },
-      {
-        "line": "Add outputs the back signal plus the side signal, up to 15",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "Math.min(side + read, 15)"
           }
         ]
       }
@@ -143,15 +134,6 @@
           {
             "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
             "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
-          }
-        ]
-      },
-      {
-        "line": "Example: back 12 and side 10 gives 8, as only the 8 bit is on in both",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "return BaseAnalogDiodeBlock.setPower(level, pos, state, read & side);"
           }
         ]
       }
@@ -245,28 +227,15 @@
     "numbers": [],
     "use": [
       {
-        "line": "When placed, the back input is the side nearest you; output comes out the far side",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
-            "quote": "return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "commonSignalGetter(level, pos, state, (Direction)state.getValue(FACING), analog);"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
-            "quote": "BlockPos blockpos = pos.relative(direction.getOpposite());"
-          }
-        ]
-      },
-      {
-        "line": "Its side input is the stronger of the signals on its left and right",
+        "line": "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
         "proof": [
           {
             "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "return Math.max((Integer)s.getFirst(), (Integer)s.getSecond());"
+            "quote": "if (Arss.isWrench(itemStack)) {"
+          },
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
+            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
           }
         ]
       },
@@ -297,28 +266,28 @@
         ]
       },
       {
-        "line": "Reset mode: with no side signal it copies the back, but holds its value if back is 0",
+        "line": "When placed, the back input is the side nearest you; output comes out the far side",
         "proof": [
           {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "if (read == 0) {"
+            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
+            "quote": "return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());"
           },
           {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "return BaseAnalogDiodeBlock.setPower(level, pos, state, stored);"
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "commonSignalGetter(level, pos, state, (Direction)state.getValue(FACING), analog);"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
+            "quote": "BlockPos blockpos = pos.relative(direction.getOpposite());"
           }
         ]
       },
       {
-        "line": "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
+        "line": "Its side input is the stronger of the signals on its left and right",
         "proof": [
           {
             "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
+            "quote": "return Math.max((Integer)s.getFirst(), (Integer)s.getSecond());"
           }
         ]
       }
@@ -371,28 +340,6 @@
           {
             "file": "com/limachi/arss/common/blocks/AnalogJukebox.java",
             "quote": "out.shrink(1);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with an item that isn't a disc or wrench to open its disc inventory",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogJukebox.java",
-            "quote": "AnalogJukeboxMenu.open(player, (com.limachi.arss.common.block_entities.AnalogJukebox)be);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with a wrench to hide or show its redstone dot",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogJukebox.java",
-            "quote": "if (Arss.isWrench(recordStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogJukebox.java",
-            "quote": "level.setBlock(pos, (BlockState)state.setValue(ArssBlockStateProperties.HIDE_DOT, !(Boolean)state.getValue(ArssBlockStateProperties.HIDE_DOT)), 3);"
           }
         ]
       },
@@ -533,15 +480,6 @@
             "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
           }
         ]
-      },
-      {
-        "line": "Example: back 12 and side 10 gives 7, which is 15 minus 8",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "~(read & side) & 15"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -599,15 +537,6 @@
           {
             "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
             "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
-          }
-        ]
-      },
-      {
-        "line": "Example: back 12 and side 10 gives 1, which is 15 minus 14",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "~(read | side) & 15"
           }
         ]
       }
@@ -748,15 +677,6 @@
             "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
           }
         ]
-      },
-      {
-        "line": "Example: back 12 and side 10 gives 14, as every bit on in either one counts",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "return BaseAnalogDiodeBlock.setPower(level, pos, state, read | side);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -822,15 +742,6 @@
             "quote": "boolean can_scroll = !(Boolean)state.getValue(IScrollBlock.CAN_SCROLL);"
           }
         ]
-      },
-      {
-        "line": "Right-click with the wrench to hide or show its dot",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/ArssBlockBehaviors.java",
-            "quote": "if (Arss.isWrench(stack) && !player.isShiftKeyDown()) {"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -864,19 +775,6 @@
       }
     ],
     "use": [
-      {
-        "line": "Right-click with a wrench, without Shift, to hide or show its dot",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/ArssBlockBehaviors.java",
-            "quote": "if (Arss.isWrench(stack) && !player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "com/limachi/arss/common/ArssBlockBehaviors.java",
-            "quote": "level.setBlock(pos, (BlockState)state.setValue(ArssBlockStateProperties.HIDE_DOT, !(Boolean)state.getValue(ArssBlockStateProperties.HIDE_DOT)), 3);"
-          }
-        ]
-      },
       {
         "line": "It can't be scrolled or locked, so you can't set its light by hand",
         "proof": [
@@ -928,41 +826,6 @@
     ],
     "use": [
       {
-        "line": "On the ground, it powers the blocks beside it and below, not above",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogRedstoneTorch.java",
-            "quote": "return state.getValue(LIT) && Direction.UP != dir ? (Integer)state.getValue(POWER) : 0;"
-          }
-        ]
-      },
-      {
-        "line": "On a wall, it powers every side except the block in front of it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogRedstoneTorch.java",
-            "quote": "return state.getValue(LIT) && state.getValue(FACING) != dir ? (Integer)state.getValue(POWER) : 0;"
-          }
-        ]
-      },
-      {
-        "line": "Redstone on the block it's attached to turns it off, and it relights when that stops",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/RedstoneTorchBlock.java",
-            "quote": "return level.hasSignal(pos.below(), Direction.DOWN);"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/RedstoneWallTorchBlock.java",
-            "quote": "return level.hasSignal(pos.relative(direction), direction);"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogRedstoneTorch.java",
-            "quote": "level.setBlock(pos, (BlockState)state.setValue(LIT, true), 3);"
-          }
-        ]
-      },
-      {
         "line": "Scroll on it to change the strength, wrapping past 15 back to 1",
         "proof": [
           {
@@ -985,19 +848,19 @@
         ]
       },
       {
-        "line": "Shift-right-click it with a wrench to stop or allow scrolling; allowed by default",
+        "line": "Redstone on the block it's attached to turns it off, and it relights when that stops",
         "proof": [
           {
-            "file": "com/limachi/arss/common/ArssBlockBehaviors.java",
-            "quote": "if (Arss.isWrench(stack) && player.isShiftKeyDown()) {"
+            "file": "vanilla/net/minecraft/world/level/block/RedstoneTorchBlock.java",
+            "quote": "return level.hasSignal(pos.below(), Direction.DOWN);"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/RedstoneWallTorchBlock.java",
+            "quote": "return level.hasSignal(pos.relative(direction), direction);"
           },
           {
             "file": "com/limachi/arss/common/blocks/AnalogRedstoneTorch.java",
-            "quote": ".setValue(CAN_SCROLL, true))"
-          },
-          {
-            "file": "com/limachi/arss/Arss.java",
-            "quote": "return stack.is(WRENCH);"
+            "quote": "level.setBlock(pos, (BlockState)state.setValue(LIT, true), 3);"
           }
         ]
       }
@@ -1086,23 +949,6 @@
             "quote": "Direction clock = direction.getClockWise();"
           }
         ]
-      },
-      {
-        "line": "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "(ArssBlockStateProperties.SideToggling)blockState.getValue(ArssBlockStateProperties.SIDES), player.isShiftKeyDown()"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -1186,23 +1032,6 @@
           {
             "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
             "quote": "Direction clock = direction.getClockWise();"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "(ArssBlockStateProperties.SideToggling)blockState.getValue(ArssBlockStateProperties.SIDES), player.isShiftKeyDown()"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
           }
         ]
       }
@@ -1305,28 +1134,11 @@
         ]
       },
       {
-        "line": "Back 9 with side 4 gives 9 in Compare and 5 in Subtract; a side above the back gives 0",
+        "line": "Sides can read signals from more sources than a vanilla comparator, such as a lever",
         "proof": [
           {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "side <= read ? (((ComparatorMode)state.getValue(BlockStateProperties.MODE_COMPARATOR)).equals(ComparatorMode.COMPARE) ? read : read - side) : 0"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "(ArssBlockStateProperties.SideToggling)blockState.getValue(ArssBlockStateProperties.SIDES), player.isShiftKeyDown()"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.better_comparator\": \"§bA glorified §aVanilla Comparator§b which works on §91 tick pulses§b. The §asides§b can read signals from even more sources (example: a lever).§r\""
           }
         ]
       }
@@ -1431,23 +1243,6 @@
             "quote": "DIFFERENT(\"different\");"
           }
         ]
-      },
-      {
-        "line": "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "(ArssBlockStateProperties.SideToggling)blockState.getValue(ArssBlockStateProperties.SIDES), player.isShiftKeyDown()"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -1518,11 +1313,11 @@
         ]
       },
       {
-        "line": "Right-click with a wrench to cycle which sides it reads",
+        "line": "Signal length is kept as well as its strength",
         "proof": [
           {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.delayer\": \"§bDelays the §ainput signal§b by §91, 2, 3, or 4 ticks§b, without changing the §cstrength§b or length (§9duration§b) of the signal.\\n\\nHas a §65th mode§b that will delay the §ainput signal§b using the §ahighest side signal§b ( §9+1§b ).§r\""
           }
         ]
       }
@@ -1540,25 +1335,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Outputs 15 or 0, 0.1 seconds after an input changes",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "return state.getValue(ArssBlockStateProperties.BOOSTED) ? 1 : 2 * this.delay;"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "private int delay = 1;"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "return BaseAnalogDiodeBlock.setPower(level, pos, state, (read & (int)Math.pow(2.0, ord)) != 0 ? 15 : 0);"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Place it with you on its back side: the back faces you and the output points away",
@@ -1570,23 +1347,6 @@
           {
             "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
             "quote": "BlockPos blockpos = pos.relative(direction.getOpposite());"
-          }
-        ]
-      },
-      {
-        "line": "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "i = t_state.getAnalogOutputSignal(level, backPos);"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "return commonSignalGetter((Level)level, start, level.getBlockState(start), dir, true);"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "public static boolean ALL_POWERS_ON_SIDES = true;"
           }
         ]
       },
@@ -1624,6 +1384,23 @@
         ]
       },
       {
+        "line": "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "proof": [
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "i = t_state.getAnalogOutputSignal(level, backPos);"
+          },
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "return commonSignalGetter((Level)level, start, level.getBlockState(start), dir, true);"
+          },
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "public static boolean ALL_POWERS_ON_SIDES = true;"
+          }
+        ]
+      },
+      {
         "line": "In Side Controlled, a side signal of 1 to 4 picks bit 1, 2, 4 or 8; others give 0",
         "proof": [
           {
@@ -1633,23 +1410,6 @@
           {
             "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
             "quote": "return BaseAnalogDiodeBlock.setPower(level, pos, state, side > 0 && (read & 1 << side - 1) != 0 ? 15 : 0);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "(ArssBlockStateProperties.SideToggling)blockState.getValue(ArssBlockStateProperties.SIDES), player.isShiftKeyDown()"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
           }
         ]
       }
@@ -1722,20 +1482,11 @@
         ]
       },
       {
-        "line": "The pulse is as strong as the higher of the old and new signals",
+        "line": "The pulse lasts 1 tick",
         "proof": [
           {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "? 0 : Math.max(read, prev)"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with a wrench to cycle which sides it reads",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.edge_detector\": \"§bIn '§6Rising Edge§b' mode, it emits a §91-tick pulse§b when the §aback signal§b is increased.\\n\\nIn '§6Falling Edge§b' mode, it emits a §91-tick pulse§b when the §aback signal§b is decreased.§r\""
           }
         ]
       }
@@ -1777,15 +1528,6 @@
       }
     ],
     "use": [
-      {
-        "line": "Hold it and right-click a block to place the wire on it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/redstone_wires/RedstoneWireFactory.java",
-            "quote": "Arss.INSTANCE.registries.item(fName, p -> new BlockItem((Block)R_BLOCK.get(), p));"
-          }
-        ]
-      },
       {
         "line": "Place it next to a power source to start the signal",
         "proof": [
@@ -1882,32 +1624,6 @@
         ]
       },
       {
-        "line": "A block gives its own instrument, an empty slot gives the harp",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/block_entities/InstrumentSwapper.java",
-            "quote": "bi.getBlock().defaultBlockState().instrument()"
-          },
-          {
-            "file": "com/limachi/arss/common/block_entities/InstrumentSwapper.java",
-            "quote": ".setBlockAndUpdate(this.worldPosition, (BlockState)state.setValue(BlockStateProperties.NOTEBLOCK_INSTRUMENT, NoteBlockInstrument.HARP));"
-          }
-        ]
-      },
-      {
-        "line": "Heads that carry a note block sound play it, other heads act like blocks",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/block_entities/InstrumentSwapper.java",
-            "quote": "if (!EASTER_EGGS.containsKey(stack.getItem()) && !stack.has(DataComponents.NOTE_BLOCK_SOUND)) {"
-          },
-          {
-            "file": "com/limachi/arss/common/block_entities/InstrumentSwapper.java",
-            "quote": "NoteBlockInstrument.CUSTOM_HEAD));"
-          }
-        ]
-      },
-      {
         "line": "Give it redstone from a side or below, redstone from above doesn't change the slot",
         "proof": [
           {
@@ -1921,15 +1637,15 @@
         ]
       },
       {
-        "line": "Breaking it drops everything in its 16 slots",
+        "line": "A block gives its own instrument, an empty slot gives the harp",
         "proof": [
           {
-            "file": "com/limachi/arss/common/blocks/InstrumentSwapper.java",
-            "quote": "be.dropAllInstruments();"
+            "file": "com/limachi/arss/common/block_entities/InstrumentSwapper.java",
+            "quote": "bi.getBlock().defaultBlockState().instrument()"
           },
           {
             "file": "com/limachi/arss/common/block_entities/InstrumentSwapper.java",
-            "quote": "ItemEntity itementity = new ItemEntity("
+            "quote": ".setBlockAndUpdate(this.worldPosition, (BlockState)state.setValue(BlockStateProperties.NOTEBLOCK_INSTRUMENT, NoteBlockInstrument.HARP));"
           }
         ]
       }
@@ -1975,28 +1691,15 @@
     ],
     "use": [
       {
-        "line": "Give each Resonant Gate the key's frequency name, a key only reaches matching gates",
+        "line": "Right-click to turn key catching on or off, above the hotbar says Activated or Stopped",
         "proof": [
           {
-            "file": "com/limachi/arss/common/block_entities/ResonantGateBlockEntity.java",
-            "quote": "if (!this.frequency.isBlank()) {"
+            "file": "com/limachi/arss/common/items/Keyboard.java",
+            "quote": "toggleInputState(player.getItemInHand(hand))"
           },
           {
-            "file": "com/limachi/arss/common/block_entities/ResonantGateBlockEntity.java",
-            "quote": "if (Game.isLogicalServer() && networks.containsKey(frequency)) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a Resonant Gate to open its screen",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/ResonantGateBlock.java",
-            "quote": "protected InteractionResult useWithoutItem(BlockState blockState, Level level, BlockPos blockPos, Player player, BlockHitResult blockHitResult) {"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/ResonantGateBlock.java",
-            "quote": "Game.runLogical(() -> () -> ResonantGateScreen.client_open(blockPos), null);"
+            "file": "com/limachi/arss/common/items/Keyboard.java",
+            "quote": "player.displayClientMessage(Component.translatable(\"display.arss.keyboard_item.toggle_keyboard.\" + toggleInputState(player.getItemInHand(hand))), true);"
           }
         ]
       },
@@ -2014,11 +1717,15 @@
         ]
       },
       {
-        "line": "Click a key in the menu to open its settings",
+        "line": "Give each Resonant Gate the key's frequency name, a key only reaches matching gates",
         "proof": [
           {
-            "file": "com/limachi/arss/client/screen/KeyboardScreen.java",
-            "quote": "new KeySettingsScreen((KeyboardScreen)KeyboardScreen.this.screen(), this.key)"
+            "file": "com/limachi/arss/common/block_entities/ResonantGateBlockEntity.java",
+            "quote": "if (!this.frequency.isBlank()) {"
+          },
+          {
+            "file": "com/limachi/arss/common/block_entities/ResonantGateBlockEntity.java",
+            "quote": "if (Game.isLogicalServer() && networks.containsKey(frequency)) {"
           }
         ]
       },
@@ -2036,45 +1743,6 @@
           {
             "file": "com/limachi/arss/client/screen/KeyboardScreen.java",
             "quote": "player.getItemInHand(this.hand).getItem() == this.keyboard.getItem()"
-          }
-        ]
-      },
-      {
-        "line": "Right-click to turn key catching on or off, above the hotbar says Activated or Stopped",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/items/Keyboard.java",
-            "quote": "toggleInputState(player.getItemInHand(hand))"
-          },
-          {
-            "file": "com/limachi/arss/common/items/Keyboard.java",
-            "quote": "player.displayClientMessage(Component.translatable(\"display.arss.keyboard_item.toggle_keyboard.\" + toggleInputState(player.getItemInHand(hand))), true);"
-          }
-        ]
-      },
-      {
-        "line": "Logging out turns off every activated keyboard in your inventory",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/items/Keyboard.java",
-            "quote": "@RegisterEventListener(Events.PLAYER_QUIT)"
-          },
-          {
-            "file": "com/limachi/arss/common/items/Keyboard.java",
-            "quote": "if (isListening(stack)) {"
-          }
-        ]
-      },
-      {
-        "line": "The red redstone button in the menu's top right opens its settings screen",
-        "proof": [
-          {
-            "file": "com/limachi/arss/client/screen/KeyboardScreen.java",
-            "quote": "new KeyboardScreen.RedstoneButton(85.0F, -55.0F, 20.0F, 20.0F)"
-          },
-          {
-            "file": "com/limachi/arss/client/screen/KeyboardScreen.java",
-            "quote": "openChildScreen(KeyboardSettingsScreen::new);"
           }
         ]
       }
@@ -2124,15 +1792,6 @@
       }
     ],
     "use": [
-      {
-        "line": "Hold it and right-click a block to place the wire on it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/redstone_wires/RedstoneWireFactory.java",
-            "quote": "Arss.INSTANCE.registries.item(fName, p -> new BlockItem((Block)R_BLOCK.get(), p));"
-          }
-        ]
-      },
       {
         "line": "Place it next to a power source to start the signal",
         "proof": [
@@ -2214,6 +1873,15 @@
             "quote": "level.setBlock(pos, (BlockState)((BlockState)state.setValue(LIT, true)).setValue(POWER, s), 2);"
           }
         ]
+      },
+      {
+        "line": "Does not transmit redstone, so directly powered pixels won't bleed color to neighbors",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.pixel_block\": \"§bBlock that changes §fcolor§b based on §cinput received§b.\\n\\nUse the §asame palette order as wool/terracotta§b, with the exception of black being emitted for §cpower 0§b and white at §cpower 15§b.\\n\\nDoes not transmit redstone (will not bleed it's colors to neighboring pixels if directly powered).\""
+          }
+        ]
       }
     ],
     "changes": [],
@@ -2236,22 +1904,17 @@
         }
       ]
     },
-    "numbers": [
+    "numbers": [],
+    "use": [
       {
-        "line": "A 16 by 16 table: back and side signals (0 to 15 each) pick a cell",
+        "line": "Right-click it to open its table",
         "proof": [
           {
-            "file": "com/limachi/arss/common/block_entities/ProgrammableGateBlockEntity.java",
-            "quote": "public final byte[] layout = new byte[256];"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "return Mth.clamp(i, 0, 15);"
+            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
+            "quote": "if (level.getBlockEntity(pos) instanceof ProgrammableGateBlockEntity be) {\n         if (!player.isShiftKeyDown()) {\n            be.startEditing(player);"
           }
         ]
-      }
-    ],
-    "use": [
+      },
       {
         "line": "Put the signal on the back: the side facing you when you place it",
         "proof": [
@@ -2275,15 +1938,6 @@
         ]
       },
       {
-        "line": "Right-click it to open its table",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "if (level.getBlockEntity(pos) instanceof ProgrammableGateBlockEntity be) {\n         if (!player.isShiftKeyDown()) {\n            be.startEditing(player);"
-          }
-        ]
-      },
-      {
         "line": "Shift-right-click it with another logic gate in hand to copy that gate's table",
         "proof": [
           {
@@ -2293,29 +1947,11 @@
         ]
       },
       {
-        "line": "A cell of 16 keeps the output it already had",
+        "line": "Presets can be loaded with the top right button in its menu",
         "proof": [
           {
-            "file": "com/limachi/arss/common/block_entities/ProgrammableGateBlockEntity.java",
-            "quote": "if (target != 16 && target != this.getOutput()) {"
-          }
-        ]
-      },
-      {
-        "line": "Breaking it drops the item with its table saved on it",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/block_entities/ProgrammableGateBlockEntity.java",
-            "quote": "stack.set(DataComponents.BLOCK_ENTITY_DATA, CustomData.of(t));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with a wrench to cycle which sides it reads",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.programmable_gate\": \"§bThis diode will emit §csignals§b using a '§ftruth table§b' of §csignals§b\\n\\nthe §csignal§b is selected by using the §aback signal§b as the §fcolumn§b and the §astrongest side signal§b as the §frow§b\\n\\nyou can load §apresets§b using the top right button in the menu, and copy the settings to another programmable gate by §5[%3$s§5]§b with the configured programmable gate (will be copied from the item to the block)\""
           }
         ]
       }
@@ -2390,6 +2026,15 @@
             "quote": "level.setBlockAndUpdate(pos, (BlockState)state.setValue(ArssBlockStateProperties.BOOSTED, false));"
           }
         ]
+      },
+      {
+        "line": "Boosted blocks run at 1 game tick instead of 1 redstone tick (2 game ticks)",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.redstone_booster\": \"§bUse on blocks to boost them. The boosted blocks run as fast as they can (§91 game tick§b instead of §c1 redstone tick§b, aka §92 game ticks§b). Might cause visual glitches, but signals emitted in 1 game tick pulses do work with redstone wires (Vanilla or from this mod).\""
+          }
+        ]
       }
     ],
     "changes": [],
@@ -2431,20 +2076,20 @@
     ],
     "use": [
       {
-        "line": "Place it with its back toward you, so its front points away",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
-            "quote": "return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());"
-          }
-        ]
-      },
-      {
         "line": "Right-click it to open its screen",
         "proof": [
           {
             "file": "com/limachi/arss/common/blocks/diodes/ResonantGateBlock.java",
             "quote": "Game.runLogical(() -> () -> ResonantGateScreen.client_open(blockPos), null);"
+          }
+        ]
+      },
+      {
+        "line": "Place it with its back toward you, so its front points away",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
+            "quote": "return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());"
           }
         ]
       },
@@ -2458,6 +2103,15 @@
           {
             "file": "com/limachi/arss/common/blocks/diodes/ResonantGateBlock.java",
             "quote": ".setValue(ArssBlockStateProperties.SIDES, ArssBlockStateProperties.SideToggling.ALL_ACTIVE)"
+          }
+        ]
+      },
+      {
+        "line": "Gates and keyboards with the same network name link, with no range or dimension limit",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.resonant_gate\": \"§bGate that can link to other §fresonant gate§b and §fkeyboards§b in a §anamed network§b, the §csignal received§b in the back will be §cemitted§b by all gates' (including the one powered) front instantly (§ano range or dimension restriction§b).\""
           }
         ]
       }
@@ -2490,6 +2144,15 @@
     "numbers": [],
     "use": [
       {
+        "line": "Right-click it to open its screen",
+        "proof": [
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
+            "quote": "} else if (!player.isShiftKeyDown() && level.getBlockEntity(pos) instanceof SequencerBlockEntity be) {"
+          }
+        ]
+      },
+      {
         "line": "Put the signal on the back: the side you stood on when placing it",
         "proof": [
           {
@@ -2512,15 +2175,6 @@
         ]
       },
       {
-        "line": "Right-click it to open its screen",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "} else if (!player.isShiftKeyDown() && level.getBlockEntity(pos) instanceof SequencerBlockEntity be) {"
-          }
-        ]
-      },
-      {
         "line": "Its modes are Play Once, Loop and Record",
         "proof": [
           {
@@ -2538,11 +2192,11 @@
         ]
       },
       {
-        "line": "Right-click with a wrench to cycle which sides it reads",
+        "line": "Play Once runs per signal change, Loop while powered, Record saves the input",
         "proof": [
           {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
+            "file": "en_us.json",
+            "quote": "\"tooltip.help.shift.sequencer\": \"§bThe Sequencer is a diode capable of emitting §9sequences§b of §credstone pulse/signals§b with 3 §6modes§b:\\n\\n'§6play§b': play the selected sequence once per §csignal change§b\\n\\n'§6repeat§b': repeat the selected sequence while §cpowered§b\\n\\n'§6record§b': record the §csignal received§b and store it as a new sequence\\n\\nfor more details, use the help in the top right corner of the Sequencer menu\""
           }
         ]
       }
@@ -2606,23 +2260,6 @@
         ]
       },
       {
-        "line": "Copies the recording and limit marks, but not the side bindings",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/block_entities/SequencerBlockEntity.java",
-            "quote": "public CompoundTag memoryItemData(CompoundTag tag) {"
-          },
-          {
-            "file": "com/limachi/arss/common/block_entities/SequencerBlockEntity.java",
-            "quote": "tag.putIntArray(\"Limits\", this.limits);"
-          },
-          {
-            "file": "com/limachi/arss/common/block_entities/SequencerBlockEntity.java",
-            "quote": "tag.put(\"Bindings\", b);"
-          }
-        ]
-      },
-      {
         "line": "Shift-right-click a Sequencer to replace its recording with the disc's, if it has one",
         "proof": [
           {
@@ -2644,28 +2281,19 @@
         ]
       },
       {
-        "line": "Right-click in the air to copy the recording to the clipboard as text",
+        "line": "Copies the recording and limit marks, but not the side bindings",
         "proof": [
           {
-            "file": "com/limachi/arss/common/items/SequencerMemoryDisc.java",
-            "quote": "} else if (stack.has((DataComponentType)ArssItemStackComponents.SEQUENCER_DATA.get())) {"
+            "file": "com/limachi/arss/common/block_entities/SequencerBlockEntity.java",
+            "quote": "public CompoundTag memoryItemData(CompoundTag tag) {"
           },
           {
-            "file": "com/limachi/arss/common/items/SequencerMemoryDisc.java",
-            "quote": "Minecraft.getInstance().keyboardHandler.setClipboard(saveToString(stack));"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click in the air to paste a recording from the clipboard onto the disc",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/items/SequencerMemoryDisc.java",
-            "quote": "if (player.isShiftKeyDown()) {"
+            "file": "com/limachi/arss/common/block_entities/SequencerBlockEntity.java",
+            "quote": "tag.putIntArray(\"Limits\", this.limits);"
           },
           {
-            "file": "com/limachi/arss/common/items/SequencerMemoryDisc.java",
-            "quote": "loadFromString(stack, Minecraft.getInstance().keyboardHandler.getClipboard());"
+            "file": "com/limachi/arss/common/block_entities/SequencerBlockEntity.java",
+            "quote": "tag.put(\"Bindings\", b);"
           }
         ]
       },
@@ -2687,19 +2315,6 @@
           {
             "file": "com/limachi/arss/common/blocks/AnalogJukebox.java",
             "quote": "player.setItemInHand(hand, out);"
-          }
-        ]
-      },
-      {
-        "line": "Redstone power next to an Analog Jukebox drives its playback",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogJukebox.java",
-            "quote": "int power = level.getBestNeighborSignal(pos);"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/AnalogJukebox.java",
-            "quote": "((com.limachi.arss.common.block_entities.AnalogJukebox)be).play(power);"
           }
         ]
       }
@@ -2750,49 +2365,6 @@
     ],
     "use": [
       {
-        "line": "Place it with you on its back side: the back faces you and the output points away",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
-            "quote": "return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
-            "quote": "BlockPos blockpos = pos.relative(direction.getOpposite());"
-          }
-        ]
-      },
-      {
-        "line": "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "i = t_state.getAnalogOutputSignal(level, backPos);"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "return commonSignalGetter((Level)level, start, level.getBlockState(start), dir, true);"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "public static boolean ALL_POWERS_ON_SIDES = true;"
-          }
-        ]
-      },
-      {
-        "line": "The blocks on both sides add a second input: the stronger of the two counts",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "return Math.max((Integer)s.getFirst(), (Integer)s.getSecond());"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "Direction clock = direction.getClockWise();"
-          }
-        ]
-      },
-      {
         "line": "Right-click switches between Shift Up and Shift Down; Shift-right-click goes back",
         "proof": [
           {
@@ -2814,28 +2386,45 @@
         ]
       },
       {
-        "line": "Bits shifted past 15 are dropped: back 6 with side 2 gives 8 in Shift Up",
+        "line": "Place it with you on its back side: the back faces you and the output points away",
         "proof": [
           {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": "((ArssBlockStateProperties.ShifterMode)state.getValue(ArssBlockStateProperties.SHIFTER_MODE)).up() ? read << side & 15 : read >> side & 15"
+            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
+            "quote": "return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
+            "quote": "BlockPos blockpos = pos.relative(direction.getOpposite());"
           }
         ]
       },
       {
-        "line": "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it",
+        "line": "The blocks on both sides add a second input: the stronger of the two counts",
         "proof": [
           {
             "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
+            "quote": "return Math.max((Integer)s.getFirst(), (Integer)s.getSecond());"
           },
           {
             "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "(ArssBlockStateProperties.SideToggling)blockState.getValue(ArssBlockStateProperties.SIDES), player.isShiftKeyDown()"
+            "quote": "Direction clock = direction.getClockWise();"
+          }
+        ]
+      },
+      {
+        "line": "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "proof": [
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "i = t_state.getAnalogOutputSignal(level, backPos);"
           },
           {
-            "file": "com/limachi/arss/common/blocks/diodes/DiodeBlockFactory.java",
-            "quote": "return current.cycle(!shifting, (boolean)beb, canToggleBothSides);"
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "return commonSignalGetter((Level)level, start, level.getBlockState(start), dir, true);"
+          },
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "public static boolean ALL_POWERS_ON_SIDES = true;"
           }
         ]
       }
@@ -2886,11 +2475,41 @@
     ],
     "use": [
       {
+        "line": "Right-click to cycle its mode, Shift and right-click to go back",
+        "proof": [
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
+            "quote": "state = player.isShiftKeyDown() ? this.cycleBack(state, this.modeProp) : (BlockState)state.cycle(this.modeProp);"
+          },
+          {
+            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
+            "quote": ".mode(ArssBlockStateProperties.GENERATOR_MODE)"
+          }
+        ]
+      },
+      {
         "line": "Needs a redstone signal on its back to run, and holds its output without one",
         "proof": [
           {
             "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
             "quote": "return !test && BaseAnalogDiodeBlock.sGetInputSignal(level, pos, state, false) != 0"
+          }
+        ]
+      },
+      {
+        "line": "Side signals set its range (any Saw, Triangle, Random) or speed (Sine, Square)",
+        "proof": [
+          {
+            "file": "com/limachi/arss/common/block_entities/SignalGeneratorBlockEntity.java",
+            "quote": "int min = Integer.min((Integer)sides.getFirst(), (Integer)sides.getSecond());"
+          },
+          {
+            "file": "com/limachi/arss/common/block_entities/SignalGeneratorBlockEntity.java",
+            "quote": "this.step = (this.step + 1 + max) % 360;"
+          },
+          {
+            "file": "com/limachi/arss/common/block_entities/SignalGeneratorBlockEntity.java",
+            "quote": "this.step = (this.step + 1) % (2 + max * 2);"
           }
         ]
       },
@@ -2913,45 +2532,6 @@
           {
             "file": "vanilla/net/minecraft/world/level/block/DiodeBlock.java",
             "quote": "BlockPos blockpos = pos.relative(direction.getOpposite());"
-          }
-        ]
-      },
-      {
-        "line": "Right-click to cycle its mode, Shift and right-click to go back",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "state = player.isShiftKeyDown() ? this.cycleBack(state, this.modeProp) : (BlockState)state.cycle(this.modeProp);"
-          },
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/AllDiodeBlocks.java",
-            "quote": ".mode(ArssBlockStateProperties.GENERATOR_MODE)"
-          }
-        ]
-      },
-      {
-        "line": "Side signals set its range (any Saw, Triangle, Random) or speed (Sine, Square)",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/block_entities/SignalGeneratorBlockEntity.java",
-            "quote": "int min = Integer.min((Integer)sides.getFirst(), (Integer)sides.getSecond());"
-          },
-          {
-            "file": "com/limachi/arss/common/block_entities/SignalGeneratorBlockEntity.java",
-            "quote": "this.step = (this.step + 1 + max) % 360;"
-          },
-          {
-            "file": "com/limachi/arss/common/block_entities/SignalGeneratorBlockEntity.java",
-            "quote": "this.step = (this.step + 1) % (2 + max * 2);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with a wrench to cycle which sides it reads",
-        "proof": [
-          {
-            "file": "com/limachi/arss/common/blocks/diodes/BaseAnalogDiodeBlock.java",
-            "quote": "if (Arss.isWrench(itemStack)) {"
           }
         ]
       }

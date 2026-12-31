@@ -42,37 +42,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Waves of 2 to 6 mobs, 2 to 10 seconds apart, set by the shard's tier",
-        "proof": [
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"spawnAmount\": 2"
-          },
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"spawnAmount\": 6"
-          },
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"cooldown\": 200"
-          },
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"cooldown\": 40"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/SoulSpawnerLogic.java",
-            "quote": "if (successCount >= tier.getSpawnAmount()) {"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/TileEntitySoulCage.java",
-            "quote": "this.spawnDelay = this.binding.getTier().getCooldown();"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click an empty Soul Cage with a bound Soul Shard to put the shard in",
@@ -130,23 +100,6 @@
         ]
       },
       {
-        "line": "Tiers 1 and 2 need a player within 16 blocks of the cage",
-        "proof": [
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/TileEntitySoulCage.java",
-            "quote": "return !tier.checkPlayer()"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/TileEntitySoulCage.java",
-            "quote": "16.0, false) != null"
-          },
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"checkPlayer\": true"
-          }
-        ]
-      },
-      {
         "line": "Tiers 1 to 3 spawn mobs only in light of 8 or less at the cage",
         "proof": [
           {
@@ -162,82 +115,9 @@
             "quote": "\"checkLight\": true"
           }
         ]
-      },
-      {
-        "line": "At 256 souls, a redstone signal stops the cage spawning",
-        "proof": [
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/TileEntitySoulCage.java",
-            "quote": "if ((Boolean)state.getValue(BlockSoulCage.POWERED) && tier.checkRedstone()) {"
-          },
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"checkRedstone\": true"
-          },
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"killRequirement\": 256"
-          }
-        ]
-      },
-      {
-        "line": "Stops spawning once 32 of its cage-born mobs are within 16 blocks each way",
-        "proof": [
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/SoulSpawnerLogic.java",
-            "quote": "AABB box = new AABB(pos.getX() - 16"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/SoulSpawnerLogic.java",
-            "quote": "e -> e != null && e.getPersistentData().getBoolean(\"cageBorn\")"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/block/SoulSpawnerLogic.java",
-            "quote": "return mobCount >= SoulShards.CONFIG.getBalance().getSpawnCap();"
-          },
-          {
-            "file": "pack/config/soulshards/soulshards.json",
-            "quote": "\"spawnCap\": 32"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "A wave waits until the cage holds FE for the whole wave",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mobs/SoulCages.java",
-            "quote": "return cage.spawnDelay != 0 || energy(cage) >= fePerWave(cage);"
-          },
-          {
-            "file": "pack/java/cubetweaks/mobs/SoulCages.java",
-            "quote": "binding.getTier().getSpawnAmount() * fePerMob(cage)"
-          }
-        ]
-      },
-      {
-        "line": "Outside its mob's home dimension, a cage runs at half speed",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mobs/SoulCages.java",
-            "quote": "level.getGameTime() % Math.round(1 / HomeClimate.TIME) != 0"
-          },
-          {
-            "file": "pack/java/cubetweaks/climate/HomeClimate.java",
-            "quote": "public static final float TIME = 1.0F / 2.0F;"
-          },
-          {
-            "file": "pack/java/cubetweaks/mobs/SoulCages.java",
-            "quote": "home(cage).filter(home -> home == HomeDimension.of(level))"
-          },
-          {
-            "file": "pack/java/cubetweaks/mobs/HomeDimension.java",
-            "quote": "level.dimensionType().ultraWarm() ? NETHER : OVERWORLD"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Player.isSteppingCarefully() is not shown, so the click that takes the shard back out, and what it needs, is unknown",
       "Binding.getTier(), which sets the tier from souls, is not shown; the 16-souls line assumes it matches Shards.tier()",
@@ -258,39 +138,8 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "1 soul per kill, plus 1 per Soul Stealer level in your main hand",
-        "proof": [
-          {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "int soulsGained = 1 + EnchantmentHelper.getItemEnchantmentLevel("
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "ItemStack mainHand = player.getItemInHand(InteractionHand.MAIN_HAND);"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
-      {
-        "line": "Keep it in your offhand, or in the hotbar when your offhand holds no shard",
-        "proof": [
-          {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "if (event.getSource().getEntity() instanceof Player player) {"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "ItemStack shardItem = player.getItemInHand(InteractionHand.OFF_HAND);"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "for (int i = 0; i < 9; i++) {"
-          }
-        ]
-      },
       {
         "line": "A blank shard binds to the next mob you kill, and only that mob adds souls",
         "proof": [
@@ -309,48 +158,19 @@
         ]
       },
       {
-        "line": "Mobs a Soul Cage spawned, bosses and fake-player kills give no souls",
+        "line": "Keep it in your offhand, or in the hotbar when your offhand holds no shard",
         "proof": [
           {
             "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "countCageBornForShard() || !event.getEntity().getPersistentData().getBoolean("
+            "quote": "if (event.getSource().getEntity() instanceof Player player) {"
           },
           {
             "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "allowBossSpawns() || !event.getEntity().getType().is(EntityTypes.BOSSES)"
+            "quote": "ItemStack shardItem = player.getItemInHand(InteractionHand.OFF_HAND);"
           },
           {
             "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "allowFakePlayers() || !(event.getSource().getEntity() instanceof FakePlayer)"
-          },
-          {
-            "file": "pack/config/soulshards/soulshards.json",
-            "quote": "\"countCageBornForShard\": false"
-          },
-          {
-            "file": "pack/config/soulshards/soulshards.json",
-            "quote": "\"allowFakePlayers\": false"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a spawner of the bound mob to take 48 souls, which destroys the spawner",
-        "proof": [
-          {
-            "file": "net/creeperhost/soulshardsrespawn/item/ItemSoulShard.java",
-            "quote": "if (state.getBlock() instanceof SpawnerBlock) {"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/item/ItemSoulShard.java",
-            "quote": "this.updateBinding(stack, binding.addKills(SoulShards.CONFIG.getBalance().getAbsorptionBonus()));"
-          },
-          {
-            "file": "net/creeperhost/soulshardsrespawn/item/ItemSoulShard.java",
-            "quote": "context.getLevel().destroyBlock(context.getClickedPos(), false);"
-          },
-          {
-            "file": "pack/config/soulshards/soulshards.json",
-            "quote": "\"absorptionBonus\": 48"
+            "quote": "for (int i = 0; i < 9; i++) {"
           }
         ]
       },
@@ -376,36 +196,23 @@
         ]
       },
       {
-        "line": "Two shards bound to the same mob combine in an anvil, adding their souls",
+        "line": "Right-click a spawner of the bound mob to take 48 souls, which destroys the spawner",
         "proof": [
           {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "if (SoulShards.CONFIG.getBalance().allowShardCombination()) {"
+            "file": "net/creeperhost/soulshardsrespawn/item/ItemSoulShard.java",
+            "quote": "if (state.getBlock() instanceof SpawnerBlock) {"
           },
           {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "if (left.getBoundEntity() != null && left.getBoundEntity().equals(right.getBoundEntity())) {"
+            "file": "net/creeperhost/soulshardsrespawn/item/ItemSoulShard.java",
+            "quote": "this.updateBinding(stack, binding.addKills(SoulShards.CONFIG.getBalance().getAbsorptionBonus()));"
           },
           {
-            "file": "net/creeperhost/soulshardsrespawn/core/EventHandler.java",
-            "quote": "left.addKills(right.getKills())"
-          }
-        ]
-      },
-      {
-        "line": "Tiers 1 to 5 start at 16, 48, 96, 160 and 256 souls",
-        "proof": [
-          {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"killRequirement\": 16"
+            "file": "net/creeperhost/soulshardsrespawn/item/ItemSoulShard.java",
+            "quote": "context.getLevel().destroyBlock(context.getClickedPos(), false);"
           },
           {
-            "file": "pack/config/soulshards/tiers.json",
-            "quote": "\"killRequirement\": 256"
-          },
-          {
-            "file": "pack/java/cubetweaks/souls/Shards.java",
-            "quote": "while (tier < highestTier() && souls >= soulsFor(tier + 1)) {"
+            "file": "pack/config/soulshards/soulshards.json",
+            "quote": "\"absorptionBonus\": 48"
           }
         ]
       }

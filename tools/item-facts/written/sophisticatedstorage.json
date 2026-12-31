@@ -22,19 +22,15 @@
     ],
     "use": [
       {
-        "line": "Right-click with an empty hand to open the storage screen",
+        "line": "Put one barrel alone in a crafting grid to turn its Flat Top on or off",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/BarrelBlock.java",
-            "quote": "protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/crafting/FlatTopBarrelToggleRecipe.java",
+            "quote": "if (barrelFound || !(item.getItem() instanceof BlockItem blockItem) || !(blockItem.getBlock() instanceof BarrelBlock)) {"
           },
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/BarrelBlock.java",
-            "quote": "return this.tryItemInteraction(player, hand, b, stack, this.getFacing(state), hitResult)"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/BarrelBlock.java",
-            "quote": "player.openMenu("
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/crafting/FlatTopBarrelToggleRecipe.java",
+            "quote": "BarrelBlockItem.toggleFlatTop(result);"
           }
         ]
       },
@@ -60,19 +56,6 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/BarrelMaterial.java",
             "quote": "BOTTOM(\"bottom\", BarrelMaterial.MaterialModelPart.CORE),"
-          }
-        ]
-      },
-      {
-        "line": "Put one barrel alone in a crafting grid to turn its Flat Top on or off",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/crafting/FlatTopBarrelToggleRecipe.java",
-            "quote": "if (barrelFound || !(item.getItem() instanceof BlockItem blockItem) || !(blockItem.getBlock() instanceof BarrelBlock)) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/crafting/FlatTopBarrelToggleRecipe.java",
-            "quote": "BarrelBlockItem.toggleFlatTop(result);"
           }
         ]
       }
@@ -199,29 +182,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "1 item per barrel, chest or shulker box; 2 per double chest; 1 per block of Tank height",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
-            "quote": "return state.getBlock() instanceof ChestBlock && state.getValue(ChestBlock.TYPE) != ChestType.SINGLE ? 2 : super.getCountRequired(state);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
-            "quote": "public int getCountRequired(BlockState state) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
-            "quote": "if (stack.getCount() < primary.getHeight()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
-            "quote": "stack.shrink(primary.getHeight());"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Hold it and right-click a vanilla or Basic barrel, chest or shulker box",
@@ -263,19 +224,6 @@
         ]
       },
       {
-        "line": "Only a linked group's main storage upgrades; the others show a message",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockEntity.java",
-            "quote": "public boolean canUpgradeStorageTier(ServerLevel serverLevel) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
-            "quote": "tier_upgrade_main_linked_storage_only"
-          }
-        ]
-      },
-      {
         "line": "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
         "proof": [
           {
@@ -302,32 +250,6 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
             "quote": "Map.entry(BASIC_TO_COPPER, Map.of(ModBlocks.TANK.get(), ModBlocks.COPPER_TANK.get()))"
-          }
-        ]
-      },
-      {
-        "line": "A Tank with upgrades in slots the Copper Tank doesn't have won't upgrade",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlockEntity.java",
-            "quote": "for (int slot = target.upgradeSlots(); slot < wrapper.getUpgradeHandler().getSlots(); slot++) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlockEntity.java",
-            "quote": "if (!wrapper.getUpgradeHandler().getStackInSlot(slot).isEmpty()) {"
-          }
-        ]
-      },
-      {
-        "line": "Limited Barrel I to IV become their Copper versions",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
-            "quote": "(Block)ModBlocks.LIMITED_BARREL_1.get(),"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageTierUpgradeItem.java",
-            "quote": "new StorageTierUpgradeItem.LimitedBarrelTierUpgradeDefinition(ModBlocks.LIMITED_COPPER_BARREL_1.get())"
           }
         ]
       }
@@ -366,15 +288,6 @@
     ],
     "use": [
       {
-        "line": "Right-click it to open it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
-            "quote": "player.openMenu("
-          }
-        ]
-      },
-      {
         "line": "Place beside a same-wood, same-color chest to pair them, unless both have upgrades",
         "proof": [
           {
@@ -396,19 +309,6 @@
         ]
       },
       {
-        "line": "Hold an upgrade in your main hand and right-click its front face to add it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockBase.java",
-            "quote": "return hitResult.getDirection() != facing ? false : this.tryAddSingleUpgrade(player, hand, b, itemInHand);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
-            "quote": "return this.tryItemInteraction(player, hand, b, stack, (Direction)state.getValue(FACING), hitResult)"
-          }
-        ]
-      },
-      {
         "line": "Right-click it with Packing Tape in your main hand to pack it, then it can't be opened",
         "proof": [
           {
@@ -422,15 +322,15 @@
         ]
       },
       {
-        "line": "A double chest uses one Packing Tape use for each half",
+        "line": "Hold an upgrade in your main hand and right-click its front face to add it",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
-            "quote": "super.packStorage(player, hand, be, stackInHand)"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockBase.java",
+            "quote": "return hitResult.getDirection() != facing ? false : this.tryAddSingleUpgrade(player, hand, b, itemInHand);"
           },
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/WoodStorageBlockBase.java",
-            "quote": "stackInHand.setDamageValue(stackInHand.getDamageValue() + 1);"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
+            "quote": "return this.tryItemInteraction(player, hand, b, stack, (Direction)state.getValue(FACING), hitResult)"
           }
         ]
       },
@@ -448,19 +348,6 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
             "quote": "!isChestBlockedAt(level, pos.relative(getConnectedDirection(state)))"
-          }
-        ]
-      },
-      {
-        "line": "Paired chests share one storage, opened from either half",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
-            "quote": "b = WorldHelper.getBlockEntity(level, mainChestPos, ChestBlockEntity.class).orElse(b);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlockEntity.java",
-            "quote": "this.expandAndMoveItemsAndSettings(mainBE);"
           }
         ]
       }
@@ -519,15 +406,6 @@
         ]
       },
       {
-        "line": "Filters on empty slots in the run count as the item that slot has to hold",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/upgrades/compression/CompressionUpgradeItem.java",
-            "quote": "memorySettingsCategory.getSlotFilterStack(slot, false).orElse(ItemStack.EMPTY)"
-          }
-        ]
-      },
-      {
         "line": "Biggest form first: a glowstone block in the first slot, then glowstone dust after it",
         "proof": [
           {
@@ -546,19 +424,6 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/upgrades/compression/CompressionUpgradeItem.java",
             "quote": "StorageTranslationHelper.INSTANCE.translError(\"add.compression_incompatible_items\", new Object[0])"
-          }
-        ]
-      },
-      {
-        "line": "Can't be used with a Compacting Upgrade, in either order",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/upgrades/compression/CompressionUpgradeItem.java",
-            "quote": "CompactingUpgradeItem.class::isInstance, 0"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/IUpgradeItem.java",
-            "quote": "if (conflictDefinition.maxConflictingAllowed() == 0 && conflictDefinition.isConflictingItem.test(upgradeStack.getItem())) {"
           }
         ]
       },
@@ -620,87 +485,6 @@
         ]
       },
       {
-        "line": "Barrels take full blocks: left column is trim, right column is top, side and bottom",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "Block.isShapeFullBlock(blockItem.getBlock().defaultBlockState().getShape(this.level, BlockPos.ZERO));"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/gui/DecorationTableMenu.java",
-            "quote": "this.addDecorationSlot(decorativeBlocks, 3, xOffset, y, 12);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/gui/DecorationTableMenu.java",
-            "quote": "y = this.addDecorationSlot(decorativeBlocks, 4, x, y, 12);"
-          }
-        ]
-      },
-      {
-        "line": "Empty slots copy the block they're linked to, so one block can cover several parts",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "ResourceLocation materialLocation = DecorationHelper.getMaterialLocation(decorativeBlock)"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": ".orElse(this.isSlotMaterialInherited(slotIndex) ? defaultMaterialLocation : null);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "? this.slotMaterialInheritance.getOrDefault(slot, true)"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "return this.getMaterialLayout() == DecorationTableBlockEntity.MaterialLayout.BARREL && this.isMaterialSlotActive(slot)"
-          }
-        ]
-      },
-      {
-        "line": "Once a barrel has block materials it can't be dyed, and a dyed one can't take blocks",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "return !(input.getItem() instanceof BarrelBlockItem) || BarrelBlockItem.getMaterials(input).isEmpty();"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "return input.getItem() instanceof BarrelBlockItem && !DecorationTableBlockEntity.isTintedStorage(input);"
-          }
-        ]
-      },
-      {
-        "line": "Red, green and blue dye go in the top row, one color per slot",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/gui/DecorationTableMenu.java",
-            "quote": "this.addSlot(new SlotItemHandler(dyes, 0, x, yOffset).setBackground(InventoryMenu.BLOCK_ATLAS, EMPTY_RED_DYE_SLOT_BACKGROUND));"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "case 0 -> stack.is(Items.DYES_RED);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "case 2 -> stack.is(Items.DYES_BLUE);"
-          }
-        ]
-      },
-      {
-        "line": "The result stays locked until every dye it needs is in its slot",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/gui/DecorationTableMenu.java",
-            "quote": "return super.mayPickup(player) && DecorationTableMenu.this.getMissingDyes().isEmpty();"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
-            "quote": "if (entry.getKey().equals(Items.DYES_RED.location()) && this.dyes.getStackInSlot(0).isEmpty()) {"
-          }
-        ]
-      },
-      {
         "line": "Take the result two slots to the right of the item",
         "proof": [
           {
@@ -731,6 +515,19 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
             "quote": "stack -> stack.getItem() instanceof PaintbrushItem,"
+          }
+        ]
+      },
+      {
+        "line": "Once a barrel has block materials it can't be dyed, and a dyed one can't take blocks",
+        "proof": [
+          {
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
+            "quote": "return !(input.getItem() instanceof BarrelBlockItem) || BarrelBlockItem.getMaterials(input).isEmpty();"
+          },
+          {
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/DecorationTableBlockEntity.java",
+            "quote": "return input.getItem() instanceof BarrelBlockItem && !DecorationTableBlockEntity.isTintedStorage(input);"
           }
         ]
       }
@@ -782,19 +579,6 @@
         ]
       },
       {
-        "line": "Placed while looking up or down, its front is the top or bottom instead",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlock.java",
-            "quote": "setValue(VERTICAL_FACING, VerticalFacing.fromDirection(direction))"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlock.java",
-            "quote": "return verticalFacing == VerticalFacing.NO ? (Direction)state.getValue(HORIZONTAL_FACING) : verticalFacing.getDirection();"
-          }
-        ]
-      },
-      {
         "line": "Left-click that side to take one item; Shift-left-click takes up to a normal stack",
         "proof": [
           {
@@ -808,15 +592,15 @@
         ]
       },
       {
-        "line": "Right-click any other side with an empty hand to open the storage screen",
+        "line": "Right-click twice within half a second to move more items from your inventory",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlock.java",
-            "quote": "if (hitResult.getDirection() == facing && !player.isShiftKeyDown()) {"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlockEntity.java",
+            "quote": "boolean doubleClick = gameTime - this.lastDepositTime < 10L;"
           },
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/BarrelBlock.java",
-            "quote": "protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlockEntity.java",
+            "quote": "return this.depositFromAllOfPlayersInventory(player, slot, invHandler, stackInSlot, memorySettings);"
           }
         ]
       },
@@ -834,19 +618,6 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlockEntity.java",
             "quote": "if (!stackInSlot.isEmpty() && !dyeColor.equals(this.slotColors.get(slot))) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-click twice within half a second to move more items from your inventory",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlockEntity.java",
-            "quote": "boolean doubleClick = gameTime - this.lastDepositTime < 10L;"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/LimitedBarrelBlockEntity.java",
-            "quote": "return this.depositFromAllOfPlayersInventory(player, slot, invHandler, stackInSlot, memorySettings);"
           }
         ]
       }
@@ -907,15 +678,11 @@
         ]
       },
       {
-        "line": "Right-click a tank with it to pack it",
+        "line": "Place the packed item again to get its contents back",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
-            "quote": "public ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
-            "quote": "primary.pack();"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/WoodStorageBlockBase.java",
+            "quote": "if (itemContentsStorage.has(storageUuid)) {"
           }
         ]
       },
@@ -933,28 +700,15 @@
         ]
       },
       {
-        "line": "Place the packed item again to get its contents back",
+        "line": "Right-click a tank with it to pack it",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/WoodStorageBlockBase.java",
-            "quote": "if (itemContentsStorage.has(storageUuid)) {"
-          }
-        ]
-      },
-      {
-        "line": "Breaking a barrel or chest with over 200 item drops is blocked unless Shift is held",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/CommonEventHandler.java",
-            "quote": "if (event.getState().getBlock() instanceof WoodStorageBlockBase && !player.isShiftKeyDown()) {"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
+            "quote": "public ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {"
           },
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/CommonEventHandler.java",
-            "quote": "if (droppedItemEntityCount.get() > (Integer)Config.SERVER.tooManyItemEntityDrops.get()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/Config.java",
-            "quote": ".defineInRange(\"tooManyItemEntityDrops\", 200, 0, 1000);"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
+            "quote": "primary.pack();"
           }
         ]
       }
@@ -998,6 +752,15 @@
     ],
     "use": [
       {
+        "line": "Right-click a storage block with it in hand to paint just that block",
+        "proof": [
+          {
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/PaintbrushItem.java",
+            "quote": "paintStorage(context.getPlayer(), paintbrush, storageBe, 1.0F);"
+          }
+        ]
+      },
+      {
         "line": "Craft it in a Decoration Table: dyes set colors, or blocks set materials, not both",
         "proof": [
           {
@@ -1015,59 +778,6 @@
         ]
       },
       {
-        "line": "Right-click a storage block with it in hand to paint just that block",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/PaintbrushItem.java",
-            "quote": "paintStorage(context.getPlayer(), paintbrush, storageBe, 1.0F);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a Storage Controller to paint every storage linked to it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/PaintbrushItem.java",
-            "quote": "this.paintConnectedStorages(context.getPlayer(), level, paintbrush, controllerBe);"
-          }
-        ]
-      },
-      {
-        "line": "Sneak-right-click a Storage Controller with block materials to paint only it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/PaintbrushItem.java",
-            "quote": "if (hasBarrelMaterials(paintbrush) && context.getPlayer() != null && context.getPlayer().isCrouching()) {"
-          }
-        ]
-      },
-      {
-        "line": "On a block with one material, it uses trim blocks first, then top, side and bottom",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/util/SimpleMaterialHelper.java",
-            "quote": "private static final List<BarrelMaterial> SINGLE_MATERIAL_PRIORITY = List.of("
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/PaintbrushItem.java",
-            "quote": "Optional<ResourceLocation> material = SimpleMaterialHelper.getSingleMaterial(getBarrelMaterials(paintbrush));"
-          }
-        ]
-      },
-      {
-        "line": "Painting takes dyes or blocks from your inventory and the containers in it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/PaintbrushItem.java",
-            "quote": "InventoryHelper.getItemHandlersFromPlayerIncludingContainers(player)"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/util/InventoryHelper.java",
-            "quote": "IItemHandler containerHandler = (IItemHandler)slotStack.getCapability(ItemHandler.ITEM);"
-          }
-        ]
-      },
-      {
         "line": "Painting colors removes a storage's block materials, and materials remove its colors",
         "proof": [
           {
@@ -1081,15 +791,11 @@
         ]
       },
       {
-        "line": "Looking at a storage with it in either hand shows the items still missing",
+        "line": "Right-click a Storage Controller to paint every storage linked to it",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/client/gui/PaintbrushOverlay.java",
-            "quote": "InventoryHelper.getItemFromEitherHand(player, (Item)ModItems.PAINTBRUSH.get())"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/client/gui/PaintbrushOverlay.java",
-            "quote": "if (!itemRequirements.itemsMissing().isEmpty()) {"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/PaintbrushItem.java",
+            "quote": "this.paintConnectedStorages(context.getPlayer(), level, paintbrush, controllerBe);"
           }
         ]
       }
@@ -1119,28 +825,11 @@
     "numbers": [],
     "use": [
       {
-        "line": "Place it against a block; its lid opens away from the face you clicked",
+        "line": "Hold an item and right-click the box in a slot to stash what fits of it",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "this.defaultBlockState().setValue(FACING, context.getClickedFace())"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlockEntity.java",
-            "quote": "return Shulker.getProgressAabb(1.0F, (Direction)state.getValue(ShulkerBoxBlock.FACING), 0.5F * this.getProgress(1.0F));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click it to open; it won't open while something is in the lid's path",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "(w, p, pl) -> new StorageContainerMenu(w, pl, pos)"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "return level.noCollision(aabb);"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/ShulkerBoxItem.java",
+            "quote": "ItemStack result = this.stash(player.level().registryAccess(), storageStack, otherStack, false);"
           }
         ]
       },
@@ -1162,32 +851,6 @@
         ]
       },
       {
-        "line": "Hold an item and right-click the box in a slot to stash what fits of it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/ShulkerBoxItem.java",
-            "quote": "ItemStack result = this.stash(player.level().registryAccess(), storageStack, otherStack, false);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click the side the lid opens toward with an upgrade to try adding it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockBase.java",
-            "quote": "return hitResult.getDirection() != facing ? false : this.tryAddSingleUpgrade(player, hand, b, itemInHand);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockBase.java",
-            "quote": "if (itemInHand.getItem() instanceof UpgradeItemBase<?> upgradeItem && itemInHand.is(ModItems.STORAGE_UPGRADE_TAG)) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "return this.tryAddUpgrade(player, hand, b, itemInHand, facing, hitResult);"
-          }
-        ]
-      },
-      {
         "line": "It can't hold other shulker boxes",
         "proof": [
           {
@@ -1201,19 +864,15 @@
         ]
       },
       {
-        "line": "Break it and its items go into the dropped box; place that to get them back",
+        "line": "Right-click it to open; it won't open while something is in the lid's path",
         "proof": [
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "this.addShulkerContentsToStack(shulkerBoxDrop, shulkerBoxBlockEntity);"
+            "quote": "(w, p, pl) -> new StorageContainerMenu(w, pl, pos)"
           },
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "this.addShulkerContentsToStack(stack, be);"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "be.loadAdditional(itemContentsStorage.getOrCreateStorageContents(storageUuid), level.registryAccess());"
+            "quote": "return level.noCollision(aabb);"
           }
         ]
       }
@@ -1529,23 +1188,6 @@
             "quote": "return (int)Math.ceil((double)((float)this.energyStored / (float)this.upgradeItem.getMaxEnergyBase(this.storageWrapper)));"
           }
         ]
-      },
-      {
-        "line": "Scales battery and tank capacity in the same storage by the same factor",
-        "proof": [
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/battery/BatteryUpgradeItem.java",
-            "quote": "return 1.0 + (Double)this.batteryUpgradeConfig.stackMultiplierRatio.get() * (storageWrapper.getInventoryHandler().getStackSizeMultiplier() - 1.0);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeItem.java",
-            "quote": "return 1.0 + (Double)this.tankUpgradeConfig.stackMultiplierRatio.get() * (storageWrapper.getInventoryHandler().getStackSizeMultiplier() - 1.0);"
-          },
-          {
-            "file": "sophisticatedcore/net/p3pp3rf1y/sophisticatedcore/upgrades/tank/TankUpgradeConfig.java",
-            "quote": ".defineInRange(\"stackMultiplierRatio\", 1.0, 0.0, 5.0);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -1587,23 +1229,6 @@
     ],
     "use": [
       {
-        "line": "Hold it in your main hand and sneak + scroll to change mode, starting on Link",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/client/ClientEventHandler.java",
-            "quote": "if (player != null && player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/client/ClientEventHandler.java",
-            "quote": "ItemStack stack = player.getMainHandItem();"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageToolItem.java",
-            "quote": "return (StorageToolItem.Mode)tool.getOrDefault(ModDataComponents.TOOL_MODE, StorageToolItem.Mode.LINK);"
-          }
-        ]
-      },
-      {
         "line": "Right-click a Storage Controller to pick it, then a storage, Storage Link or Storage I/O",
         "proof": [
           {
@@ -1621,6 +1246,23 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageLinkBlockEntity.java",
             "quote": "public class StorageLinkBlockEntity extends BlockEntity implements ILinkable, ISimpleMaterialHolder {"
+          }
+        ]
+      },
+      {
+        "line": "Hold it in your main hand and sneak + scroll to change mode, starting on Link",
+        "proof": [
+          {
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/client/ClientEventHandler.java",
+            "quote": "if (player != null && player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/client/ClientEventHandler.java",
+            "quote": "ItemStack stack = player.getMainHandItem();"
+          },
+          {
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageToolItem.java",
+            "quote": "return (StorageToolItem.Mode)tool.getOrDefault(ModDataComponents.TOOL_MODE, StorageToolItem.Mode.LINK);"
           }
         ]
       },
@@ -1655,74 +1297,6 @@
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockEntity.java",
             "quote": "if (this.locked) {"
-          }
-        ]
-      },
-      {
-        "line": "On a controller, locks all its storages, or unlocks them if all are locked",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ControllerBlockEntity.java",
-            "quote": "if (unlockedStorages.isEmpty()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ControllerBlockEntity.java",
-            "quote": "lockedStorages.forEach(ILockable::toggleLock);"
-          }
-        ]
-      },
-      {
-        "line": "Count, Tier, Upgrades, Fill Level, Lock Display: right-click a storage or controller",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageToolItem.java",
-            "quote": "if (tryToggling(pos, level, ICountDisplay.class, ICountDisplay::toggleCountVisibility)) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageToolItem.java",
-            "quote": "if (tryToggling(pos, level, IFillLevelDisplay.class, IFillLevelDisplay::toggleFillLevelVisibility)) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockEntity.java",
-            "quote": "public void toggleUpgradesVisiblity() {"
-          }
-        ]
-      },
-      {
-        "line": "Off hand, placing a Shulker Box or wooden storage: Link mode links it, Lock mode locks it",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ShulkerBoxBlock.java",
-            "quote": "if (placer != null && placer.getOffhandItem().getItem() == ModItems.STORAGE_TOOL.get()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageToolItem.java",
-            "quote": "if (mode == StorageToolItem.Mode.LINK) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/StorageToolItem.java",
-            "quote": "be.toggleLock();"
-          }
-        ]
-      },
-      {
-        "line": "Off hand + item in main hand: green holds it, blue holds the same item, yellow has room",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/client/ControllerTargetHighlighter.java",
-            "quote": "if (player.getOffhandItem().getItem() == ModItems.STORAGE_TOOL.get() && !player.getMainHandItem().isEmpty()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/network/RequestControllerTargetHighlightsPayload.java",
-            "quote": "public static final int MATCHING_STACK_HIGHLIGHT_COLOR = 5025616;"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/network/RequestControllerTargetHighlightsPayload.java",
-            "quote": "public static final int MATCHING_ITEM_HIGHLIGHT_COLOR = 4367861;"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ControllerBlockEntity.java",
-            "quote": "positions.removeIf(p -> !this.insertIntoStorage(p, copy, true).isEmpty());"
           }
         ]
       }
@@ -1797,19 +1371,6 @@
         ]
       },
       {
-        "line": "A packed barrel or chest won't take items from your hand",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/BarrelBlock.java",
-            "quote": "if (b.isPacked()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
-            "quote": "if (b.isPacked()) {"
-          }
-        ]
-      },
-      {
         "line": "Place the packed item again to get its contents back",
         "proof": [
           {
@@ -1819,19 +1380,15 @@
         ]
       },
       {
-        "line": "Breaking a barrel or chest with over 200 item drops is blocked unless Shift is held",
+        "line": "A packed barrel or chest won't take items from your hand",
         "proof": [
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/CommonEventHandler.java",
-            "quote": "if (event.getState().getBlock() instanceof WoodStorageBlockBase && !player.isShiftKeyDown()) {"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/BarrelBlock.java",
+            "quote": "if (b.isPacked()) {"
           },
           {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/common/CommonEventHandler.java",
-            "quote": "if (droppedItemEntityCount.get() > (Integer)Config.SERVER.tooManyItemEntityDrops.get()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/Config.java",
-            "quote": ".defineInRange(\"tooManyItemEntityDrops\", 200, 0, 1000);"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/ChestBlock.java",
+            "quote": "if (b.isPacked()) {"
           }
         ]
       }
@@ -1875,80 +1432,11 @@
     ],
     "use": [
       {
-        "line": "Place it, then right-click with an empty hand to open its fluid screen",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
-            "quote": "new TankContainerMenu(id, opener, primary.getBlockPos())"
-          }
-        ]
-      },
-      {
         "line": "Right-click with a bucket to fill it or take fluid out",
         "proof": [
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
             "quote": "FluidUtil.interactWithFluidHandler("
-          }
-        ]
-      },
-      {
-        "line": "Right-click with an upgrade to add it to the tank",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
-            "quote": "&& !this.tryAddSingleUpgrade(player, hand, primary, stack)"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/StorageBlockBase.java",
-            "quote": "if (itemInHand.getItem() instanceof UpgradeItemBase<?> upgradeItem && itemInHand.is(ModItems.STORAGE_UPGRADE_TAG)) {"
-          }
-        ]
-      },
-      {
-        "line": "Place a tank above or below one of the same kind to stack; Shift-place keeps them apart",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/TankBlockItem.java",
-            "quote": "return !context.isSecondaryUseActive() && context.getClickedFace() == Direction.UP"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/TankBlockItem.java",
-            "quote": "if (!context.isSecondaryUseActive()) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/TankBlockItem.java",
-            "quote": "primary.joinAbove();"
-          }
-        ]
-      },
-      {
-        "line": "Stacking needs the same fluid or an empty tank, and fails if both tanks have upgrades",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlockEntity.java",
-            "quote": "if (!existingFluid.isEmpty() && !incomingFluid.isEmpty() && !FluidStack.isSameFluidSameComponents(existingFluid, incomingFluid)) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlockEntity.java",
-            "quote": "if (incomingHasUpgrades && existingUpgrades.stream().anyMatch(upgrade -> !upgrade.isEmpty())) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-click with Packing Tape to pack the whole stack, then it can't be opened or filled",
-        "proof": [
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
-            "quote": "if (stack.getItem() instanceof PackingTapeItem) {"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
-            "quote": ".filter(primary -> !primary.isPacked())"
-          },
-          {
-            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlockEntity.java",
-            "quote": "primary.packed = true;"
           }
         ]
       },
@@ -1970,55 +1458,41 @@
         ]
       },
       {
-        "line": "Dispense Fluid onto a block with no fluid slot needs 1000 mB in the tank",
+        "line": "Place a tank above or below one of the same kind to stack; Shift-place keeps them apart",
         "proof": [
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/TankBlockItem.java",
-            "quote": "return target != null ? this.dispenseIntoContainer(level, pos, handler, target)"
+            "quote": "return !context.isSecondaryUseActive() && context.getClickedFace() == Direction.UP"
           },
           {
             "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/TankBlockItem.java",
-            "quote": "if (fluid.getAmount() < 1000) {"
-          }
-        ]
-      }
-    ],
-    "changes": [
-      {
-        "line": "Pipes on any side can put items into its fill and drain slots, but can't pull from them",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/storage/TankBuckets.java",
-            "quote": "event.registerBlockEntity(Capabilities.ItemHandler.BLOCK,"
+            "quote": "if (!context.isSecondaryUseActive()) {"
           },
           {
-            "file": "pack/java/cubetweaks/storage/TankBuckets.java",
-            "quote": "(tank, side) -> new Slots(tank)"
-          },
-          {
-            "file": "pack/java/cubetweaks/storage/TankBuckets.java",
-            "quote": "return slot == TankContainerHandler.INPUT_SLOT || slot == TankContainerHandler.OUTPUT_SLOT;"
-          },
-          {
-            "file": "pack/java/cubetweaks/storage/TankBuckets.java",
-            "quote": "return containers == null || takesContainers(slot) ? ItemStack.EMPTY : containers.extractItem(slot, amount, simulate);"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/item/TankBlockItem.java",
+            "quote": "primary.joinAbove();"
           }
         ]
       },
       {
-        "line": "A packed tank gives pipes no slots at all",
+        "line": "Right-click with Packing Tape to pack the whole stack, then it can't be opened or filled",
         "proof": [
           {
-            "file": "pack/java/cubetweaks/storage/TankBuckets.java",
-            "quote": "return tank.getPrimary().filter(primary -> !primary.isPacked())"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
+            "quote": "if (stack.getItem() instanceof PackingTapeItem) {"
           },
           {
-            "file": "pack/java/cubetweaks/storage/TankBuckets.java",
-            "quote": "return containers == null ? 0 : containers.getSlots();"
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlock.java",
+            "quote": ".filter(primary -> !primary.isPacked())"
+          },
+          {
+            "file": "sophisticatedstorage/net/p3pp3rf1y/sophisticatedstorage/block/TankBlockEntity.java",
+            "quote": "primary.packed = true;"
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "Wood tank capacity per block: the capacity default passed to defineInRange in Config.java isn't shown",
       "Whether Shift or a key must be held to scroll the mode: the client code that sends ScrolledToolPayload isn't shown",

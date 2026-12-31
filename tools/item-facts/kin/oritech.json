@@ -1,0 +1,20 @@
+{
+  "machine_core_1": [
+    "machine_core_2",
+    "machine_core_3",
+    "machine_core_4",
+    "machine_core_5",
+    "machine_core_6",
+    "machine_core_7"
+  ],
+  "industrial_paint": [
+    "sculk_paint",
+    "diamond_paint",
+    "redstone_paint",
+    "orange_paint",
+    "camo_paint",
+    "fluxite_paint",
+    "white_paint",
+    "netherite_paint"
+  ]
+}

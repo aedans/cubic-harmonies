@@ -42,19 +42,6 @@
     ],
     "use": [
       {
-        "line": "Place a Particle Accelerator Guide Ring directly behind it, where the item starts",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "Vec3i posBehind = Geometry.offsetToWorldPosition(facing, new Vec3i(1, 0, 0), this.worldPosition);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "if (candidateBlock.getBlock().equals(BlockContent.ACCELERATOR_RING)) {"
-          }
-        ]
-      },
-      {
         "line": "Put items in the input slot; one fires at a time, only while the output slot is empty",
         "proof": [
           {
@@ -68,36 +55,15 @@
         ]
       },
       {
-        "line": "Run Particle Accelerator Guide Rings out from it; bends close together throw items off",
+        "line": "Place a Particle Accelerator Guide Ring directly behind it, where the item starts",
         "proof": [
           {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "if (!candidateState.getBlock().equals(BlockContent.ACCELERATOR_RING)) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "if (combinedDist <= requiredDist) {"
-          }
-        ]
-      },
-      {
-        "line": "Each Particle Accelerator Linear Motor adds 1 speed per pass, costing FE equal to speed",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "if (gateBlock.equals(BlockContent.ACCELERATOR_MOTOR)) {"
+            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
+            "quote": "Vec3i posBehind = Geometry.offsetToWorldPosition(facing, new Vec3i(1, 0, 0), this.worldPosition);"
           },
           {
             "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "long cost = speed * ((Integer)OritechConfig.accelerationRFCost.get()).intValue();"
-          },
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "this.particle.velocity++;"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "accelerationRFCost = 1"
+            "quote": "if (candidateBlock.getBlock().equals(BlockContent.ACCELERATOR_RING)) {"
           }
         ]
       },
@@ -119,40 +85,6 @@
           {
             "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
             "quote": "long impactSpeed = particle.velocity + ((AcceleratorParticleLogic.ActiveParticle)collidedWith.getA()).velocity;"
-          }
-        ]
-      },
-      {
-        "line": "Two Ender Pearls over 10000 combined blocks a second make an End Portal at impact",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "relativeSpeed > ((Integer)OritechConfig.endPortalRequiredSpeed.get()).intValue()"
-          },
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "this.spawnEndPortal(BlockPos.containing(collision));"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "endPortalRequiredSpeed = 10000"
-          }
-        ]
-      },
-      {
-        "line": "Two Fire Charges over 5000 combined blocks a second make a Nether Portal at impact",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "relativeSpeed > ((Integer)OritechConfig.netherPortalRequiredSpeed.get()).intValue()"
-          },
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
-            "quote": "this.spawnNetherPortal(BlockPos.containing(collision));"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "netherPortalRequiredSpeed = 5000"
           }
         ]
       },
@@ -265,19 +197,6 @@
     ],
     "changes": [
       {
-        "line": "Its FE only speeds up particles, so it can't be used as a battery",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechMotorEnergyMixin.java",
-            "quote": "its FE is only for speeding up particles, so its buffer can't serve as a battery."
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechMotorEnergyMixin.java",
-            "quote": "MachineOnlyEnergy.mark(energyStorage);"
-          }
-        ]
-      },
-      {
         "line": "Particles lose some speed every tick, so motors must keep adding speed",
         "proof": [
           {
@@ -323,15 +242,6 @@
     ],
     "use": [
       {
-        "line": "Line rings up so each one's ends point along the route",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "boolean isValid = candidateBack.equals(from) || candidateFront.equals(from);"
-          }
-        ]
-      },
-      {
         "line": "Right-click a ring to cycle it: straight, bent left, then bent right",
         "proof": [
           {
@@ -341,53 +251,6 @@
           {
             "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
             "quote": "return targetBent == 1"
-          }
-        ]
-      },
-      {
-        "line": "Space bends out: at speed 100, the two runs before a bend must total over 4 blocks",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "float combinedDist = getParticleBendDist(particle.lastBendDistance, particle.lastBendDistance2);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "return (float)(Math.sqrt(speed) / (Double)OritechConfig.bendFactor.get());"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "bendFactor = 2.5"
-          }
-        ]
-      },
-      {
-        "line": "Redstone straightens a bent ring, and removing the power bends it back",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/accelerator/AcceleratorRingBlock.java",
-            "quote": "boolean isPowered = world.hasNeighborSignal(pos);"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/accelerator/AcceleratorRingBlock.java",
-            "quote": "world.setBlock(pos, (BlockState)((BlockState)state.setValue(REDSTONE_STATE, lastBent)).setValue(BENT, 0), 2, 1);"
-          }
-        ]
-      },
-      {
-        "line": "A particle that leaves the line hits mobs and blocks a short way ahead",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "this.exitParticle(particle, Vec3.atLowerCornerOf(nextDirection), AcceleratorControllerBlockEntity.ParticleEvent.EXITED_NO_GATE);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
-            "quote": "boolean targetableBlock = !block.isAir() && !(block.getBlock() instanceof AcceleratorPassthroughBlock);"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/accelerator/AcceleratorRingBlock.java",
-            "quote": "public class AcceleratorRingBlock extends AcceleratorPassthroughBlock {"
           }
         ]
       },
@@ -406,6 +269,23 @@
           {
             "file": "rearth/oritech/block/entity/accelerator/AcceleratorControllerBlockEntity.java",
             "quote": "if (this.particle == null && !this.inventory.getItem(0).isEmpty() && this.inventory.getItem(1).isEmpty()) {"
+          }
+        ]
+      },
+      {
+        "line": "Space bends out: at speed 100, the two runs before a bend must total over 4 blocks",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
+            "quote": "float combinedDist = getParticleBendDist(particle.lastBendDistance, particle.lastBendDistance2);"
+          },
+          {
+            "file": "rearth/oritech/block/entity/accelerator/AcceleratorParticleLogic.java",
+            "quote": "return (float)(Math.sqrt(speed) / (Double)OritechConfig.bendFactor.get());"
+          },
+          {
+            "file": "pack/config/oritech-common.toml",
+            "quote": "bendFactor = 2.5"
           }
         ]
       }
@@ -512,19 +392,6 @@
             "quote": "if (age > 8L) {"
           }
         ]
-      },
-      {
-        "line": "A comparator can read the signal",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/accelerator/AcceleratorSensorBlock.java",
-            "quote": "protected boolean hasAnalogOutputSignal(BlockState state) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/accelerator/AcceleratorSensorBlock.java",
-            "quote": "return true;"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -563,45 +430,6 @@
     ],
     "use": [
       {
-        "line": "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "BlockPos candidatePos = new BlockPos(Geometry.offsetToWorldPosition(facing, candidatePosOffset, this.worldPosition));"
-          }
-        ]
-      },
-      {
-        "line": "Placed from the side, its three core spots are beside and above it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentResearchStationBlockEntity.java",
-            "quote": "return List.of(new Vec3i(0, 0, 1), new Vec3i(0, 1, 1), new Vec3i(0, 1, 0));"
-          },
-          {
-            "file": "rearth/oritech/util/Geometry.java",
-            "quote": "case NORTH -> new BlockPos(relativePos.getZ(), relativePos.getY(), relativePos.getX());"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
-            "quote": ".setValue(BlockStateProperties.FACING, ctx.getNearestLookingDirection().getOpposite());"
-          }
-        ]
-      },
-      {
-        "line": "Each core spot must be empty or replaceable",
-        "proof": [
-          {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "checkState.is(Blocks.AIR) || checkState.is(TagKey.create(Registries.BLOCK"
-          }
-        ]
-      },
-      {
         "line": "Right-click with a machine core in your main hand to fill the next core spot",
         "proof": [
           {
@@ -636,28 +464,24 @@
         ]
       },
       {
-        "line": "A missing core shows a message and marks the spots without one",
+        "line": "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
         "proof": [
           {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
-            "quote": "player.sendSystemMessage(Component.translatable(\"message.oritech.machine.missing_core\"));"
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
           },
           {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "this.highlightBlock(checkPos, world);"
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "BlockPos candidatePos = new BlockPos(Geometry.offsetToWorldPosition(facing, candidatePosOffset, this.worldPosition));"
           }
         ]
       },
       {
-        "line": "Research takes FE and items from the Cybernetic Augmentation Center and your inventory",
+        "line": "Each core spot must be empty or replaceable",
         "proof": [
           {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "long extracted = this.energyStorage.extract(recipe.getRfCost(), false);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "for (ItemStack stackx : player.getInventory().items) {"
+            "file": "rearth/oritech/util/MultiblockMachineController.java",
+            "quote": "checkState.is(Blocks.AIR) || checkState.is(TagKey.create(Registries.BLOCK"
           }
         ]
       }
@@ -703,45 +527,6 @@
     ],
     "use": [
       {
-        "line": "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "BlockPos candidatePos = new BlockPos(Geometry.offsetToWorldPosition(facing, candidatePosOffset, this.worldPosition));"
-          }
-        ]
-      },
-      {
-        "line": "Placed from the side, its three core spots are beside and above it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentResearchStationBlockEntity.java",
-            "quote": "return List.of(new Vec3i(0, 0, 1), new Vec3i(0, 1, 1), new Vec3i(0, 1, 0));"
-          },
-          {
-            "file": "rearth/oritech/util/Geometry.java",
-            "quote": "case NORTH -> new BlockPos(relativePos.getZ(), relativePos.getY(), relativePos.getX());"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
-            "quote": ".setValue(BlockStateProperties.FACING, ctx.getNearestLookingDirection().getOpposite());"
-          }
-        ]
-      },
-      {
-        "line": "Each core spot must be empty or replaceable",
-        "proof": [
-          {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "checkState.is(Blocks.AIR) || checkState.is(TagKey.create(Registries.BLOCK"
-          }
-        ]
-      },
-      {
         "line": "Right-click with a machine core in your main hand to fill the next core spot",
         "proof": [
           {
@@ -776,37 +561,24 @@
         ]
       },
       {
-        "line": "A missing core shows a message and marks the spots without one",
+        "line": "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
         "proof": [
           {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
-            "quote": "player.sendSystemMessage(Component.translatable(\"message.oritech.machine.missing_core\"));"
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
           },
+          {
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "BlockPos candidatePos = new BlockPos(Geometry.offsetToWorldPosition(facing, candidatePosOffset, this.worldPosition));"
+          }
+        ]
+      },
+      {
+        "line": "Each core spot must be empty or replaceable",
+        "proof": [
           {
             "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "this.highlightBlock(checkPos, world);"
-          }
-        ]
-      },
-      {
-        "line": "Research takes FE and items from the Cybernetic Augmentation Center and your inventory",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "long extracted = this.energyStorage.extract(recipe.getRfCost(), false);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "for (ItemStack stackx : player.getInventory().items) {"
-          }
-        ]
-      },
-      {
-        "line": "A recipe in the pack's flight.js needs this station to research",
-        "proof": [
-          {
-            "file": "pack/kubejs/server_scripts/flight.js",
-            "quote": "requiredStation: 'oritech:arcane_augment_station',"
+            "quote": "checkState.is(Blocks.AIR) || checkState.is(TagKey.create(Registries.BLOCK"
           }
         ]
       }
@@ -838,7 +610,7 @@
     },
     "numbers": [
       {
-        "line": "Uses 128 FE/t, with a 256 FE buffer",
+        "line": "Uses 128 FE/t",
         "proof": [
           {
             "file": "pack/config/oritech-common.toml",
@@ -1040,19 +812,6 @@
     ],
     "use": [
       {
-        "line": "Put 5 cores on its level and 5 on the level above, around it, with one side open",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "new Vec3i(0, 0, 1),"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "new Vec3i(0, 1, 1),"
-          }
-        ]
-      },
-      {
         "line": "Right-click with a core to add it, again to assemble, and once more to open its screen",
         "proof": [
           {
@@ -1070,75 +829,15 @@
         ]
       },
       {
-        "line": "Walking into it while moving pulls you onto its center and opens the screen",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentApplicationBlock.java",
-            "quote": "if (!world.isClientSide && (Boolean)state.getValue(MultiblockMachine.ASSEMBLED)) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentApplicationBlock.java",
-            "quote": "if (!(maxVelocity < 0.01) && !(player.containerMenu instanceof PlayerModifierScreenHandler)) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentApplicationBlock.java",
-            "quote": "player.teleportTo((ServerLevel)player.level(), lockPos.x, lockPos.y, lockPos.z, Set.of(), rotation, 0.0F);"
-          }
-        ]
-      },
-      {
-        "line": "Feed it FE from any side",
+        "line": "Put 5 cores on its level and 5 on the level above, around it, with one side open",
         "proof": [
           {
             "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "public EnergyApi.EnergyStorage getEnergyStorage(Direction direction) {"
+            "quote": "new Vec3i(0, 0, 1),"
           },
           {
             "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "return this.energyStorage;"
-          }
-        ]
-      },
-      {
-        "line": "Up to 3 research stations go on fixed spots 2 or more blocks away, built the same way",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "&& (Boolean)candidateState.getValue(MultiblockMachine.ASSEMBLED)"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
-            "quote": "Boolean corePlaced = machineEntity.tryPlaceNextCore(player);"
-          }
-        ]
-      },
-      {
-        "line": "Research starts only on a free station of the type its augment names",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "if (station != null && !station.working && BuiltInRegistries.BLOCK.getKey(station.type).equals(recipe.getRequiredStation())) {"
-          }
-        ]
-      },
-      {
-        "line": "Research takes its items and FE at the start, then runs for the recipe's time",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "long extracted = this.energyStorage.extract(recipe.getRfCost(), false);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "station.workTime = creative ? 5 : recipe.getTime();"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "boolean isDone = world.getGameTime() > station.researchStartedAt + station.workTime;"
+            "quote": "new Vec3i(0, 1, 1),"
           }
         ]
       },
@@ -1156,6 +855,19 @@
           {
             "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
             "quote": "augmentInstance.installToPlayer(player);"
+          }
+        ]
+      },
+      {
+        "line": "Can also remove augments that are already installed",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.augmenter.1\": \"Used for cybernetic augmentations. Can be used to install and remove augments.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.augmenter.2\": \"Hold [%s] to configure installed augments.\""
           }
         ]
       }
@@ -1274,7 +986,7 @@
     },
     "numbers": [
       {
-        "line": "Uses 1,280 FE a second",
+        "line": "Uses 64 FE/t",
         "proof": [
           {
             "file": "rearth/oritech/block/entity/processing/CentrifugeBlockEntity.java",
@@ -1426,15 +1138,6 @@
         ]
       },
       {
-        "line": "A fluid item only moves on while the tank still has fluid",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ChargerBlockEntity.java",
-            "quote": "return this.fluidStorage.getAmount() > 0L && moved == 0L;"
-          }
-        ]
-      },
-      {
         "line": "A full item moves to the right slot if that slot is empty",
         "proof": [
           {
@@ -1448,17 +1151,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Its FE only goes into the item in the slot, so the buffer can't act as a battery",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ChargerBlockEntity.java",
-            "quote": "EnergyApi.transfer(this.energyStorage, slotEnergyContainer, Long.MAX_VALUE, false);"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Which items take FE or fluid here: the item energy and fluid providers (EnergyApi.ITEM, FluidApi.ITEM) aren't shown"
     ]
@@ -1477,21 +1170,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Uses 5,120 FE a second",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/CoolerBlockEntity.java",
-            "quote": "(Integer)OritechConfig.processingMachines.coolerData.energyPerTick.get());"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyPerTick = 256"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click to place its core, then right-click again to assemble it",
@@ -1511,19 +1190,6 @@
         ]
       },
       {
-        "line": "In a cold biome it runs twice as fast, on less FE",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/CoolerBlockEntity.java",
-            "quote": "this.inColdArea = biome.is(TagContent.CONVENTIONAL_COLD);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/processing/CoolerBlockEntity.java",
-            "quote": "float biomeBonus = this.inColdArea ? 0.5F : 1.0F;"
-          }
-        ]
-      },
-      {
         "line": "Fluid pipes can fill its tank from any side, which holds 4 buckets",
         "proof": [
           {
@@ -1537,19 +1203,6 @@
           {
             "file": "rearth/oritech/block/entity/processing/CoolerBlockEntity.java",
             "quote": "new SimpleFluidStorage(4L * FluidStackHooks.bucketAmount(), this::setChanged)"
-          }
-        ]
-      },
-      {
-        "line": "It takes no items, only fluid, and makes its results in one output slot",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/CoolerBlockEntity.java",
-            "quote": "return new InventorySlotAssignment(0, 0, 0, 1);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/processing/CoolerBlockEntity.java",
-            "quote": "return fluidEmpty && super.inputEmpty();"
           }
         ]
       }
@@ -1575,41 +1228,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Each ore costs 50 FE, and the buffer holds just 50 FE, one ore's worth",
-        "proof": [
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "[machineSettings.deepDrillConfig]"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyPerStep = 25"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "stepsPerOre = 2"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyCapacity = 50"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DeepDrillEntity.java",
-            "quote": "(Long)OritechConfig.deepDrillConfig.energyCapacity.get(), this.getMaxRfInput(), 0L, this::setChanged"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DeepDrillEntity.java",
-            "quote": "if (this.energyStorage.amount >= energyPerStep) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DeepDrillEntity.java",
-            "quote": "if (this.progress >= (Integer)OritechConfig.deepDrillConfig.stepsPerOre.get()) {"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click the Bedrock Extractor with a Machine Core in your main hand to place a core",
@@ -1638,19 +1257,6 @@
         ]
       },
       {
-        "line": "Right-click again once built; it says so if it isn't on ore nodes",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/interaction/DeepDrillBlock.java",
-            "quote": "if (!deepDrill.init(true)) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/interaction/DeepDrillBlock.java",
-            "quote": "player.sendSystemMessage(Component.translatable(\"message.oritech.deep_drill.ore_placement\"));"
-          }
-        ]
-      },
-      {
         "line": "An Enderic Laser aimed at the drill fills its buffer, and mining draws from it",
         "proof": [
           {
@@ -1660,19 +1266,6 @@
           {
             "file": "rearth/oritech/block/entity/interaction/DeepDrillEntity.java",
             "quote": "this.energyStorage.amount -= energyPerStep;"
-          }
-        ]
-      },
-      {
-        "line": "Breaking it drops everything in its inventory",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/interaction/DeepDrillBlock.java",
-            "quote": "for (ItemStack heldStack : storageBlock.inventory.heldStacks) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/interaction/DeepDrillBlock.java",
-            "quote": "world.addFreshEntity(itemEntity);"
           }
         ]
       }
@@ -1788,19 +1381,6 @@
         ]
       },
       {
-        "line": "Each 28-second trip carries everything in its slots and tank at once",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "long arriveTime = this.level.getGameTime() + 300L + 260L;"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "this.fluidStorage.setStack(FluidStack.empty());"
-          }
-        ]
-      },
-      {
         "line": "Feed it FE from a cable or energy pipe; it sends only once its buffer covers a trip",
         "proof": [
           {
@@ -1808,45 +1388,9 @@
             "quote": "&& this.energyStorage.amount >= this.calculateEnergyUsage()"
           }
         ]
-      },
-      {
-        "line": "Fluid goes along only if the receiving port has a Fluid Addon in an addon slot",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "fluid.isEmpty() || this.hasFluidAddon && this.fluidStorage.insert(fluid, true) == fluid.getAmount()"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "addonBlock.state().getBlock().equals(BlockContent.MACHINE_FLUID_ADDON)"
-          }
-        ]
-      },
-      {
-        "line": "Redstone power on a port stops it sending, and stops others sending to it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "&& !targetPort.disabledViaRedstone"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "this.disabledViaRedstone = isPowered;"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Its FE buffer holds two trips to its target, not a fixed 32,768 FE",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "new DynamicEnergyStorage(32768L, 10000L, 0L, this::setChanged)"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Which spots the 11 cores go in, relative to the port's front: DronePortEntity.getCorePositions gives offsets, but Geometry.rotatePosition isn't shown",
       "How a Target Designator gets its saved position: the LaserTargetDesignator class isn't shown",
@@ -1901,6 +1445,27 @@
             "quote": "stack.shrink(1);"
           }
         ]
+      },
+      {
+        "line": "Allays always try to take the item from you",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.capture_item_desc_1\": \"Can capture the brain of a small, magical intelligent flying creature. The\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.capture_item_desc_2\": \"Allay might fit that description. Although they always try to take the item\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.capture_item_desc_3\": \"from you. Perhaps you might also find another similar entity to capture.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.item_extra_info\": \"Hold ctrl for more info\""
+          }
+        ]
       }
     ],
     "changes": [],
@@ -1922,39 +1487,8 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "A storm takes 16384 FE and each hit 2048 FE; Unbreaking can lower both",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
-            "quote": "stack, (Integer)OritechStartupConfig.electricMace.energyUsage.get() * (Integer)OritechStartupConfig.electricMace.lightningCostMultiplier.get(), null"
-          },
-          {
-            "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
-            "quote": "boolean usedEnergy = this.tryUseEnergy(stack, ((Integer)OritechStartupConfig.electricMace.energyUsage.get()).intValue(), null);"
-          },
-          {
-            "file": "rearth/oritech/item/tools/util/OritechEnergyItem.java",
-            "quote": "amount /= random.nextInt(unbreakingLevel) + 1;"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
-      {
-        "line": "Put it in the charger's left input slot; it moves to the output slot when full",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ChargerBlockEntity.java",
-            "quote": "if (!this.inventory.getItem(0).isEmpty() && this.inventory.getItem(0).getCount() <= 1) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/ChargerBlockEntity.java",
-            "quote": "this.inventory.setItem(1, this.inventory.getItem(0));"
-          }
-        ]
-      },
       {
         "line": "Left-click to hit; a hit can start a storm, at most once every 2 seconds",
         "proof": [
@@ -1965,6 +1499,19 @@
           {
             "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
             "quote": "player.getCooldowns().addCooldown(this, 40);"
+          }
+        ]
+      },
+      {
+        "line": "Put it in the charger's left input slot; it moves to the output slot when full",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/entity/interaction/ChargerBlockEntity.java",
+            "quote": "if (!this.inventory.getItem(0).isEmpty() && this.inventory.getItem(0).getCount() <= 1) {"
+          },
+          {
+            "file": "rearth/oritech/block/entity/interaction/ChargerBlockEntity.java",
+            "quote": "this.inventory.setItem(1, this.inventory.getItem(0));"
           }
         ]
       },
@@ -1982,27 +1529,6 @@
           {
             "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
             "quote": "bonus = this.getAttackDamageBonus("
-          }
-        ]
-      },
-      {
-        "line": "A storm adds five lightning hits of 4 damage, half a second apart, more after a smash",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
-            "quote": "for (int i = 1; i <= 5; i++) {"
-          },
-          {
-            "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
-            "quote": "serverWorld.getGameTime() + 10 * i,"
-          },
-          {
-            "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
-            "quote": "private int getAttackDamage() {"
-          },
-          {
-            "file": "rearth/oritech/item/tools/ElectricMaceItem.java",
-            "quote": "this.createLightningAttack(serverWorld, player, target, stack, (int)(this.getAttackDamage() / 2.0F + bonus / 2.0F));"
           }
         ]
       },
@@ -2041,25 +1567,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Holds 1024 FE: two steps of 512 FE each",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechEnchanterEnergyMixin.java",
-            "quote": "a buffer of two of its 512 FE steps in place of 50,000 FE"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechEnchanterEnergyMixin.java",
-            "quote": "private static final long FE_PER_STEP = 512;"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechEnchanterEnergyMixin.java",
-            "quote": "return Buffers.of(FE_PER_STEP);"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Place it, then right-click to open its screen",
@@ -2184,41 +1692,6 @@
         ]
       },
       {
-        "line": "An explosion on that Refinery taints it, and the catalyst blows up and is removed",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/processing/RefineryBlock.java",
-            "quote": "crystalCandidate.get().doExplosion();"
-          },
-          {
-            "file": "rearth/oritech/block/entity/arcane/EnchantmentCatalystBlockEntity.java",
-            "quote": "this.level.removeBlock(this.worldPosition, false);"
-          }
-        ]
-      },
-      {
-        "line": "An Enchanter within 15 blocks takes souls from it to raise enchantments",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/arcane/EnchanterBlockEntity.java",
-            "quote": "elem.getBlockPos().distManhattan(this.worldPosition) < 16"
-          },
-          {
-            "file": "rearth/oritech/block/entity/arcane/EnchanterBlockEntity.java",
-            "quote": "usedOne.get().collectedSouls--;"
-          }
-        ]
-      },
-      {
-        "line": "FE in it raises its soul limit, at 20 FE per extra soul",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/arcane/EnchantmentCatalystBlockEntity.java",
-            "quote": "long gainedSoulCapacity = this.energyStorage.getAmount() / ((Integer)OritechConfig.catalystRFPerSoul.get()).intValue();"
-          }
-        ]
-      },
-      {
         "line": "Holding more souls than its limit for 3 seconds in a row makes it explode",
         "proof": [
           {
@@ -2236,43 +1709,46 @@
         ]
       },
       {
-        "line": "Right-click it to open its screen; its first slot takes only enchanted books",
+        "line": "An explosion on that Refinery taints it, and the catalyst blows up and is removed",
         "proof": [
           {
-            "file": "rearth/oritech/block/blocks/arcane/EnchantmentCatalystBlock.java",
-            "quote": "MenuRegistry.openExtendedMenu((ServerPlayer)player, handler);"
+            "file": "rearth/oritech/block/blocks/processing/RefineryBlock.java",
+            "quote": "crystalCandidate.get().doExplosion();"
           },
           {
             "file": "rearth/oritech/block/entity/arcane/EnchantmentCatalystBlockEntity.java",
-            "quote": "return slot == 0 && !addedStack.isEmpty() && !addedStack.getItem().equals(Items.ENCHANTED_BOOK) ? 0 : super.insertToSlot(addedStack, slot, simulate);"
+            "quote": "this.level.removeBlock(this.worldPosition, false);"
           }
         ]
       },
       {
-        "line": "A comparator beside it reads how full it is of souls",
+        "line": "Stores souls from entities that die nearby",
         "proof": [
           {
-            "file": "rearth/oritech/block/blocks/arcane/EnchantmentCatalystBlock.java",
-            "quote": "protected boolean hasAnalogOutputSignal(BlockState state) {"
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.catalyst\": \"Stores souls from entities parting nearby. Can apply enchantments from books (without limits).\""
           },
           {
-            "file": "rearth/oritech/block/entity/arcane/EnchantmentCatalystBlockEntity.java",
-            "quote": "return (int)((float)this.collectedSouls / this.maxSouls * 16.0F);"
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.catalyst_warning\": \"Warning: Tinkering with the arcane can have dangerous consequences. Stabilize it with an enderic laser.\""
           }
         ]
-      }
-    ],
-    "changes": [
+      },
       {
-        "line": "Its recipe takes a bookshelf where the usual enchanting table goes",
+        "line": "Stabilize it with an Enderic Laser",
         "proof": [
           {
-            "file": "pack/kubejs/server_scripts/no_experience.js",
-            "quote": "event.replaceInput({ output: 'oritech:enchantment_catalyst_block' }, 'minecraft:enchanting_table', 'minecraft:bookshelf')"
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.catalyst\": \"Stores souls from entities parting nearby. Can apply enchantments from books (without limits).\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.catalyst_warning\": \"Warning: Tinkering with the arcane can have dangerous consequences. Stabilize it with an enderic laser.\""
           }
         ]
       }
     ],
+    "changes": [],
     "unsure": [
       "How souls get in: the method that adds one (collectedSouls++) isn't fully shown",
       "How FE gets into its energy store: the energy provider code isn't shown",
@@ -2298,32 +1774,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Place it beside an FE machine, generator or storage, or another energy pipe",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/pipes/energy/EnergyPipeBlock.java",
-            "quote": "return (world, pos, direction) -> EnergyApi.BLOCK.find(world, pos, direction) != null;"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/pipes/energy/EnergyPipeBlock.java",
-            "quote": "return block instanceof EnergyPipeBlock || block instanceof EnergyPipeConnectionBlock || block instanceof EnergyPipeDuctBlock;"
-          }
-        ]
-      },
-      {
-        "line": "Placed beside a machine, it becomes an Energy Pipe Connection, which joins it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/pipes/GenericPipeBlock.java",
-            "quote": "if (this.hasNeighboringMachine(state, world, pos, true)) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/pipes/energy/EnergyPipeBlock.java",
-            "quote": "return BlockContent.ENERGY_PIPE_CONNECTION.defaultBlockState();"
-          }
-        ]
-      },
-      {
         "line": "Aim at a side and right-click with a Pipe Wrench to connect or disconnect it",
         "proof": [
           {
@@ -2337,15 +1787,15 @@
         ]
       },
       {
-        "line": "Shift-right-click with a Pipe Wrench to pick it up",
+        "line": "Placed beside a machine, it becomes an Energy Pipe Connection, which joins it",
         "proof": [
           {
             "file": "rearth/oritech/block/blocks/pipes/GenericPipeBlock.java",
-            "quote": "if (player.isShiftKeyDown()) {"
+            "quote": "if (this.hasNeighboringMachine(state, world, pos, true)) {"
           },
           {
-            "file": "rearth/oritech/block/blocks/pipes/GenericPipeBlock.java",
-            "quote": "world.destroyBlock(pos, true, player);"
+            "file": "rearth/oritech/block/blocks/pipes/energy/EnergyPipeBlock.java",
+            "quote": "return BlockContent.ENERGY_PIPE_CONNECTION.defaultBlockState();"
           }
         ]
       }
@@ -2410,37 +1860,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "In flight it uses 5120 FE a second, so a full 5000000 FE lasts about 16 minutes",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "else if (!this.tryUseEnergy(stack, this.getRfUsage(), player)) {"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/JetpackExoArmorItem.java",
-            "quote": "return (Integer)OritechStartupConfig.exoJetpack.energyUsage.get();"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/JetpackExoArmorItem.java",
-            "quote": "return (Long)OritechStartupConfig.exoJetpack.energyCapacity.get();"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/JetpackExoArmorItem.java",
-            "quote": "this.tickJetpack(stack, entity, world);"
-          },
-          {
-            "file": "pack/config/oritech-startup.toml",
-            "quote": "energyCapacity = 5000000"
-          },
-          {
-            "file": "pack/config/oritech-startup.toml",
-            "quote": "energyUsage = 256"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click it in hand to wear it; it only flies from the chest slot",
@@ -2474,27 +1894,6 @@
           {
             "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
             "quote": "JetpackItem.PRESSED_SPACE = false;"
-          }
-        ]
-      },
-      {
-        "line": "Once flying, the move keys push without Jump at 70% strength; hold Jump to climb",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "isActive = up || horizontal;"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "powerMultiplier *= 0.7F;"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "processUpwardsMotion(player, powerMultiplier, upOnly);"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/JetpackExoArmorItem.java",
-            "quote": "public boolean requireUpward() {"
           }
         ]
       },
@@ -2533,17 +1932,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Its recipe uses an Advanced Battery in place of an Exo Chestplate",
-        "proof": [
-          {
-            "file": "pack/kubejs/server_scripts/no_duplicates.js",
-            "quote": "event.replaceInput({ output: 'oritech:exo_jetpack' }, 'oritech:exo_chestplate', 'oritech:advanced_battery')"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How FE gets in: the Equipment Charger is named in the game text, but ChargerBlockEntity isn't shown, so what charges this item is unconfirmed",
       "How turbofuel gets into the tank: the tank accepts only turbofuel, but the item or block that fills it isn't shown"
@@ -2563,21 +1952,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Uses 320 FE a second",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/FoundryBlockEntity.java",
-            "quote": "(Integer)OritechConfig.processingMachines.foundryData.energyPerTick.get());"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyPerTick = 16"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click to place its three core blocks, then right-click again to assemble it",
@@ -2597,19 +1972,6 @@
           {
             "file": "rearth/oritech/block/entity/processing/FoundryBlockEntity.java",
             "quote": "return List.of(new Vec3i(0, 0, 1), new Vec3i(0, 1, 0), new Vec3i(0, 1, 1));"
-          }
-        ]
-      },
-      {
-        "line": "Put ingredients in its two input slots; the result comes out of the output",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/FoundryBlockEntity.java",
-            "quote": "return new InventorySlotAssignment(0, 2, 2, 1);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/processing/FoundryBlockEntity.java",
-            "quote": "return ModScreens.FOUNDRY_SCREEN;"
           }
         ]
       },
@@ -2659,21 +2021,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Needs 256 FE/t to run",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/FragmentForgeBlockEntity.java",
-            "quote": "super(BlockEntitiesContent.FRAGMENT_FORGE_ENTITY, pos, state, (Integer)OritechConfig.processingMachines.fragmentForgeData.energyPerTick.get());"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyPerTick = 256"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click to place its seven machine cores, then right-click again to assemble",
@@ -2689,15 +2037,6 @@
           {
             "file": "rearth/oritech/block/entity/processing/FragmentForgeBlockEntity.java",
             "quote": "return List.of(new Vec3i(0, 1, 0), new Vec3i(0, 0, 1), new Vec3i(0, 1, 1), new Vec3i(1, 0, 1), new Vec3i(1, 1, 1), new Vec3i(1, 0, 0), new Vec3i(1, 1, 0));"
-          }
-        ]
-      },
-      {
-        "line": "Put an item in its input slot; results come out in its three output slots",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/FragmentForgeBlockEntity.java",
-            "quote": "return new InventorySlotAssignment(0, 1, 1, 3);"
           }
         ]
       },
@@ -2741,21 +2080,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Holds 512 FE, only two ticks of draw, so it can't store power for later",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/FragmentForgeBlockEntity.java",
-            "quote": "return (Long)OritechConfig.processingMachines.fragmentForgeData.energyCapacity.get();"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyCapacity = 512"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Which items it accepts, and how long one craft takes: recipe data and craft timing aren't shown",
       "How speed and efficiency addons change its FE/t: MachineBlockEntity.useEnergy isn't shown",
@@ -2765,7 +2090,7 @@
   },
   "industrial_paint": {
     "purpose": {
-      "line": "Recolors a machine to the Industrial color",
+      "line": "Recolors a machine to this paint's color",
       "proof": [
         {
           "file": "rearth/oritech/init/ItemContent.java",
@@ -2834,7 +2159,7 @@
     },
     "numbers": [
       {
-        "line": "In flight it uses 100 FE a second, so a full 10000 FE lasts about 100 seconds",
+        "line": "A full charge flies for about 100 seconds",
         "proof": [
           {
             "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
@@ -2891,15 +2216,6 @@
         ]
       },
       {
-        "line": "Flying stays on until you land",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "JetpackItem.PRESSED_SPACE = false;"
-          }
-        ]
-      },
-      {
         "line": "Hold Jump to climb; the move keys push you only while Jump is held",
         "proof": [
           {
@@ -2917,15 +2233,11 @@
         ]
       },
       {
-        "line": "Turbofuel in its tank is burned before FE, which makes it faster",
+        "line": "Flying stays on until you land",
         "proof": [
           {
             "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "if (this.tryUseFluid(stack)) {"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "powerMultiplier *= 2.5F;"
+            "quote": "JetpackItem.PRESSED_SPACE = false;"
           }
         ]
       }
@@ -3053,19 +2365,6 @@
             "quote": "return BuiltInRegistries.FLUID.wrapAsHolder(variant).is(TagContent.TURBOFUEL);"
           }
         ]
-      },
-      {
-        "line": "Once Turbofuel and FE run out, jump gives no boost",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "} else if (!this.tryUseEnergy(stack, this.getRfUsage(), player)) {"
-          },
-          {
-            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
-            "quote": "if (isActive && !player.onGround() && !player.isUnderWater()) {"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -3183,33 +2482,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Uses 128 FE for each tick it fires, 2560 FE a second with no addons",
-        "proof": [
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "[machineSettings.laserArmConfig]"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyPerTick = 128"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
-            "quote": "return (int)((float)((Long)OritechConfig.laserArmConfig.energyPerTick.get()).longValue() * (1.0F / this.addonData.speed()));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
-            "quote": "public void serverTick(Level world, BlockPos pos, BlockState state, NetworkedBlockEntity blockEntity) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
-            "quote": "this.energyStorage.amount = this.energyStorage.amount - this.energyRequiredToFire();"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click the Enderic Laser with a Machine Core in your main hand to place a core",
@@ -3238,32 +2511,6 @@
         ]
       },
       {
-        "line": "Right-click again once built to open its screen, which also scans its addons",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/interaction/LaserArmBlock.java",
-            "quote": "laserArm.initAddons();"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/interaction/LaserArmBlock.java",
-            "quote": "MenuRegistry.openExtendedMenu((ServerPlayer)player, laserArm);"
-          }
-        ]
-      },
-      {
-        "line": "A redstone signal stops it firing",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
-            "quote": "if (!this.redstonePowered && this.energyStorage.getAmount() >= this.energyRequiredToFire()) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/interaction/LaserArmBlock.java",
-            "quote": "laserEntity.setRedstonePowered(isPowered);"
-          }
-        ]
-      },
-      {
         "line": "Charges FE blocks in the beam until full; mines other blocks once enough energy builds up",
         "proof": [
           {
@@ -3285,38 +2532,20 @@
         ]
       },
       {
-        "line": "Speeds up Budding Amethyst in the beam",
+        "line": "A redstone signal stops it firing",
         "proof": [
           {
-            "file": "rearth/oritech/block/behavior/LaserArmBlockBehavior.java",
-            "quote": "LaserArmBlock.registerBlockBehavior(Blocks.BUDDING_AMETHYST, energizeBuddingBehavior);"
+            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
+            "quote": "if (!this.redstonePowered && this.energyStorage.getAmount() >= this.energyRequiredToFire()) {"
           },
           {
-            "file": "rearth/oritech/block/behavior/LaserArmBlockBehavior.java",
-            "quote": "ParticleContent.Accelerating(world, Vec3.atLowerCornerOf(blockPos));"
+            "file": "rearth/oritech/block/blocks/interaction/LaserArmBlock.java",
+            "quote": "laserEntity.setRedstonePowered(isPowered);"
           }
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Its buffer is two shots of FE, so Speed Addons, which make a shot cost more, enlarge it",
-        "proof": [
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechLaserEnergyMixin.java",
-            "quote": "a buffer of two shots in place of {@code laserArmConfig.energyCapacity}"
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechLaserEnergyMixin.java",
-            "quote": "each shot cost more, and Oritech resizes the buffer whenever its addons change, so it follows them."
-          },
-          {
-            "file": "pack/java/cubetweaks/mixin/OritechLaserEnergyMixin.java",
-            "quote": "return Buffers.of(shot);"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "How the beam is aimed at a target: the method starting setTargetFro in LaserArmBlockEntity is cut off",
       "How the laser gets FE into its own buffer: its energy input is not shown in LaserArmBlockEntity",
@@ -3439,28 +2668,6 @@
         ]
       },
       {
-        "line": "Anything that pushes FE into it, from any side, fills the machine's storage",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/addons/EnergyAcceptorAddonBlockEntity.java",
-            "quote": "return this.delegatedStorage;"
-          },
-          {
-            "file": "rearth/oritech/block/entity/addons/EnergyAcceptorAddonBlockEntity.java",
-            "quote": "return controllerEntity.getStorageForAddon();"
-          }
-        ]
-      },
-      {
-        "line": "It breaks off if the block it's attached to is removed",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": "? Blocks.AIR.defaultBlockState()"
-          }
-        ]
-      },
-      {
         "line": "It counts only while linked, and the machine's screen lists linked addons",
         "proof": [
           {
@@ -3470,6 +2677,15 @@
           {
             "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
             "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
+          }
+        ]
+      },
+      {
+        "line": "It breaks off if the block it's attached to is removed",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": "? Blocks.AIR.defaultBlockState()"
           }
         ]
       }
@@ -3539,19 +2755,6 @@
             "quote": "if (checkEntity instanceof AddonBlockEntity addonEntity) {"
           }
         ]
-      },
-      {
-        "line": "Open the machine's screen to see which addons are connected",
-        "proof": [
-          {
-            "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
-            "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
-          },
-          {
-            "file": "rearth/oritech/block/base/entity/ItemEnergyFrameInteractionBlockEntity.java",
-            "quote": "return new UpgradableOritechScreenHandler(syncId, playerInventory, this);"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -3608,15 +2811,6 @@
         ]
       },
       {
-        "line": "It breaks off if the block it's attached to is removed",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": "? Blocks.AIR.defaultBlockState()"
-          }
-        ]
-      },
-      {
         "line": "It counts only while linked, and the machine's screen lists linked addons",
         "proof": [
           {
@@ -3626,6 +2820,15 @@
           {
             "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
             "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
+          }
+        ]
+      },
+      {
+        "line": "It breaks off if the block it's attached to is removed",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": "? Blocks.AIR.defaultBlockState()"
           }
         ]
       }
@@ -3679,33 +2882,11 @@
         ]
       },
       {
-        "line": "Fill the splicer with FE, and leave its one slot empty",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "if (this.currentCandidate != null && !this.connectedAddons.isEmpty() && this.inventory.isEmpty()) {"
-          }
-        ]
-      },
-      {
         "line": "Turn on a redstone signal to it: it splices only at that moment, so charge first",
         "proof": [
           {
             "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
             "quote": "if (currentRedstone && !this.wasRedstoneActive) {"
-          }
-        ]
-      },
-      {
-        "line": "Take the Heart from the splicer's slot: the addon it came from is gone",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.level.setBlock(addonPos, Blocks.AIR.defaultBlockState(), 2);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.inventory.setStackInSlot(0, createdStack);"
           }
         ]
       },
@@ -3723,15 +2904,15 @@
         ]
       },
       {
-        "line": "Alone on a machine, it gives the speed, efficiency, FE, chamber and burst it holds",
+        "line": "Take the Heart from the splicer's slot: the addon it came from is gone",
         "proof": [
           {
-            "file": "rearth/oritech/util/MachineAddonController.java",
-            "quote": "if (addons.size() == 1 && addons.getFirst().addonEntity() instanceof CombiAddonEntity combiAddonEntity) {"
+            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
+            "quote": "this.level.setBlock(addonPos, Blocks.AIR.defaultBlockState(), 2);"
           },
           {
-            "file": "rearth/oritech/util/MachineAddonController.java",
-            "quote": "this.setBaseAddonData(combiAddonEntity.getBaseData());"
+            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
+            "quote": "this.inventory.setStackInSlot(0, createdStack);"
           }
         ]
       },
@@ -3772,37 +2953,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Big Solar Panel on these cores: 32 FE/t by day, the base rate times quality 1.0",
-        "proof": [
-          {
-            "file": "rearth/oritech/init/BlockContent.java",
-            "quote": "public static final Block MACHINE_CORE_1 = new MachineCoreBlock(Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion(), 1.0F);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/generators/BigSolarPanelEntity.java",
-            "quote": "return (int)(this.coreQuality * baseRate.intValue());"
-          },
-          {
-            "file": "rearth/oritech/block/entity/generators/BigSolarPanelEntity.java",
-            "quote": "Integer baseRate = (Integer)OritechConfig.generators.solarGeneratorData.energyPerTick.get();"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "[machineSettings.generators.solarGeneratorData]"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyPerTick = 32"
-          },
-          {
-            "file": "rearth/oritech/block/entity/generators/BigSolarPanelEntity.java",
-            "quote": "return !this.level.isNight() && skyLightLevel >= 12 && this.isActive(this.getBlockState());"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Hold cores in your main hand and right-click the machine's controller or module block",
@@ -3822,19 +2973,6 @@
         ]
       },
       {
-        "line": "Each right-click places one core in the next empty spot",
-        "proof": [
-          {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "this.getWorldForMultiblock().setBlockAndUpdate(nextPosition, blockItem.getBlock().defaultBlockState());"
-          },
-          {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "if (checkState.is(Blocks.AIR) ||"
-          }
-        ]
-      },
-      {
         "line": "Once no empty spot is left, right-click again to assemble the machine",
         "proof": [
           {
@@ -3844,32 +2982,6 @@
           {
             "file": "rearth/oritech/block/base/block/MultiblockMachine.java",
             "quote": "boolean isAssembled = machineEntity.initMultiblock(state);"
-          }
-        ]
-      },
-      {
-        "line": "Without a core in hand, right-click highlights the spots still missing one",
-        "proof": [
-          {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "this.highlightBlock(checkPos, world);"
-          },
-          {
-            "file": "rearth/oritech/block/base/block/MultiblockMachine.java",
-            "quote": "player.sendSystemMessage(Component.translatable(\"message.oritech.machine.missing_core\"));"
-          }
-        ]
-      },
-      {
-        "line": "Breaking a core of an assembled machine disassembles it; the other cores stay placed",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/processing/MachineCoreBlock.java",
-            "quote": "machineEntity.onCoreBroken(pos);"
-          },
-          {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "world.setBlockAndUpdate(core, (BlockState)state.setValue(MachineCoreBlock.USED, false));"
           }
         ]
       },
@@ -3887,6 +2999,15 @@
           {
             "file": "rearth/oritech/block/entity/MachineCoreEntity.java",
             "quote": "controllerEntity.getEnergyStorageForMultiblock(direction)"
+          }
+        ]
+      },
+      {
+        "line": "Better cores only let more addon extenders connect",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.machine_core_block\": \"Better cores only allow more addon extenders to be connected.\""
           }
         ]
       }
@@ -3944,15 +3065,6 @@
         ]
       },
       {
-        "line": "It breaks off if the block it's attached to is removed",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": "? Blocks.AIR.defaultBlockState()"
-          }
-        ]
-      },
-      {
         "line": "It counts only while linked, and the machine's screen lists linked addons",
         "proof": [
           {
@@ -3962,6 +3074,15 @@
           {
             "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
             "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
+          }
+        ]
+      },
+      {
+        "line": "It breaks off if the block it's attached to is removed",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": "? Blocks.AIR.defaultBlockState()"
           }
         ]
       }
@@ -4013,19 +3134,6 @@
             "quote": "BlockContent.MACHINE_EXTENDER,"
           }
         ]
-      },
-      {
-        "line": "It adds no storage or FE/t of its own",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
-            "quote": "return new MachineAddonBlock.AddonSettings(false, 1.0F, 1.0F, 0L, 0L, false, true, 0, 0, null);"
-          },
-          {
-            "file": "rearth/oritech/init/BlockContent.java",
-            "quote": "MachineAddonBlock.AddonSettings.getDefaultSettings().withExtender(true).withNeedsSupport(false)"
-          }
-        ]
       }
     ],
     "changes": [],
@@ -4060,23 +3168,6 @@
     ],
     "use": [
       {
-        "line": "Place it against a solid block, on a floor, ceiling or wall",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
-            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
-          }
-        ]
-      },
-      {
         "line": "Place it touching the machine's core or controller, or another linked addon",
         "proof": [
           {
@@ -4094,6 +3185,23 @@
         ]
       },
       {
+        "line": "Place it against a solid block, on a floor, ceiling or wall",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
+          },
+          {
+            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
+            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
+          }
+        ]
+      },
+      {
         "line": "Centrifuges, Drone Ports and Addon Splicers check for it",
         "proof": [
           {
@@ -4107,19 +3215,6 @@
           {
             "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
             "quote": "if (addon.addonBlock().equals(BlockContent.MACHINE_FLUID_ADDON)) {"
-          }
-        ]
-      },
-      {
-        "line": "Open the machine's screen to see which addons are connected",
-        "proof": [
-          {
-            "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
-            "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
-          },
-          {
-            "file": "rearth/oritech/block/base/entity/ItemEnergyFrameInteractionBlockEntity.java",
-            "quote": "return new UpgradableOritechScreenHandler(syncId, playerInventory, this);"
           }
         ]
       }
@@ -4147,19 +3242,6 @@
     "numbers": [],
     "use": [
       {
-        "line": "Place it on a machine's addon spot, with a solid block behind it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
-            "quote": "return new MachineAddonBlock.AddonSettings(false, 1.0F, 1.0F, 0L, 0L, false, true, 0, 0, null);"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
-            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
-          }
-        ]
-      },
-      {
         "line": "Right-click it while attached to open its menu, Machine Inventory Access",
         "proof": [
           {
@@ -4173,6 +3255,19 @@
           {
             "file": "rearth/oritech/block/entity/addons/InventoryProxyAddonBlockEntity.java",
             "quote": "return Component.translatable(\"title.oritech.inventory_proxy\");"
+          }
+        ]
+      },
+      {
+        "line": "Place it on a machine's addon spot, with a solid block behind it",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
+            "quote": "return new MachineAddonBlock.AddonSettings(false, 1.0F, 1.0F, 0L, 0L, false, true, 0, 0, null);"
+          },
+          {
+            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
+            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
           }
         ]
       },
@@ -4236,23 +3331,6 @@
     ],
     "use": [
       {
-        "line": "Place it against a solid block, on a floor, ceiling or wall",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
-            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
-          }
-        ]
-      },
-      {
         "line": "Place it touching the machine's core or controller, or another linked addon",
         "proof": [
           {
@@ -4270,15 +3348,19 @@
         ]
       },
       {
-        "line": "Open the machine's screen to see which addons are connected",
+        "line": "Place it against a solid block, on a floor, ceiling or wall",
         "proof": [
           {
-            "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
-            "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
           },
           {
-            "file": "rearth/oritech/block/base/entity/ItemEnergyFrameInteractionBlockEntity.java",
-            "quote": "return new UpgradableOritechScreenHandler(syncId, playerInventory, this);"
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
+          },
+          {
+            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
+            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
           }
         ]
       },
@@ -4288,6 +3370,71 @@
           {
             "file": "rearth/oritech/util/MachineAddonController.java",
             "quote": "extraChambers += addonSettings.chamberCount();"
+          }
+        ]
+      },
+      {
+        "line": "Lets the machine process an extra recipe instance per cycle",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_transfer_desc\": \"Energy Transfer Rate \""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_yield_desc\": \"Doubles byproduct amount in Fragment Forge. Increases block breaking yield in Block Destroyer and Enderic Laser.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_fluid_desc\": \"Allows fluid processing. Applicable to centrifuge and drone port.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_acceptor_desc\": \"Allows energy to be inserted to the addon instead of the machine itself.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_boiler_desc\": \"Allows a generator to produce steam instead of RF. Input water at this addon, and extract steam from it\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_crop_desc\": \"Applicable to Block Destroyer and Enderic Laser. Skips non-grown crops or animals\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_proxy_desc\": \"Allows access to specific inventory slots\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_quarry_desc\": \"Applicable to block destroyer and Enderic Laser. Increases working area size.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_hunter_desc\": \"Applicable to Enderic Laser. Used to target living entities. Range increases with each addon.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_redstone_desc\": \"Allows further redstone and comparator configuration\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.processing_addon_desc\": \"Allows an additional recipe instance to be processed per cycle.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_silk_touch_desc\": \"Applicable Silk Touch on Destroyer and Enderic Laser.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_burst_desc\": \"Allows the machine to operate in very fast bursts. Applicable to processing machines.\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.addon_extender_desc\": \"Allows additional addons to be connected\""
+          },
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.item_extra_info\": \"Hold ctrl for more info\""
           }
         ]
       }
@@ -4315,6 +3462,15 @@
     "numbers": [],
     "use": [
       {
+        "line": "Right-click it to open its own menu, attached or not",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/blocks/addons/RedstoneAddonBlock.java",
+            "quote": "MenuRegistry.openExtendedMenu((ServerPlayer)player, handler);"
+          }
+        ]
+      },
+      {
         "line": "Place it on a machine's addon spot, with a solid block behind it",
         "proof": [
           {
@@ -4328,71 +3484,11 @@
         ]
       },
       {
-        "line": "Once attached, the machine's screen shows a redstone option",
-        "proof": [
-          {
-            "file": "rearth/oritech/client/ui/UpgradableOritechScreenHandler.java",
-            "quote": "public boolean showRedstoneAddon() {"
-          },
-          {
-            "file": "rearth/oritech/client/ui/UpgradableOritechScreenHandler.java",
-            "quote": ".anyMatch(addonPos -> this.worldAccess.getBlockState(addonPos).getBlock().equals(BlockContent.MACHINE_REDSTONE_ADDON));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click it to open its own menu, attached or not",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/addons/RedstoneAddonBlock.java",
-            "quote": "MenuRegistry.openExtendedMenu((ServerPlayer)player, handler);"
-          }
-        ]
-      },
-      {
         "line": "Its menu sets the mode: Input Control, or the value a comparator beside it reads",
         "proof": [
           {
             "file": "rearth/oritech/block/entity/addons/RedstoneAddonBlockEntity.java",
             "quote": "addonEntity.activeMode = RedstoneAddonBlockEntity.RedstoneMode.values()[message.targetMode()];"
-          }
-        ]
-      },
-      {
-        "line": "Comparator modes read energy, a chosen slot's amount, progress or active",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/addons/RedstoneAddonBlockEntity.java",
-            "quote": "this.currentOutput = this.cachedController.getComparatorEnergyAmount();"
-          },
-          {
-            "file": "rearth/oritech/block/entity/addons/RedstoneAddonBlockEntity.java",
-            "quote": "this.currentOutput = this.cachedController.getComparatorSlotAmount(this.monitoredSlot);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/addons/RedstoneAddonBlockEntity.java",
-            "quote": "this.currentOutput = this.cachedController.getComparatorProgress();"
-          },
-          {
-            "file": "rearth/oritech/block/entity/addons/RedstoneAddonBlockEntity.java",
-            "quote": "this.currentOutput = this.cachedController.getComparatorActiveState();"
-          }
-        ]
-      },
-      {
-        "line": "Starts in Input Control, where a redstone signal on it goes to its machine",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/addons/RedstoneAddonBlockEntity.java",
-            "quote": "public RedstoneAddonBlockEntity.RedstoneMode activeMode = RedstoneAddonBlockEntity.RedstoneMode.INPUT_CONTROL;"
-          },
-          {
-            "file": "rearth/oritech/block/entity/addons/RedstoneAddonBlockEntity.java",
-            "quote": "if (this.activeMode == RedstoneAddonBlockEntity.RedstoneMode.INPUT_CONTROL) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/addons/RedstoneAddonBlock.java",
-            "quote": "boolean isPowered = world.hasNeighborSignal(pos);"
           }
         ]
       },
@@ -4449,23 +3545,6 @@
     ],
     "use": [
       {
-        "line": "Place it against a solid block, on a floor, ceiling or wall",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
-            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
-          }
-        ]
-      },
-      {
         "line": "Place it touching the machine's core or controller, or another linked addon",
         "proof": [
           {
@@ -4483,15 +3562,19 @@
         ]
       },
       {
-        "line": "Open the machine's screen to see which addons are connected",
+        "line": "Place it against a solid block, on a floor, ceiling or wall",
         "proof": [
           {
-            "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
-            "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
           },
           {
-            "file": "rearth/oritech/block/base/entity/ItemEnergyFrameInteractionBlockEntity.java",
-            "quote": "return new UpgradableOritechScreenHandler(syncId, playerInventory, this);"
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
+          },
+          {
+            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
+            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
           }
         ]
       },
@@ -4555,23 +3638,6 @@
     ],
     "use": [
       {
-        "line": "Place it against a solid block, on a floor, ceiling or wall",
-        "proof": [
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
-            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
-            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
-          }
-        ]
-      },
-      {
         "line": "Place it touching the machine's core or controller, or another linked addon",
         "proof": [
           {
@@ -4589,15 +3655,19 @@
         ]
       },
       {
-        "line": "Open the machine's screen to see which addons are connected",
+        "line": "Place it against a solid block, on a floor, ceiling or wall",
         "proof": [
           {
-            "file": "rearth/oritech/client/ui/UpgradableOritechScreen.java",
-            "quote": "List<BlockPos> addonBlocks = ((UpgradableOritechScreenHandler)this.menu).addonController.getConnectedAddons();"
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": "return reader.getBlockState(blockpos).isFaceSturdy(reader, blockpos, direction.getOpposite());"
           },
           {
-            "file": "rearth/oritech/block/base/entity/ItemEnergyFrameInteractionBlockEntity.java",
-            "quote": "return new UpgradableOritechScreenHandler(syncId, playerInventory, this);"
+            "file": "vanilla/net/minecraft/world/level/block/FaceAttachedHorizontalDirectionalBlock.java",
+            "quote": ".setValue(FACE, direction == Direction.UP ? AttachFace.CEILING : AttachFace.FLOOR)"
+          },
+          {
+            "file": "rearth/oritech/block/blocks/addons/MachineAddonBlock.java",
+            "quote": "return this.addonSettings.needsSupport ? super.canSurvive(state, world, pos) : true;"
           }
         ]
       },
@@ -4646,20 +3716,20 @@
     "numbers": [],
     "use": [
       {
-        "line": "Power it with redstone to set it off",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/reactor/NukeBlock.java",
-            "quote": "if (!oldState.is(state.getBlock()) && world.hasNeighborSignal(pos)) {"
-          }
-        ]
-      },
-      {
         "line": "Right-click it with Flint and Steel or a Fire Charge to light it",
         "proof": [
           {
             "file": "rearth/oritech/block/blocks/reactor/NukeBlock.java",
             "quote": "if (!stack.is(Items.FLINT_AND_STEEL) && !stack.is(Items.FIRE_CHARGE)) {"
+          }
+        ]
+      },
+      {
+        "line": "Power it with redstone to set it off",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/blocks/reactor/NukeBlock.java",
+            "quote": "if (!oldState.is(state.getBlock()) && world.hasNeighborSignal(pos)) {"
           }
         ]
       },
@@ -4694,25 +3764,7 @@
       ]
     },
     "numbers": [],
-    "use": [
-      {
-        "line": "Made by a particle collision of Fluxite and Energite Dust",
-        "proof": [
-          {
-            "file": "rearth/oritech/api/recipe/OritechRecipeGenerator.java",
-            "quote": "ParticleCollisionRecipeBuilder.build()"
-          },
-          {
-            "file": "rearth/oritech/api/recipe/OritechRecipeGenerator.java",
-            "quote": ".input(ItemContent.FLUXITE)"
-          },
-          {
-            "file": "rearth/oritech/api/recipe/OritechRecipeGenerator.java",
-            "quote": ".input(ItemContent.ENERGITE_DUST)"
-          }
-        ]
-      }
-    ],
+    "use": [],
     "changes": [
       {
         "line": "In an energy storage block's slot it gives no FE, where the mod normally adds some",
@@ -4797,23 +3849,6 @@
         ]
       },
       {
-        "line": "Standing near the middle of its top while it works hurts: 1 damage, half a heart",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/processing/PulverizerBlock.java",
-            "quote": "boolean isWorking = ((PulverizerBlockEntity)world.getBlockEntity(pos, BlockEntitiesContent.PULVERIZER_ENTITY).get()).progress > 0;"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/processing/PulverizerBlock.java",
-            "quote": "if (entityDist > 0.7) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/processing/PulverizerBlock.java",
-            "quote": "getHolder(DamageTypes.CRAMMING).get()), 1.0F"
-          }
-        ]
-      },
-      {
         "line": "Nine small dusts in the second output make one dust in the first, if a recipe fits",
         "proof": [
           {
@@ -4835,21 +3870,7 @@
         ]
       }
     ],
-    "changes": [
-      {
-        "line": "Holds 64 FE, only two ticks of draw, so it can't store power for later",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/PulverizerBlockEntity.java",
-            "quote": "return (Long)OritechConfig.processingMachines.pulverizerData.energyCapacity.get();"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyCapacity = 64"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Which items it accepts, and how long one craft takes: recipe data and craft timing aren't shown",
       "How speed and efficiency addons change its FE/t: MachineBlockEntity.useEnergy isn't shown",
@@ -4914,28 +3935,6 @@
         ]
       },
       {
-        "line": "It only pumps while it has enough FE for the next block",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/PumpBlockEntity.java",
-            "quote": "world.getGameTime() % 5L == 0L && this.hasEnoughEnergy() && world.getBestNeighborSignal(pos) <= 0"
-          }
-        ]
-      },
-      {
-        "line": "Pipes or tanks beside it can take the fluid out, from any side; it holds 16 buckets",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/PumpBlockEntity.java",
-            "quote": "public FluidApi.FluidStorage getFluidStorage(Direction direction) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/PumpBlockEntity.java",
-            "quote": "private final SimpleFluidStorage fluidStorage = new SimpleFluidStorage(16L * FluidStackHooks.bucketAmount(), this::setChanged);"
-          }
-        ]
-      },
-      {
         "line": "Redstone power next to it stops the pumping",
         "proof": [
           {
@@ -4956,41 +3955,9 @@
             "quote": "this.level.setBlockAndUpdate(targetBlock, Blocks.AIR.defaultBlockState());"
           }
         ]
-      },
-      {
-        "line": "Right-click shows a status message: low FE, a full tank, or a finished pool",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/interaction/PumpBlock.java",
-            "quote": "pumpEntity.ifPresent(pumpBlockEntity -> pumpBlockEntity.onUsed(player));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/PumpBlockEntity.java",
-            "quote": "player.displayClientMessage(message, true);"
-          }
-        ]
-      },
-      {
-        "line": "Breaking it also removes the Pump Trunk blocks below it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/interaction/PumpBlock.java",
-            "quote": "world.destroyBlock(checkPos, false);"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Its FE buffer holds two blocks' worth, not 20,000 FE, so it needs steady power",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/PumpBlockEntity.java",
-            "quote": "private final SimpleEnergyStorage energyStorage = new SimpleEnergyStorage(1000L, 0L, 20000L);"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "The FE per pumped block now: the pack's amount isn't shown, and the code shown uses 512",
       "How FE gets in: SimpleEnergyStorage's arguments aren't explained, and the pump passes 0 for one of them",
@@ -5063,23 +4030,6 @@
         ]
       },
       {
-        "line": "Each chamber module on top unlocks one more fluid output",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
-            "quote": "case 1 -> List.of(outA, outB.copyWithAmount(outB.getAmount() * 2L));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
-            "quote": "case 2 -> recipe.getFluidOutputs();"
-          },
-          {
-            "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
-            "quote": "return this.nodeA;"
-          }
-        ]
-      },
-      {
         "line": "With no chamber modules, multi-fluid recipes double their first fluid and items",
         "proof": [
           {
@@ -5089,6 +4039,15 @@
           {
             "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
             "quote": "return this.getModuleCount() == 0 ? 2 : 1;"
+          }
+        ]
+      },
+      {
+        "line": "Up to 2 refinery tank chamber modules can stack on top",
+        "proof": [
+          {
+            "file": "en_us.json",
+            "quote": "\"tooltip.oritech.refinery_block\": \"Can have up to 2 refinery tank chambers on top of it.\""
           }
         ]
       }
@@ -5129,19 +4088,6 @@
     ],
     "use": [
       {
-        "line": "Place it on top of the refinery, two blocks above its base, then a second above it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
-            "quote": "BlockPos startPos = this.worldPosition.above(2);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
-            "quote": "for (int i = 0; i <= 1; i++) {"
-          }
-        ]
-      },
-      {
         "line": "Right-click to place the next core, then again to assemble",
         "proof": [
           {
@@ -5151,6 +4097,19 @@
           {
             "file": "rearth/oritech/block/blocks/processing/RefineryModuleBlock.java",
             "quote": "boolean isAssembled = machineEntity.initMultiblock(state);"
+          }
+        ]
+      },
+      {
+        "line": "Place it on top of the refinery, two blocks above its base, then a second above it",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
+            "quote": "BlockPos startPos = this.worldPosition.above(2);"
+          },
+          {
+            "file": "rearth/oritech/block/entity/processing/RefineryBlockEntity.java",
+            "quote": "for (int i = 0; i <= 1; i++) {"
           }
         ]
       },
@@ -5187,65 +4146,6 @@
       "Whether a module draws FE or does anything on its own: RefineryModuleBlockEntity and its isActive method aren't shown"
     ]
   },
-  "sculk_paint": {
-    "purpose": {
-      "line": "Recolors a machine to the Sculk color",
-      "proof": [
-        {
-          "file": "rearth/oritech/init/ItemContent.java",
-          "quote": "public static final Item SCULK_PAINT = new ColorCartridgeItem(new Properties(), ColorableMachine.ColorVariant.SCULK);"
-        }
-      ]
-    },
-    "numbers": [],
-    "use": [
-      {
-        "line": "Hold it and right-click a machine to paint it; each paint job uses one from the stack",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/other/ColorCartridgeItem.java",
-            "quote": "public InteractionResult useOn(UseOnContext context) {"
-          },
-          {
-            "file": "rearth/oritech/item/other/ColorCartridgeItem.java",
-            "quote": "stack.shrink(1);"
-          }
-        ]
-      },
-      {
-        "line": "Right-clicking a core of an assembled machine paints the machine it belongs to",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/other/ColorCartridgeItem.java",
-            "quote": "if (targetEntity instanceof MachineCoreEntity machineCore && machineCore.getCachedController() != null) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/MachineCoreEntity.java",
-            "quote": "if (this.level != null && (Boolean)this.getBlockState().getValue(MachineCoreBlock.USED)) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-clicking a machine already that color, or any other block, uses no paint",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/other/ColorCartridgeItem.java",
-            "quote": "} else if (colorableMachine.getCurrentColor().equals(this.variant)) {"
-          },
-          {
-            "file": "rearth/oritech/item/other/ColorCartridgeItem.java",
-            "quote": "if (!(targetEntity instanceof ColorableMachine colorableMachine)) {"
-          }
-        ]
-      }
-    ],
-    "changes": [],
-    "unsure": [
-      "Which machines accept this paint: the ColorableMachine implementations aren't shown, and ColorCartridgeItem never calls supportRecoloring()",
-      "Whether the cores of an assembled machine take the color too: assignColor on the controller isn't shown",
-      "What the Sculk color looks like: no model or renderer code for SCULK is shown"
-    ]
-  },
   "shrinker_block": {
     "purpose": {
       "line": "Merges the addons linked to it into one Combi Addon, using a redstone pulse",
@@ -5260,30 +4160,21 @@
         }
       ]
     },
-    "numbers": [
+    "numbers": [],
+    "use": [
       {
-        "line": "Each splice needs 50M FE stored, and uses 50M of it",
+        "line": "Put addons in its addon slots, then right-click it to link them",
         "proof": [
           {
             "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "return (Long)OritechConfig.addonConfig.addonShrinkerRF.get();"
+            "quote": "return List.of(new Vec3i(1, 0, 0));"
           },
           {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "addonShrinkerRF = 50000000"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "if (this.energyStorage.getAmount() >= this.getDefaultCapacity()) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.energyStorage.setAmount(this.energyStorage.getAmount() - this.getDefaultCapacity());"
+            "file": "rearth/oritech/block/base/block/UpgradableMachineBlock.java",
+            "quote": "machineEntity.initAddons();"
           }
         ]
-      }
-    ],
-    "use": [
+      },
       {
         "line": "Right-click to place its four machine cores, then right-click again to assemble",
         "proof": [
@@ -5315,32 +4206,6 @@
         ]
       },
       {
-        "line": "Put addons in its addon slots, then right-click it to link them",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "return List.of(new Vec3i(1, 0, 0));"
-          },
-          {
-            "file": "rearth/oritech/block/base/block/UpgradableMachineBlock.java",
-            "quote": "machineEntity.initAddons();"
-          }
-        ]
-      },
-      {
-        "line": "Each redstone signal that turns on starts one splice; a held signal does nothing more",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "if (currentRedstone && !this.wasRedstoneActive) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.wasRedstoneActive = currentRedstone;"
-          }
-        ]
-      },
-      {
         "line": "A splice also needs an addon linked and its slot empty, or it does nothing",
         "proof": [
           {
@@ -5348,58 +4213,9 @@
             "quote": "if (this.currentCandidate != null && !this.connectedAddons.isEmpty() && this.inventory.isEmpty()) {"
           }
         ]
-      },
-      {
-        "line": "A failed splice isn't retried: turn the signal off and on again after fixing it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.wasRedstoneActive = currentRedstone;"
-          }
-        ]
-      },
-      {
-        "line": "The linked addons are used up, and a Combi Addon appears in its slot",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.level.setBlock(addonPos, Blocks.AIR.defaultBlockState(), 2);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.inventory.setStackInSlot(0, createdStack);"
-          }
-        ]
-      },
-      {
-        "line": "The Combi Addon keeps the speed, efficiency and other bonuses of the merged addons",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.currentCandidate = new ShrinkerBlockEntity.ShrunkAddonData(data, fluid, quarryCount, yieldCount, cropFilter, silk);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/addons/CombiAddonEntity.java",
-            "quote": ".withSpeedMultiplier(base.speed())"
-          }
-        ]
       }
     ],
-    "changes": [
-      {
-        "line": "Its FE buffer is one splice's worth, so it can't save up for the next splice",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "return (Long)OritechConfig.addonConfig.addonShrinkerRF.get();"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/ShrinkerBlockEntity.java",
-            "quote": "this.energyStorage.setAmount(this.energyStorage.getAmount() - this.getDefaultCapacity());"
-          }
-        ]
-      }
-    ],
+    "changes": [],
     "unsure": [
       "Whether the screen has a button that splices without redstone: the code that sends ShrinkerPlayerUsePacket isn't shown",
       "Which item the machine cores are: tryPlaceNextCore isn't shown",
@@ -5420,61 +4236,8 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Up to three stations research at once, one augment each",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "station.working = true;"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
-      {
-        "line": "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
-          },
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "BlockPos candidatePos = new BlockPos(Geometry.offsetToWorldPosition(facing, candidatePosOffset, this.worldPosition));"
-          }
-        ]
-      },
-      {
-        "line": "Placed from the side, its three core spots are beside and above it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentResearchStationBlockEntity.java",
-            "quote": "return List.of(new Vec3i(0, 0, 1), new Vec3i(0, 1, 1), new Vec3i(0, 1, 0));"
-          },
-          {
-            "file": "rearth/oritech/util/Geometry.java",
-            "quote": "case NORTH -> new BlockPos(relativePos.getZ(), relativePos.getY(), relativePos.getX());"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
-            "quote": ".setValue(BlockStateProperties.FACING, ctx.getNearestLookingDirection().getOpposite());"
-          }
-        ]
-      },
-      {
-        "line": "Each core spot must be empty or replaceable",
-        "proof": [
-          {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "checkState.is(Blocks.AIR) || checkState.is(TagKey.create(Registries.BLOCK"
-          }
-        ]
-      },
       {
         "line": "Right-click with a machine core in your main hand to fill the next core spot",
         "proof": [
@@ -5510,28 +4273,32 @@
         ]
       },
       {
-        "line": "A missing core shows a message and marks the spots without one",
+        "line": "Set it level with the Cybernetic Augmentation Center, in one of three spots around it",
         "proof": [
           {
-            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
-            "quote": "player.sendSystemMessage(Component.translatable(\"message.oritech.machine.missing_core\"));"
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
           },
           {
-            "file": "rearth/oritech/util/MultiblockMachineController.java",
-            "quote": "this.highlightBlock(checkPos, world);"
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "BlockPos candidatePos = new BlockPos(Geometry.offsetToWorldPosition(facing, candidatePosOffset, this.worldPosition));"
           }
         ]
       },
       {
-        "line": "Research takes FE and items from the Cybernetic Augmentation Center and your inventory",
+        "line": "Placed from the side, its three core spots are beside and above it",
         "proof": [
           {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "long extracted = this.energyStorage.extract(recipe.getRfCost(), false);"
+            "file": "rearth/oritech/block/entity/augmenter/AugmentResearchStationBlockEntity.java",
+            "quote": "return List.of(new Vec3i(0, 0, 1), new Vec3i(0, 1, 1), new Vec3i(0, 1, 0));"
           },
           {
-            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
-            "quote": "for (ItemStack stackx : player.getInventory().items) {"
+            "file": "rearth/oritech/util/Geometry.java",
+            "quote": "case NORTH -> new BlockPos(relativePos.getZ(), relativePos.getY(), relativePos.getX());"
+          },
+          {
+            "file": "rearth/oritech/block/blocks/augmenter/AugmentResearchStationBlock.java",
+            "quote": ".setValue(BlockStateProperties.FACING, ctx.getNearestLookingDirection().getOpposite());"
           }
         ]
       }
@@ -5560,21 +4327,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Holds 256 buckets of one fluid",
-        "proof": [
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "portableTankCapacityBuckets = 256"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/SmallTankEntity.java",
-            "quote": "((Integer)OritechConfig.portableTankCapacityBuckets.get()).intValue() * FluidStackHooks.bucketAmount()"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click with an empty bucket to take fluid out, or a full one to pour it in",
@@ -5586,49 +4339,6 @@
           {
             "file": "rearth/oritech/block/blocks/storage/SmallFluidTank.java",
             "quote": "long moved = FluidApi.transferFirst(candidate, tankEntity.fluidStorage, tankEntity.fluidStorage.getCapacity(), false);"
-          }
-        ]
-      },
-      {
-        "line": "Right-click empty-handed to open its screen",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/storage/SmallFluidTank.java",
-            "quote": "public InteractionResult useWithoutItem(BlockState state, Level world, BlockPos pos, Player player, BlockHitResult hit) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/storage/SmallFluidTank.java",
-            "quote": "MenuRegistry.openExtendedMenu((ServerPlayer)player, handler);"
-          }
-        ]
-      },
-      {
-        "line": "Top-left slot fills a container from it; bottom-left empties one into it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/storage/SmallTankEntity.java",
-            "quote": "long moved = FluidApi.transferFirst(this.fluidStorage, candidate, FluidStackHooks.bucketAmount() * 64L, false);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/SmallTankEntity.java",
-            "quote": "long moved = FluidApi.transferFirst(candidate, this.fluidStorage, FluidStackHooks.bucketAmount() * 64L, false);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/SmallTankEntity.java",
-            "quote": "return List.of(new ScreenProvider.GuiSlot(0, 50, 19), new ScreenProvider.GuiSlot(1, 50, 61), new ScreenProvider.GuiSlot(2, 130, 42, true));"
-          }
-        ]
-      },
-      {
-        "line": "Put one container at a time in those slots; finished ones go to the right slot",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/storage/SmallTankEntity.java",
-            "quote": "if (canFill && !inStack.isEmpty() && inStack.getCount() <= 1) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/SmallTankEntity.java",
-            "quote": "this.inventory.setItem(2, stackRef.getValue());"
           }
         ]
       },
@@ -5696,29 +4406,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Enderic Laser aims up to 128 blocks away, measured along x, y and z together",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
-            "quote": "int distance = targetPos.distManhattan(this.worldPosition);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
-            "quote": "if (distance <= this.range && !(blockHardness < 0.0) && !targetState.getBlock().equals(Blocks.AIR)) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
-            "quote": "private final int range = (Integer)OritechConfig.laserArmConfig.range.get();"
-          },
-          {
-            "file": "rearth/oritech/init/OritechConfig.java",
-            "quote": "this.range = b.comment(\"Maximum targeting range in blocks\").defineInRange(\"range\", 128, 1, Integer.MAX_VALUE);"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click a block to save its spot. To replace it, click a plain block first",
@@ -5780,23 +4468,6 @@
         ]
       },
       {
-        "line": "Or put it in a Drone Port's card slot; it moves to the second slot even if refused",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "return stack.getItem() instanceof LaserTargetDesignator;"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "this.setTargetFromDesignator(target);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/DronePortEntity.java",
-            "quote": "this.cardInventory.getItems().set(1, source);"
-          }
-        ]
-      },
-      {
         "line": "Right-click an Energy Transmission Pole with a spot saved to link it. The spot clears",
         "proof": [
           {
@@ -5831,19 +4502,6 @@
           {
             "file": "pack/config/oritech-common.toml",
             "quote": "maxRange = 1000"
-          }
-        ]
-      },
-      {
-        "line": "Right-click a linked pole the same way to unlink it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/interaction/PowerPoleEntity.java",
-            "quote": "if (this.connections.stream().anyMatch(elem -> elem.pos().equals(targetEntity.worldPosition))) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/interaction/PowerPoleEntity.java",
-            "quote": "this.removeIncomingConnection(target);"
           }
         ]
       }
@@ -5918,33 +4576,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Capacity without lasers: 6M FE low, 20M medium, 100M high",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/UnstableContainerItem.java",
-            "quote": "targetMultiplier = 0.3F;"
-          },
-          {
-            "file": "rearth/oritech/item/UnstableContainerItem.java",
-            "quote": "targetMultiplier = 5.0F;"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
-            "quote": "double targetAmount = (float)BASE_CAPACITY.longValue() * this.qualityMultiplier * targetMultiplier;"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
-            "quote": "double targetMultiplier = 1.0"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "unstableContainerBaseCapacity = 20000000"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click a block from the tier lists with it in hand; that block is captured inside",
@@ -5985,36 +4617,6 @@
         ]
       },
       {
-        "line": "The block directly under the target doesn't block placement, but it breaks and drops",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/storage/UnstableContainerBlock.java",
-            "quote": "if (!coreState.isAir()) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/storage/UnstableContainerBlock.java",
-            "quote": "world.destroyBlock(coreWorldPos, true, placer, 1);"
-          },
-          {
-            "file": "rearth/oritech/item/UnstableContainerItem.java",
-            "quote": "if (!candidateState.canBeReplaced() && !offset.equals(new Vec3i(0, -1, 0))) {"
-          }
-        ]
-      },
-      {
-        "line": "Right-click the container to open its energy screen",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/storage/UnstableContainerBlock.java",
-            "quote": "public InteractionResult useWithoutItem(BlockState state, Level world, BlockPos pos, Player player, BlockHitResult hit) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/storage/UnstableContainerBlock.java",
-            "quote": "MenuRegistry.openExtendedMenu((ServerPlayer)player, handler);"
-          }
-        ]
-      },
-      {
         "line": "Aim an Enderic Laser at it to raise capacity, up to 5000 times the tier's capacity",
         "proof": [
           {
@@ -6028,40 +4630,6 @@
           {
             "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
             "quote": "targetMultiplier = Math.min(targetMultiplier, 5000.0);"
-          }
-        ]
-      },
-      {
-        "line": "128 FE/t of laser power doubles capacity; 1024 FE/t multiplies it by 65",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
-            "quote": "+ Math.pow((double)this.laserInputStorage.getAmount()"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
-            "quote": "((Long)OritechConfig.laserArmConfig.energyPerTick.get()).longValue(), 2.0);"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
-            "quote": "this.laserInputStorage.setAmount(0L);"
-          },
-          {
-            "file": "pack/config/oritech-common.toml",
-            "quote": "energyPerTick = 128"
-          }
-        ]
-      },
-      {
-        "line": "Sends FE to energy blocks 3 below and 2 above it",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
-            "quote": "for (Vec3i outputPos : List.of(new Vec3i(0, -3, 0), new Vec3i(0, 2, 0))) {"
-          },
-          {
-            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
-            "quote": "EnergyApi.transfer(this.energyStorage, candidate, this.energyStorage.maxExtract, false);"
           }
         ]
       },
@@ -6101,25 +4669,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Reaches plants up to 19 blocks from the clicked block, adding across, up and along",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/WeedKiller.java",
-            "quote": "int maxRange = 20;"
-          },
-          {
-            "file": "rearth/oritech/item/tools/WeedKiller.java",
-            "quote": "int distance = target.distManhattan(startPos);"
-          },
-          {
-            "file": "rearth/oritech/item/tools/WeedKiller.java",
-            "quote": "if (this.isWeedBlock(target, world) && distance < maxRange) {"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Hold it and right-click a block: the plants near that block are cleared first",
@@ -6156,15 +4706,6 @@
         ]
       },
       {
-        "line": "Works through a patch at up to 20 plants a second, so a big one takes a while",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/WeedKiller.java",
-            "quote": "Thread.sleep(50L);"
-          }
-        ]
-      },
-      {
         "line": "Each right-click uses it up, even when no plant is in reach",
         "proof": [
           {
@@ -6191,25 +4732,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Grows on its own in light 9 or more, and needs light 8 or more to survive",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/arcane/WitheredCropBlock.java",
-            "quote": "if (world.getRawBrightness(pos, 0) >= 9) {"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/CropBlock.java",
-            "quote": "return !soilDecision.isDefault() ? soilDecision.isTrue() : hasSufficientLight(level, pos) && super.canSurvive(state, level, pos);"
-          },
-          {
-            "file": "vanilla/net/minecraft/world/level/block/CropBlock.java",
-            "quote": "return level.getRawBrightness(pos, 0) >= 8;"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Plant it on Soul Soil. Farmland won't take it",
@@ -6217,15 +4740,6 @@
           {
             "file": "rearth/oritech/block/blocks/arcane/WitheredCropBlock.java",
             "quote": "return floor.is(Blocks.SOUL_SOIL);"
-          }
-        ]
-      },
-      {
-        "line": "Grows at random, with a 1 in 5 chance per random tick",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/arcane/WitheredCropBlock.java",
-            "quote": "if (age < this.getMaxAge() && random.nextInt(5) == 0) {"
           }
         ]
       },
@@ -6278,29 +4792,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Holding forward on a flat cable levels off near 65 blocks a second",
-        "proof": [
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "currentSpeed += acceleration * directionMultiplier;"
-          },
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "currentSpeed *= 0.97F;"
-          },
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "float progressDelta = (float)(currentSpeed / totalDistance);"
-          },
-          {
-            "file": "rearth/oritech/client/init/OritechClientConfig.java",
-            "quote": "defineInRange(\"ziplineAcceleration\", 0.1, 0.0, 10.0)"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click a pipe's side you're looking at to toggle its connection",
@@ -6316,32 +4808,6 @@
           {
             "file": "rearth/oritech/block/blocks/pipes/GenericPipeBlock.java",
             "quote": "Vec3 end = start.add(player.getViewVector(0.0F).scale(5.0));"
-          }
-        ]
-      },
-      {
-        "line": "Right-click the face of a block that a pipe touches to toggle the pipe's side facing it",
-        "proof": [
-          {
-            "file": "rearth/oritech/item/tools/Wrench.java",
-            "quote": "if (neighborState.getBlock() instanceof Wrench.Wrenchable wrenchablex) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/pipes/GenericPipeBlock.java",
-            "quote": "return this.toggleSideConnection(state, neighborFace.getOpposite(), world, pos) ? InteractionResult.SUCCESS : InteractionResult.FAIL;"
-          }
-        ]
-      },
-      {
-        "line": "Shift-right-click a pipe to break it, and it drops",
-        "proof": [
-          {
-            "file": "rearth/oritech/block/blocks/pipes/GenericPipeBlock.java",
-            "quote": "if (player.isShiftKeyDown()) {"
-          },
-          {
-            "file": "rearth/oritech/block/blocks/pipes/GenericPipeBlock.java",
-            "quote": "world.destroyBlock(pos, true, player);"
           }
         ]
       },
@@ -6376,23 +4842,6 @@
         ]
       },
       {
-        "line": "Hold forward to speed up the way you look, and back to slow down or reverse",
-        "proof": [
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "directionMultiplier = -1;"
-          },
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "currentSpeed += acceleration * directionMultiplier;"
-          },
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "} else if (player.input.down) {"
-          }
-        ]
-      },
-      {
         "line": "Shift drops you off, and jump launches you with your speed",
         "proof": [
           {
@@ -6406,19 +4855,6 @@
           {
             "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
             "quote": "player.setDeltaMovement(currentVel.x * 1.5, currentVel.y() * 1.2F + 0.6, currentVel.z * 1.5);"
-          }
-        ]
-      },
-      {
-        "line": "Past 12 blocks a second, you're thrown off early near a cable's end",
-        "proof": [
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "if (Math.abs(currentSpeed) > 0.6 && (Boolean)OritechClientConfig.ziplineAutoJump.get()) {"
-          },
-          {
-            "file": "rearth/oritech/client/cablesurfer/ClientZiplineHandler.java",
-            "quote": "double dynamicEjectDist = 1.5 + Math.abs(currentSpeed) * 3.0F;"
           }
         ]
       }

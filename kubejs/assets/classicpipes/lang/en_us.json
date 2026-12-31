@@ -1,0 +1,20 @@
+{
+  "item.classicpipes.copper_pipe.desc": "",
+  "item.classicpipes.iron_pipe.desc": "",
+  "item.classicpipes.flint_pipe.desc": "",
+  "item.classicpipes.brick_pipe.desc": "",
+  "item.classicpipes.lapis_pipe.desc": "",
+  "item.classicpipes.bone_pipe.desc": "",
+  "item.classicpipes.provider_pipe.desc": "",
+  "item.classicpipes.request_pipe.desc": "",
+  "item.classicpipes.stocking_pipe.desc": "",
+  "item.classicpipes.matching_pipe.desc": "",
+  "item.classicpipes.pipe_slicer.desc": "",
+  "item.classicpipes.tag_label.desc": "",
+  "item.classicpipes.mod_label.desc": "",
+  "item.classicpipes.copper_fluid_pipe.desc": "",
+  "item.classicpipes.iron_fluid_pipe.desc": "",
+  "item.classicpipes.advanced_copper_pipe.desc": "",
+  "item.classicpipes.advanced_copper_fluid_pipe.desc": "",
+  "item.classicpipes.nether_brick_pipe.desc": ""
+}

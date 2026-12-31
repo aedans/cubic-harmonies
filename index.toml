@@ -101,8 +101,16 @@ file = "config/vanillabackport-common.toml"
 hash = "4f70eadc9330ad5f53ebf950abd31e13e5181b1c476754c5c41186a1540e0947"
 
 [[files]]
+file = "kubejs/assets/arss/lang/en_us.json"
+hash = "1a1b3221ed046666803f2ff23a2f2444aa2276b5c662cc5d336bab7695e1b5c4"
+
+[[files]]
 file = "kubejs/assets/batterybox/lang/en_us.json"
 hash = "d978035cfd7e5134baa36df4b4dfac1f491a7e862b2fe703e20e3c37c592a239"
+
+[[files]]
+file = "kubejs/assets/classicpipes/lang/en_us.json"
+hash = "3569a4fb7dbe021eaadcb2360e5ad85cc12bd7677807858a4ec10b25c3f9c3eb"
 
 [[files]]
 file = "kubejs/assets/cube/lang/en_us.json"
@@ -122,7 +130,7 @@ hash = "9bc10a97bfd925dea25ab9045c8a6198e52a1e592a19af8a08d1e4b5ced5bbb5"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/arss.json"
-hash = "b7fb9ae4db31741cd27a283d9c632c9a85b4f8b4476314a1215f7c94a75f4b57"
+hash = "123ab6b60f9c3427af4ccfd8166541b81922b533d8ee7b98bc4cc73e645efe5f"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/battery_box.json"
@@ -130,7 +138,7 @@ hash = "b8b4e7a4c0f138de41a19a1287682f0a373761f0c7ad8fe3cd0a5d065f7d6438"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/buildinggadgets2.json"
-hash = "4529d56cc61404f4210769ce2bad444795a8051297a34560effe009772ee0df5"
+hash = "09e186457e1f809e70ab953b37ee9b5a1931ca6a761766ba464939f0afa3ee60"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/classic_pipes.json"
@@ -138,71 +146,75 @@ hash = "e293a3b10c701dcfe5e90b9f5ac8fc28ff43c1fc63f45747faa0e1470f42cfdc"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/classicpipes.json"
-hash = "a6a7a3448002363b7285c9564df760125f515521f193558d9f9b7fb80d31eb0a"
+hash = "ffae5e573fbb837aba5e3b4ec5936e447d3ae8350a15ea37596181f519fb4e1d"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/explorerscompass.json"
-hash = "207528243a2d1cabdc9ca12a5c05183891a97fadfe9b6c4a40ffe1918952d56c"
+hash = "c669030cc6b067eefa426842fae4e5d94a816d15d3b30c1601757ccf8fff3b4c"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/extendedcrafting.json"
-hash = "e95d96185853eb9c8b89c1bb3709a9c1bbe32f37e3169d49d2855e38028183cb"
+hash = "0115a0df21b08ef685d0cce5d2e882886ecced0b0aafec1ed4ef9fca44b926fa"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/ironladders.json"
-hash = "47a025f1d286950869d022aa202e7189f5bb28bf6c211ace8174c7f619cb0e7e"
+hash = "5c701acf97b39030eef6f92f66d19e25528fd68122a0d99bc83de03b7d3a6350"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/irons_jewelry.json"
-hash = "9fbfe5a152714b2c87c230cb2e2120f4815864f7d6c7e01daf79187b381e8545"
+hash = "8c90fd922a37c5f0a29dd591d990df11f885b687a47a8bf255857e4fdf9477d9"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/justdirethings.json"
-hash = "75ba31153073e8d5b98fe47792d3abc804e36e1fb07677dee6c76f9d3a8a1555"
+hash = "538dddb52af9226f1d602af5b558a7b1c90355b28e749788bd306cea13fcaa3c"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/naturescompass.json"
-hash = "fafa50a9a8a7cc42fe0f01701a4cb3d5b69b430b5da840ab1f590f118d3bf239"
+hash = "7bc8463079a268a853df3f2df22b783788e1b01d14e354d28250209c25d310c9"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/oritech.json"
-hash = "92115cf1fae9229377c4a648065e4b864a798439622fcc9b49a3e8e84280c7f2"
+hash = "568842b7c209b8e614590bc1a3c40326ef69e423e148bae1b7a8b87b24622fd8"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/packagedauto.json"
-hash = "926e8a9c61af6903f895ca6d168b0cf6db9183dca6f4fdfb80d3f20c846cf458"
+hash = "da65ee5898b52afd80058492a8552cd1a6aa914927f52a500eeeec7e4f415bd6"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/projecte.json"
-hash = "96fda1ba6ffe7cf0ebcb92649a7fdae726b5485d3ee4fb15b0e397e674c181c7"
+hash = "ea88e7fe31f1bad021b998c67b52f522a9e324ba6c7a9e54e231f569548aadbe"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/projectextended.json"
-hash = "7e2db4cd021ef4208cf85957155a551348c145c11bc54fa4a6b9eea910691c67"
+hash = "45a23ea57d347f6dfed95e1108b29c9a6655a5c68be8cb2bb812abd833b8654f"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/railcraft.json"
-hash = "568a4804c46992af8ec4c4b0dd03fbefccac63349ad1d55ee74dccc0eaa76d33"
+hash = "4cfac86dd4ee6ad07d0b8f81049592c64a5129c960896af1d5d68b3504ca4ead"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/sophisticatedbackpacks.json"
-hash = "667ebe590ef271fdf0dc2a0988ddc5e9c93495c03052d16225acc5ae07f78dd8"
+hash = "25216a67d05b0707f01031c1210f39b99fa112c886d56b880d5db0c6bc052cf3"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/sophisticatedstorage.json"
-hash = "01cbb7af4957dc27b871aae960564d517b34ac082ec78ecd20ca11569eac72c4"
+hash = "807ba807f62b6755c826ae2460e67459e67477fbb9cd65965aaff85ffdce4f1b"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/sophisticatedstorageinmotion.json"
-hash = "ee9735802c340296c29fe9df7e685fac5739d061fa150307386cd1675f34a6d0"
+hash = "2e0cdf90b6c54329545f120eac4c5b1ef73060826a89c999f141b6562ea64712"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/soulshards.json"
-hash = "dac08d757f7bd9a73fd355cf9af86ab4a98cf91d9dcce71e68e16753dd0dc31e"
+hash = "46407b8d46fbb5c7eb9dfa7b0f5f8c96c0c5262e446be397a204ec3e1f3cb707"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/tieredfurnaces.json"
-hash = "3f526b962e741d3d95d215128f068e4e320841fe5867eb7993882015fbc8add0"
+hash = "4cc9871a2b50a3f08394a4eb4393ccadafa5110ad7bcd713125c6dabf914f0a5"
+
+[[files]]
+file = "kubejs/assets/ironladders/lang/en_us.json"
+hash = "2e95fb1d8e0a014c6fd708216e706cf2aad061b13553f9fab6849ec089bb17f3"
 
 [[files]]
 file = "kubejs/assets/irons_jewelry/lang/en_us.json"
@@ -814,7 +826,23 @@ hash = "31beeea1f4a56858032b338fd5faa4fbf127e7eb28ca952be9d282f3ec632743"
 
 [[files]]
 file = "kubejs/assets/oritech/lang/en_us.json"
-hash = "ca8a9c06bf3149317081bc390d47d0a88eed8282316212285095ba391acd841e"
+hash = "a08faa3f5e7af6fcb3699b7c9d6ce9443de91fe8c26bd4a0f6a1d48ce1b6ed1c"
+
+[[files]]
+file = "kubejs/assets/projecte/lang/en_us.json"
+hash = "0360b4da2ab27ee588100d56f0d9b69c702c1953e00e5f0f74e67ebf30d5d42c"
+
+[[files]]
+file = "kubejs/assets/railcraft/lang/en_us.json"
+hash = "dc9299c7966d32d5c86488884ae7c4739996ae9cc6994d33de2ff7bdedffd2c0"
+
+[[files]]
+file = "kubejs/assets/sophisticatedbackpacks/lang/en_us.json"
+hash = "100408336b82c62f91fb494a2d161a9a143b026d1c3cbd0321aadd8119ab5372"
+
+[[files]]
+file = "kubejs/assets/sophisticatedstorage/lang/en_us.json"
+hash = "37340882aaa638c4be9390f635645d0515c98b6fea3200e72947ae278ec850d5"
 
 [[files]]
 file = "kubejs/assets/soulshards/models/item/enchanted_book/soul_stealer.json"
@@ -1983,7 +2011,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "3e257bd987047b3417e508b015c43de24935cf182ecfcf9eba0797fa2f758b2a"
+hash = "865a8003c7ed87b3223cc459e8452ca4fadf92b0f45e4461d2c1c48430a161c3"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

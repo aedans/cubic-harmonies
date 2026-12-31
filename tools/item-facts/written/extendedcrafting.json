@@ -21,62 +21,18 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "A craft takes 1 second, and it holds 1000 FE",
-        "proof": [
-          {
-            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "return (Integer)ModConfigs.AUTO_TABLE_TIME_REQUIRED.get();"
-          },
-          {
-            "file": "com/blakebr0/extendedcrafting/config/ModConfigs.java",
-            "quote": ".defineInRange(\"autoTableTimeRequired\", 20, 0, Integer.MAX_VALUE);"
-          },
-          {
-            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "this.energy = new BaseEnergyStorage((Integer)ModConfigs.AUTO_TABLE_POWER_CAPACITY.get(), this::setChangedFast);"
-          },
-          {
-            "file": "pack/config/extendedcrafting-common.toml",
-            "quote": "autoTablePowerCapacity = 1000"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
-        "line": "Place it, then right-click to open its screen",
+        "line": "Select a saved recipe to feed its items in",
         "proof": [
           {
-            "file": "com/blakebr0/extendedcrafting/block/BasicAutoTableBlock.java",
-            "quote": "player.openMenu(table, pos);"
-          }
-        ]
-      },
-      {
-        "line": "Connect an FE source to any side; crafting pauses when it runs out of FE",
-        "proof": [
-          {
-            "file": "com/blakebr0/extendedcrafting/handler/RegisterCapabilityHandler.java",
-            "quote": "event.registerBlockEntity(EnergyStorage.BLOCK, (BlockEntityType)ModTileEntities.BASIC_AUTO_TABLE.get(), (block, direction) -> block.getEnergy());"
+            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
+            "quote": "public void selectRecipe(int index) {"
           },
           {
             "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "if (StackHelper.canCombineStacks(result, output) && energy.getEnergyStored() >= powerRate) {"
-          }
-        ]
-      },
-      {
-        "line": "Put a block that holds items directly above it; matching items feed in from there",
-        "proof": [
-          {
-            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "IItemHandler capability = (IItemHandler)level.getCapability(ItemHandler.BLOCK, pos, Direction.DOWN);"
-          },
-          {
-            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "&& StackHelper.areStacksEqual(input, recipeStack)"
+            "quote": "if (selected != -1) {"
           }
         ]
       },
@@ -94,41 +50,28 @@
         ]
       },
       {
-        "line": "Select a saved recipe to feed its items in",
+        "line": "Put a block that holds items directly above it; matching items feed in from there",
         "proof": [
           {
             "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "public void selectRecipe(int index) {"
+            "quote": "IItemHandler capability = (IItemHandler)level.getCapability(ItemHandler.BLOCK, pos, Direction.DOWN);"
           },
           {
             "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "if (selected != -1) {"
+            "quote": "&& StackHelper.areStacksEqual(input, recipeStack)"
           }
         ]
       },
       {
-        "line": "Turning crafting off resets the craft in progress; a selected recipe still feeds in",
+        "line": "Connect an FE source to any side; crafting pauses when it runs out of FE",
         "proof": [
           {
-            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "public void toggleRunning() {"
+            "file": "com/blakebr0/extendedcrafting/handler/RegisterCapabilityHandler.java",
+            "quote": "event.registerBlockEntity(EnergyStorage.BLOCK, (BlockEntityType)ModTileEntities.BASIC_AUTO_TABLE.get(), (block, direction) -> block.getEnergy());"
           },
           {
             "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "} else if (tile.progress > 0) {"
-          },
-          {
-            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "if (tile.getEnergy().getEnergyStored() >= insertPowerRate) {"
-          }
-        ]
-      },
-      {
-        "line": "Also makes normal Crafting Table recipes when no Extended Crafting recipe matches",
-        "proof": [
-          {
-            "file": "com/blakebr0/extendedcrafting/tileentity/AutoTableTileEntity.java",
-            "quote": "if (recipe == null && (Boolean)ModConfigs.TABLE_USE_VANILLA_RECIPES.get() && this instanceof AutoTableTileEntity.Basic) {"
+            "quote": "if (StackHelper.canCombineStacks(result, output) && energy.getEnergyStored() >= powerRate) {"
           }
         ]
       }
@@ -162,21 +105,7 @@
       ]
     },
     "numbers": [],
-    "use": [
-      {
-        "line": "Place it, then right-click to open the 3x3 grid; the result is on the right",
-        "proof": [
-          {
-            "file": "com/blakebr0/extendedcrafting/block/BasicTableBlock.java",
-            "quote": "player.openMenu(table, pos);"
-          },
-          {
-            "file": "com/blakebr0/extendedcrafting/container/BasicTableContainer.java",
-            "quote": "this.addSlot(new TableOutputSlot(this, this.matrix, this.result, 0, 124, 36));"
-          }
-        ]
-      }
-    ],
+    "use": [],
     "changes": [],
     "unsure": [
       "Whether pipes or hoppers can fill the grid or take items out: BaseItemStackHandler's rules aren't shown"
@@ -205,21 +134,7 @@
       ]
     },
     "numbers": [],
-    "use": [
-      {
-        "line": "Hold it and right-click to open the grid",
-        "proof": [
-          {
-            "file": "com/blakebr0/extendedcrafting/item/HandheldTableItem.java",
-            "quote": "public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {"
-          },
-          {
-            "file": "com/blakebr0/extendedcrafting/item/HandheldTableItem.java",
-            "quote": "player.openMenu(this.getContainer(level, player.blockPosition()));"
-          }
-        ]
-      }
-    ],
+    "use": [],
     "changes": [],
     "unsure": [
       "Whether the grid closes when you walk away: its stillValid override returns true, but the game's check that calls it isn't shown",
