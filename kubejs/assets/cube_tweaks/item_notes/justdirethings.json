@@ -721,6 +721,98 @@
     },
     {
       "items": [
+        "justdirethings:upgrade_epicarrow"
+      ],
+      "purpose": "Makes the next plain arrow from an Eclipse Alloy Bow a Yondu Arrow",
+      "numbers": [
+        "Base damage of 20, with a 120 second cooldown"
+      ],
+      "use": [
+        "Bind it to a key in the tool settings, then press the key to arm the next arrow",
+        "Works with the bow anywhere in your inventory, not only in your hand",
+        "Arming takes FE right away, before any arrow is shot",
+        "Only a plain arrow becomes a Yondu Arrow, and other arrows leave it armed"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_extinguish"
+      ],
+      "purpose": "Lets a Blazegold, Celestigem or Eclipse Alloy Chestplate put out your fire",
+      "numbers": [
+        "Put-outs are 10 seconds apart on Blazegold, 5 on Celestigem, 2 on Eclipse Alloy"
+      ],
+      "use": [
+        "Needs the upgrade installed in a Blazegold, Celestigem or Eclipse Alloy Chestplate",
+        "It acts only while you're on fire, and only for a player in Survival mode",
+        "Each put-out costs FE on Celestigem and Eclipse Alloy, durability on Blazegold"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_flight"
+      ],
+      "purpose": "Lets an Eclipse Alloy Chestplate allow flying, paid for with FE while you fly",
+      "use": [
+        "Needs the upgrade installed in an Eclipse Alloy Chestplate, worn in the chest slot",
+        "Mining isn't slowed while you fly, with any tool",
+        "Flight stops while the chestplate is turned off or its flight setting is off",
+        "Flying uses FE the whole time you fly",
+        "Flight stops when the chestplate has less FE than one block break costs"
+      ],
+      "changes": [
+        "Flying costs less FE per tick than the original mod"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_glowing"
+      ],
+      "purpose": "Lets an Eclipse Alloy Sword make nearby mobs glow through walls",
+      "numbers": [
+        "Mobs within 20 blocks glow for 10 seconds"
+      ],
+      "use": [
+        "Right-click with the sword to use it",
+        "Left-click or a key can be bound to it instead, in the settings"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_groundstomp"
+      ],
+      "purpose": "Lets Blazegold, Celestigem or Eclipse Alloy Boots knock back nearby mobs on a key press",
+      "numbers": [
+        "Reaches mobs up to 3 blocks away, once every 10 seconds"
+      ],
+      "use": [
+        "Needs the upgrade installed in Blazegold, Celestigem or Eclipse Alloy Boots",
+        "Bind it to a custom key in the tool settings, then press that key",
+        "Knockback slider goes up to 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy",
+        "Only mobs are knocked back, not players"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_hammer"
+      ],
+      "purpose": "Lets pickaxes, shovels, hoes and paxels mine a patch of blocks at once",
+      "numbers": [
+        "Patch is 3 blocks wide on Blazegold, up to 5 on Celestigem, up to 7 on Eclipse Alloy"
+      ],
+      "use": [
+        "Needs the upgrade installed in a pickaxe, shovel, hoe or paxel",
+        "Works with the tool in your main hand, when you break a block",
+        "The Hammer setting sets the patch size",
+        "Right-click with a hoe to till the whole patch",
+        "Each block it breaks costs durability on unpowered tools, FE on powered ones"
+      ],
+      "changes": [
+        "Unpowered tools lose 2 durability per block, where the original mod takes 1"
+      ]
+    },
+    {
+      "items": [
         "justdirethings:upgrade_homing"
       ],
       "purpose": "Makes a bow's plain arrows home in on a mob you aim at",

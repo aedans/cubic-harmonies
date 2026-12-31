@@ -5632,6 +5632,554 @@
       "The FE per second assumes AbilityCosts' default: its config file isn't shown, so a tenth is unconfirmed"
     ]
   },
+  "upgrade_epicarrow": {
+    "purpose": {
+      "line": "Makes the next plain arrow from an Eclipse Alloy Bow a Yondu Arrow",
+      "proof": [
+        {
+          "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyBow.java",
+          "quote": "this.registerAbility(Ability.EPICARROW, new AbilityParams(1, 1, 1, 1, 200, 2400));"
+        },
+        {
+          "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+          "quote": "itemStack.set(JustDireDataComponents.EPIC_ARROW, true);"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Base damage of 20, with a 120 second cooldown",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
+            "quote": "justDireArrow.setBaseDamage(20.0);"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Bind it to a key in the tool settings, then press the key to arm the next arrow",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "toggleableTool.useAbility(player.level(), player, itemStack, key, isMouse);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "itemStack.set(JustDireDataComponents.EPIC_ARROW, true);"
+          }
+        ]
+      },
+      {
+        "line": "Works with the bow anywhere in your inventory, not only in your hand",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "for (int i = 0; i < mc.player.getInventory().items.size(); i++) {"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "for (int ix = mc.player.getInventory().items.size(); ix < mc.player.getInventory().items.size() + mc.player.getInventory().armor.size(); ix++) {"
+          }
+        ]
+      },
+      {
+        "line": "Arming takes FE right away, before any arrow is shot",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "Helpers.damageTool(itemStack, player, Ability.EPICARROW);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyBow.java",
+            "quote": "public class EclipseAlloyBow extends BaseBow implements PoweredTool {"
+          }
+        ]
+      },
+      {
+        "line": "Only a plain arrow becomes a Yondu Arrow, and other arrows leave it armed",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseBow.java",
+            "quote": "if (!arrowitem.equals(Items.ARROW)) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How the upgrade gets into a bow: the bow's upgrade slots aren't shown, only the Upgrade item class.",
+      "Whether other bows take this upgrade: only EclipseAlloyBow registers Ability.EPICARROW in the code shown.",
+      "What setPierceLevel(5) does to a Yondu Arrow: that Minecraft call's code isn't shown.",
+      "Whether a key binding can require the bow to be equipped: the screen that sets that isn't shown.",
+      "The tool settings screen where the key is bound: its class isn't shown."
+    ]
+  },
+  "upgrade_extinguish": {
+    "purpose": {
+      "line": "Lets a Blazegold, Celestigem or Eclipse Alloy Chestplate put out your fire",
+      "proof": [
+        {
+          "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldChestplate.java",
+          "quote": "this.registerAbility(Ability.EXTINGUISH, new AbilityParams(1, 1, 1, 1, 0, 200));"
+        },
+        {
+          "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+          "quote": "player.clearFire();"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Put-outs are 10 seconds apart on Blazegold, 5 on Celestigem, 2 on Eclipse Alloy",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldChestplate.java",
+            "quote": "this.registerAbility(Ability.EXTINGUISH, new AbilityParams(1, 1, 1, 1, 0, 200));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemChestplate.java",
+            "quote": "this.registerAbility(Ability.EXTINGUISH, new AbilityParams(1, 1, 1, 1, 0, 100));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
+            "quote": "this.registerAbility(Ability.EXTINGUISH, new AbilityParams(1, 1, 1, 1, 0, 40));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "ToggleableTool.addCooldown(itemStack, Ability.EXTINGUISH, abilityParams.cooldown, false);"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Needs the upgrade installed in a Blazegold, Celestigem or Eclipse Alloy Chestplate",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "Registration.UPGRADE_EXTINGUISH"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemChestplate.java",
+            "quote": "this.registerAbility(Ability.EXTINGUISH, new AbilityParams(1, 1, 1, 1, 0, 100));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
+            "quote": "this.registerAbility(Ability.EXTINGUISH, new AbilityParams(1, 1, 1, 1, 0, 40));"
+          }
+        ]
+      },
+      {
+        "line": "It acts only while you're on fire, and only for a player in Survival mode",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "if (player.isOnFire() && ((ServerPlayer)player).gameMode.isSurvival()) {"
+          }
+        ]
+      },
+      {
+        "line": "Each put-out costs FE on Celestigem and Eclipse Alloy, durability on Blazegold",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "Helpers.damageTool(itemStack, player, Ability.EXTINGUISH);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemChestplate.java",
+            "quote": "public class CelestigemChestplate extends BaseChestplate implements PoweredTool {"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldChestplate.java",
+            "quote": "public class BlazegoldChestplate extends BaseChestplate {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How the upgrade gets into a chestplate: the chestplate's upgrade slots aren't shown, only the Upgrade item class.",
+      "Whether the chestplate must be worn: the code that runs PASSIVE_TICK_COOLDOWN abilities isn't shown.",
+      "Whether Adventure mode counts as Survival: the GameType.isSurvival method isn't shown."
+    ]
+  },
+  "upgrade_flight": {
+    "purpose": {
+      "line": "Lets an Eclipse Alloy Chestplate allow flying, paid for with FE while you fly",
+      "proof": [
+        {
+          "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyChestplate.java",
+          "quote": "this.registerAbility(Ability.FLIGHT);"
+        },
+        {
+          "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+          "quote": "event.addModifier(NeoForgeMod.CREATIVE_FLIGHT, creativeFlight, EquipmentSlotGroup.CHEST);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Needs the upgrade installed in an Eclipse Alloy Chestplate, worn in the chest slot",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "Registration.UPGRADE_FLIGHT"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "event.addModifier(NeoForgeMod.CREATIVE_FLIGHT, creativeFlight, EquipmentSlotGroup.CHEST);"
+          },
+          {
+            "file": "pack/config/justdirethings-server.toml",
+            "quote": "flight = true"
+          }
+        ]
+      },
+      {
+        "line": "Mining isn't slowed while you fly, with any tool",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "targetSpeed *= 5.0F;"
+          }
+        ]
+      },
+      {
+        "line": "Flight stops while the chestplate is turned off or its flight setting is off",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "this.getEnabled(itemStack) && getSetting(itemStack, toolAbility.getName());"
+          }
+        ]
+      },
+      {
+        "line": "Flying uses FE the whole time you fly",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "if (player.getAbilities().flying) {"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "Helpers.damageTool(itemStack, player, Ability.FLIGHT);"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "Ability.UseType.PASSIVE_TICK,"
+          }
+        ]
+      },
+      {
+        "line": "Flight stops when the chestplate has less FE than one block break costs",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "PoweredItem.getAvailableEnergy(itemStack) < poweredTool.getBlockBreakFECost()"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "event.clearModifiers();"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Flying costs less FE per tick than the original mod",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/AbilityCosts.java",
+            "quote": "private static final int FLIGHT_DEFAULT = 10;"
+          },
+          {
+            "file": "pack/java/cubetweaks/AbilityCosts.java",
+            "quote": "FE the Flight ability uses for each tick of flying. Just Dire Things charges 100."
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "How the upgrade gets into the chestplate: the chestplate's upgrade slots aren't shown, only the Upgrade item class.",
+      "How flying starts: the NeoForge creative-flight attribute and the player's flying state aren't shown.",
+      "How often the flight cost is taken: the caller of PASSIVE_TICK abilities isn't shown.",
+      "When the flight attribute is removed for low FE: the code that fires ItemAttributeModifierEvent isn't shown."
+    ]
+  },
+  "upgrade_glowing": {
+    "purpose": {
+      "line": "Lets an Eclipse Alloy Sword make nearby mobs glow through walls",
+      "proof": [
+        {
+          "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+          "quote": "entity.addEffect(new MobEffectInstance(MobEffects.GLOWING, 200, 0));"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Mobs within 20 blocks glow for 10 seconds",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "int radius = 20;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click with the sword to use it",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "rightClick && LeftClickableTool.getBindingMode(itemStack, ability) == 0"
+          }
+        ]
+      },
+      {
+        "line": "Left-click or a key can be bound to it instead, in the settings",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "LEFT_AND_CUSTOM"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "What Mob X-Ray does: AbilityMethods.glowing isn't shown.",
+      "How a toggle ability switches on and off: ToggleableTool.useAbility isn't shown.",
+      "The tool settings screen where left-click or a key is picked: its class isn't shown.",
+      "How the upgrade gets into the sword: the sword's upgrade slots aren't shown, only the Upgrade item class."
+    ]
+  },
+  "upgrade_groundstomp": {
+    "purpose": {
+      "line": "Lets Blazegold, Celestigem or Eclipse Alloy Boots knock back nearby mobs on a key press",
+      "proof": [
+        {
+          "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+          "quote": "mob.knockback(strength, -dx, -dz);"
+        },
+        {
+          "file": "com/direwolf20/justdirethings/common/items/armors/BlazegoldBoots.java",
+          "quote": "this.registerAbility(Ability.GROUNDSTOMP, new AbilityParams(1, 2, 1, 2, 0, 200));"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Reaches mobs up to 3 blocks away, once every 10 seconds",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "int radius = 3;"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "level.getEntitiesOfClass(Mob.class, aabb, AbilityMethods::isValidStompEntity)"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Needs the upgrade installed in Blazegold, Celestigem or Eclipse Alloy Boots",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "Registration.UPGRADE_GROUNDSTOMP"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemBoots.java",
+            "quote": "this.registerAbility(Ability.GROUNDSTOMP, new AbilityParams(1, 3, 1, 3, 0, 200));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
+            "quote": "this.registerAbility(Ability.GROUNDSTOMP, new AbilityParams(1, 5, 1, 5, 0, 200));"
+          }
+        ]
+      },
+      {
+        "line": "Bind it to a custom key in the tool settings, then press that key",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "Ability.BindingType.CUSTOM_ONLY,"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/client/events/EventKeyInput.java",
+            "quote": "toggleableTool.useAbility(player.level(), player, itemStack, key, isMouse);"
+          }
+        ]
+      },
+      {
+        "line": "Knockback slider goes up to 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "double strength = ToggleableTool.getToolValue(itemStack, Ability.GROUNDSTOMP.getName());"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/CelestigemBoots.java",
+            "quote": "this.registerAbility(Ability.GROUNDSTOMP, new AbilityParams(1, 3, 1, 3, 0, 200));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/armors/EclipseAlloyBoots.java",
+            "quote": "this.registerAbility(Ability.GROUNDSTOMP, new AbilityParams(1, 5, 1, 5, 0, 200));"
+          }
+        ]
+      },
+      {
+        "line": "Only mobs are knocked back, not players",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/AbilityMethods.java",
+            "quote": "level.getEntitiesOfClass(Mob.class, aabb, AbilityMethods::isValidStompEntity)"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How the upgrade gets into the boots: the boots' upgrade slots aren't shown, only the Upgrade item class.",
+      "Whether boots are a LeftClickableTool, which the key handler needs: BaseBoots isn't shown."
+    ]
+  },
+  "upgrade_hammer": {
+    "purpose": {
+      "line": "Lets pickaxes, shovels, hoes and paxels mine a patch of blocks at once",
+      "proof": [
+        {
+          "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldPickaxe.java",
+          "quote": "this.registerAbility(Ability.HAMMER, new AbilityParams(3, 3, 2));"
+        },
+        {
+          "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyPaxel.java",
+          "quote": "this.registerAbility(Ability.HAMMER, new AbilityParams(3, 7, 2));"
+        },
+        {
+          "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+          "quote": "if (this.canUseAbility(pStack, Ability.HAMMER)) {"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Patch is 3 blocks wide on Blazegold, up to 5 on Celestigem, up to 7 on Eclipse Alloy",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldPickaxe.java",
+            "quote": "this.registerAbility(Ability.HAMMER, new AbilityParams(3, 3, 2));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/CelestigemPickaxe.java",
+            "quote": "this.registerAbility(Ability.HAMMER, new AbilityParams(3, 5, 2));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/EclipseAlloyPaxel.java",
+            "quote": "this.registerAbility(Ability.HAMMER, new AbilityParams(3, 7, 2));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/util/MiningCollect.java",
+            "quote": "int midRange = (range - 1) / 2;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Needs the upgrade installed in a pickaxe, shovel, hoe or paxel",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "Registration.UPGRADE_HAMMER"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldShovel.java",
+            "quote": "this.registerAbility(Ability.HAMMER, new AbilityParams(3, 3, 2));"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/BlazegoldHoe.java",
+            "quote": "this.registerAbility(Ability.HAMMER, new AbilityParams(3, 3, 2));"
+          }
+        ]
+      },
+      {
+        "line": "Works with the tool in your main hand, when you break a block",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/events/PlayerEvents.java",
+            "quote": "ItemStack stack = player.getMainHandItem();"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "if (this.canUseAbility(pStack, Ability.HAMMER)) {"
+          }
+        ]
+      },
+      {
+        "line": "The Hammer setting sets the patch size",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/ToggleableTool.java",
+            "quote": "getToolValue(pStack, Ability.HAMMER.getName()),"
+          }
+        ]
+      },
+      {
+        "line": "Right-click with a hoe to till the whole patch",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/tools/basetools/BaseHoe.java",
+            "quote": "toggleableTool.canUseAbility(useStack, Ability.HAMMER)) {"
+          }
+        ]
+      },
+      {
+        "line": "Each block it breaks costs durability on unpowered tools, FE on powered ones",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/AbilityCosts.java",
+            "quote": "return BLOCK_ABILITIES.contains(ability) ? get(BLOCK_DURABILITY, BLOCK_DURABILITY_DEFAULT) : original;"
+          },
+          {
+            "file": "pack/java/cubetweaks/AbilityCosts.java",
+            "quote": "return original;"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "HAMMER(Ability.SettingType.CYCLE, 1, 50, Ability.UseType.PASSIVE, Ability.BindingType.CUSTOM_ONLY, Registration.UPGRADE_HAMMER),"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Unpowered tools lose 2 durability per block, where the original mod takes 1",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/AbilityCosts.java",
+            "quote": "private static final int BLOCK_DURABILITY_DEFAULT = 2;"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/interfaces/Ability.java",
+            "quote": "HAMMER(Ability.SettingType.CYCLE, 1, 50, Ability.UseType.PASSIVE, Ability.BindingType.CUSTOM_ONLY, Registration.UPGRADE_HAMMER),"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "What the Hammer setting steps through: the CYCLE setting's handler isn't shown, so the sizes in between aren't confirmed.",
+      "How the upgrade gets into a tool: the tools' upgrade slots aren't shown, only the Upgrade item class.",
+      "Whether Ferricore tools take the Hammer: their classes aren't shown."
+    ]
+  },
   "upgrade_homing": {
     "purpose": {
       "line": "Makes a bow's plain arrows home in on a mob you aim at",
