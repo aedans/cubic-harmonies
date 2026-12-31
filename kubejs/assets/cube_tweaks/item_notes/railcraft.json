@@ -143,7 +143,7 @@
       "purpose": "Turns a track into a locking track",
       "use": [
         "Hold it and right-click a track to turn it into that track's locking version",
-        "That track: holds carts on the track until redstone powers it"
+        "That track: holds carts until a loader or unloader is done, or redstone powers it"
       ]
     },
     {
@@ -183,7 +183,8 @@
       "purpose": "Turns a track into a routing track",
       "use": [
         "Hold it and right-click a track to turn it into that track's routing version",
-        "That track: gives passing locomotives the destination on the Golden Ticket in its slot"
+        "That track: gives passing locomotives the destination on the Golden Ticket in its slot",
+        "It needs redstone, and doesn't use up the ticket"
       ]
     },
     {
@@ -607,7 +608,7 @@
         "Needs a solid block directly below it; connected track doesn't hold it up",
         "Carts that roll over it can become high speed",
         "Can't sit directly above or below another rail",
-        "Reaching high speed needs boosters or transitions; high speed carts can't turn corners"
+        "Reaching high speed needs a locomotive and transition track; high speed carts can't turn corners"
       ]
     },
     {
@@ -875,7 +876,7 @@
         "railcraft:reinforced_locking_track",
         "railcraft:strap_iron_locking_track"
       ],
-      "purpose": "Holds carts on the track until redstone powers it",
+      "purpose": "Holds carts until a loader or unloader is done with them, or redstone powers it",
       "numbers": [
         "Train modes stay open 10 seconds after no car of that train is near the track"
       ],
@@ -883,7 +884,8 @@
         "Only redstone touching this track powers it, not a powered track beside it",
         "Right-click with a crowbar to change the mode; Shift-right-click goes back one instead",
         "New tracks start on Lockdown, which stops each cart that rolls on while unpowered",
-        "Lockdown holds one cart at a time; Train Lockdown lets a whole train through"
+        "Lockdown holds one cart at a time; Train Lockdown lets a whole train through",
+        "Boarding modes push the cart off the way the arrow points; others just let go"
       ]
     },
     {
@@ -1002,9 +1004,13 @@
       "purpose": "Splits a track into a straight route and a branch to one side",
       "use": [
         "Put a switch track lever, motor or router on the side opposite the branch",
+        "Carts from the branch or straight end always merge, with no switch needed",
         "Track on only one of its sides makes that side the branch",
         "Right-click it with a crowbar to swap its single end and straight end",
         "A router's Routing Table Book decides which carts take the switched route"
+      ],
+      "changes": [
+        "One train crosses at a time, and others wait for it"
       ]
     },
     {
@@ -1036,9 +1042,13 @@
       "purpose": "Forks a track into two side branches, and a switch picks one",
       "use": [
         "Put a switch track lever, motor or router on the side opposite its single end",
+        "Carts from either branch always merge, with no switch needed",
         "Place it with its single end against a track you already have",
         "Right-click it with a crowbar to swap its single end and actuator side",
         "A router's Routing Table Book decides which carts take the switched route"
+      ],
+      "changes": [
+        "One train crosses at a time, and others wait for it"
       ]
     },
     {
@@ -1354,7 +1364,9 @@
         "Right-click with a water bucket, or put water buckets in the water slot",
         "Put coal or any other burnable item in the four fuel slots",
         "Pulls water from tank carts in its train when under half full, unless superheated and dry",
-        "Adding water while superheated and dry can make the boiler explode"
+        "Adding water while superheated and dry can make the boiler explode",
+        "Set it to running in its screen, and turn its speed up; it's slow on normal",
+        "An unloader takes its fuel too, unless its cart filter shows your storage cart"
       ],
       "changes": [
         "A Fluid Loader fills it from the loader's own tank, not from tanks beside the loader"
@@ -1708,7 +1720,8 @@
         "3x3 chunks, 48 blocks across, centered on the chunk it stands in"
       ],
       "use": [
-        "The chunks stay loaded after a restart while the spike is there"
+        "The chunks stay loaded after a restart while the spike is there",
+        "Works in any dimension, but only loads chunks in its own"
       ]
     },
     {

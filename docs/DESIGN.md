@@ -306,6 +306,11 @@ Only carts take items through nether portals, so each nether is a stop on a rail
 Pipes used to cross for 25 FE a stack, but with portals close together, and the Nether's shortcut under the overworld, they beat rail at its
 own job. Trains cross on plain rails that end at the portal, linked and in order (cube-tweaks), so rail is worth building.
 
+Locomotives pull every train, so powered rails, booster track and control track are removed (`no_powered_rails.js`). They needed redstone all along a
+line and more at every corner and hill, and then ran for free. Track already placed still works. The first railway is a steam
+locomotive, a storage cart and a Worldspike cart, with a loop at each end (`RailLineTests` in cube-tweaks). A lone cart going back
+and forth has simpler track, but needs a Worldspike every 48 blocks.
+
 Railcraft's Worldspikes, both the blocks and the cart, are the pack's only dedicated chunkloaders, and they're free to
 run. The cart loads the chunks around it as it moves, for trains crossing unloaded land. FTB Chunks is removed: Worldspikes
 cover rail, and we don't want to encourage AFKing with a chunkloader. That also gives up land claims.

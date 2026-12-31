@@ -91,6 +91,7 @@ global.hiddenItems = global.unobtainable.concat(
   global.storageControllerParts,
   global.villagers.items,
   global.wirelessEnergy,
+  global.poweredRails,
   global.railcraftUnused,
   global.extendedCraftingUnused,
 )

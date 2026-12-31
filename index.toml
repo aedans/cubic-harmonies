@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "1d598c99744e64b436e73758611ed32d57dc87c13457370309e7e90bda761766"
+hash = "08150bd0dc1d1e95f050387073085e3aeab1abb12cdd818cc893876f9ad5a97f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4565cbced4445d58231835622a0a64aa90996815f443117882e67b75358f450c"
+hash = "51c2e0c0e07c67336b4e9d459991f033c6c7d83cc3274b19e747f80b34c21915"
 
 [[files]]
 file = "config/iris.properties"
@@ -194,7 +194,7 @@ hash = "9dd26d1bb78564ed1020dc44de42c85af77abb5d95334ce0960dc46a93676c41"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/railcraft.json"
-hash = "551d2184a8d312193a30f78537caf730087e109258fcf256e1228d4bf9f7f804"
+hash = "e36fe1e5c29b47e94801f2b04dfda3262d0a8b0ab885062ecf4495fae4d22c9a"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/schrodingers_safe.json"
@@ -883,6 +883,10 @@ hash = "8f66eaaedddf82fcd949697f381689348fc469a70937fc96a3c05e37d128eb93"
 [[files]]
 file = "kubejs/client_scripts/no_generators.js"
 hash = "d2beb2d3d1c7124034cbb814e16c47579f20591c58a3ec329eb9c37bbf52fd70"
+
+[[files]]
+file = "kubejs/client_scripts/no_powered_rails.js"
+hash = "245c2c32c1b12beebd15940d0d299bb0c0655237fb45a9ca6832bb884ab61497"
 
 [[files]]
 file = "kubejs/client_scripts/no_storage_controller.js"
@@ -1725,6 +1729,10 @@ file = "kubejs/server_scripts/no_generators.js"
 hash = "118159bd171849691a630a61e0cdbcdb7e68620f984db956b6941670efb3376a"
 
 [[files]]
+file = "kubejs/server_scripts/no_powered_rails.js"
+hash = "4543e39363f2876bc8db8fb2f7dfdf7aa268486662895feb4eca178353b5fa86"
+
+[[files]]
 file = "kubejs/server_scripts/no_storage_controller.js"
 hash = "e1dabfe26e488114ff3d44d196d04635a923c4c2041f5391454e51271d646b85"
 
@@ -1889,6 +1897,10 @@ file = "kubejs/startup_scripts/no_lightning_batteries.js"
 hash = "e3ca9faf43a2cc1eb95ac563fbb3ea8b869ebb892b514b410b493e96fde600d6"
 
 [[files]]
+file = "kubejs/startup_scripts/no_powered_rails.js"
+hash = "4d8cc1286ec17bd85d36bf0824ba9b4890cb57ae6df6268d2c5d95a520811f57"
+
+[[files]]
 file = "kubejs/startup_scripts/no_storage_controller.js"
 hash = "4308edf6e4f864585c1fb0a162cd5f6ed39b07206c9361d45a0c3ef95e5bdda9"
 
@@ -1934,7 +1946,7 @@ hash = "3b3f07d9391b079a438971f3ac107bdc11a29a5b595e58e5a18cdd6047464230"
 
 [[files]]
 file = "kubejs/startup_scripts/unobtainable.js"
-hash = "f26d71662fc17827d5fb7adc26767649082f142a5dbd328554257d9c71c154eb"
+hash = "44ea6ac3fa1c5bce9f1d7a1698eaa8a7915d0866a21f6cfb91c8605277314030"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"

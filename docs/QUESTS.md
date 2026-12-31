@@ -404,38 +404,31 @@ Pipes charge for every stack inside a package.
 ### Long-distance Pipes
 
 Requirements: Pipes
-Items: Item Loader, Item Unloader, Locking Track Kit, (Optional) Booster Track Kit, (Optional) Iron Crowbar, (Optional) Storage Minecart, (Optional) Fluid Loader, (Optional) Fluid Unloader, (Optional) Minecart with Tank, (Optional) Advanced Copper Pipe
+Items: Steam Locomotive, Minecart with Worldspike, Worldspike, Item Loader, Item Unloader, Locking Track Kit, Iron Turnout Track, (Optional) Iron Crowbar, (Optional) Storage Minecart, (Optional) Diesel Locomotive, (Optional) Fluid Loader, (Optional) Fluid Unloader, (Optional) Minecart with Tank
 
-Pipes cost FE for every block an item moves.
-For moving lots of items long distances, it's significantly more efficient to use rails.
-You can put sophisticated storage containers in a minecart.
-A loader goes over the track and an unloader under it. Both use the chests and pipes beside them. Loaders need FE, and unloading is free.
-A track kit turns track you've already placed into that kind. A locking track at the loader or unloader holds the cart until nothing more can move, so a slow pipe can send it off half full.
-Right-click the locking track with a crowbar until it's on boarding, and it pushes the cart off the way its arrow points. With one at each end, a cart goes back and forth by itself.
-Booster tracks keep the cart moving, as long as they have a redstone signal.
+Pipes cost FE for every block an item moves, and they can't go through nether portals. Over a long distance, a train does the same job for much less.
+Link a steam locomotive, a storage minecart and a minecart with worldspike: sneak and right-click one with a crowbar, then the next. The worldspike keeps the land around the train loaded, so it runs wherever you are.
+The locomotive runs on plain track, hills included. Give it water and anything a furnace burns, then set it to running at top speed in its screen. It takes a while to heat up. A full load lasts about 4,000 blocks, less if it waits a lot.
+Trains can't turn round, so end the line in a loop at each place. Where the loop closes, put a turnout with its single end facing the line. Trains go straight on, round the loop, and come back in by the branch.
+A track kit turns track you've already placed into that kind. On each loop, make one track a locking track, and right-click it with a crowbar until it's on boarding or boarding reversed, with its arrow pointing the way trains go. It holds each cart until nothing more can move.
+Put an item loader on top of that track at one end, and an item unloader under it at the other. Both use the chests and pipes beside them. The loader needs FE from an energy pipe or battery box, and unloading is free. Put your storage minecart in the unloader's cart filter, or it takes the locomotive's fuel.
+Put a worldspike at each end too, so the machines and pipes there keep running. It keeps the 3 by 3 chunks around it loaded, but only in the dimension it's in. Crops still only grow while you're nearby.
+To go through a nether portal, run the track right up to it on both sides. The train goes through one cart at a time and stays linked.
+You can put sophisticated storage containers in a minecart. For fluids, use a fluid loader, a fluid unloader and a minecart with tank.
 Extended crafting's basic table makes rails, and an auto table automates it.
-Carts go through nether portals, but pipes don't. Run track right up to the portal on both sides, and keep both sides loaded.
 
-### Trains
-
-Requirements: Long-distance Pipes
-Items: Steam Locomotive, (Optional) Diesel Locomotive, (Optional) Iron Turnout Track, (Optional) Switch Track Motor, (Optional) Block Signal, (Optional) Signal Block Surveyor, (Optional) Signal Tuner, (Optional) Signal Receiver Box
-
-A locomotive pulls carts without booster tracks. Sneak and right-click one cart with a crowbar, then the next, to link them.
-A train goes through a portal one cart at a time and stays linked.
-A steam locomotive burns anything a furnace does and needs water. A diesel locomotive burns liquid fuel.
-To run more than one train on a line, split it with block signals, paired with a signal block surveyor. They show whether there's a cart between them.
-A signal tuner links a block signal to one receiver: a switch motor, which picks the way at a turnout, or a receiver box, which can give a locking track redstone when the way is clear.
-
-### Worldspikes
+### Rail Networks
 
 Requirements: Long-distance Pipes
-Items: Worldspike, (Optional) Minecart with Worldspike
+Items: Switch Track Router, Routing Table Book, Golden Ticket, (Optional) Routing Track Kit, (Optional) Advanced Item Loader, (Optional) Full Charge Label, (Optional) Empty Charge Label
 
-Machines, pipes and minecarts far away stop when you leave, because their chunks unload.
-A worldspike keeps the 3 by 3 chunks around it loaded, in any dimension, and costs nothing to run.
-One in a minecart loads the chunks around it as it moves, so trains can cross unloaded land.
-Crops still only grow while you're nearby.
+One line for each place adds up. In a network, places share track, and a train finds its own way by its ticket.
+Build a small one-way ring as a hub, with a line out to each place and a loop at the end of it. Adding a place is one more line, and the others stay as they are.
+Where a line leaves the ring, put a turnout with a switch track router on the side opposite the branch. In the router, put a routing table book that says Dest=Mine, with your place's name. Trains going there turn off, and the rest carry on. Tracks that only join need a turnout but no router.
+Write the same name on a golden ticket and put it in the locomotive. To visit several places in turn, put a routing track at each one, with a ticket for the next. It needs redstone.
+Trains take turns by themselves where tracks join. Two that meet head-on on one track stay stuck, so either run one train in all, or give any line that trains share a track each way.
+Put each stop more than a train's length past a turnout, so a waiting train doesn't block it.
+To power a place, send it full batteries. Set its unloader to stock with a full charge label for each spare to keep, or it takes the whole train's. An advanced item loader beside the battery box, filtered to empty charge labels, sends the empty ones back.
 
 ### Energy Pipes
 
