@@ -312,7 +312,7 @@ Items: Ferricore Pickaxe, (Optional) Upgrade: Ore Miner, (Optional) Upgrade: Ham
 
 Just dire things' tools have abilities like hammer, ore miner and treefeller. Install them as upgrades in a smithing table, then turn them on from the tool's settings.
 Tool abilities can be used in JDT machines, and are charged from them.
-On tools that don't hold FE, each block or item costs 2 durability.
+On tools that don't hold FE, each block or item costs 2 durability. Those tools break for good when they run out, upgrades included, so keep them repaired.
 Tools that hold FE pay FE instead, 50 FE a block for area mining.
 
 ### Tin and Zinc
@@ -403,7 +403,7 @@ Pipes charge for every stack inside a package.
 ### Long-distance Pipes
 
 Requirements: Pipes
-Items: Item Loader, Item Unloader, Locking Track Kit, Booster Track Kit, Iron Crowbar, Storage Minecart, (Optional) Fluid Loader, (Optional) Fluid Unloader, (Optional) Minecart with Tank, (Optional) Advanced Copper Pipe
+Items: Item Loader, Item Unloader, Locking Track Kit, (Optional) Booster Track Kit, (Optional) Iron Crowbar, (Optional) Storage Minecart, (Optional) Fluid Loader, (Optional) Fluid Unloader, (Optional) Minecart with Tank, (Optional) Advanced Copper Pipe
 
 Pipes cost FE for every block an item moves.
 For moving lots of items long distances, it's significantly more efficient to use rails.
@@ -468,7 +468,7 @@ Or put the item in oritech's charger with a battery box next to it.
 ### Charge Labels
 
 Requirements: Pipes, Batteries
-Items: Full Charge Label, Partial Charge Label, Empty Charge Label, Not Empty Charge Label, Not Full Charge Label
+Items: Full Charge Label, (Optional) Partial Charge Label, Empty Charge Label, (Optional) Not Empty Charge Label, (Optional) Not Full Charge Label
 
 Put a charge label in a pipe's filter to match only full, empty, or partially charged batteries.
 Labels also work in the filters of item loaders and unloaders, machines and storage upgrades.

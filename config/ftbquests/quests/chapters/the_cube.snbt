@@ -619,10 +619,10 @@
 			id: "1CBE000000000024"
 			tasks: [
 				{ id: "1CBE000000002401", item: { count: 1, id: "cube_tweaks:full_charge_label" }, type: "item" }
-				{ id: "1CBE000000002402", item: { count: 1, id: "cube_tweaks:partial_charge_label" }, type: "item" }
+				{ id: "1CBE000000002402", item: { count: 1, id: "cube_tweaks:partial_charge_label" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000002403", item: { count: 1, id: "cube_tweaks:empty_charge_label" }, type: "item" }
-				{ id: "1CBE000000002404", item: { count: 1, id: "cube_tweaks:not_empty_charge_label" }, type: "item" }
-				{ id: "1CBE000000002405", item: { count: 1, id: "cube_tweaks:not_full_charge_label" }, type: "item" }
+				{ id: "1CBE000000002404", item: { count: 1, id: "cube_tweaks:not_empty_charge_label" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002405", item: { count: 1, id: "cube_tweaks:not_full_charge_label" }, optional_task: true, type: "item" }
 			]
 			x: -1.1d
 			y: 3.8d
@@ -713,9 +713,9 @@
 				{ id: "1CBE000000002201", item: { count: 1, id: "railcraft:item_loader" }, type: "item" }
 				{ id: "1CBE000000002202", item: { count: 1, id: "railcraft:item_unloader" }, type: "item" }
 				{ id: "1CBE000000002203", item: { count: 1, id: "railcraft:locking_track_kit" }, type: "item" }
-				{ id: "1CBE000000002204", item: { count: 1, id: "railcraft:booster_track_kit" }, type: "item" }
-				{ id: "1CBE000000002205", item: { count: 1, id: "railcraft:iron_crowbar" }, type: "item" }
-				{ id: "1CBE000000002206", item: { components: { "sophisticatedstorageinmotion:storage_item": { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:chest" } }, count: 1, id: "sophisticatedstorageinmotion:storage_minecart" }, type: "item" }
+				{ id: "1CBE000000002204", item: { count: 1, id: "railcraft:booster_track_kit" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002205", item: { count: 1, id: "railcraft:iron_crowbar" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002206", item: { components: { "sophisticatedstorageinmotion:storage_item": { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:chest" } }, count: 1, id: "sophisticatedstorageinmotion:storage_minecart" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000002207", item: { count: 1, id: "railcraft:fluid_loader" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000002208", item: { count: 1, id: "railcraft:fluid_unloader" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000002209", item: { count: 1, id: "railcraft:tank_minecart" }, optional_task: true, type: "item" }

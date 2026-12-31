@@ -10,6 +10,7 @@
       ],
       "use": [
         "Place it beside a chest or other inventory, which it pulls from",
+        "Sneak and right-click with both hands empty to face the next container beside it",
         "Pulls only with a redstone signal; the Inverted one only without"
       ],
       "changes": [

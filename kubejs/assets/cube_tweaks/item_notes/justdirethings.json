@@ -611,6 +611,7 @@
         "Heals 3 hearts, then a 60 second cooldown before the next heal"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Right-click while you're below full health to heal",
         "Needs to be installed in a Blazegold, Celestigem or Eclipse Alloy Sword",
         "Each heal costs power or durability from the sword"
@@ -625,6 +626,7 @@
         "A 20 second cooldown, which starts even if you have no harmful effects"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Its custom key removes each harmful effect on you, and stops when the helmet runs out",
         "Needs to be installed in an Eclipse Alloy Helmet",
         "Each effect removed costs power or durability, so it can stop partway through"
@@ -639,6 +641,7 @@
         "Lasts 10 seconds, and mobs within 10 blocks of it target it"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Its custom key summons a decoy at your position, named after you",
         "Needs to be installed in a Celestigem or Eclipse Alloy Leggings",
         "Each summon costs power or durability from the leggings"
@@ -650,6 +653,7 @@
       ],
       "purpose": "Sends the drops from blocks you break and mobs you kill into a bound container",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Sneak and right-click a block that holds items to bind the tool to it",
         "Needs to be installed in a Celestigem or Eclipse Alloy tool or sword",
         "Right-click a Soil with a bound tool to give it the same container",
@@ -665,6 +669,7 @@
         "Slows mobs within 5 blocks of you for 10 seconds"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Its custom key slows only mobs standing on the ground, not players",
         "Needs to be installed in Eclipse Alloy Boots",
         "Each mob slowed costs the boots power or durability"
@@ -676,6 +681,7 @@
       ],
       "purpose": "Lets a Celestigem or Eclipse Alloy Chestplate be used for gliding",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Wear the chestplate in the chest slot to glide with it",
         "Needs to be installed in a Celestigem or Eclipse Alloy Chestplate",
         "Gliding needs FE or durability left in the chestplate",
@@ -691,6 +697,7 @@
         "Base damage of 20, with a 120 second cooldown"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Bind it to a key in the tool settings, then press the key to arm the next arrow",
         "Only a plain arrow becomes a Yondu Arrow, and other arrows leave it armed",
         "Arming takes FE right away, before any arrow is shot",
@@ -706,6 +713,7 @@
         "Put-outs are 10 seconds apart on Blazegold, 5 on Celestigem, 2 on Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Needs the upgrade installed in a Blazegold, Celestigem or Eclipse Alloy Chestplate",
         "It acts only while you're on fire, and only for a player in Survival mode",
         "Each put-out costs FE on Celestigem and Eclipse Alloy, durability on Blazegold"
@@ -717,6 +725,7 @@
       ],
       "purpose": "Lets an Eclipse Alloy Chestplate allow flying, paid for with FE while you fly",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Needs the upgrade installed in an Eclipse Alloy Chestplate, worn in the chest slot",
         "Flight stops while the chestplate is turned off or its flight setting is off",
         "Flying uses FE the whole time you fly",
@@ -732,6 +741,7 @@
         "Mobs within 20 blocks glow for 10 seconds"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Right-click with the sword to use it",
         "Left-click or a key can be bound to it instead, in the settings"
       ]
@@ -745,6 +755,7 @@
         "Reaches mobs up to 3 blocks away, once every 10 seconds"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Bind it to a custom key in the tool settings, then press that key",
         "Needs the upgrade installed in Blazegold, Celestigem or Eclipse Alloy Boots",
         "Only mobs are knocked back, not players"
@@ -759,6 +770,7 @@
         "Patch is 3 blocks wide on Blazegold, up to 5 on Celestigem, up to 7 on Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Works with the tool in your main hand, when you break a block",
         "Needs the upgrade installed in a pickaxe, shovel, hoe or paxel",
         "Right-click with a hoe to till the whole patch",
@@ -774,6 +786,7 @@
         "Picks a mob you're looking at, up to 50 blocks away"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Enable the bow, aim at a mob, and shoot a plain arrow",
         "Works on the Celestigem Bow and Eclipse Alloy Bow",
         "By default it homes onto hostile mobs only. Its target setting can change that",
@@ -786,6 +799,7 @@
       ],
       "purpose": "Lets Eclipse Alloy tools break blocks instantly while they have enough FE",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Only the tool in your main hand, and only on blocks it's the right tool for",
         "Works on the Eclipse Alloy Axe, Pickaxe, Shovel and Paxel only",
         "An instant break needs FE for the whole break, more for harder blocks and bigger breaks",
@@ -801,6 +815,7 @@
         "Makes you invulnerable for 10 seconds on each use"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Has to be worn in the chest slot to make you invulnerable",
         "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy chestplates",
         "Each use costs FE on Celestigem and Eclipse Alloy, durability on the others",
@@ -816,6 +831,7 @@
         "Max setting: 1 on Ferricore, 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Worn in the boots slot, each jump gets a push, bigger at a higher setting",
         "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy boots",
         "No push in water, or while gliding with an elytra",
@@ -828,6 +844,7 @@
       ],
       "purpose": "Lets an Eclipse Alloy Chestplate block lava and fire damage, using FE",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Worn in the chest slot, it blocks lava and fire damage",
         "Only the Eclipse Alloy Chestplate has the Lava Immunity ability",
         "Each damage it blocks takes FE from the chestplate, so standing in lava keeps costing FE"
@@ -842,6 +859,7 @@
         "Up to 64 blocks per use, reaching 5 blocks out from each one it finds"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Right-click while holding it to break the lawnmowable blocks near your feet",
         "Works on all four shovels and the Celestigem and Eclipse Alloy paxels",
         "About 1 in 10 blocks it breaks costs the tool FE, or durability if unpowered"
@@ -859,6 +877,7 @@
         "Leaves per use: 64 Ferricore, 128 Blazegold, 192 Celestigem, 256 Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Right-click a leaf with the tool in hand to break it and the leaves like it nearby",
         "Or aim at a leaf and press a bound mouse button other than left or right",
         "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
@@ -874,6 +893,7 @@
         "A canister needs 50 potion per arrow, plus 25 each for Potion Arrow and Splash when on"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Put a Potion Canister with potion in the bow, or there's nothing to linger",
         "Only works while the bow is turned on: the toggle key switches it",
         "Works on the Celestigem and Eclipse Alloy bows"
@@ -888,6 +908,7 @@
         "Mobs past 1/2 of their follow range on Ferricore, down to 1/5 on Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Only counts while the helmet is worn on your head",
         "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy helmets"
       ]
@@ -901,6 +922,7 @@
         "Monsters within 10 blocks in every direction"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Right-click with it in hand to scan for mobs",
         "Or press a bound mouse button other than left or right to scan",
         "Works on the Ferricore, Blazegold and Celestigem swords"
@@ -912,6 +934,7 @@
       ],
       "purpose": "Unlocks Negate Fall Damage: the boots on your feet cancel your fall damage",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Only counts while the boots are on your feet",
         "Works on the Celestigem and Eclipse Alloy boots"
       ]
@@ -922,6 +945,7 @@
       ],
       "purpose": "Unlocks Night Vision: dark places look bright while the helmet is on your head",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Only counts while the helmet is worn on your head",
         "Works on the Celestigem and Eclipse Alloy helmets"
       ]
@@ -935,6 +959,7 @@
         "Reaches 5 blocks out in every direction from you"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Works on the Eclipse Alloy Helmet, the piece that has Mental Obliteration",
         "Each mob it reaches costs the helmet one more use, so a crowd drains it fast",
         "Waits out a cooldown after each use before it works again",
@@ -950,6 +975,7 @@
         "Mines up to 64 connected blocks with Ferricore, up to 256 with Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Nothing to press: it works as you break an ore the tool can harvest",
         "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy pickaxes",
         "Also on the Celestigem and Eclipse Alloy paxels"
@@ -964,6 +990,7 @@
       ],
       "purpose": "Adds Ore Scanner: shows the ores around you, within 10 blocks",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Right-click with the tool to scan",
         "Works on the Ferricore, Blazegold and Celestigem pickaxes, and the Celestigem Paxel",
         "Only ores the tool can mine show up"
@@ -975,6 +1002,7 @@
       ],
       "purpose": "Adds Ore X-Ray: draws the ores within 10 blocks of you as block models",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Right-click with the tool to scan",
         "Works on the Eclipse Alloy Pickaxe and the Eclipse Alloy Paxel",
         "Only ores the tool can mine show up"
@@ -986,6 +1014,7 @@
       ],
       "purpose": "Adds Phase to Eclipse Alloy Leggings, and to arrows from the Eclipse Alloy Bow",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "The leggings get the Phase attribute while the ability is usable",
         "Leggings with less FE than one block break costs lose all their attribute bonuses",
         "The bow's Phase arrows use the bow's FE or durability for each shot",
@@ -1001,6 +1030,7 @@
         "Each arrow takes 25 potion from every canister holding at least 25"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Put Potion Canisters in the bow's slots, then shoot as normal",
         "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy bows",
         "Arrows fire plain when the bow is switched off, or no canister has enough potion",
@@ -1016,6 +1046,7 @@
         "Top setting: 1 Ferricore, 2 Blazegold, 3 Celestigem, 5 Eclipse Alloy leggings"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Leggings must be switched on, with Run Speed on, or the push does nothing",
         "Sprint forward: the push stops in water and while elytra-gliding",
         "In the air the push is a quarter as strong"
@@ -1030,6 +1061,7 @@
         "A column stops at 64 on Ferricore, 128 Blazegold, 192 Celestigem, 256 Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Mine the block under a column of falling blocks, and the column breaks too",
         "The block you mine must be one the tool is correct for, or nothing above breaks",
         "Works on all shovels, and on the Celestigem and Eclipse Alloy paxels"
@@ -1044,6 +1076,7 @@
       ],
       "purpose": "Smelts what the tool breaks, when the drop has a smelting recipe",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Works on the Blazegold, Celestigem and Eclipse Alloy axes, pickaxes and shovels",
         "Also on the Celestigem and Eclipse Alloy paxels",
         "Drops stay as they are when the tool can't pay for smelting them",
@@ -1059,6 +1092,7 @@
       ],
       "purpose": "Cooks the drops of mobs a player kills with a sword",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "The sword has to be in your main hand when the mob dies",
         "Works on the Blazegold, Celestigem and Eclipse Alloy swords",
         "Drops with no smoking recipe, or a tool that can't pay, stay as they are"
@@ -1076,6 +1110,7 @@
         "Each arrow takes 25 from a canister's potion; Potion Arrow adds 25, Lingering 50"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Needs a Potion Canister with potion in the bow, or the arrow carries none",
         "Works only while the bow is switched on",
         "Works on the Blazegold, Celestigem and Eclipse Alloy bows",
@@ -1091,6 +1126,7 @@
         "Step height goes from 0.6 to 1.6"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Only counts while the boots are worn",
         "Celestigem and Eclipse Alloy boots lose all bonuses when FE is under one block break",
         "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy boots"
@@ -1105,6 +1141,7 @@
         "Reaches a mob up to 32 blocks away, along your line of sight"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Press the key you bound to it while looking at a mob",
         "Works from a Blazegold, Celestigem or Eclipse Alloy helmet",
         "A stupefied mob can't target you while you wear the helmet, for 5 seconds",
@@ -1120,6 +1157,7 @@
         "Slider goes up to 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Works on Blazegold, Celestigem and Eclipse Alloy leggings",
         "Only works in water, while you hold forward and aren't falling"
       ]
@@ -1133,6 +1171,7 @@
         "Each crystal stack tries to affect you about once every 10 seconds"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Works from an Eclipse Alloy Chestplate you're wearing, not one in your inventory",
         "Blocked effects don't land, but each one still costs the chestplate durability or FE"
       ]
@@ -1146,6 +1185,7 @@
         "Up to 64 logs on Ferricore, 128 Blazegold, 192 Celestigem, 256 Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "It's a toggle; with it off, breaking a log breaks only that log",
         "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
         "Also works on Celestigem and Eclipse Alloy paxels"
@@ -1163,6 +1203,7 @@
         "Slider goes up to 1 on Ferricore, 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy"
       ],
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy leggings",
         "Adds no speed while sprinting or in water",
         "In the air, it gives a quarter of the speed"
@@ -1174,6 +1215,7 @@
       ],
       "purpose": "Keeps your air topped up while you're in water",
       "use": [
+        "Smithing table: gear in the middle, this on the right, template slot empty",
         "Works from a Celestigem or Eclipse Alloy helmet",
         "Refills your air to full once it drops below half",
         "Each refill costs the helmet durability, or FE if it's powered"

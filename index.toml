@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "ecba239e49f7fbdd80af8b2bfc2d15d194fb14b6ef1e216ef3e46501bac3785c"
+hash = "1d598c99744e64b436e73758611ed32d57dc87c13457370309e7e90bda761766"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "681fa0ee6ef03ac7484f9d8dce90cbbf8e4a1bd9c18590507d986bbde315b91d"
+hash = "af8562f270a963061fa492c1eebbef0743e9f201b90e7bf57e33f476aa445979"
 
 [[files]]
 file = "config/iris.properties"
@@ -150,7 +150,7 @@ hash = "e293a3b10c701dcfe5e90b9f5ac8fc28ff43c1fc63f45747faa0e1470f42cfdc"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/classicpipes.json"
-hash = "ffae5e573fbb837aba5e3b4ec5936e447d3ae8350a15ea37596181f519fb4e1d"
+hash = "da3f5eb31278855304b76ed0eac65f7b053bdd224c1ca969c20a5d692a909e83"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/explorerscompass.json"
@@ -170,7 +170,7 @@ hash = "8c90fd922a37c5f0a29dd591d990df11f885b687a47a8bf255857e4fdf9477d9"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/justdirethings.json"
-hash = "659b0dd215cc8d58ddbf033353dd65fc8635c6b7c8068f865c794252f0488f20"
+hash = "b16002eb0d305e401cf7ec460656e33529c53197ebc8e140f945c0b54ea03022"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/naturescompass.json"

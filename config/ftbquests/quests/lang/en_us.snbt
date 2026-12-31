@@ -199,7 +199,7 @@
 		""
 		"Tool abilities can be used in JDT machines, and are charged from them."
 		""
-		"On tools that don't hold FE, each block or item costs 2 durability."
+		"On tools that don't hold FE, each block or item costs 2 durability. Those tools break for good when they run out, upgrades included, so keep them repaired."
 		""
 		"Tools that hold FE pay FE instead, 50 FE a block for area mining."
 	]
