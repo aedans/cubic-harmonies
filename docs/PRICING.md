@@ -181,9 +181,9 @@ The amounts players see are in tooltips; these are where they're set.
 - PackagedAuto: 1 FE a package in the Packager and again in the Unpackager, about what moving four stacks through a
   plain pipe costs. The packaging itself is free, and pipes bill a package for every stack in it (cube-tweaks), so
   packing items to move them saves nothing. A volume package counts as a stack for each bucket in it, rounded up.
-- Railcraft's Item and Fluid Loaders and Unloaders: only through pipes. They move items between a cart and their own
-  buffer or tank, never the inventories beside them (cube-tweaks), so pipes fill and empty them at the prices
-  above. A cart travels free once loaded.
+- Railcraft's Item and Fluid Loaders: 1 FE a stack and 0.2 FE a bucket, for the whole trip (cube-tweaks). That's about five
+  plain pipes, so rail is cheaper beyond that and its real cost is the track and the trains. Unloading is free, so an
+  outpost without FE can take its next battery.
 - Goo soil (Just Dire Things' hoes, Blazegold up) harvests and replants crops for free, like a Soul Cage's mobs: 48
   plots make about 11 wheat a minute. A Harvest Goddess Band on a pedestal over it spends 0.32 EMC and 0.32 FE a tick
   (ProjectFE) and makes about ten times that, so roughly 6 FE a wheat. A Breaker and Placer would pay 60, as much as

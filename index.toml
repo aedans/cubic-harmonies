@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8e60376c65d6217997ad9c65d18864a18ea4c1a70d5b4fba51614e9989a4c7c6"
+hash = "4565cbced4445d58231835622a0a64aa90996815f443117882e67b75358f450c"
 
 [[files]]
 file = "config/iris.properties"
@@ -194,7 +194,7 @@ hash = "9dd26d1bb78564ed1020dc44de42c85af77abb5d95334ce0960dc46a93676c41"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/railcraft.json"
-hash = "2756d90c7b77ccf87db7b6d8f62eb88249dc1a921ed5d20b462f6fec5451ac77"
+hash = "551d2184a8d312193a30f78537caf730087e109258fcf256e1228d4bf9f7f804"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/schrodingers_safe.json"
@@ -2027,7 +2027,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "3d412029b08a10a314dca1281a15dd1c63f592b200ed4d1f1d9b765e155f0d38"
+hash = "30a6d4b5f7be250780ca50af8f748f62a25d66eeae49689a5b6a9a9209add504"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

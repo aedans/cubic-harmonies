@@ -605,7 +605,7 @@
 		""
 		"You can put sophisticated storage containers in a minecart."
 		""
-		"A loader goes over the track and an unloader under it. Pipes fill one and empty the other."
+		"A loader goes over the track and an unloader under it. Both use the chests and pipes beside them. Loaders need FE, and unloading is free."
 		""
 		"A track kit turns track you've already placed into that kind. A locking track at the loader or unloader holds the cart until nothing more can move, so a slow pipe can send it off half full."
 		""

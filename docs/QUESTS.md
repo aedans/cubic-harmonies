@@ -409,7 +409,7 @@ Items: Item Loader, Item Unloader, Locking Track Kit, (Optional) Booster Track K
 Pipes cost FE for every block an item moves.
 For moving lots of items long distances, it's significantly more efficient to use rails.
 You can put sophisticated storage containers in a minecart.
-A loader goes over the track and an unloader under it. Pipes fill one and empty the other.
+A loader goes over the track and an unloader under it. Both use the chests and pipes beside them. Loaders need FE, and unloading is free.
 A track kit turns track you've already placed into that kind. A locking track at the loader or unloader holds the cart until nothing more can move, so a slow pipe can send it off half full.
 Right-click the locking track with a crowbar until it's on boarding, and it pushes the cart off the way its arrow points. With one at each end, a cart goes back and forth by itself.
 Booster tracks keep the cart moving, as long as they have a redstone signal.

@@ -237,26 +237,24 @@
       ],
       "purpose": "Loads items from its own slots into a cart on the track beside it",
       "use": [
-        "Right-click to open its 9 slots; pipes can fill them too",
+        "Right-click to open its 9 slots; pipes and chests beside it fill them too",
         "Place it beside the track from the track's side; right-clicking with a crowbar turns its cart side",
         "Set item filters to pick what moves; with none set, any item loads"
       ],
       "changes": [
-        "Takes items only from its own slots, not from the chests beside it"
+        "Needs FE to load, from an Energy Pipe or a Battery Box beside it",
+        "Filter it to Empty Charge Labels to take empty batteries out of a Battery Box beside it"
       ]
     },
     {
       "items": [
         "railcraft:advanced_item_unloader"
       ],
-      "purpose": "Empties a cart on the side it faces into its own 9 slots, for a pipe to take",
+      "purpose": "Empties a cart on the side it faces into its own 9 slots and the chests beside it",
       "use": [
         "Only a cart on the side it faces is unloaded; placed, it turns to face you",
-        "A pipe takes items out of its slots, and its group pays for them",
+        "Stock mode keeps as many as its filter shows, counting the chests beside it",
         "Right-click with a crowbar to rotate it"
-      ],
-      "changes": [
-        "Chests beside it get no items; items wait in its slots until a pipe takes them"
       ]
     },
     {
@@ -525,28 +523,24 @@
       ],
       "use": [
         "Place it two blocks above the track, so the pipe can reach down into the cart",
-        "Right-click with a bucket to fill or empty its tank; a pipe can fill it too",
+        "Right-click with a bucket to fill or empty its tank; pipes and tanks beside it fill it too",
         "Cart filters limit it to the carts you pick; with none set, any tank cart"
       ],
       "changes": [
-        "Doesn't draw fluid from tanks beside it, so pipes and buckets are what fill it"
+        "Needs FE to load, from an Energy Pipe or a Battery Box beside it"
       ]
     },
     {
       "items": [
         "railcraft:fluid_unloader"
       ],
-      "purpose": "Drains a cart above it into its own tank, for a pipe to take",
+      "purpose": "Drains a cart above it into its own tank and the tanks beside it",
       "numbers": [
         "Up to 640 mB a second from a cart by default"
       ],
       "use": [
         "Only a cart on the track directly above it is drained, such as a Minecart with Tank",
-        "A pipe takes fluid out of its tank, and the pipe's group pays for it",
         "Complete, the default, holds the cart while the cart has fluid, even if its tank is full"
-      ],
-      "changes": [
-        "Tanks beside it get no fluid; its fluid waits in its tank until a pipe takes it"
       ]
     },
     {
@@ -1065,26 +1059,26 @@
       ],
       "purpose": "Loads items from its own slots into a cart on the track below it",
       "use": [
-        "Right-click to open its 9 slots; pipes can fill them too",
+        "Right-click to open its 9 slots; pipes and chests beside it fill them too",
         "Place it directly over the track, so the cart waits on the track below it",
         "Set item filters to pick what moves; with none set, any item loads"
       ],
       "changes": [
-        "Takes items only from its own slots, not from the chests beside it"
+        "Needs FE to load, from an Energy Pipe or a Battery Box beside it",
+        "Without FE it lets carts go instead of holding them",
+        "On All with a filter, it takes matching items from beside it before a cart comes"
       ]
     },
     {
       "items": [
         "railcraft:item_unloader"
       ],
-      "purpose": "Empties a cart above it into its own 9 slots, for a pipe to take",
+      "purpose": "Empties a cart above it into its own 9 slots and the chests beside it",
       "use": [
         "Only a cart on the track directly above it is unloaded",
-        "A pipe takes items out of its slots, and its group pays for them",
-        "Item filters pick the items to take out; with none set, everything comes out"
-      ],
-      "changes": [
-        "Chests beside it get no items; items wait in its slots until a pipe takes them"
+        "Item filters pick the items to take out; with none set, everything comes out",
+        "Stock mode keeps as many as its filter shows, counting the chests beside it",
+        "For batteries, use Stock with Full Charge Labels, or it takes all of them"
       ]
     },
     {

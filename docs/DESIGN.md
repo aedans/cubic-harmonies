@@ -290,8 +290,17 @@ hot, since a portal would put one beside any base.
 
 ### Rail
 
-Railcraft Reborn and Sophisticated Storage in Motion carts are the long-haul tier. Loaders and unloaders use only their
-own buffers, so pipes pay at both ends while carts travel free.
+Railcraft Reborn and Sophisticated Storage in Motion carts are the long-haul tier. Loaders pay
+FE for each stack and unloaders are free, so an outpost that ran out can still take the battery that brings it back. They use
+the chests beside them, as in plain Railcraft: when only pipes could fill them, Stock mode counted only the unloader's own slots.
+
+A power outpost is an unloader, a side loader and a Battery Box, with no pipes. The unloader stocks spares by the Full Charge
+Label, and the loader takes out empties as they run out (cube-tweaks). Swapping part-used batteries at each
+visit was tried, and a train without full ones left the outpost with none.
+
+A network is a one-way ring in the Nether with a line to each place, tested down to nether 7 (`HubNetworkTests` in cube-tweaks). One
+train can go round every place by tickets. With several, the line home needs a track each way through a wide portal, since trains
+that meet head-on stay stuck. Where tracks join, they take turns by themselves, without signals.
 
 Only carts take items through nether portals, so each nether is a stop on a railway and each side stays its own factory.
 Pipes used to cross for 25 FE a stack, but with portals close together, and the Nether's shortcut under the overworld, they beat rail at its
