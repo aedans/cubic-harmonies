@@ -1,0 +1,45 @@
+{
+  "basic_table": [
+    {
+      "id": "advanced_table",
+      "purpose": "A 5x5 crafting table for Extended Crafting recipes"
+    },
+    {
+      "id": "elite_table",
+      "purpose": "A 7x7 crafting table for Extended Crafting recipes"
+    },
+    {
+      "id": "ultimate_table",
+      "purpose": "A 9x9 crafting table for Extended Crafting recipes"
+    }
+  ],
+  "basic_auto_table": [
+    {
+      "id": "advanced_auto_table",
+      "swap": [
+        [
+          "3x3",
+          "5x5"
+        ]
+      ]
+    },
+    {
+      "id": "elite_auto_table",
+      "swap": [
+        [
+          "3x3",
+          "7x7"
+        ]
+      ]
+    },
+    {
+      "id": "ultimate_auto_table",
+      "swap": [
+        [
+          "3x3",
+          "9x9"
+        ]
+      ]
+    }
+  ]
+}

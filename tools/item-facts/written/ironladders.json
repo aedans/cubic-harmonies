@@ -1,7 +1,7 @@
 {
   "copper_ladder": {
     "purpose": {
-      "line": "Climbs slower than the iron ladder, and it weathers over time",
+      "line": "Climbs a little faster than a wooden ladder, and weathers over time",
       "proof": [
         {
           "file": "com/nine/ironladders/config/ILConfig.java",
@@ -13,21 +13,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Adds 0.8 blocks/sec while climbing up or down",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/config/ILConfig.java",
-            "quote": "private static final double COPPER_SPEED = 0.04;"
-          },
-          {
-            "file": "com/nine/ironladders/config/ILConfig.java",
-            "quote": "Value = blocks per tick added while climbing (up/down)"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click the side of a solid block to place it",
@@ -81,7 +67,7 @@
   },
   "iron_ladder": {
     "purpose": {
-      "line": "Climbs faster than the copper ladder, with a bigger speed boost",
+      "line": "Climbs faster than a wooden ladder",
       "proof": [
         {
           "file": "com/nine/ironladders/config/ILConfig.java",
@@ -93,21 +79,7 @@
         }
       ]
     },
-    "numbers": [
-      {
-        "line": "Adds 2 blocks/sec while climbing up or down",
-        "proof": [
-          {
-            "file": "com/nine/ironladders/config/ILConfig.java",
-            "quote": "public static final ConfigValue<Double> IRON_LADDER_SPEED_MULTIPLIER = speed(0.1, \"iron\");"
-          },
-          {
-            "file": "com/nine/ironladders/config/ILConfig.java",
-            "quote": "Value = blocks per tick added while climbing (up/down)"
-          }
-        ]
-      }
-    ],
+    "numbers": [],
     "use": [
       {
         "line": "Right-click the side of a solid block to place it",

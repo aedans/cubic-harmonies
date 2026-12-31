@@ -1,0 +1,13 @@
+{
+  "storage_boat": [
+    {
+      "id": "storage_raft",
+      "swap": [
+        [
+          "Boat",
+          "Raft"
+        ]
+      ]
+    }
+  ]
+}

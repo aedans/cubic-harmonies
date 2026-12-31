@@ -1,0 +1,549 @@
+{
+  "stack_upgrade_tier_1": [
+    {
+      "id": "stack_upgrade_tier_1_plus",
+      "purpose": "Multiplies how many items each storage slot holds by 3",
+      "numbers": []
+    },
+    {
+      "id": "stack_upgrade_tier_2",
+      "purpose": "Multiplies how many items each storage slot holds by 4",
+      "numbers": []
+    },
+    {
+      "id": "stack_upgrade_tier_3",
+      "purpose": "Multiplies how many items each storage slot holds by 8",
+      "numbers": []
+    },
+    {
+      "id": "stack_upgrade_tier_4",
+      "purpose": "Multiplies how many items each storage slot holds by 16",
+      "numbers": []
+    },
+    {
+      "id": "stack_upgrade_tier_5",
+      "purpose": "Multiplies how many items each storage slot holds by 32",
+      "numbers": []
+    }
+  ],
+  "stack_downgrade_tier_1": [
+    {
+      "id": "stack_downgrade_tier_2",
+      "swap": [
+        [
+          "holds by 8",
+          "holds by 16"
+        ]
+      ],
+      "numbers": [
+        "Each slot holds 1/16 the normal limit"
+      ]
+    },
+    {
+      "id": "stack_downgrade_tier_3",
+      "swap": [
+        [
+          "holds by 8",
+          "holds by 32"
+        ]
+      ],
+      "numbers": [
+        "Each slot holds 1/32 the normal limit"
+      ]
+    }
+  ],
+  "barrel": [
+    {
+      "id": "copper_barrel",
+      "purpose": "Storage block for items, with a Flat Top option",
+      "numbers": [],
+      "drop": [
+        "Recipes that take"
+      ]
+    },
+    {
+      "id": "iron_barrel",
+      "purpose": "Storage block for items, with a Flat Top option",
+      "numbers": [],
+      "drop": [
+        "Recipes that take"
+      ]
+    },
+    {
+      "id": "gold_barrel",
+      "purpose": "Storage block for items, with a Flat Top option",
+      "numbers": [],
+      "drop": [
+        "Recipes that take"
+      ]
+    },
+    {
+      "id": "diamond_barrel",
+      "purpose": "Storage block for items, with a Flat Top option",
+      "numbers": [],
+      "drop": [
+        "Recipes that take"
+      ]
+    },
+    {
+      "id": "netherite_barrel",
+      "purpose": "Storage block for items, with a Flat Top option",
+      "numbers": [],
+      "drop": [
+        "Recipes that take"
+      ]
+    }
+  ],
+  "chest": [
+    "copper_chest",
+    "iron_chest",
+    "gold_chest",
+    "diamond_chest",
+    "netherite_chest"
+  ],
+  "shulker_box": [
+    "copper_shulker_box",
+    "iron_shulker_box",
+    "gold_shulker_box",
+    "diamond_shulker_box",
+    "netherite_shulker_box"
+  ],
+  "tank": [
+    "copper_tank",
+    "iron_tank",
+    "gold_tank",
+    "diamond_tank",
+    "netherite_tank"
+  ],
+  "limited_barrel_1": [
+    {
+      "id": "limited_barrel_2",
+      "purpose": "Two-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_barrel_3",
+      "purpose": "Three-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_barrel_4",
+      "purpose": "Four-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    "limited_copper_barrel_1",
+    {
+      "id": "limited_copper_barrel_2",
+      "purpose": "Two-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_copper_barrel_3",
+      "purpose": "Three-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_copper_barrel_4",
+      "purpose": "Four-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    "limited_iron_barrel_1",
+    {
+      "id": "limited_iron_barrel_2",
+      "purpose": "Two-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_iron_barrel_3",
+      "purpose": "Three-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_iron_barrel_4",
+      "purpose": "Four-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    "limited_gold_barrel_1",
+    {
+      "id": "limited_gold_barrel_2",
+      "purpose": "Two-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_gold_barrel_3",
+      "purpose": "Three-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_gold_barrel_4",
+      "purpose": "Four-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    "limited_diamond_barrel_1",
+    {
+      "id": "limited_diamond_barrel_2",
+      "purpose": "Two-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_diamond_barrel_3",
+      "purpose": "Three-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_diamond_barrel_4",
+      "purpose": "Four-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    "limited_netherite_barrel_1",
+    {
+      "id": "limited_netherite_barrel_2",
+      "purpose": "Two-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_netherite_barrel_3",
+      "purpose": "Three-slot barrel that holds much bigger stacks, one item type a slot"
+    },
+    {
+      "id": "limited_netherite_barrel_4",
+      "purpose": "Four-slot barrel that holds much bigger stacks, one item type a slot"
+    }
+  ],
+  "basic_to_copper_tier_upgrade": [
+    {
+      "id": "basic_to_iron_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "vanilla or Basic"
+        ],
+        [
+          "to copper",
+          "to iron"
+        ],
+        [
+          "copper version",
+          "iron version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Tank to make it an Iron Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "basic_to_gold_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "vanilla or Basic"
+        ],
+        [
+          "to copper",
+          "to gold"
+        ],
+        [
+          "copper version",
+          "gold version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Tank to make it a Gold Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "basic_to_diamond_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "vanilla or Basic"
+        ],
+        [
+          "to copper",
+          "to diamond"
+        ],
+        [
+          "copper version",
+          "diamond version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Tank to make it a Diamond Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "basic_to_netherite_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "vanilla or Basic"
+        ],
+        [
+          "to copper",
+          "to netherite"
+        ],
+        [
+          "copper version",
+          "netherite version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Tank to make it a Netherite Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "copper_to_iron_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Copper"
+        ],
+        [
+          "to copper",
+          "to iron"
+        ],
+        [
+          "copper version",
+          "iron version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Copper Tank to make it an Iron Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "copper_to_gold_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Copper"
+        ],
+        [
+          "to copper",
+          "to gold"
+        ],
+        [
+          "copper version",
+          "gold version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Copper Tank to make it a Gold Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "copper_to_diamond_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Copper"
+        ],
+        [
+          "to copper",
+          "to diamond"
+        ],
+        [
+          "copper version",
+          "diamond version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Copper Tank to make it a Diamond Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "copper_to_netherite_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Copper"
+        ],
+        [
+          "to copper",
+          "to netherite"
+        ],
+        [
+          "copper version",
+          "netherite version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Copper Tank to make it a Netherite Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "iron_to_gold_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Iron"
+        ],
+        [
+          "to copper",
+          "to gold"
+        ],
+        [
+          "copper version",
+          "gold version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Iron Tank to make it a Gold Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "iron_to_diamond_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Iron"
+        ],
+        [
+          "to copper",
+          "to diamond"
+        ],
+        [
+          "copper version",
+          "diamond version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Iron Tank to make it a Diamond Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "iron_to_netherite_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Iron"
+        ],
+        [
+          "to copper",
+          "to netherite"
+        ],
+        [
+          "copper version",
+          "netherite version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Iron Tank to make it a Netherite Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "gold_to_diamond_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Gold"
+        ],
+        [
+          "to copper",
+          "to diamond"
+        ],
+        [
+          "copper version",
+          "diamond version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Gold Tank to make it a Diamond Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "gold_to_netherite_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Gold"
+        ],
+        [
+          "to copper",
+          "to netherite"
+        ],
+        [
+          "copper version",
+          "netherite version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Gold Tank to make it a Netherite Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    },
+    {
+      "id": "diamond_to_netherite_tier_upgrade",
+      "swap": [
+        [
+          "vanilla or Basic",
+          "Diamond"
+        ],
+        [
+          "to copper",
+          "to netherite"
+        ],
+        [
+          "copper version",
+          "netherite version"
+        ],
+        [
+          "a Tank to make it a Copper Tank",
+          "a Diamond Tank to make it a Netherite Tank"
+        ],
+        [
+          "a Iron",
+          "an Iron"
+        ]
+      ]
+    }
+  ]
+}

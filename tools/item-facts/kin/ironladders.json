@@ -1,0 +1,35 @@
+{
+  "copper_ladder": [
+    "exposed_copper_ladder",
+    "weathered_copper_ladder",
+    "oxidized_copper_ladder"
+  ],
+  "iron_ladder": [
+    "waxed_copper_ladder",
+    "waxed_exposed_copper_ladder",
+    "waxed_weathered_copper_ladder",
+    "waxed_oxidized_copper_ladder",
+    "golden_ladder",
+    "diamond_ladder",
+    "platinum_ladder",
+    "chromium_ladder",
+    "advanced_alloy_ladder",
+    "nickel_ladder",
+    "tungsten_ladder",
+    "tungsten_steel_ladder",
+    "titanium_ladder",
+    "zinc_ladder",
+    "invar_ladder",
+    "electrum_ladder",
+    "netherite_ladder",
+    "obsidian_ladder",
+    "crying_obsidian_ladder",
+    "bedrock_ladder",
+    "tin_ladder",
+    "bronze_ladder",
+    "silver_ladder",
+    "aluminium_ladder",
+    "lead_ladder",
+    "steel_ladder"
+  ]
+}

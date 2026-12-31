@@ -1,0 +1,114 @@
+{
+  "coal_t1": [
+    {
+      "id": "coal_t2",
+      "swap": [
+        [
+          "Burns twice as fast",
+          "Burns 4 times as fast"
+        ],
+        [
+          "in half the time",
+          "in 1/4 of the time"
+        ],
+        [
+          "Primal Coal in a Fuel Canister counts at 2x",
+          "Blaze Ember in a Fuel Canister counts at 4x"
+        ]
+      ],
+      "numbers": [
+        "240 FE a tick in a generator or Pocket Generator, against 60 for plain fuel"
+      ]
+    },
+    {
+      "id": "coal_t3",
+      "swap": [
+        [
+          "Burns twice as fast",
+          "Burns 8 times as fast"
+        ],
+        [
+          "in half the time",
+          "in 1/8 of the time"
+        ],
+        [
+          "Primal Coal in a Fuel Canister counts at 2x",
+          "Voidflame Coal in a Fuel Canister counts at 8x"
+        ]
+      ],
+      "numbers": [
+        "480 FE a tick in a generator or Pocket Generator, against 60 for plain fuel"
+      ]
+    },
+    {
+      "id": "coal_t4",
+      "swap": [
+        [
+          "Burns twice as fast",
+          "Burns 16 times as fast"
+        ],
+        [
+          "in half the time",
+          "in 1/16 of the time"
+        ],
+        [
+          "Primal Coal in a Fuel Canister counts at 2x",
+          "Eclipse Ember in a Fuel Canister counts at 16x"
+        ]
+      ],
+      "numbers": [
+        "960 FE a tick in a generator or Pocket Generator, against 60 for plain fuel"
+      ]
+    }
+  ],
+  "coalblock_t1": [
+    {
+      "id": "coalblock_t2",
+      "swap": [
+        [
+          "twice as fast",
+          "4 times as fast"
+        ],
+        [
+          "burn speed 2,",
+          "burn speed 4,"
+        ]
+      ],
+      "numbers": [
+        "Makes 240 FE/t in a generator; Minecraft's coal makes 60 FE/t"
+      ]
+    },
+    {
+      "id": "coalblock_t3",
+      "swap": [
+        [
+          "twice as fast",
+          "8 times as fast"
+        ],
+        [
+          "burn speed 2,",
+          "burn speed 8,"
+        ]
+      ],
+      "numbers": [
+        "Makes 480 FE/t in a generator; Minecraft's coal makes 60 FE/t"
+      ]
+    },
+    {
+      "id": "coalblock_t4",
+      "swap": [
+        [
+          "twice as fast",
+          "16 times as fast"
+        ],
+        [
+          "burn speed 2,",
+          "burn speed 16,"
+        ]
+      ],
+      "numbers": [
+        "Makes 960 FE/t in a generator; Minecraft's coal makes 60 FE/t"
+      ]
+    }
+  ]
+}

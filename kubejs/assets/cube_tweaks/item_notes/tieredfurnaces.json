@@ -13,6 +13,50 @@
     },
     {
       "items": [
+        "tieredfurnaces:iron_kiln"
+      ],
+      "purpose": "Fires items 2.5 times as fast as a Kiln, using fuel or a Peltier Element",
+      "use": [
+        "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
+        "Put a Peltier Element in the bottom slot to take FE from outside instead of fuel",
+        "If it runs short of FE while firing, the item's progress resets to zero"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:gold_kiln"
+      ],
+      "purpose": "Fires items 4 times as fast as a Kiln, using fuel or a Peltier Element",
+      "use": [
+        "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
+        "Put a Peltier Element in the bottom slot to take FE from outside instead of fuel",
+        "If it runs short of FE while firing, the item's progress resets to zero"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:diamond_kiln"
+      ],
+      "purpose": "Fires items 10 times as fast as a Kiln, using fuel or a Peltier Element",
+      "use": [
+        "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
+        "Put a Peltier Element in the bottom slot to take FE from outside instead of fuel",
+        "If it runs short of FE while firing, the item's progress resets to zero"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:netherite_kiln"
+      ],
+      "purpose": "Fires items 25 times as fast as a Kiln, using fuel or a Peltier Element",
+      "use": [
+        "Right-click it, then put an item to fire in the top slot and fuel in the bottom slot",
+        "Put a Peltier Element in the bottom slot to take FE from outside instead of fuel",
+        "If it runs short of FE while firing, the item's progress resets to zero"
+      ]
+    },
+    {
+      "items": [
         "tieredfurnaces:kiln"
       ],
       "purpose": "Fires items using fuel or a Peltier Element",

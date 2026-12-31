@@ -2974,7 +2974,7 @@
     },
     "numbers": [
       {
-        "line": "Holds up to 50000 EMC",
+        "line": "Holds up to 50,000 EMC",
         "proof": [
           {
             "file": "moze_intel/projecte/gameObjs/items/KleinStar.java",
@@ -3515,7 +3515,7 @@
     },
     "numbers": [
       {
-        "line": "Passes up to 1280 EMC a second, from a store of 100000",
+        "line": "Passes up to 1,280 EMC a second, from a store of 100,000",
         "proof": [
           {
             "file": "moze_intel/projecte/gameObjs/EnumRelayTier.java",
@@ -4668,7 +4668,7 @@
   },
   "white_alchemical_bag": {
     "purpose": {
-      "line": "Holds items, shared by every white bag you own",
+      "line": "Holds items, shared by every bag of this color you own",
       "proof": [
         {
           "file": "moze_intel/projecte/gameObjs/items/AlchemicalBag.java",
@@ -4693,7 +4693,7 @@
     ],
     "use": [
       {
-        "line": "Items with a bag effect only work while a white bag is in your inventory",
+        "line": "Items with a bag effect only work while the bag is in your inventory",
         "proof": [
           {
             "file": "moze_intel/projecte/events/TickEvents.java",

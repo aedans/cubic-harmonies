@@ -123,6 +123,48 @@
     },
     {
       "items": [
+        "justdirethings:coal_t2"
+      ],
+      "purpose": "Burns 4 times as fast as plain fuel in a generator or Pocket Generator",
+      "numbers": [
+        "240 FE a tick in a generator or Pocket Generator, against 60 for plain fuel"
+      ],
+      "use": [
+        "Put in a generator's fuel slot. Same total FE per piece as plain fuel, in 1/4 of the time",
+        "Right-click a Pocket Generator held in your main hand, without crouching, to fuel it",
+        "Blaze Ember in a Fuel Canister counts at 4x, averaged by amount with other fuel"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:coal_t3"
+      ],
+      "purpose": "Burns 8 times as fast as plain fuel in a generator or Pocket Generator",
+      "numbers": [
+        "480 FE a tick in a generator or Pocket Generator, against 60 for plain fuel"
+      ],
+      "use": [
+        "Put in a generator's fuel slot. Same total FE per piece as plain fuel, in 1/8 of the time",
+        "Right-click a Pocket Generator held in your main hand, without crouching, to fuel it",
+        "Voidflame Coal in a Fuel Canister counts at 8x, averaged by amount with other fuel"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:coal_t4"
+      ],
+      "purpose": "Burns 16 times as fast as plain fuel in a generator or Pocket Generator",
+      "numbers": [
+        "960 FE a tick in a generator or Pocket Generator, against 60 for plain fuel"
+      ],
+      "use": [
+        "Put in a generator's fuel slot. Same total FE per piece as plain fuel, in 1/16 of the time",
+        "Right-click a Pocket Generator held in your main hand, without crouching, to fuel it",
+        "Eclipse Ember in a Fuel Canister counts at 16x, averaged by amount with other fuel"
+      ]
+    },
+    {
+      "items": [
         "justdirethings:coalblock_t1"
       ],
       "purpose": "Gives FE twice as fast as Minecraft's coal in a generator",
@@ -134,6 +176,51 @@
         "Right-click a Fuel Canister, then put it in the slot to add fuel",
         "Right-click a Pocket Generator held in your main hand to open its fuel slot",
         "In a Fuel Canister it counts as burn speed 2, averaged with the fuel already there"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:coalblock_t2"
+      ],
+      "purpose": "Gives FE 4 times as fast as Minecraft's coal in a generator",
+      "numbers": [
+        "Makes 240 FE/t in a generator; Minecraft's coal makes 60 FE/t"
+      ],
+      "use": [
+        "Put it in a generator's fuel slot. Blocks in the stack burn one at a time",
+        "Right-click a Fuel Canister, then put it in the slot to add fuel",
+        "Right-click a Pocket Generator held in your main hand to open its fuel slot",
+        "In a Fuel Canister it counts as burn speed 4, averaged with the fuel already there"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:coalblock_t3"
+      ],
+      "purpose": "Gives FE 8 times as fast as Minecraft's coal in a generator",
+      "numbers": [
+        "Makes 480 FE/t in a generator; Minecraft's coal makes 60 FE/t"
+      ],
+      "use": [
+        "Put it in a generator's fuel slot. Blocks in the stack burn one at a time",
+        "Right-click a Fuel Canister, then put it in the slot to add fuel",
+        "Right-click a Pocket Generator held in your main hand to open its fuel slot",
+        "In a Fuel Canister it counts as burn speed 8, averaged with the fuel already there"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:coalblock_t4"
+      ],
+      "purpose": "Gives FE 16 times as fast as Minecraft's coal in a generator",
+      "numbers": [
+        "Makes 960 FE/t in a generator; Minecraft's coal makes 60 FE/t"
+      ],
+      "use": [
+        "Put it in a generator's fuel slot. Blocks in the stack burn one at a time",
+        "Right-click a Fuel Canister, then put it in the slot to add fuel",
+        "Right-click a Pocket Generator held in your main hand to open its fuel slot",
+        "In a Fuel Canister it counts as burn speed 16, averaged with the fuel already there"
       ]
     },
     {

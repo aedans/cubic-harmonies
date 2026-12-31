@@ -13,6 +13,17 @@
     },
     {
       "items": [
+        "sophisticatedstorageinmotion:storage_raft"
+      ],
+      "purpose": "Raft that carries a storage block's inventory",
+      "use": [
+        "Hold it and right-click water or land to set it down in clear space",
+        "Sneak-right-click, or right-click with the seat taken, opens the storage",
+        "Tanks taller than one block can't be placed"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedstorageinmotion:storage_minecart"
       ],
       "purpose": "Minecart that carries a storage block's inventory",

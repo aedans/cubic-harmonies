@@ -7,6 +7,8 @@ import { tooltipFrom } from './tooltip.ts'
 import type { Line, Tooltip } from './tooltip.ts'
 
 type Written = Map<string, Tooltip>
+// An item that shares another's note, and what's different in its own. Its ID can name another mod's item.
+type Kin = { id: string; purpose?: string; numbers?: string[]; use?: string[]; swap: string[][]; drop: string[] }
 type Note = { items: string[]; purpose: string; numbers?: string[]; use?: string[]; changes?: string[] }
 
 const HERE = import.meta.dirname
@@ -28,18 +30,43 @@ const readWritten = (path: string): Written => new Map([...fields(parse(path))].
 
 const linesOf = (lines: Line[]): string[] | undefined => lines.length ? lines.map(({ line }) => line) : undefined
 
-const kinOf = (mod: string): Map<string, string[]> => {
-  const path = join(KIN, `${mod}.json`)
-  return new Map([...fields(existsSync(path) ? parse(path) : undefined)].map(([id, others]) => [id, texts(others) ?? []]))
+const kinFrom = (value: unknown): Kin | undefined => {
+  if (typeof value === 'string') return { id: value, swap: [], drop: [] }
+  const found = fields(value), id = found.get('id'), purpose = found.get('purpose')
+  return typeof id === 'string' ? {
+    id, ...typeof purpose === 'string' ? { purpose } : {}, numbers: texts(found.get('numbers')), use: texts(found.get('use')),
+    swap: all(found.get('swap'), texts) ?? [], drop: texts(found.get('drop')) ?? [],
+  } : undefined
 }
 
-const noteOf = (mod: string, kin: Map<string, string[]>, [id, { purpose, numbers, use, changes }]: [string, Tooltip]): Note =>
-  ({ items: [id, ...kin.get(id) ?? []].map(item => `${mod}:${item}`), purpose: purpose.line, numbers: linesOf(numbers), use: linesOf(use), changes: linesOf(changes) })
+const kinOf = (mod: string): Map<string, Kin[]> => {
+  const path = join(KIN, `${mod}.json`)
+  return new Map([...fields(existsSync(path) ? parse(path) : undefined)].map(([id, others]) => [id, all(others, kinFrom) ?? []]))
+}
+
+const noteOf = (mod: string, [id, { purpose, numbers, use, changes }]: [string, Tooltip]): Note =>
+  ({ items: [`${mod}:${id}`], purpose: purpose.line, numbers: linesOf(numbers), use: linesOf(use), changes: linesOf(changes) })
+
+const kinNote = (mod: string, note: Note, { id, purpose, numbers, use, swap, drop }: Kin): Note => {
+  const say = (line: string) => swap.reduce((text, [from = '', to = '']) => text.replaceAll(from, to), line)
+  const kept = (lines: string[] | undefined) => {
+    const left = lines?.filter(line => !drop.some(start => line.startsWith(start))).map(say)
+    return left?.length ? left : undefined
+  }
+  return {
+    items: [id.includes(':') ? id : `${mod}:${id}`], purpose: purpose ?? say(note.purpose),
+    numbers: numbers ? kept(numbers) : kept(note.numbers), use: use ?? kept(note.use), changes: use ? undefined : kept(note.changes),
+  }
+}
 
 // Items that say the same share a note.
 export const notesOf = (mod: string, written: Written): Note[] => {
   const kin = kinOf(mod)
-  const alike = Map.groupBy([...written].map(entry => noteOf(mod, kin, entry)), ({ items, ...rest }) => JSON.stringify(rest))
+  const notes = [...written].flatMap(entry => {
+    const note = noteOf(mod, entry)
+    return [note, ...(kin.get(entry[0]) ?? []).map(other => kinNote(mod, note, other))]
+  })
+  const alike = Map.groupBy(notes, ({ items, ...rest }) => JSON.stringify(rest))
   return [...alike.values()].flatMap(([first, ...others]) => first ? [{ ...first, items: [first, ...others].flatMap(({ items }) => items) }] : [])
 }
 

@@ -41,5 +41,11 @@
   "item.sophisticatedbackpacks.advanced_alchemy_upgrade.tooltip": "",
   "item.sophisticatedbackpacks.mob_catcher_upgrade.tooltip": "",
   "item.sophisticatedbackpacks.advanced_mob_catcher_upgrade.tooltip": "",
-  "item.sophisticatedbackpacks.sleeping_upgrade.tooltip": ""
+  "item.sophisticatedbackpacks.sleeping_upgrade.tooltip": "",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1.tooltip": "",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2.tooltip": "",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3.tooltip": "",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4.tooltip": "",
+  "item.sophisticatedbackpacks.stack_downgrade_tier_2.tooltip": "",
+  "item.sophisticatedbackpacks.stack_downgrade_tier_3.tooltip": ""
 }

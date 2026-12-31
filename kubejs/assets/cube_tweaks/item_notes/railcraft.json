@@ -28,6 +28,196 @@
     },
     {
       "items": [
+        "railcraft:booster_track_kit"
+      ],
+      "purpose": "Turns a track into a booster track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's booster version",
+        "That track: speeds carts up while it has redstone power, and slows them without"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:buffer_stop_track_kit"
+      ],
+      "purpose": "Turns a track into a buffer stop track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's buffer stop version",
+        "That track: ends a line of track with a raised bumper block"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:control_track_kit"
+      ],
+      "purpose": "Turns a track into a control track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's control version",
+        "That track: pushes carts one way along the track, and the other way when it has redstone power"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:coupler_track_kit"
+      ],
+      "purpose": "Turns a track into a coupler track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's coupler version",
+        "That track: links or unlinks passing carts, or switches auto-linking, while redstone powers it"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:delayed_locking_track_kit"
+      ],
+      "purpose": "Turns a track into a delayed locking track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's delayed locking version",
+        "That track: holds a passing train for a set delay, while redstone powers it"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:detector_track_kit"
+      ],
+      "purpose": "Turns a track into a detector track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's detector version",
+        "That track: sends redstone while a minecart is on it, or only while one moves in a set direction"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:disembarking_track_kit"
+      ],
+      "purpose": "Turns a track into a disembarking track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's disembarking version",
+        "That track: gets riders off a passing cart one block to the side, while powered by redstone"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:dumping_track_kit"
+      ],
+      "purpose": "Turns a track into a dumping track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's dumping version",
+        "That track: dumps a passing cart's items, or takes its riders off, while it has no redstone signal"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:embarking_track_kit"
+      ],
+      "purpose": "Turns a track into an embarking track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's embarking version",
+        "That track: pulls a mob or player into a passing empty cart while powered by redstone"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:gated_track_kit"
+      ],
+      "purpose": "Turns a track into a gated track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's gated version",
+        "That track: track gate that blocks walkers when closed, and can send carts one way when open"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:launcher_track_kit"
+      ],
+      "purpose": "Turns a track into a launcher track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's launcher version",
+        "That track: powered track that launches a passing cart upward, and onward if it's already rolling"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:locking_track_kit"
+      ],
+      "purpose": "Turns a track into a locking track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's locking version",
+        "That track: holds carts on the track until redstone powers it"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:locomotive_track_kit"
+      ],
+      "purpose": "Turns a track into a locomotive track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's locomotive version",
+        "That track: sets every locomotive in a passing train to one mode while redstone powers it"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:messenger_track_kit"
+      ],
+      "purpose": "Turns a track into a messenger track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's messenger version",
+        "That track: shows its title, subtitle and actionbar text to players in a passing cart while powered"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:one_way_track_kit"
+      ],
+      "purpose": "Turns a track into an one way track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's one way version",
+        "That track: turns back carts going the wrong way while it has a redstone signal"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:routing_track_kit"
+      ],
+      "purpose": "Turns a track into a routing track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's routing version",
+        "That track: gives passing locomotives the destination on the Golden Ticket in its slot"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:throttle_track_kit"
+      ],
+      "purpose": "Turns a track into a throttle track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's throttle version",
+        "That track: sets the speed and reverse of every locomotive in a passing train"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:transition_track_kit"
+      ],
+      "purpose": "Turns a track into a transition track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's transition version",
+        "That track: speeds carts up one way and slows them the other way while powered"
+      ]
+    },
+    {
+      "items": [
+        "railcraft:whistle_track_kit"
+      ],
+      "purpose": "Turns a track into a whistle track",
+      "use": [
+        "Hold it and right-click a track to turn it into that track's whistle version",
+        "That track: makes a passing locomotive whistle, but only while it has redstone power"
+      ]
+    },
+    {
+      "items": [
         "railcraft:advanced_detector"
       ],
       "purpose": "Sends a redstone signal while a cart matching one of its filters is on it",

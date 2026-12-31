@@ -1,0 +1,325 @@
+{
+  "notes": [
+    {
+      "items": [
+        "soulshards:vile_sword"
+      ],
+      "purpose": "An iron sword that collects 1 extra soul from each kill for your Soul Shard",
+      "use": [
+        "Its extra soul adds to those from Soul Stealer"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:copper_furnace"
+      ],
+      "purpose": "Smelts 2 times as fast as a Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:copper_blast_furnace"
+      ],
+      "purpose": "Smelts ores and metal 2 times as fast as a Blast Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:copper_smoker"
+      ],
+      "purpose": "Cooks food 2 times as fast as a Smoker",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:iron_furnace"
+      ],
+      "purpose": "Smelts 2.5 times as fast as a Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:iron_blast_furnace"
+      ],
+      "purpose": "Smelts ores and metal 2.5 times as fast as a Blast Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:iron_smoker"
+      ],
+      "purpose": "Cooks food 2.5 times as fast as a Smoker",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:gold_furnace"
+      ],
+      "purpose": "Smelts 4 times as fast as a Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:gold_blast_furnace"
+      ],
+      "purpose": "Smelts ores and metal 4 times as fast as a Blast Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:gold_smoker"
+      ],
+      "purpose": "Cooks food 4 times as fast as a Smoker",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:diamond_furnace"
+      ],
+      "purpose": "Smelts 10 times as fast as a Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:diamond_blast_furnace"
+      ],
+      "purpose": "Smelts ores and metal 10 times as fast as a Blast Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:diamond_smoker"
+      ],
+      "purpose": "Cooks food 10 times as fast as a Smoker",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:netherite_furnace"
+      ],
+      "purpose": "Smelts 25 times as fast as a Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:netherite_blast_furnace"
+      ],
+      "purpose": "Smelts ores and metal 25 times as fast as a Blast Furnace",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:netherite_smoker"
+      ],
+      "purpose": "Cooks food 25 times as fast as a Smoker",
+      "use": [
+        "Use fuel, or put a Peltier Element in the fuel slot to run on FE"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:base_to_copper_upgrade"
+      ],
+      "purpose": "Turns a plain Furnace, Blast Furnace, Smoker or Kiln into a Copper one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:base_to_diamond_upgrade"
+      ],
+      "purpose": "Turns a plain Furnace, Blast Furnace, Smoker or Kiln into a Diamond one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:base_to_gold_upgrade"
+      ],
+      "purpose": "Turns a plain Furnace, Blast Furnace, Smoker or Kiln into a Gold one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:base_to_iron_upgrade"
+      ],
+      "purpose": "Turns a plain Furnace, Blast Furnace, Smoker or Kiln into an Iron one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:base_to_netherite_upgrade"
+      ],
+      "purpose": "Turns a plain Furnace, Blast Furnace, Smoker or Kiln into a Netherite one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:copper_to_diamond_upgrade"
+      ],
+      "purpose": "Turns a Copper Furnace, Blast Furnace, Smoker or Kiln into a Diamond one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:copper_to_gold_upgrade"
+      ],
+      "purpose": "Turns a Copper Furnace, Blast Furnace, Smoker or Kiln into a Gold one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:copper_to_iron_upgrade"
+      ],
+      "purpose": "Turns a Copper Furnace, Blast Furnace, Smoker or Kiln into an Iron one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:copper_to_netherite_upgrade"
+      ],
+      "purpose": "Turns a Copper Furnace, Blast Furnace, Smoker or Kiln into a Netherite one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:diamond_to_netherite_upgrade"
+      ],
+      "purpose": "Turns a Diamond Furnace, Blast Furnace, Smoker or Kiln into a Netherite one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:gold_to_diamond_upgrade"
+      ],
+      "purpose": "Turns a Gold Furnace, Blast Furnace, Smoker or Kiln into a Diamond one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:gold_to_netherite_upgrade"
+      ],
+      "purpose": "Turns a Gold Furnace, Blast Furnace, Smoker or Kiln into a Netherite one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:iron_to_diamond_upgrade"
+      ],
+      "purpose": "Turns an Iron Furnace, Blast Furnace, Smoker or Kiln into a Diamond one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:iron_to_gold_upgrade"
+      ],
+      "purpose": "Turns an Iron Furnace, Blast Furnace, Smoker or Kiln into a Gold one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "tieredfurnaces:iron_to_netherite_upgrade"
+      ],
+      "purpose": "Turns an Iron Furnace, Blast Furnace, Smoker or Kiln into a Netherite one",
+      "use": [
+        "Right-click one that's already placed. This uses up the upgrade"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:acacia_pipe",
+        "classicpipes:bamboo_pipe",
+        "classicpipes:birch_pipe",
+        "classicpipes:cherry_pipe",
+        "classicpipes:crimson_pipe",
+        "classicpipes:dark_oak_pipe",
+        "classicpipes:jungle_pipe",
+        "classicpipes:mangrove_pipe",
+        "classicpipes:oak_pipe",
+        "classicpipes:spruce_pipe",
+        "classicpipes:warped_pipe",
+        "cube_tweaks:pale_oak_pipe",
+        "cube_tweaks:poplar_pipe"
+      ],
+      "purpose": "Carries items between containers and other pipes",
+      "use": [
+        "Doesn't join pipes of other woods, so different woods can run side by side"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:acacia_fluid_pipe",
+        "classicpipes:bamboo_fluid_pipe",
+        "classicpipes:birch_fluid_pipe",
+        "classicpipes:cherry_fluid_pipe",
+        "classicpipes:crimson_fluid_pipe",
+        "classicpipes:dark_oak_fluid_pipe",
+        "classicpipes:jungle_fluid_pipe",
+        "classicpipes:mangrove_fluid_pipe",
+        "classicpipes:oak_fluid_pipe",
+        "classicpipes:spruce_fluid_pipe",
+        "classicpipes:warped_fluid_pipe",
+        "cube_tweaks:pale_oak_fluid_pipe",
+        "cube_tweaks:poplar_fluid_pipe"
+      ],
+      "purpose": "Carries fluids between tanks and other fluid pipes",
+      "use": [
+        "Doesn't join fluid pipes of other woods, so different woods can run side by side"
+      ]
+    }
+  ]
+}

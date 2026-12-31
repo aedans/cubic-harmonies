@@ -17,6 +17,21 @@
     },
     {
       "items": [
+        "sophisticatedstorage:advanced_alchemy_upgrade"
+      ],
+      "purpose": "Uses potions, food, or milk from the storage, and lets you set how closely they match",
+      "numbers": [
+        "Works on mobs and players within 3 blocks"
+      ],
+      "use": [
+        "Put it in an item storage's upgrade slot, then open its settings tab",
+        "Put a potion, food or milk in each filter slot, no two the same",
+        "Keep the matching items in the storage; it takes them from there",
+        "By default a potion or food must match its filter exactly, duration and level included"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedbackpacks:advanced_compacting_upgrade"
       ],
       "purpose": "Packs 4 or 9 matching items into one compressed variant inside the backpack",
@@ -24,6 +39,20 @@
         "Put it in a backpack's upgrade slot to pack items in that backpack",
         "Set filter slots to choose which items get packed; others are left alone",
         "Packs items as they're inserted into the backpack"
+      ],
+      "changes": [
+        "Filter slots also take Classic Pipes labels, when Classic Pipes is installed"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:advanced_compacting_upgrade"
+      ],
+      "purpose": "Packs 4 or 9 matching items into one compressed variant inside the storage block",
+      "use": [
+        "Put it in a storage block's upgrade slot to pack items in that storage block",
+        "Set filter slots to choose which items get packed; others are left alone",
+        "Packs items as they're inserted into the storage block"
       ],
       "changes": [
         "Filter slots also take Classic Pipes labels, when Classic Pipes is installed"
@@ -58,11 +87,37 @@
     },
     {
       "items": [
+        "sophisticatedstorage:advanced_feeding_upgrade"
+      ],
+      "purpose": "Eats food from the storage block when you're hungry or hurt",
+      "numbers": [
+        "Feeds players within 3 blocks"
+      ],
+      "use": [
+        "Put it in a storage block's upgrade slot",
+        "With the filter empty and not an allow list, it eats any food in the storage block",
+        "Foods in the filter are never eaten, unless the filter is an allow list",
+        "In an allow list, it eats only the foods in the filter, and an empty one eats nothing"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedbackpacks:advanced_filter_upgrade"
       ],
       "purpose": "Filters items piped in and/or out of the backpack, on an Adv. Filter tab",
       "use": [
         "Put it in a backpack's upgrade slot, then fill its filter slots on the Adv. Filter tab",
+        "Its Direction button sets Input, Output or Both; Both is the default",
+        "Allow list passes only listed items; Block list stops them and passes the rest"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:advanced_filter_upgrade"
+      ],
+      "purpose": "Filters items piped in and/or out of the storage block, on an Adv. Filter tab",
+      "use": [
+        "Put it in a storage block's upgrade slot, then fill its filter slots on the Adv. Filter tab",
         "Its Direction button sets Input, Output or Both; Both is the default",
         "Allow list passes only listed items; Block list stops them and passes the rest"
       ]
@@ -78,6 +133,20 @@
       "use": [
         "Its settings tab has Play and Stop buttons",
         "Install it in an upgrade slot of a backpack",
+        "Repeat all loops the discs, one replays the current one, no repeat stops at the end"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:advanced_jukebox_upgrade"
+      ],
+      "purpose": "Plays music discs from more disc slots than the Jukebox Upgrade",
+      "numbers": [
+        "Holds 12 discs"
+      ],
+      "use": [
+        "Its settings tab has Play and Stop buttons",
+        "Install it in an upgrade slot of a storage block",
         "Repeat all loops the discs, one replays the current one, no repeat stops at the end"
       ]
     },
@@ -150,7 +219,8 @@
     },
     {
       "items": [
-        "sophisticatedbackpacks:advanced_void_upgrade"
+        "sophisticatedbackpacks:advanced_void_upgrade",
+        "sophisticatedstorage:advanced_void_upgrade"
       ],
       "purpose": "Like the Void Upgrade, deletes what its filter selects, with more filter options",
       "use": [
@@ -176,7 +246,27 @@
     },
     {
       "items": [
-        "sophisticatedbackpacks:backpack"
+        "sophisticatedstorage:alchemy_upgrade"
+      ],
+      "purpose": "Uses potions, food with effects, or milk from the storage on nearby mobs and players",
+      "numbers": [
+        "Works on mobs and players within 3 blocks"
+      ],
+      "use": [
+        "Put it in an item storage's upgrade slot, then open its settings tab",
+        "Put a potion, food or milk in each filter slot, no two the same",
+        "Keep the matching items in the storage; it takes them from there",
+        "Filters wait for a condition; Healing and Regeneration default to below 75% health"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:backpack",
+        "sophisticatedbackpacks:copper_backpack",
+        "sophisticatedbackpacks:iron_backpack",
+        "sophisticatedbackpacks:gold_backpack",
+        "sophisticatedbackpacks:diamond_backpack",
+        "sophisticatedbackpacks:netherite_backpack"
       ],
       "purpose": "Carries its own inventory of items and upgrades, and can be placed as a block",
       "use": [
@@ -199,11 +289,35 @@
     },
     {
       "items": [
+        "sophisticatedstorage:blasting_upgrade"
+      ],
+      "purpose": "Blasts ores and metal items in the storage block, using its own fuel slot",
+      "use": [
+        "Put it in a storage block's upgrade slot, then open its upgrade tab",
+        "Put ore or metal in the input slot, which takes only items with a blasting recipe",
+        "Put coal or other fuel in the fuel slot. Blasted items come out of the output slot",
+        "Shares a per-block limit with the Smelting and Smoking Upgrades"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedbackpacks:compacting_upgrade"
       ],
       "purpose": "Packs 4 matching items into one compressed variant inside the backpack",
       "use": [
         "Put it in a backpack's upgrade slot to pack items in that backpack",
+        "Set filter slots to choose which items get packed; others are left alone",
+        "If there's no room for the compressed item, it waits until space opens up",
+        "Only works for items that have a 2x2 compressed recipe"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:compacting_upgrade"
+      ],
+      "purpose": "Packs 4 matching items into one compressed variant inside the storage block",
+      "use": [
+        "Put it in a storage block's upgrade slot to pack items in that storage block",
         "Set filter slots to choose which items get packed; others are left alone",
         "If there's no room for the compressed item, it waits until space opens up",
         "Only works for items that have a 2x2 compressed recipe"
@@ -218,6 +332,17 @@
         "Put it in a backpack's upgrade slot, then open its upgrade tab",
         "Crafted items go into the backpack first, when shift-click into storage is on (default)",
         "Refill, off by default, restocks used-up ingredients from the backpack or inventory"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:crafting_upgrade"
+      ],
+      "purpose": "Gives a crafting table in the storage block's upgrade tab",
+      "use": [
+        "Put it in a storage block's upgrade slot, then open its upgrade tab",
+        "Crafted items go into the storage block first, when shift-click into storage is on (default)",
+        "Refill, off by default, restocks used-up ingredients from the storage block or inventory"
       ]
     },
     {
@@ -261,6 +386,21 @@
     },
     {
       "items": [
+        "sophisticatedstorage:feeding_upgrade"
+      ],
+      "purpose": "Eats food from the storage block when you're hungry or hurt",
+      "numbers": [
+        "Feeds players within 3 blocks"
+      ],
+      "use": [
+        "Put it in a storage block's upgrade slot",
+        "Foods in the filter are never eaten, unless the filter is an allow list",
+        "In an allow list, it eats only the foods in the filter, and an empty one eats nothing",
+        "When hurt, it eats matching food even when not hungry, until full; on by default"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedbackpacks:filter_upgrade"
       ],
       "purpose": "Decides which items pipes can put in or take out of the backpack",
@@ -269,6 +409,18 @@
         "Input filters items going in, Output filters items coming out",
         "Allow list passes only listed items; Block list stops them and passes the rest",
         "Storage mode passes only items the backpack already holds or remembers"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:filter_upgrade"
+      ],
+      "purpose": "Decides which items pipes can put in or take out of the storage block",
+      "use": [
+        "Put it in a storage block's upgrade slot, then fill its filter slots",
+        "Input filters items going in, Output filters items coming out",
+        "Allow list passes only listed items; Block list stops them and passes the rest",
+        "Storage mode passes only items the storage block already holds or remembers"
       ]
     },
     {
@@ -293,6 +445,20 @@
       ],
       "use": [
         "Install it in an upgrade slot of a backpack",
+        "Its settings tab has Play and Stop buttons",
+        "Put a music disc in its slot. Other items are refused"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:jukebox_upgrade"
+      ],
+      "purpose": "Plays a music disc from its own slot",
+      "numbers": [
+        "Holds 1 disc"
+      ],
+      "use": [
+        "Install it in an upgrade slot of a storage block",
         "Its settings tab has Play and Stop buttons",
         "Put a music disc in its slot. Other items are refused"
       ]
@@ -393,6 +559,20 @@
     },
     {
       "items": [
+        "sophisticatedstorage:smelting_upgrade"
+      ],
+      "purpose": "Smelts what a furnace smelts, from its own upgrade tab",
+      "numbers": [
+        "Smelts at 1x vanilla furnace speed by default, set from 0.25x to 4x"
+      ],
+      "use": [
+        "Put it in an upgrade slot, then open its tab",
+        "Put items in the input slot and fuel in the fuel slot; results go to the output slot",
+        "It smelts only what's in its own tab, not the storage block's slots"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedbackpacks:smithing_upgrade"
       ],
       "purpose": "Gives three slots that take any item, for smithing inside the backpack",
@@ -417,9 +597,43 @@
     },
     {
       "items": [
+        "sophisticatedstorage:smoking_upgrade"
+      ],
+      "purpose": "Smokes food in the storage block, using its own fuel slot",
+      "use": [
+        "Put food in the input slot, which takes only items with a smoking recipe",
+        "Put it in a storage block's upgrade slot, then open its upgrade tab",
+        "Put coal or other fuel in the fuel slot. Smoked food comes out of the output slot",
+        "Shares a per-block limit with the Smelting and Blasting Upgrades"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedbackpacks:stack_downgrade_tier_1"
       ],
       "purpose": "Cuts how many items each slot holds to one eighth, so the backpack holds less",
+      "use": [
+        "Put it in one of a backpack's upgrade slots",
+        "It won't go in while a slot holds more than its new limit; take the extra out first",
+        "Stack Upgrades in the same backpack multiply with it rather than cancelling it"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_downgrade_tier_2"
+      ],
+      "purpose": "Cuts how many items each slot holds to one sixteenth, so the backpack holds less",
+      "use": [
+        "Put it in one of a backpack's upgrade slots",
+        "It won't go in while a slot holds more than its new limit; take the extra out first",
+        "Stack Upgrades in the same backpack multiply with it rather than cancelling it"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_downgrade_tier_3"
+      ],
+      "purpose": "Cuts how many items each slot holds to 1/32, so the backpack holds less",
       "use": [
         "Put it in one of a backpack's upgrade slots",
         "It won't go in while a slot holds more than its new limit; take the extra out first",
@@ -458,9 +672,183 @@
     },
     {
       "items": [
-        "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion"
+        "sophisticatedbackpacks:stack_upgrade_tier_1"
+      ],
+      "purpose": "Raises how many items each slot holds, to 2 times the normal amount",
+      "numbers": [
+        "A slot holds 128 items instead of 64, with no other stack upgrades"
+      ],
+      "use": [
+        "Put it in an upgrade slot of a backpack or storage, including fluid storage",
+        "Stacks with other stack upgrades, so their sizes multiply together",
+        "Adding it fails while a slot holds more full stacks than the new limit allows",
+        "Taking it out fails while a slot holds more full stacks than the limit without it allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_tier_2"
+      ],
+      "purpose": "Raises how many items each slot holds, to 4 times the normal amount",
+      "numbers": [
+        "A slot holds 256 items instead of 64, with no other stack upgrades"
+      ],
+      "use": [
+        "Put it in an upgrade slot of a backpack or storage, including fluid storage",
+        "Stacks with other stack upgrades, so their sizes multiply together",
+        "Adding it fails while a slot holds more full stacks than the new limit allows",
+        "Taking it out fails while a slot holds more full stacks than the limit without it allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_tier_3"
+      ],
+      "purpose": "Raises how many items each slot holds, to 8 times the normal amount",
+      "numbers": [
+        "A slot holds 512 items instead of 64, with no other stack upgrades"
+      ],
+      "use": [
+        "Put it in an upgrade slot of a backpack or storage, including fluid storage",
+        "Stacks with other stack upgrades, so their sizes multiply together",
+        "Adding it fails while a slot holds more full stacks than the new limit allows",
+        "Taking it out fails while a slot holds more full stacks than the limit without it allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_tier_4"
+      ],
+      "purpose": "Raises how many items each slot holds, to 16 times the normal amount",
+      "numbers": [
+        "A slot holds 1,024 items instead of 64, with no other stack upgrades"
+      ],
+      "use": [
+        "Put it in an upgrade slot of a backpack or storage, including fluid storage",
+        "Stacks with other stack upgrades, so their sizes multiply together",
+        "Adding it fails while a slot holds more full stacks than the new limit allows",
+        "Taking it out fails while a slot holds more full stacks than the limit without it allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion",
+        "sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion"
       ],
       "purpose": "Turns a Tier 1 stack upgrade into a Tier 2 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_2_conversion"
+      ],
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 2 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_3_conversion"
+      ],
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 3 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_4_conversion"
+      ],
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 4 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_5_conversion"
+      ],
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 5 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion"
+      ],
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 1+ one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_to_tier_3_conversion",
+        "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion"
+      ],
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 3 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_to_tier_4_conversion",
+        "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion"
+      ],
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 4 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_to_tier_5_conversion"
+      ],
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 5 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_2_to_tier_3_conversion",
+        "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion"
+      ],
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 3 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion",
+        "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion"
+      ],
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 4 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_2_to_tier_5_conversion"
+      ],
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 5 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion",
+        "sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion"
+      ],
+      "purpose": "Turns a Tier 3 stack upgrade into a Tier 4 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_3_to_tier_5_conversion"
+      ],
+      "purpose": "Turns a Tier 3 stack upgrade into a Tier 5 one"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion"
+      ],
+      "purpose": "Turns a Tier 4 stack upgrade into a Tier 5 one"
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion"
+      ],
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 1 one"
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion"
+      ],
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 2 one"
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion"
+      ],
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 3 one"
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion"
+      ],
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 4 one"
     },
     {
       "items": [
@@ -472,6 +860,18 @@
         "Put the item to convert in its one input slot; it's saved on the upgrade",
         "Pick a recipe for that item; the pick is saved on the upgrade",
         "Refill input, when turned on, takes more of that item from the backpack"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stonecutter_upgrade"
+      ],
+      "purpose": "Converts the item in its input slot with a recipe you pick",
+      "use": [
+        "Put it in a storage block's upgrade slot",
+        "Put the item to convert in its one input slot; it's saved on the upgrade",
+        "Pick a recipe for that item; the pick is saved on the upgrade",
+        "Refill input, when turned on, takes more of that item from the storage block"
       ]
     },
     {
@@ -504,7 +904,8 @@
     },
     {
       "items": [
-        "sophisticatedbackpacks:void_upgrade"
+        "sophisticatedbackpacks:void_upgrade",
+        "sophisticatedstorage:void_upgrade"
       ],
       "purpose": "Deletes the items and fluids its filter selects as they enter the storage",
       "use": [

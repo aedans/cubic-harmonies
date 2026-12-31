@@ -18,6 +18,20 @@
     },
     {
       "items": [
+        "sophisticatedstorage:copper_barrel",
+        "sophisticatedstorage:iron_barrel",
+        "sophisticatedstorage:gold_barrel",
+        "sophisticatedstorage:diamond_barrel",
+        "sophisticatedstorage:netherite_barrel"
+      ],
+      "purpose": "Storage block for items, with a Flat Top option",
+      "use": [
+        "Put one barrel alone in a crafting grid to turn its Flat Top on or off",
+        "Put it in a Decoration Table's storage slot to re-texture its sides, top and bottom"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedstorage:basic_tier_upgrade"
       ],
       "purpose": "Turns vanilla barrels, chests and shulker boxes into Basic storage",
@@ -45,7 +59,194 @@
     },
     {
       "items": [
-        "sophisticatedstorage:chest"
+        "sophisticatedstorage:basic_to_iron_tier_upgrade"
+      ],
+      "purpose": "Upgrades vanilla or Basic barrels, chests, shulker boxes and Tanks to iron",
+      "use": [
+        "Hold it and right-click a vanilla or Basic barrel, chest or shulker box",
+        "Items and custom name carry over to the iron version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Tank to make it an Iron Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:basic_to_gold_tier_upgrade"
+      ],
+      "purpose": "Upgrades vanilla or Basic barrels, chests, shulker boxes and Tanks to gold",
+      "use": [
+        "Hold it and right-click a vanilla or Basic barrel, chest or shulker box",
+        "Items and custom name carry over to the gold version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Tank to make it a Gold Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:basic_to_diamond_tier_upgrade"
+      ],
+      "purpose": "Upgrades vanilla or Basic barrels, chests, shulker boxes and Tanks to diamond",
+      "use": [
+        "Hold it and right-click a vanilla or Basic barrel, chest or shulker box",
+        "Items and custom name carry over to the diamond version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Tank to make it a Diamond Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:basic_to_netherite_tier_upgrade"
+      ],
+      "purpose": "Upgrades vanilla or Basic barrels, chests, shulker boxes and Tanks to netherite",
+      "use": [
+        "Hold it and right-click a vanilla or Basic barrel, chest or shulker box",
+        "Items and custom name carry over to the netherite version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Tank to make it a Netherite Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:copper_to_iron_tier_upgrade"
+      ],
+      "purpose": "Upgrades Copper barrels, chests, shulker boxes and Tanks to iron",
+      "use": [
+        "Hold it and right-click a Copper barrel, chest or shulker box",
+        "Items and custom name carry over to the iron version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Copper Tank to make it an Iron Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:copper_to_gold_tier_upgrade"
+      ],
+      "purpose": "Upgrades Copper barrels, chests, shulker boxes and Tanks to gold",
+      "use": [
+        "Hold it and right-click a Copper barrel, chest or shulker box",
+        "Items and custom name carry over to the gold version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Copper Tank to make it a Gold Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:copper_to_diamond_tier_upgrade"
+      ],
+      "purpose": "Upgrades Copper barrels, chests, shulker boxes and Tanks to diamond",
+      "use": [
+        "Hold it and right-click a Copper barrel, chest or shulker box",
+        "Items and custom name carry over to the diamond version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Copper Tank to make it a Diamond Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:copper_to_netherite_tier_upgrade"
+      ],
+      "purpose": "Upgrades Copper barrels, chests, shulker boxes and Tanks to netherite",
+      "use": [
+        "Hold it and right-click a Copper barrel, chest or shulker box",
+        "Items and custom name carry over to the netherite version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Copper Tank to make it a Netherite Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:iron_to_gold_tier_upgrade"
+      ],
+      "purpose": "Upgrades Iron barrels, chests, shulker boxes and Tanks to gold",
+      "use": [
+        "Hold it and right-click an Iron barrel, chest or shulker box",
+        "Items and custom name carry over to the gold version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click an Iron Tank to make it a Gold Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:iron_to_diamond_tier_upgrade"
+      ],
+      "purpose": "Upgrades Iron barrels, chests, shulker boxes and Tanks to diamond",
+      "use": [
+        "Hold it and right-click an Iron barrel, chest or shulker box",
+        "Items and custom name carry over to the diamond version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click an Iron Tank to make it a Diamond Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:iron_to_netherite_tier_upgrade"
+      ],
+      "purpose": "Upgrades Iron barrels, chests, shulker boxes and Tanks to netherite",
+      "use": [
+        "Hold it and right-click an Iron barrel, chest or shulker box",
+        "Items and custom name carry over to the netherite version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click an Iron Tank to make it a Netherite Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+      ],
+      "purpose": "Upgrades Gold barrels, chests, shulker boxes and Tanks to diamond",
+      "use": [
+        "Hold it and right-click a Gold barrel, chest or shulker box",
+        "Items and custom name carry over to the diamond version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Gold Tank to make it a Diamond Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:gold_to_netherite_tier_upgrade"
+      ],
+      "purpose": "Upgrades Gold barrels, chests, shulker boxes and Tanks to netherite",
+      "use": [
+        "Hold it and right-click a Gold barrel, chest or shulker box",
+        "Items and custom name carry over to the netherite version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Gold Tank to make it a Netherite Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+      ],
+      "purpose": "Upgrades Diamond barrels, chests, shulker boxes and Tanks to netherite",
+      "use": [
+        "Hold it and right-click a Diamond barrel, chest or shulker box",
+        "Items and custom name carry over to the netherite version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Diamond Tank to make it a Netherite Tank"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:chest",
+        "sophisticatedstorage:copper_chest",
+        "sophisticatedstorage:iron_chest",
+        "sophisticatedstorage:gold_chest",
+        "sophisticatedstorage:diamond_chest",
+        "sophisticatedstorage:netherite_chest"
       ],
       "purpose": "Stores items, and pairs with a matching chest beside it into one larger chest",
       "numbers": [
@@ -87,9 +288,65 @@
     },
     {
       "items": [
-        "sophisticatedstorage:limited_barrel_1"
+        "sophisticatedstorage:limited_barrel_1",
+        "sophisticatedstorage:limited_copper_barrel_1",
+        "sophisticatedstorage:limited_iron_barrel_1",
+        "sophisticatedstorage:limited_gold_barrel_1",
+        "sophisticatedstorage:limited_diamond_barrel_1",
+        "sophisticatedstorage:limited_netherite_barrel_1"
       ],
       "purpose": "One-slot barrel that holds a much bigger stack of a single item type",
+      "use": [
+        "Hold an item in the main hand, right-click the side that faced you when placed",
+        "Left-click that side to take one item; Shift-left-click takes up to a normal stack",
+        "Right-click twice within half a second to move more items from your inventory",
+        "With dye in the main hand, right-click the front to color a slot holding an item"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:limited_barrel_2",
+        "sophisticatedstorage:limited_copper_barrel_2",
+        "sophisticatedstorage:limited_iron_barrel_2",
+        "sophisticatedstorage:limited_gold_barrel_2",
+        "sophisticatedstorage:limited_diamond_barrel_2",
+        "sophisticatedstorage:limited_netherite_barrel_2"
+      ],
+      "purpose": "Two-slot barrel that holds much bigger stacks, one item type a slot",
+      "use": [
+        "Hold an item in the main hand, right-click the side that faced you when placed",
+        "Left-click that side to take one item; Shift-left-click takes up to a normal stack",
+        "Right-click twice within half a second to move more items from your inventory",
+        "With dye in the main hand, right-click the front to color a slot holding an item"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:limited_barrel_3",
+        "sophisticatedstorage:limited_copper_barrel_3",
+        "sophisticatedstorage:limited_iron_barrel_3",
+        "sophisticatedstorage:limited_gold_barrel_3",
+        "sophisticatedstorage:limited_diamond_barrel_3",
+        "sophisticatedstorage:limited_netherite_barrel_3"
+      ],
+      "purpose": "Three-slot barrel that holds much bigger stacks, one item type a slot",
+      "use": [
+        "Hold an item in the main hand, right-click the side that faced you when placed",
+        "Left-click that side to take one item; Shift-left-click takes up to a normal stack",
+        "Right-click twice within half a second to move more items from your inventory",
+        "With dye in the main hand, right-click the front to color a slot holding an item"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:limited_barrel_4",
+        "sophisticatedstorage:limited_copper_barrel_4",
+        "sophisticatedstorage:limited_iron_barrel_4",
+        "sophisticatedstorage:limited_gold_barrel_4",
+        "sophisticatedstorage:limited_diamond_barrel_4",
+        "sophisticatedstorage:limited_netherite_barrel_4"
+      ],
+      "purpose": "Four-slot barrel that holds much bigger stacks, one item type a slot",
       "use": [
         "Hold an item in the main hand, right-click the side that faced you when placed",
         "Left-click that side to take one item; Shift-left-click takes up to a normal stack",
@@ -129,7 +386,12 @@
     },
     {
       "items": [
-        "sophisticatedstorage:shulker_box"
+        "sophisticatedstorage:shulker_box",
+        "sophisticatedstorage:copper_shulker_box",
+        "sophisticatedstorage:iron_shulker_box",
+        "sophisticatedstorage:gold_shulker_box",
+        "sophisticatedstorage:diamond_shulker_box",
+        "sophisticatedstorage:netherite_shulker_box"
       ],
       "purpose": "Portable storage box that keeps its items when you break it and place it again",
       "use": [
@@ -146,6 +408,36 @@
       "purpose": "Divides how many items each storage slot holds by 8",
       "numbers": [
         "Each slot holds 1/8 the normal limit, and two of these make 1/64"
+      ],
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Adding one fails while a slot or battery holds more than the new, smaller limit allows",
+        "Scales battery and tank capacity in the same storage by the same factor"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_downgrade_tier_2"
+      ],
+      "purpose": "Divides how many items each storage slot holds by 16",
+      "numbers": [
+        "Each slot holds 1/16 the normal limit"
+      ],
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Adding one fails while a slot or battery holds more than the new, smaller limit allows",
+        "Scales battery and tank capacity in the same storage by the same factor"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_downgrade_tier_3"
+      ],
+      "purpose": "Divides how many items each storage slot holds by 32",
+      "numbers": [
+        "Each slot holds 1/32 the normal limit"
       ],
       "use": [
         "Put it in a storage's upgrade slot",
@@ -185,6 +477,61 @@
     },
     {
       "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1_plus"
+      ],
+      "purpose": "Multiplies how many items each storage slot holds by 3",
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Removing one fails while a slot or battery holds more than the smaller limit allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_2"
+      ],
+      "purpose": "Multiplies how many items each storage slot holds by 4",
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Removing one fails while a slot or battery holds more than the smaller limit allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_3"
+      ],
+      "purpose": "Multiplies how many items each storage slot holds by 8",
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Removing one fails while a slot or battery holds more than the smaller limit allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_4"
+      ],
+      "purpose": "Multiplies how many items each storage slot holds by 16",
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Removing one fails while a slot or battery holds more than the smaller limit allows"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_5"
+      ],
+      "purpose": "Multiplies how many items each storage slot holds by 32",
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Removing one fails while a slot or battery holds more than the smaller limit allows"
+      ]
+    },
+    {
+      "items": [
         "sophisticatedstorage:storage_tool"
       ],
       "purpose": "Right-click storages to link them, lock them, or show and hide parts of them",
@@ -215,7 +562,12 @@
     },
     {
       "items": [
-        "sophisticatedstorage:tank"
+        "sophisticatedstorage:tank",
+        "sophisticatedstorage:copper_tank",
+        "sophisticatedstorage:iron_tank",
+        "sophisticatedstorage:gold_tank",
+        "sophisticatedstorage:diamond_tank",
+        "sophisticatedstorage:netherite_tank"
       ],
       "purpose": "Stores fluid, and stacks with matching tanks up to five blocks tall",
       "numbers": [

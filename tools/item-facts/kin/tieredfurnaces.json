@@ -1,0 +1,40 @@
+{
+  "copper_kiln": [
+    {
+      "id": "iron_kiln",
+      "swap": [
+        [
+          "2 times",
+          "2.5 times"
+        ]
+      ]
+    },
+    {
+      "id": "gold_kiln",
+      "swap": [
+        [
+          "2 times",
+          "4 times"
+        ]
+      ]
+    },
+    {
+      "id": "diamond_kiln",
+      "swap": [
+        [
+          "2 times",
+          "10 times"
+        ]
+      ]
+    },
+    {
+      "id": "netherite_kiln",
+      "swap": [
+        [
+          "2 times",
+          "25 times"
+        ]
+      ]
+    }
+  ]
+}

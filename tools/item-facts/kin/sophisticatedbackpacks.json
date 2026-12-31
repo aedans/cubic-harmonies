@@ -1,0 +1,716 @@
+{
+  "stack_downgrade_tier_1": [
+    {
+      "id": "stack_downgrade_tier_2",
+      "swap": [
+        [
+          "one eighth",
+          "one sixteenth"
+        ]
+      ]
+    },
+    {
+      "id": "stack_downgrade_tier_3",
+      "swap": [
+        [
+          "one eighth",
+          "1/32"
+        ]
+      ]
+    }
+  ],
+  "stack_upgrade_starter_tier": [
+    {
+      "id": "stack_upgrade_tier_1",
+      "swap": [
+        [
+          "to 1.5 times",
+          "to 2 times"
+        ]
+      ],
+      "numbers": [
+        "A slot holds 128 items instead of 64, with no other stack upgrades"
+      ]
+    },
+    {
+      "id": "stack_upgrade_tier_2",
+      "swap": [
+        [
+          "to 1.5 times",
+          "to 4 times"
+        ]
+      ],
+      "numbers": [
+        "A slot holds 256 items instead of 64, with no other stack upgrades"
+      ]
+    },
+    {
+      "id": "stack_upgrade_tier_3",
+      "swap": [
+        [
+          "to 1.5 times",
+          "to 8 times"
+        ]
+      ],
+      "numbers": [
+        "A slot holds 512 items instead of 64, with no other stack upgrades"
+      ]
+    },
+    {
+      "id": "stack_upgrade_tier_4",
+      "swap": [
+        [
+          "to 1.5 times",
+          "to 16 times"
+        ]
+      ],
+      "numbers": [
+        "A slot holds 1,024 items instead of 64, with no other stack upgrades"
+      ]
+    }
+  ],
+  "backpack": [
+    "copper_backpack",
+    "iron_backpack",
+    "gold_backpack",
+    "diamond_backpack",
+    "netherite_backpack"
+  ],
+  "stack_upgrade_tier_1_to_tier_2_conversion": [
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_2_conversion",
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 2 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_3_conversion",
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 3 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_4_conversion",
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 4 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_5_conversion",
+      "purpose": "Turns a Tier 1+ stack upgrade into a Tier 5 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion",
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 1+ one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion",
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 2 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_3_conversion",
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 3 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_4_conversion",
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 4 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_1_to_tier_5_conversion",
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 5 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_3_conversion",
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 3 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion",
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 4 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_5_conversion",
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 5 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion",
+      "purpose": "Turns a Tier 3 stack upgrade into a Tier 4 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_3_to_tier_5_conversion",
+      "purpose": "Turns a Tier 3 stack upgrade into a Tier 5 one"
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion",
+      "purpose": "Turns a Tier 4 stack upgrade into a Tier 5 one"
+    },
+    {
+      "id": "stack_upgrade_starter_tier_to_tier_1_conversion",
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 1 one"
+    },
+    {
+      "id": "stack_upgrade_starter_tier_to_tier_2_conversion",
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 2 one"
+    },
+    {
+      "id": "stack_upgrade_starter_tier_to_tier_3_conversion",
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 3 one"
+    },
+    {
+      "id": "stack_upgrade_starter_tier_to_tier_4_conversion",
+      "purpose": "Turns a Starter Tier stack upgrade into a Tier 4 one"
+    },
+    {
+      "id": "stack_upgrade_tier_1_to_tier_3_conversion",
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 3 one"
+    },
+    {
+      "id": "stack_upgrade_tier_1_to_tier_4_conversion",
+      "purpose": "Turns a Tier 1 stack upgrade into a Tier 4 one"
+    },
+    {
+      "id": "stack_upgrade_tier_2_to_tier_3_conversion",
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 3 one"
+    },
+    {
+      "id": "stack_upgrade_tier_2_to_tier_4_conversion",
+      "purpose": "Turns a Tier 2 stack upgrade into a Tier 4 one"
+    },
+    {
+      "id": "stack_upgrade_tier_3_to_tier_4_conversion",
+      "purpose": "Turns a Tier 3 stack upgrade into a Tier 4 one"
+    }
+  ],
+  "alchemy_upgrade": [
+    {
+      "id": "sophisticatedstorage:alchemy_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ],
+      "numbers": [
+        "Works on mobs and players within 3 blocks"
+      ]
+    }
+  ],
+  "advanced_alchemy_upgrade": [
+    {
+      "id": "sophisticatedstorage:advanced_alchemy_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ],
+      "numbers": [
+        "Works on mobs and players within 3 blocks"
+      ]
+    }
+  ],
+  "compacting_upgrade": [
+    {
+      "id": "sophisticatedstorage:compacting_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "advanced_compacting_upgrade": [
+    {
+      "id": "sophisticatedstorage:advanced_compacting_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "feeding_upgrade": [
+    {
+      "id": "sophisticatedstorage:feeding_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ],
+      "numbers": [
+        "Feeds players within 3 blocks"
+      ]
+    }
+  ],
+  "advanced_feeding_upgrade": [
+    {
+      "id": "sophisticatedstorage:advanced_feeding_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ],
+      "numbers": [
+        "Feeds players within 3 blocks"
+      ]
+    }
+  ],
+  "filter_upgrade": [
+    {
+      "id": "sophisticatedstorage:filter_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "advanced_filter_upgrade": [
+    {
+      "id": "sophisticatedstorage:advanced_filter_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "jukebox_upgrade": [
+    {
+      "id": "sophisticatedstorage:jukebox_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "advanced_jukebox_upgrade": [
+    {
+      "id": "sophisticatedstorage:advanced_jukebox_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "void_upgrade": [
+    {
+      "id": "sophisticatedstorage:void_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "advanced_void_upgrade": [
+    {
+      "id": "sophisticatedstorage:advanced_void_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "smelting_upgrade": [
+    {
+      "id": "sophisticatedstorage:smelting_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "smoking_upgrade": [
+    {
+      "id": "sophisticatedstorage:smoking_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "blasting_upgrade": [
+    {
+      "id": "sophisticatedstorage:blasting_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "crafting_upgrade": [
+    {
+      "id": "sophisticatedstorage:crafting_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ],
+  "stonecutter_upgrade": [
+    {
+      "id": "sophisticatedstorage:stonecutter_upgrade",
+      "swap": [
+        [
+          "a backpack's",
+          "a storage block's"
+        ],
+        [
+          "the backpack's",
+          "the storage block's"
+        ],
+        [
+          "the backpack",
+          "the storage block"
+        ],
+        [
+          "a backpack",
+          "a storage block"
+        ],
+        [
+          "that backpack",
+          "that storage block"
+        ],
+        [
+          "per-backpack",
+          "per-block"
+        ]
+      ]
+    }
+  ]
+}

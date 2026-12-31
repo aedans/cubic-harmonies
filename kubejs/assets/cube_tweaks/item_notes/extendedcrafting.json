@@ -14,9 +14,63 @@
     },
     {
       "items": [
+        "extendedcrafting:advanced_auto_table"
+      ],
+      "purpose": "Crafts saved recipes on its own, pulling their items from the block above",
+      "use": [
+        "Select a saved recipe to feed its items in",
+        "Fill the 5x5 grid, then save the layout into one of its 10 recipe slots",
+        "Put a block that holds items directly above it; matching items feed in from there",
+        "Connect an FE source to any side; crafting pauses when it runs out of FE"
+      ]
+    },
+    {
+      "items": [
+        "extendedcrafting:elite_auto_table"
+      ],
+      "purpose": "Crafts saved recipes on its own, pulling their items from the block above",
+      "use": [
+        "Select a saved recipe to feed its items in",
+        "Fill the 7x7 grid, then save the layout into one of its 10 recipe slots",
+        "Put a block that holds items directly above it; matching items feed in from there",
+        "Connect an FE source to any side; crafting pauses when it runs out of FE"
+      ]
+    },
+    {
+      "items": [
+        "extendedcrafting:ultimate_auto_table"
+      ],
+      "purpose": "Crafts saved recipes on its own, pulling their items from the block above",
+      "use": [
+        "Select a saved recipe to feed its items in",
+        "Fill the 9x9 grid, then save the layout into one of its 10 recipe slots",
+        "Put a block that holds items directly above it; matching items feed in from there",
+        "Connect an FE source to any side; crafting pauses when it runs out of FE"
+      ]
+    },
+    {
+      "items": [
         "extendedcrafting:basic_table"
       ],
       "purpose": "A 3x3 crafting table for Extended Crafting recipes, falling back to normal ones"
+    },
+    {
+      "items": [
+        "extendedcrafting:advanced_table"
+      ],
+      "purpose": "A 5x5 crafting table for Extended Crafting recipes"
+    },
+    {
+      "items": [
+        "extendedcrafting:elite_table"
+      ],
+      "purpose": "A 7x7 crafting table for Extended Crafting recipes"
+    },
+    {
+      "items": [
+        "extendedcrafting:ultimate_table"
+      ],
+      "purpose": "A 9x9 crafting table for Extended Crafting recipes"
     },
     {
       "items": [

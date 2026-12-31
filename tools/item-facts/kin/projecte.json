@@ -1,0 +1,79 @@
+{
+  "white_alchemical_bag": [
+    "orange_alchemical_bag",
+    "magenta_alchemical_bag",
+    "light_blue_alchemical_bag",
+    "yellow_alchemical_bag",
+    "lime_alchemical_bag",
+    "pink_alchemical_bag",
+    "gray_alchemical_bag",
+    "light_gray_alchemical_bag",
+    "cyan_alchemical_bag",
+    "purple_alchemical_bag",
+    "blue_alchemical_bag",
+    "brown_alchemical_bag",
+    "green_alchemical_bag",
+    "red_alchemical_bag",
+    "black_alchemical_bag"
+  ],
+  "klein_star_ein": [
+    {
+      "id": "klein_star_zwei",
+      "numbers": [
+        "Holds up to 200,000 EMC"
+      ]
+    },
+    {
+      "id": "klein_star_drei",
+      "numbers": [
+        "Holds up to 800,000 EMC"
+      ]
+    },
+    {
+      "id": "klein_star_vier",
+      "numbers": [
+        "Holds up to 3,200,000 EMC"
+      ]
+    },
+    {
+      "id": "klein_star_sphere",
+      "numbers": [
+        "Holds up to 12,800,000 EMC"
+      ]
+    },
+    {
+      "id": "klein_star_omega",
+      "numbers": [
+        "Holds up to 51,200,000 EMC"
+      ]
+    }
+  ],
+  "collector_mk1": [
+    {
+      "id": "collector_mk2",
+      "numbers": [
+        "Makes up to 12 EMC a second in full light, and stores up to 30,000 EMC"
+      ]
+    },
+    {
+      "id": "collector_mk3",
+      "numbers": [
+        "Makes up to 40 EMC a second in full light, and stores up to 60,000 EMC"
+      ]
+    }
+  ],
+  "relay_mk1": [
+    {
+      "id": "relay_mk2",
+      "numbers": [
+        "Passes up to 3,840 EMC a second, from a store of 1,000,000"
+      ]
+    },
+    {
+      "id": "relay_mk3",
+      "numbers": [
+        "Passes up to 12,800 EMC a second, from a store of 10,000,000"
+      ]
+    }
+  ]
+}

@@ -105,6 +105,36 @@
     },
     {
       "items": [
+        "projecte:collector_mk2"
+      ],
+      "purpose": "Makes EMC from the light above it and spends it upgrading fuel",
+      "numbers": [
+        "Makes up to 12 EMC a second in full light, and stores up to 30,000 EMC"
+      ],
+      "use": [
+        "Keep the block above it clear, since the light there sets how fast it makes EMC",
+        "Put an item in the lock slot to upgrade into, if it's worth more EMC than the fuel",
+        "Fuel in the upgrading slot upgrades once stored EMC covers the gap to the next fuel",
+        "Upgrades also need power: connect a pipe, cable or conduit to any side"
+      ]
+    },
+    {
+      "items": [
+        "projecte:collector_mk3"
+      ],
+      "purpose": "Makes EMC from the light above it and spends it upgrading fuel",
+      "numbers": [
+        "Makes up to 40 EMC a second in full light, and stores up to 60,000 EMC"
+      ],
+      "use": [
+        "Keep the block above it clear, since the light there sets how fast it makes EMC",
+        "Put an item in the lock slot to upgrade into, if it's worth more EMC than the fuel",
+        "Fuel in the upgrading slot upgrades once stored EMC covers the gap to the next fuel",
+        "Upgrades also need power: connect a pipe, cable or conduit to any side"
+      ]
+    },
+    {
+      "items": [
         "projecte:condenser_mk1"
       ],
       "purpose": "Sells items for EMC and makes the locked item from that stored EMC",
@@ -462,7 +492,72 @@
       ],
       "purpose": "Stores EMC that other EMC items draw on when they run short",
       "numbers": [
-        "Holds up to 50000 EMC"
+        "Holds up to 50,000 EMC"
+      ],
+      "use": [
+        "Wear it in a Curios slot to be drawn from first, or carry it anywhere in your inventory",
+        "Stars don't pool: one star must cover the whole shortfall on its own"
+      ]
+    },
+    {
+      "items": [
+        "projecte:klein_star_zwei"
+      ],
+      "purpose": "Stores EMC that other EMC items draw on when they run short",
+      "numbers": [
+        "Holds up to 200,000 EMC"
+      ],
+      "use": [
+        "Wear it in a Curios slot to be drawn from first, or carry it anywhere in your inventory",
+        "Stars don't pool: one star must cover the whole shortfall on its own"
+      ]
+    },
+    {
+      "items": [
+        "projecte:klein_star_drei"
+      ],
+      "purpose": "Stores EMC that other EMC items draw on when they run short",
+      "numbers": [
+        "Holds up to 800,000 EMC"
+      ],
+      "use": [
+        "Wear it in a Curios slot to be drawn from first, or carry it anywhere in your inventory",
+        "Stars don't pool: one star must cover the whole shortfall on its own"
+      ]
+    },
+    {
+      "items": [
+        "projecte:klein_star_vier"
+      ],
+      "purpose": "Stores EMC that other EMC items draw on when they run short",
+      "numbers": [
+        "Holds up to 3,200,000 EMC"
+      ],
+      "use": [
+        "Wear it in a Curios slot to be drawn from first, or carry it anywhere in your inventory",
+        "Stars don't pool: one star must cover the whole shortfall on its own"
+      ]
+    },
+    {
+      "items": [
+        "projecte:klein_star_sphere"
+      ],
+      "purpose": "Stores EMC that other EMC items draw on when they run short",
+      "numbers": [
+        "Holds up to 12,800,000 EMC"
+      ],
+      "use": [
+        "Wear it in a Curios slot to be drawn from first, or carry it anywhere in your inventory",
+        "Stars don't pool: one star must cover the whole shortfall on its own"
+      ]
+    },
+    {
+      "items": [
+        "projecte:klein_star_omega"
+      ],
+      "purpose": "Stores EMC that other EMC items draw on when they run short",
+      "numbers": [
+        "Holds up to 51,200,000 EMC"
       ],
       "use": [
         "Wear it in a Curios slot to be drawn from first, or carry it anywhere in your inventory",
@@ -550,7 +645,41 @@
       ],
       "purpose": "Stores EMC, burns items for it, and sends it on to blocks that take EMC",
       "numbers": [
-        "Passes up to 1280 EMC a second, from a store of 100000"
+        "Passes up to 1,280 EMC a second, from a store of 100,000"
+      ],
+      "use": [
+        "Put items with EMC in its input slots: ones that hold EMC drain into it",
+        "Plain items burn for EMC one per tick, from the burn slot",
+        "Burning plain items needs power, so connect a power pipe or cable to it"
+      ],
+      "changes": [
+        "Items that hold EMC drain without power, while plain items wait for it"
+      ]
+    },
+    {
+      "items": [
+        "projecte:relay_mk2"
+      ],
+      "purpose": "Stores EMC, burns items for it, and sends it on to blocks that take EMC",
+      "numbers": [
+        "Passes up to 3,840 EMC a second, from a store of 1,000,000"
+      ],
+      "use": [
+        "Put items with EMC in its input slots: ones that hold EMC drain into it",
+        "Plain items burn for EMC one per tick, from the burn slot",
+        "Burning plain items needs power, so connect a power pipe or cable to it"
+      ],
+      "changes": [
+        "Items that hold EMC drain without power, while plain items wait for it"
+      ]
+    },
+    {
+      "items": [
+        "projecte:relay_mk3"
+      ],
+      "purpose": "Stores EMC, burns items for it, and sends it on to blocks that take EMC",
+      "numbers": [
+        "Passes up to 12,800 EMC a second, from a store of 10,000,000"
       ],
       "use": [
         "Put items with EMC in its input slots: ones that hold EMC drain into it",
@@ -727,14 +856,29 @@
     },
     {
       "items": [
-        "projecte:white_alchemical_bag"
+        "projecte:white_alchemical_bag",
+        "projecte:orange_alchemical_bag",
+        "projecte:magenta_alchemical_bag",
+        "projecte:light_blue_alchemical_bag",
+        "projecte:yellow_alchemical_bag",
+        "projecte:lime_alchemical_bag",
+        "projecte:pink_alchemical_bag",
+        "projecte:gray_alchemical_bag",
+        "projecte:light_gray_alchemical_bag",
+        "projecte:cyan_alchemical_bag",
+        "projecte:purple_alchemical_bag",
+        "projecte:blue_alchemical_bag",
+        "projecte:brown_alchemical_bag",
+        "projecte:green_alchemical_bag",
+        "projecte:red_alchemical_bag",
+        "projecte:black_alchemical_bag"
       ],
-      "purpose": "Holds items, shared by every white bag you own",
+      "purpose": "Holds items, shared by every bag of this color you own",
       "numbers": [
         "104 slots, in 8 rows of 13"
       ],
       "use": [
-        "Items with a bag effect only work while a white bag is in your inventory",
+        "Items with a bag effect only work while the bag is in your inventory",
         "A Black Hole Band or Void Ring inside counts for suction while it's active"
       ]
     },
