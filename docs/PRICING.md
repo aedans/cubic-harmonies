@@ -117,8 +117,6 @@ The amounts players see are in tooltips; these are where they're set.
   network with nowhere to go has it decided again once a second. A plain pipe takes 32 ticks to cross, about 0.19 FE. A stack sent
   40 plain pipes is about 7.7 FE, and 40 Golden Pipes about 0.65, so faster pipes and full stacks (Advanced Copper
   Pipes; Copper Pipes pull one item at a time) both save FE; a Copper Pipe idling on a 27-slot chest about 0.017 FE a tick.
-  A stack sent through a nether portal
-  is 25 FE, a Dropper's drop, or about 130 plain pipes.
   Nothing moves without FE. Jade shows the FE a Quartz Pipe's group holds and its FE/t over
   the last minute.
   `cube_tweaks-logistics-server.toml`.

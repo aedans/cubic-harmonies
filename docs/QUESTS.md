@@ -414,8 +414,7 @@ A track kit turns track you've already placed into that kind. A locking track at
 Right-click the locking track with a crowbar until it's on boarding, and it pushes the cart off the way its arrow points. With one at each end, a cart goes back and forth by itself.
 Booster tracks keep the cart moving, as long as they have a redstone signal.
 Extended crafting's basic table makes rails, and an auto table automates it.
-A pipe into a nether portal sends its items to a copper pipe pulling from the portal on the other side, for 25 FE a stack.
-Both sides have to be loaded. Use advanced copper pipes, since a copper pipe sends one item at a time.
+Carts go through nether portals, but pipes don't. Run track right up to the portal on both sides, and keep both sides loaded.
 
 ### Trains
 
@@ -423,6 +422,7 @@ Requirements: Long-distance Pipes
 Items: Steam Locomotive, (Optional) Diesel Locomotive, (Optional) Iron Turnout Track, (Optional) Switch Track Motor, (Optional) Block Signal, (Optional) Signal Block Surveyor, (Optional) Signal Tuner, (Optional) Signal Receiver Box
 
 A locomotive pulls carts without booster tracks. Sneak and right-click one cart with a crowbar, then the next, to link them.
+A train goes through a portal one cart at a time and stays linked.
 A steam locomotive burns anything a furnace does and needs water. A diesel locomotive burns liquid fuel.
 To run more than one train on a line, split it with block signals, paired with a signal block surveyor. They show whether there's a cart between them.
 A signal tuner links a block signal to one receiver: a switch motor, which picks the way at a turnout, or a receiver box, which can give a locking track redstone when the way is clear.

@@ -293,6 +293,10 @@ hot, since a portal would put one beside any base.
 Railcraft Reborn and Sophisticated Storage in Motion carts are the long-haul tier. Loaders and unloaders use only their
 own buffers, so pipes pay at both ends while carts travel free.
 
+Only carts take items through nether portals, so each nether is a stop on a railway and each side stays its own factory.
+Pipes used to cross for 25 FE a stack, but with portals close together, and the Nether's shortcut under the overworld, they beat rail at its
+own job. Trains cross on plain rails that end at the portal, linked and in order (cube-tweaks), so rail is worth building.
+
 Railcraft's Worldspikes, both the blocks and the cart, are the pack's only dedicated chunkloaders, and they're free to
 run. The cart loads the chunks around it as it moves, for trains crossing unloaded land. FTB Chunks is removed: Worldspikes
 cover rail, and we don't want to encourage AFKing with a chunkloader. That also gives up land claims.
@@ -318,7 +322,7 @@ pipes, without making them pointless.
 | | 3, 4, 5 | 75%, 50%, 25% |
 | Enderic Laser | 128 blocks, one target | 50% |
 | Batteries by pipe or cart | anywhere | about 100% |
-| Batteries by pipe through a portal | the next nether | all but 25 FE a battery |
+| Batteries by cart through a portal | the next nether | about 100% |
 
 - **Energy Pipes joined to The Cube don't join Battery Boxes.** They never charge one, and the joint looked like they did.
 - **Energy Pipes spread a Battery Box's FE over the machines around it.** They're Oritech's, with the loss added. The free
@@ -327,9 +331,6 @@ pipes, without making them pointless.
   turns would carry it any distance for free.
 - **Enderic Lasers power a remote site early**, for amethyst and ender pearls. Replacing one with batteries later doubles what
   arrives. The Atomic Forge takes FE only from a laser, so it loses none.
-- **Pipes go through nether portals** (cube-tweaks), so batteries can reach a nether without a track through the portal. Each stack pays 25 FE to
-  cross, so bigger batteries lose less and rail stays the cheap way to move bulk far, even with the nether's shortcut. Networks end at
-  the portal, so each side stays its own factory.
 - **The next portal works right after the last** (cube-tweaks). Portals ignored a player for half a second after leaving one,
   and touching another started that again, so nethers with portals close together needed stepping out and back in.
 

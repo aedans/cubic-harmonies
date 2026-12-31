@@ -615,13 +615,13 @@
 		""
 		"Extended crafting's basic table makes rails, and an auto table automates it."
 		""
-		"A pipe into a nether portal sends its items to a copper pipe pulling from the portal on the other side, for 25 FE a stack."
-		""
-		"Both sides have to be loaded. Use advanced copper pipes, since a copper pipe sends one item at a time."
+		"Carts go through nether portals, but pipes don't. Run track right up to the portal on both sides, and keep both sides loaded."
 	]
 	"quest.1CBE000000000094.title": "Trains"
 	"quest.1CBE000000000094.quest_desc": [
 		"A locomotive pulls carts without booster tracks. Sneak and right-click one cart with a crowbar, then the next, to link them."
+		""
+		"A train goes through a portal one cart at a time and stays linked."
 		""
 		"A steam locomotive burns anything a furnace does and needs water. A diesel locomotive burns liquid fuel."
 		""
