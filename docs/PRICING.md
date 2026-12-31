@@ -372,8 +372,8 @@ What a kill's extra drops are worth, measured over 300 to 1,000 kills each. A co
   armor is what pays on a skeleton. A piece has about 23% of its durability left. ProjectE values it by that, so repairing it is
   worth about four times as much.
 - Nether mobs drop jewelry 2 kills in 100, 3 from nether 4 and 5 from nether 7; ghasts three times as often and magma
-  cubes, which split, a quarter. Each metal is rarer the more its pieces are worth, so jewelry adds 40 to 130 EMC a kill
-  in the first nethers and 750 to 1,300 in the deepest, and 1,000 to 3,500 for ghasts. The rates are in
+  cubes, which split, a quarter. Looting III doubles those, a third for each level. Each metal is rarer the more its pieces are worth, so jewelry adds 40 to 130 EMC a kill
+  in the first nethers and 750 to 1,300 in the deepest, and 1,000 to 3,500 for ghasts, all without Looting. The rates are in
   `server_scripts/nether_jewelry.js`; its copy of each metal's EMC needs updating when one changes a lot.
 - Endermen and shulkers drop a color 1 kill in 4. A full set of 16 makes 63 pearls or shells, about four each.
 

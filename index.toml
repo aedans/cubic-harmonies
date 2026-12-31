@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "af8562f270a963061fa492c1eebbef0743e9f201b90e7bf57e33f476aa445979"
+hash = "84f30a7e3ef763411cc1e53aba347b2abf3125baf841f372ba0b5d6d56718416"
 
 [[files]]
 file = "config/iris.properties"
@@ -186,11 +186,11 @@ hash = "49d598ac0c5e28a29072c780cc7645138a40d95e9f4230a484edb477564811e8"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/projecte.json"
-hash = "48ca04468508919990ba97d3fde7cb144a7d6de3678eef6f79138febe251fcb6"
+hash = "9a7f0219df16b95a113920e91fa0a6737ff0c3c90e85081716571808c671dd1e"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/projectextended.json"
-hash = "45a23ea57d347f6dfed95e1108b29c9a6655a5c68be8cb2bb812abd833b8654f"
+hash = "9dd26d1bb78564ed1020dc44de42c85af77abb5d95334ce0960dc46a93676c41"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/railcraft.json"
@@ -214,7 +214,7 @@ hash = "ebbd0abd5a9f3e5404aa8f3284113350799abc1c5b1f6f2692cdf31f40255c3e"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/soulshards.json"
-hash = "53c2dcc1db9631d876cfd6ba12884c72e3e01589b6401c84dc5d902e87c93d6e"
+hash = "9f47dab8f196229184da8e1ae8eaa4b2217a8fac1f0b7989674def1d83bdbc9f"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/tieredfurnaces.json"
@@ -1710,7 +1710,7 @@ hash = "24e4021451d3069b6143490385e75c9fb988781508ffa94908bc680a9f7261a4"
 
 [[files]]
 file = "kubejs/server_scripts/nether_jewelry.js"
-hash = "fc6e2d32fc7e4630a6c4b79ca76f4f6368a137c5c021b31d0b469069e587516c"
+hash = "447b30f70a2e56b39c9471f6f08b558fbf537dd061c7415290293781f921e0c0"
 
 [[files]]
 file = "kubejs/server_scripts/no_duplicates.js"
@@ -1751,6 +1751,10 @@ hash = "52d4fe3784e8ec5e9b4b7be166a39b3e7f6823eb0262540319fd1bde18f39520"
 [[files]]
 file = "kubejs/server_scripts/pipes.js"
 hash = "0a7225df357ea4196395b77e5a42885b8915cb31cb4ae69359e1a82823e463ad"
+
+[[files]]
+file = "kubejs/server_scripts/portal_delay.js"
+hash = "92967bd51e214f4e8a2e6b62f654be75bdf110f53128da46e6e05fa48f5439ad"
 
 [[files]]
 file = "kubejs/server_scripts/projecte_tiers.js"
@@ -2019,7 +2023,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "aa03c39333bb4f5b9af0f56ddeebc2688fa93dcd6bd3018037200ab033d6589e"
+hash = "85bca88f96e0056fdf18af9ce58381d24c0f0599c2b52180ca515c167abfc013"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

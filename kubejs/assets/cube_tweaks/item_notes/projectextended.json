@@ -41,10 +41,13 @@
       "items": [
         "projectextended:interdiction_lantern"
       ],
-      "purpose": "Pushes hostile mobs and flying projectiles away from it, within 8 blocks",
+      "purpose": "Pushes hostile mobs and flying projectiles away from it, within 12 blocks",
       "use": [
         "Hold it and place it on a block: look down to stand it, up to hang it",
-        "Standing needs support below it, hanging needs support above, or it breaks off"
+        "Standing needs support below it, hanging needs support above, or it breaks off",
+        "One past each corner of a 9-wide wall gathers mobs at the far wall's middle",
+        "Only hostile mobs are pushed, so cows and other animals stay put",
+        "Gives 12 light, which can stop a Soul Cage, so put it outside the cage's room"
       ]
     }
   ]

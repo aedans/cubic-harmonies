@@ -330,6 +330,8 @@ pipes, without making them pointless.
 - **Pipes go through nether portals** (cube-tweaks), so batteries can reach a nether without a track through the portal. Each stack pays 25 FE to
   cross, so bigger batteries lose less and rail stays the cheap way to move bulk far, even with the nether's shortcut. Networks end at
   the portal, so each side stays its own factory.
+- **The next portal works right after the last** (cube-tweaks). Portals ignored a player for half a second after leaving one,
+  and touching another started that again, so nethers with portals close together needed stepping out and back in.
 
 ## Machine reach
 
@@ -399,7 +401,11 @@ asks for a different kind of automation, like goo's tiers.
   player or a Clicker drop it.
 - Overworld mobs always drop the gear they have, and never get vanilla's, so what players see is what they get. Tune how many mobs have gear,
   never its drop chance.
-- The Cube gives no light. It powers what it touches, and lit up a cage beside it enough to stop every monster.
+- The Cube and Battery Boxes give no light. They power what they touch, and lit up a cage beside them enough to stop
+  every monster.
+- Interdiction Torches reach 12 blocks in every direction, not a cube of 8, so one past each corner of a cage's room gathers
+  mobs at the middle of the far wall. That's what players try first, and a cube sends them to the far corners. Their light
+  is 12 too, so they still go outside the room.
 - Soul Cages take FE like a machine with a home climate: an eighth of it, at twice the speed, in the mob's own
   dimension. Every nether counts as the Nether. Going far stays a bonus.
 - The Soul Infuser makes shards from a mob's own drops and FE. Each tier takes many more drops, about 10 minutes of the

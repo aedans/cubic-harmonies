@@ -479,11 +479,12 @@
       "items": [
         "projecte:interdiction_torch"
       ],
-      "purpose": "Pushes hostile mobs and flying projectiles away from it, within 8 blocks",
+      "purpose": "Pushes hostile mobs and flying projectiles away from it, within 12 blocks",
       "use": [
         "Place it on a floor or wall, like a torch; it needs no fuel or EMC",
-        "Place a second torch up to 16 blocks away to cover a wider area",
-        "Only hostile mobs are pushed, so cows and other animals stay put"
+        "One past each corner of a 9-wide wall gathers mobs at the far wall's middle",
+        "Only hostile mobs are pushed, so cows and other animals stay put",
+        "Gives 12 light, which can stop a Soul Cage, so put it outside the cage's room"
       ]
     },
     {

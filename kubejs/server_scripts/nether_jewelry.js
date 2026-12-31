@@ -3,8 +3,9 @@
 // FE, the same for any piece, and the Precision Uncrafter, made from a block of every gem, for a quarter of it.
 //
 // A metal is rarer the more its pieces are worth, so every metal is worth about the same EMC a kill.
+// Each level of Looting adds a third of the chance, so Looting III doubles it.
 
-// The nethers in each depth, and the chance of a piece a kill there
+// The nethers in each depth, and the chance of a piece a kill there without Looting
 const NETHER_DEPTHS = [
   { name: 'shallow', chance: 0.02, nethers: ['minecraft:the_nether', 'nether_cubed:nether_2', 'nether_cubed:nether_3'] },
   { name: 'middle', chance: 0.03, nethers: ['nether_cubed:nether_4', 'nether_cubed:nether_5', 'nether_cubed:nether_6'] },
@@ -62,6 +63,14 @@ const LOOTED_PATTERNS = ['irons_jewelry:simple_band', 'irons_jewelry:gemset_ring
 // Three rings to a necklace
 const PIECE_SHAPES = { 'irons_jewelry:ring': 3, 'irons_jewelry:necklace': 1 }
 
+const LOOTING_BONUS = 1 / 3
+const jewelryChance = chance => ({
+  condition: 'minecraft:random_chance_with_enchanted_bonus',
+  enchantment: 'minecraft:looting',
+  unenchanted_chance: chance,
+  enchanted_chance: { type: 'minecraft:linear', base: chance * (1 + LOOTING_BONUS), per_level_above_first: chance * LOOTING_BONUS },
+})
+
 const upToDepth = (byDepth, depth) => byDepth.slice(0, depth + 1).reduce((all, some) => all.concat(some), [])
 const jewelryTable = (mob, depth) => `cube:jewelry/${mob.mobs[0].split(':')[1]}/${NETHER_DEPTHS[depth].name}`
 
@@ -88,7 +97,7 @@ LootJS.modifiers(event => {
     event.addEntityModifier(mob.mobs)
       .matchDimension(depth.nethers)
       .killedByPlayer()
-      .randomChance(depth.chance * mob.share)
+      .matchCustomCondition(jewelryChance(depth.chance * mob.share))
       .addLoot(LootEntry.reference(jewelryTable(mob, index)))
   }))
 })

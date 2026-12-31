@@ -573,8 +573,9 @@ Requirements: Automatic Slaughter
 Items: Interdiction Torch
 
 Mobs right in front of a clicker are the cheapest to hit.
-An interdiction torch pushes hostile mobs within 8 blocks away from it, even through walls and without any FE, so it can move them where water can't, like in the Nether or with endermen.
+An interdiction torch pushes hostile mobs within 12 blocks away from it, even through walls and without any FE, so it can move them where water can't, like in the Nether or with endermen.
 Put it behind a wall, since its light can stop mobs spawning.
+Two torches, each just past a corner of a 9 block wide room, push its mobs to the middle of the wall across from them.
 
 ### The Right Sword
 
@@ -600,6 +601,7 @@ Requirements: Automatic Slaughter, Enchanting
 Items: Enchanted Book - Looting
 
 More drops from each kill cost no more FE.
+It also makes nether mobs drop jewelry more often, twice as often at level III.
 
 ### Well Done
 
