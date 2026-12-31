@@ -749,22 +749,6 @@
     },
     {
       "items": [
-        "oritech:unstable_container"
-      ],
-      "purpose": "Captures the block you pick in a large energy store, sized by that block",
-      "numbers": [
-        "Holds 6M FE with a low capacity block, 20M with a medium one, 100M with a high one"
-      ],
-      "use": [
-        "Right-click one of the listed blocks with it in hand to capture that block",
-        "Needs clear space 3 wide, from 2 blocks below the target to 1 above it",
-        "Aim an Enderic Laser at it to raise capacity, up to 5000 times the tier's capacity",
-        "If the laser stops, the capacity shrinks back and FE that no longer fits is lost",
-        "Side faces take FE in; top and bottom only let it out"
-      ]
-    },
-    {
-      "items": [
         "oritech:weed_killer"
       ],
       "purpose": "Clears plants in a patch from the block you click, then is used up",

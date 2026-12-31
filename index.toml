@@ -174,7 +174,7 @@ hash = "7bc8463079a268a853df3f2df22b783788e1b01d14e354d28250209c25d310c9"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/oritech.json"
-hash = "0301543c0c9140ce8b5ff2f52519f9c1422e20d6facb0bd0bfa634e593e36e26"
+hash = "5e10cba5d613cce4dbbdf4325ad447977c7100f17c5b882354a3dee2db1e57ee"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/packagedauto.json"
@@ -191,6 +191,10 @@ hash = "45a23ea57d347f6dfed95e1108b29c9a6655a5c68be8cb2bb812abd833b8654f"
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/railcraft.json"
 hash = "0633789f4ae74e263792065b881e5ea6be4bdb3df7e281c523676ff36fa0dfb2"
+
+[[files]]
+file = "kubejs/assets/cube_tweaks/item_notes/schrodingers_safe.json"
+hash = "d432e9b13a5c93993af70ad935f406217f14d1512bbe87bba506a270db4c3a3d"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/sophisticatedbackpacks.json"
@@ -2011,7 +2015,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "d8fb48f5de5ec96b0226eaabde17311d536bd297b0a6a7d8f62a85f393dc2396"
+hash = "aa03c39333bb4f5b9af0f56ddeebc2688fa93dcd6bd3018037200ab033d6589e"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

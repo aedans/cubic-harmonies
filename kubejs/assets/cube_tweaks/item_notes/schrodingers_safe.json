@@ -1,0 +1,19 @@
+{
+  "notes": [
+    {
+      "items": [
+        "oritech:unstable_container"
+      ],
+      "purpose": "A giant battery, built around a dangerous block",
+      "numbers": [
+        "Holds 6M to 100M FE, depending on the block"
+      ],
+      "use": [
+        "Right-click Redstone, TNT or Fluxite for 6M, a Dragon Egg or nuke for 20M, or a black hole for 100M",
+        "FE goes in the sides and comes out the top and bottom",
+        "Enderic Lasers aimed at it raise the capacity, but only while they fire"
+      ],
+      "alone": true
+    }
+  ]
+}
