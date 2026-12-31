@@ -4462,7 +4462,17 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Reaches 64 blocks, or 32 blocks ahead if you look at open air",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/gameObjs/items/rings/VoidRing.java",
+            "quote": "c = BlockPos.containing(PlayerHelper.getLookTarget(player, 32.0));"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Hold it and press {key.projecte.extra_function} to teleport, once every half second",
@@ -4730,7 +4740,21 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Right-click freezes 3 blocks out, plus 1 block for each charge",
+        "proof": [
+          {
+            "file": "moze_intel/projecte/gameObjs/items/rings/Zero.java",
+            "quote": "int offset = 3 + this.getCharge(stack);"
+          },
+          {
+            "file": "moze_intel/projecte/api/capabilities/item/IItemCharge.java",
+            "quote": "return Mth.clamp((Integer)stack.getOrDefault(PEDataComponents.CHARGE, 0), 0, this.getNumCharges(stack));"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Right-click freezes the area at once. Always-on freezing is slow and random",

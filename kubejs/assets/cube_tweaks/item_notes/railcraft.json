@@ -778,6 +778,9 @@
         "railcraft:iron_spike_maul"
       ],
       "purpose": "Swaps turnout, wye and junction track to the next kind; also a heavy, slow weapon",
+      "numbers": [
+        "Lasts 250 swaps before it breaks"
+      ],
       "use": [
         "Hold it in either hand and right-click a turnout, wye or junction track",
         "Each click moves the track to the next of the three; sneak-click goes back",
@@ -922,6 +925,9 @@
         "railcraft:low_pressure_steam_boiler_tank"
       ],
       "purpose": "Holds water and steam for a steam boiler, with a lower temperature limit",
+      "numbers": [
+        "Each tank adds 16 buckets of steam capacity"
+      ],
       "use": [
         "Stack only low pressure tanks in a square column; 3x4x3 is 3 wide, 4 layers high",
         "Under the column, fill its base with Solid or Fluid Fueled Fireboxes, all one kind",
@@ -1514,6 +1520,9 @@
         "railcraft:world_spike"
       ],
       "purpose": "Keeps the 3x3 chunks around it loaded; anyone can break it",
+      "numbers": [
+        "3x3 chunks, 48 blocks across, centered on the chunk it stands in"
+      ],
       "use": [
         "The chunks stay loaded after a restart while the spike is there"
       ]

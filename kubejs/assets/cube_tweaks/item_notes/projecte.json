@@ -701,6 +701,9 @@
         "projecte:void_ring"
       ],
       "purpose": "Teleports you to the block you look at, up to 64 blocks away",
+      "numbers": [
+        "Reaches 64 blocks, or 32 blocks ahead if you look at open air"
+      ],
       "use": [
         "Hold it and press {key.projecte.extra_function} to teleport, once every half second",
         "While on, it pulls items within 7 blocks to you, if at least some of them fit",
@@ -740,6 +743,9 @@
         "projecte:zero_ring"
       ],
       "purpose": "Freezes water and lays snow around you, and freezes wider on right-click",
+      "numbers": [
+        "Right-click freezes 3 blocks out, plus 1 block for each charge"
+      ],
       "use": [
         "Right-click freezes the area at once. Always-on freezing is slow and random",
         "Hold it and press {key.projecte.mode} to turn it on or off",

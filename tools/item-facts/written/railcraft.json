@@ -3846,7 +3846,25 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Lasts 250 swaps before it breaks",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/item/Tiers.java",
+            "quote": "IRON(BlockTags.INCORRECT_FOR_IRON_TOOL, 250, 6.0F, 2.0F, 14,"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/item/TieredItem.java",
+            "quote": "super(properties.durability(tier.getUses()));"
+          },
+          {
+            "file": "mods/railcraft/world/item/SpikeMaulItem.java",
+            "quote": "heldStack.hurtAndBreak(1, serverLevel, player, item -> player.onEquippedItemBroken(item, LivingEntity.getSlotForHand(hand)));"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Hold it in either hand and right-click a turnout, wye or junction track",
@@ -4573,7 +4591,25 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Each tank adds 16 buckets of steam capacity",
+        "proof": [
+          {
+            "file": "mods/railcraft/world/level/block/entity/steamboiler/SteamBoilerBlockEntity.java",
+            "quote": "new SteamBoilerBlockEntity.Metadata(width * width * tankHeight, ticks, heat, capacity, tank)"
+          },
+          {
+            "file": "mods/railcraft/world/module/SteamBoilerModule.java",
+            "quote": "int capacity = metadata.tanks() * 1000;"
+          },
+          {
+            "file": "mods/railcraft/world/module/SteamBoilerModule.java",
+            "quote": "this.tankManager.setCapacity(1, capacity * metadata.steamCapacityPerTank());"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Stack only low pressure tanks in a square column; 3x4x3 is 3 wide, 4 layers high",
@@ -8092,7 +8128,17 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "3x3 chunks, 48 blocks across, centered on the chunk it stands in",
+        "proof": [
+          {
+            "file": "mods/railcraft/world/level/block/worldspike/WorldSpikeBlock.java",
+            "quote": "for (int x = chunkPos.x - 1; x <= chunkPos.x + 1; x++) {"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "The chunks stay loaded after a restart while the spike is there",

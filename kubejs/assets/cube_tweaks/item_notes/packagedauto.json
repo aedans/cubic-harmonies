@@ -35,6 +35,9 @@
         "packagedauto:encoder"
       ],
       "purpose": "Builds package recipes and saves or loads them through a Package Recipe Holder",
+      "numbers": [
+        "Holds 20 recipes, each with its own recipe type"
+      ],
       "use": [
         "Save and load use the Package Recipe Holder in the top left slot; no other item fits",
         "Pick a recipe slot to edit it; the grid shows only that recipe",

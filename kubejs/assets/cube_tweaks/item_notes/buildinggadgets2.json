@@ -19,6 +19,9 @@
         "buildinggadgets2:gadget_copy_paste"
       ],
       "purpose": "Copies a block area, then pastes it where you point",
+      "numbers": [
+        "Areas up to 500 blocks along each side and 100,000 blocks in total"
+      ],
       "use": [
         "Right-click one corner, then Shift-right-click the opposite corner to copy",
         "Set Paste mode, then right-click where the copy should go",
@@ -31,6 +34,9 @@
         "buildinggadgets2:gadget_cut_paste"
       ],
       "purpose": "Moves a block area by removing it, then pasting it where you point",
+      "numbers": [
+        "Areas up to 500 blocks along each side and 100,000 blocks in total"
+      ],
       "use": [
         "Right-click one corner, then Shift-right-click the opposite corner to select",
         "Click Cut in the settings menu. A second click confirms if a cut is already stored",

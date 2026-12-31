@@ -2806,7 +2806,29 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Holds 100,000 FE, enough for 100 shots",
+        "proof": [
+          {
+            "file": "com/direwolf20/justdirethings/common/items/PortalGun.java",
+            "quote": "return (Integer)Config.PORTAL_GUN_V1_RF_CAPACITY.get();"
+          },
+          {
+            "file": "com/direwolf20/justdirethings/common/items/PortalGun.java",
+            "quote": "if (!PoweredItem.consumeEnergy(itemStack, (Integer)Config.PORTAL_GUN_V1_RF_COST.get())) {"
+          },
+          {
+            "file": "pack/config/justdirethings-server.toml",
+            "quote": "portal_gun_v1_rf_capacity = 100000"
+          },
+          {
+            "file": "pack/config/justdirethings-server.toml",
+            "quote": "portal_gun_v1_rf_cost = 1000"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Hold it in either hand: left-click fires one side's portal, right-click the other",

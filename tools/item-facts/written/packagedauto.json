@@ -200,7 +200,21 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Holds 20 recipes, each with its own recipe type",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "public static int patternSlots = 20;"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "public IPackageRecipeType recipeType;"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Save and load use the Package Recipe Holder in the top left slot; no other item fits",

@@ -1860,7 +1860,37 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "A full charge flies for about 16 minutes",
+        "proof": [
+          {
+            "file": "rearth/oritech/item/tools/armor/BaseJetpackItem.java",
+            "quote": "else if (!this.tryUseEnergy(stack, this.getRfUsage(), player)) {"
+          },
+          {
+            "file": "rearth/oritech/item/tools/armor/JetpackExoArmorItem.java",
+            "quote": "return (Integer)OritechStartupConfig.exoJetpack.energyUsage.get();"
+          },
+          {
+            "file": "rearth/oritech/item/tools/armor/JetpackExoArmorItem.java",
+            "quote": "return (Long)OritechStartupConfig.exoJetpack.energyCapacity.get();"
+          },
+          {
+            "file": "rearth/oritech/item/tools/armor/JetpackExoArmorItem.java",
+            "quote": "this.tickJetpack(stack, entity, world);"
+          },
+          {
+            "file": "pack/config/oritech-startup.toml",
+            "quote": "energyCapacity = 5000000"
+          },
+          {
+            "file": "pack/config/oritech-startup.toml",
+            "quote": "energyUsage = 256"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Right-click it in hand to wear it; it only flies from the chest slot",
@@ -4236,7 +4266,21 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Up to three stations research at once, one augment each",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "List<BlockPos> targetPositions = List.of(new BlockPos(0, 0, -2), new BlockPos(1, 0, 2), new BlockPos(2, 0, -1));"
+          },
+          {
+            "file": "rearth/oritech/block/entity/augmenter/AugmentApplicationEntity.java",
+            "quote": "station.working = true;"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Right-click with a machine core in your main hand to fill the next core spot",
@@ -4327,7 +4371,21 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Holds 256 buckets of one fluid",
+        "proof": [
+          {
+            "file": "pack/config/oritech-common.toml",
+            "quote": "portableTankCapacityBuckets = 256"
+          },
+          {
+            "file": "rearth/oritech/block/entity/storage/SmallTankEntity.java",
+            "quote": "((Integer)OritechConfig.portableTankCapacityBuckets.get()).intValue() * FluidStackHooks.bucketAmount()"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Right-click with an empty bucket to take fluid out, or a full one to pour it in",
@@ -4406,7 +4464,29 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Aims an Enderic Laser up to 128 blocks away, adding x, y and z together",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
+            "quote": "int distance = targetPos.distManhattan(this.worldPosition);"
+          },
+          {
+            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
+            "quote": "if (distance <= this.range && !(blockHardness < 0.0) && !targetState.getBlock().equals(Blocks.AIR)) {"
+          },
+          {
+            "file": "rearth/oritech/block/entity/interaction/LaserArmBlockEntity.java",
+            "quote": "private final int range = (Integer)OritechConfig.laserArmConfig.range.get();"
+          },
+          {
+            "file": "rearth/oritech/init/OritechConfig.java",
+            "quote": "this.range = b.comment(\"Maximum targeting range in blocks\").defineInRange(\"range\", 128, 1, Integer.MAX_VALUE);"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Right-click a block to save its spot. To replace it, click a plain block first",
@@ -4576,10 +4656,36 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Holds 6M FE with a low capacity block, 20M with a medium one, 100M with a high one",
+        "proof": [
+          {
+            "file": "rearth/oritech/item/UnstableContainerItem.java",
+            "quote": "targetMultiplier = 0.3F;"
+          },
+          {
+            "file": "rearth/oritech/item/UnstableContainerItem.java",
+            "quote": "targetMultiplier = 5.0F;"
+          },
+          {
+            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
+            "quote": "double targetAmount = (float)BASE_CAPACITY.longValue() * this.qualityMultiplier * targetMultiplier;"
+          },
+          {
+            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
+            "quote": "double targetMultiplier = 1.0"
+          },
+          {
+            "file": "pack/config/oritech-common.toml",
+            "quote": "unstableContainerBaseCapacity = 20000000"
+          }
+        ]
+      }
+    ],
     "use": [
       {
-        "line": "Right-click a block from the tier lists with it in hand; that block is captured inside",
+        "line": "Right-click one of the listed blocks with it in hand to capture that block",
         "proof": [
           {
             "file": "rearth/oritech/item/UnstableContainerItem.java",
@@ -4634,6 +4740,15 @@
         ]
       },
       {
+        "line": "If the laser stops, the capacity shrinks back and FE that no longer fits is lost",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/entity/storage/UnstableContainerBlockEntity.java",
+            "quote": "if (this.energyStorage.amount > this.energyStorage.capacity) {"
+          }
+        ]
+      },
+      {
         "line": "Side faces take FE in; top and bottom only let it out",
         "proof": [
           {
@@ -4669,7 +4784,25 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Reaches plants up to 19 blocks from the clicked block, adding across, up and along",
+        "proof": [
+          {
+            "file": "rearth/oritech/item/tools/WeedKiller.java",
+            "quote": "int maxRange = 20;"
+          },
+          {
+            "file": "rearth/oritech/item/tools/WeedKiller.java",
+            "quote": "int distance = target.distManhattan(startPos);"
+          },
+          {
+            "file": "rearth/oritech/item/tools/WeedKiller.java",
+            "quote": "if (this.isWeedBlock(target, world) && distance < maxRange) {"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Hold it and right-click a block: the plants near that block are cleared first",
@@ -4732,7 +4865,25 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Grows on its own in light 9 or more, and needs light 8 or more to survive",
+        "proof": [
+          {
+            "file": "rearth/oritech/block/blocks/arcane/WitheredCropBlock.java",
+            "quote": "if (world.getRawBrightness(pos, 0) >= 9) {"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/CropBlock.java",
+            "quote": "return !soilDecision.isDefault() ? soilDecision.isTrue() : hasSufficientLight(level, pos) && super.canSurvive(state, level, pos);"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/CropBlock.java",
+            "quote": "return level.getRawBrightness(pos, 0) >= 8;"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Plant it on Soul Soil. Farmland won't take it",

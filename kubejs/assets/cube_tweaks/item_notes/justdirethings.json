@@ -404,6 +404,9 @@
         "justdirethings:portalgun"
       ],
       "purpose": "Fires a pair of linked portals onto surfaces, each one leading to the other",
+      "numbers": [
+        "Holds 100,000 FE, enough for 100 shots"
+      ],
       "use": [
         "Hold it in either hand: left-click fires one side's portal, right-click the other",
         "Fire one of each side: portals only teleport once both are open",

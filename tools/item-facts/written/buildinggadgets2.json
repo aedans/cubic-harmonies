@@ -95,7 +95,21 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Areas up to 500 blocks along each side and 100,000 blocks in total",
+        "proof": [
+          {
+            "file": "com/direwolf20/buildinggadgets2/util/modes/Copy.java",
+            "quote": "int maxAxis = 500;"
+          },
+          {
+            "file": "com/direwolf20/buildinggadgets2/util/modes/Copy.java",
+            "quote": "int maxSize = 100000;"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Right-click one corner, then Shift-right-click the opposite corner to copy",
@@ -174,7 +188,21 @@
         }
       ]
     },
-    "numbers": [],
+    "numbers": [
+      {
+        "line": "Areas up to 500 blocks along each side and 100,000 blocks in total",
+        "proof": [
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCutPaste.java",
+            "quote": "int maxAxis = 500;"
+          },
+          {
+            "file": "com/direwolf20/buildinggadgets2/common/items/GadgetCutPaste.java",
+            "quote": "int maxSize = 100000;"
+          }
+        ]
+      }
+    ],
     "use": [
       {
         "line": "Right-click one corner, then Shift-right-click the opposite corner to select",

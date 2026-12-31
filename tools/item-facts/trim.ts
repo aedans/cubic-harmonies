@@ -25,7 +25,7 @@ const TRIES = 2
 const SYSTEM = `You cut Minecraft item tooltips down to what's worth reading. Each item has a purpose, which always stays, and labeled lines: N is a number shown under the purpose, U is how to use it and C is what this modpack changes, both shown while Shift is held. Some items also have M, what the mod's own tooltip says. That will be hidden, so anything useful that only M says has to be added.
 
 Reply with only JSON, with every item: {"<id>":{"keep":["N1","U3","U1"],"add":["..."]}}
-- keep: the lines to show, best order first. At most ${MOST_DETAILS} of U, C and added lines together, and 2 to 4 is better. N lines don't count, and stay unless the purpose already gives the number.
+- keep: the lines to show, best order first. At most ${MOST_DETAILS} of U, C and added lines together, and 2 to 4 is better. N lines don't count, and always stay unless they're an FE price or the purpose already gives the number.
 - add: usually []. A short line for something useful in M that neither the purpose nor any labeled line says. Say only what M says, in plain words, under ${MOST_LINE} characters, with no full stop. Skip jokes, flavor and text about keys to hold for more information.
 
 First find the line a player needs to make the item do its job: the click, key, or block it goes with. It comes first and is never dropped. Then keep what else it takes to get it working, or would surprise a new player: what it needs beside it, how to link it, where it has to be worn or held, conditions that stop it, what destroys items, limits.
@@ -61,11 +61,14 @@ const picksFrom = (text: string): Map<string, Pick> => new Map([...fields(parseJ
 const problems = (entry: Entry, pick: Pick | undefined): string[] => {
   if (!pick) return [`${entry.id}: missing`]
   const lines = new Map(numbered(entry).map(({ label, part }) => [label, part]))
+  const lineOf = new Map(numbered(entry).map(({ label, line }) => [label, line.line]))
   const details = pick.keep.filter(label => lines.get(label) !== 'numbers').length + pick.add.length
   return [
     ...pick.keep.filter(label => !lines.has(label)).map(label => `${entry.id}: there is no ${label}`),
     ...details > MOST_DETAILS ? [`${entry.id}: ${details} lines under Shift, over ${MOST_DETAILS}`] : [],
     ...pick.add.filter(line => line.length > MOST_LINE).map(line => `${entry.id}: too long: "${line}"`),
+    ...[...lines].filter(([label, part]) => part === 'numbers' && !pick.keep.includes(label) && !/\bFE\b/.test(lineOf.get(label) ?? ''))
+      .map(([label]) => `${entry.id}: ${label} was dropped, and isn't an FE price`),
     ...pick.add.length && !entry.own.length ? [`${entry.id}: has no M, so nothing to add`] : [],
   ]
 }

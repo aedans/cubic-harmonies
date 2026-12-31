@@ -297,6 +297,9 @@
         "oritech:exo_jetpack"
       ],
       "purpose": "Exo jetpack that flies faster than the Jetpack and charges energy items you carry",
+      "numbers": [
+        "A full charge flies for about 16 minutes"
+      ],
       "use": [
         "Right-click it in hand to wear it; it only flies from the chest slot",
         "Press Jump at least 0.25 seconds after leaving the ground to start flying",
@@ -693,6 +696,9 @@
         "oritech:simple_augment_station"
       ],
       "purpose": "Lets the Cybernetic Augmentation Center research augments needing a Cybernetic station",
+      "numbers": [
+        "Up to three stations research at once, one augment each"
+      ],
       "use": [
         "Right-click with a machine core in your main hand to fill the next core spot",
         "Once all three cores are in, right-click to assemble it; only assembled stations research",
@@ -705,6 +711,9 @@
         "oritech:small_tank_block"
       ],
       "purpose": "Stores one fluid, filled or emptied with a bucket or other fluid container",
+      "numbers": [
+        "Holds 256 buckets of one fluid"
+      ],
       "use": [
         "Right-click with an empty bucket to take fluid out, or a full one to pour it in",
         "Every side reaches the same tank, so pipes on any side can fill or drain it",
@@ -717,6 +726,9 @@
         "oritech:target_designator"
       ],
       "purpose": "Saves a block's spot, then aims an Enderic Laser, sets a Drone Port or links Power Poles",
+      "numbers": [
+        "Aims an Enderic Laser up to 128 blocks away, adding x, y and z together"
+      ],
       "use": [
         "Right-click a block to save its spot. To replace it, click a plain block first",
         "Right-click an Enderic Laser to aim it at the spot; it breaks the first block in the way",
@@ -740,10 +752,14 @@
         "oritech:unstable_container"
       ],
       "purpose": "Captures the block you pick in a large energy store, sized by that block",
+      "numbers": [
+        "Holds 6M FE with a low capacity block, 20M with a medium one, 100M with a high one"
+      ],
       "use": [
-        "Right-click a block from the tier lists with it in hand; that block is captured inside",
+        "Right-click one of the listed blocks with it in hand to capture that block",
         "Needs clear space 3 wide, from 2 blocks below the target to 1 above it",
         "Aim an Enderic Laser at it to raise capacity, up to 5000 times the tier's capacity",
+        "If the laser stops, the capacity shrinks back and FE that no longer fits is lost",
         "Side faces take FE in; top and bottom only let it out"
       ]
     },
@@ -752,6 +768,9 @@
         "oritech:weed_killer"
       ],
       "purpose": "Clears plants in a patch from the block you click, then is used up",
+      "numbers": [
+        "Reaches plants up to 19 blocks from the clicked block, adding across, up and along"
+      ],
       "use": [
         "Hold it and right-click a block: the plants near that block are cleared first",
         "Clearing spreads to plants 3 blocks across and 1 up or down; a gap of 3 can stop it",
@@ -763,6 +782,9 @@
         "oritech:wither_crop_block"
       ],
       "purpose": "A crop that only grows when planted on Soul Soil",
+      "numbers": [
+        "Grows on its own in light 9 or more, and needs light 8 or more to survive"
+      ],
       "use": [
         "Plant it on Soul Soil. Farmland won't take it",
         "Bone meal works in any light and adds 1 or 2 stages, stopping at fully grown"
