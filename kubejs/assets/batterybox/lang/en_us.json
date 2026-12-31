@@ -1,3 +1,3 @@
 {
-  "block.batterybox.battery_box.description": "Holds a battery, charges it and powers the blocks beside it. Use it to choose which sides get FE first and limit how much it gives, or sneak with an empty hand to take the battery. A redstone signal stops it giving FE."
+  "block.batterybox.battery_box.description": "Holds a battery and powers the blocks beside it"
 }

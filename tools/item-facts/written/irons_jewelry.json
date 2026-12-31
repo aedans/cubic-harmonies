@@ -1,0 +1,354 @@
+{
+  "jewelcrafting_guide": {
+    "purpose": {
+      "line": "Opens the jewelcrafting guide screen",
+      "proof": [
+        {
+          "file": "io/redspace/ironsjewelry/item/book/GuideBookItem.java",
+          "quote": "PacketDistributor.sendToPlayer(serverPlayer, new OpenGuidebookScreenPacket(), new CustomPacketPayload[0]);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold it and right-click to open the guide",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/book/GuideBookItem.java",
+            "quote": "public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "What the guide covers: ClientHelper.openGuidebookScreen and the guide screen aren't shown"
+    ]
+  },
+  "jewelcrafting_station": {
+    "purpose": {
+      "line": "Crafts jewelry from materials you put in its slots, using a chosen pattern",
+      "proof": [
+        {
+          "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+          "quote": "result = new ItemStack(currentPattern.jewelryType().item());"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Up to 10 input slots, one per part the pattern needs",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "int ingredientCount = Math.min(10, ((PatternDefinition)this.currentPattern.value()).partTemplate().size());"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Place it, then right-click it to open the station",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationBlock.java",
+            "quote": "pPlayer.openMenu(pState.getMenuProvider(pLevel, pPos));"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/registry/ItemRegistry.java",
+            "quote": "new BlockItem((Block)BlockRegistry.JEWELCRAFTING_STATION_BLOCK.get(), new Properties())"
+          }
+        ]
+      },
+      {
+        "line": "Pick a pattern, the jewelry design to make, from the list on the left",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationScreen.java",
+            "quote": "registry.stream().filter(PatternDefinition::unlockedByDefault).map(registry::wrapAsHolder),"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationScreen.java",
+            "quote": "int x = this.leftPos + 5;"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "|| this.player instanceof ServerPlayer serverPlayer && PlayerData.get(serverPlayer).isLearned(patternDefinition);"
+          }
+        ]
+      },
+      {
+        "line": "Hover an empty slot to see the materials it accepts and the count it needs",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationScreen.java",
+            "quote": "&& !this.hoveredSlot.hasItem()"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationScreen.java",
+            "quote": "tooltip.add(Component.literal(String.format(\" (0/%s)\", part.materialCost())).withStyle(ChatFormatting.RED));"
+          }
+        ]
+      },
+      {
+        "line": "Fill each slot with a material it accepts, at least the count it needs",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "input.getCount() >= ingredient.materialCost()"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "((PartDefinition)ingredient.part().value()).canUseMaterial(material.get())"
+          }
+        ]
+      },
+      {
+        "line": "The jewelry appears in the result slot once the slots are filled correctly",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "if (jewelryData.isValid()) {"
+          }
+        ]
+      },
+      {
+        "line": "Taking the result uses up the materials the pattern needs",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "slot.remove(slot.currentCost);"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "The click that picks a pattern: JewelcraftingStationScreen.PatternButton isn't shown",
+      "Which items count as each material: the MaterialDefinition ingredient data isn't shown",
+      "What makes the result valid: JewelryData.isValid() isn't shown",
+      "Where materials go when the station closes: clearContainer is called in removed(), but its destination isn't shown"
+    ]
+  },
+  "necklace": {
+    "purpose": {
+      "line": "Worn in a necklace slot, it gives its attribute bonuses",
+      "proof": [
+        {
+          "file": "io/redspace/ironsjewelry/registry/ItemRegistry.java",
+          "quote": "properties -> new CurioBaseItem(properties.stacksTo(1), \"necklace\")"
+        },
+        {
+          "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+          "quote": "if (data != null && slotContext.identifier().equals(this.slotIdentifier)) {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Attribute bonuses only work in a necklace slot, not in any other slot",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "if (data != null && slotContext.identifier().equals(this.slotIdentifier)) {"
+          }
+        ]
+      },
+      {
+        "line": "Hold Shift over it to see each part and the material in it",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "if (ClientEvents.isIsShiftKeyDown()) {"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "shiftTooltip.addAll(getShiftDescription((PatternDefinition)jewelryData.pattern().value(), jewelryData.parts(), Optional.empty()));"
+          }
+        ]
+      },
+      {
+        "line": "Putting it on removes the effect its immunity bonus names, once",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "data -> data.forBonuses(BonusTypeRegistry.EFFECT_IMMUNITY_BONUS.get(), Holder.class, (bonus, param) -> slotContext.entity().removeEffect(param))"
+          }
+        ]
+      },
+      {
+        "line": "Piglin neutral bonuses count from any worn jewelry, in any slot",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "Utils.getEquippedBonuses(player).stream().map(BonusInstance::bonusType).anyMatch(bonus -> bonus instanceof PiglinNeutralBonusType);"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/utils/Utils.java",
+            "quote": "inv.findCurios(JewelryData::has)"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How a necklace gets into a necklace slot: the Curios screen or the click that equips it isn't in this code",
+      "Which bonuses each necklace pattern has, and what each one does: the pattern and bonus data isn't shown",
+      "Whether an immunity keeps blocking its effect after it's cleared: the code that checks immunity isn't shown",
+      "What makes a necklace invalid, since an invalid one shows no bonus tooltip: JewelryData.isValid isn't shown, though the Jewelcrafting Station only makes a valid one",
+      "Whether the necklace itself must be worn for piglins to see its bonus: the Curios call that asks makesPiglinsNeutral isn't shown",
+      "How a piece's quality is worked out: only the tooltip reads a material's quality, and the quality of a piece isn't shown",
+      "What the piece count for necklace in PIECE_SHAPES of nether_jewelry.js does: the rest of that script isn't shown"
+    ]
+  },
+  "recipe": {
+    "purpose": {
+      "line": "Teaches you the jewelry pattern stored on it",
+      "proof": [
+        {
+          "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
+          "quote": "playerData.learnAndSync(serverPlayer, pattern);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold it in either hand and right-click to learn the pattern",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
+            "quote": "public InteractionResultHolder<ItemStack> use(Level pLevel, Player pPlayer, InteractionHand pUsedHand) {"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
+            "quote": "ItemStack stack = pPlayer.getItemInHand(pUsedHand);"
+          }
+        ]
+      },
+      {
+        "line": "Learning uses up the Artisan Scroll, except in creative",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
+            "quote": "if (!pPlayer.isCreative()) {"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
+            "quote": "stack.shrink(1);"
+          }
+        ]
+      },
+      {
+        "line": "If you already know the pattern, the scroll is kept",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
+            "quote": "if (!playerData.isLearned(pattern)) {"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/item/PatternRecipeItem.java",
+            "quote": "return super.use(pLevel, pPlayer, pUsedHand);"
+          }
+        ]
+      },
+      {
+        "line": "Learn a pattern not unlocked by default before a Jewelcrafting Station will make it",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "return ((PatternDefinition)patternDefinition.value()).unlockedByDefault()"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "this.player instanceof ServerPlayer serverPlayer && PlayerData.get(serverPlayer).isLearned(patternDefinition);"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/block/jewelcrafting_station/JewelcraftingStationMenu.java",
+            "quote": "if (this.validateAvailablePattern(patternDefinition)) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which loot tables, chests or villager trades give scrolls: InjectJewelryLootModifier, SetHeldPatternLootFunction and the jeweler's trade data aren't shown",
+      "How the Jewelcrafting Station's screen lists and picks patterns: JewelcraftingStationScreen isn't shown, only the menu's check on which patterns are allowed",
+      "What pack/kubejs/server_scripts/jewelry_patterns.js does with this item: the script's code isn't shown, only that it names irons_jewelry:recipe"
+    ]
+  },
+  "ring": {
+    "purpose": {
+      "line": "Worn in a ring slot, it gives its attribute bonuses",
+      "proof": [
+        {
+          "file": "io/redspace/ironsjewelry/registry/ItemRegistry.java",
+          "quote": "ITEMS.registerItem(\"ring\", properties -> new CurioBaseItem(properties.stacksTo(1), \"ring\"));"
+        },
+        {
+          "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+          "quote": "if (data != null && slotContext.identifier().equals(this.slotIdentifier)) {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Attribute bonuses only work in a ring slot, not in any other slot",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "if (data != null && slotContext.identifier().equals(this.slotIdentifier)) {"
+          }
+        ]
+      },
+      {
+        "line": "Hold Shift over it to see each part and the material in it",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "if (ClientEvents.isIsShiftKeyDown()) {"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "shiftTooltip.addAll(getShiftDescription((PatternDefinition)jewelryData.pattern().value(), jewelryData.parts(), Optional.empty()));"
+          }
+        ]
+      },
+      {
+        "line": "Putting it on removes the effect its immunity bonus names, once",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "data -> data.forBonuses(BonusTypeRegistry.EFFECT_IMMUNITY_BONUS.get(), Holder.class, (bonus, param) -> slotContext.entity().removeEffect(param))"
+          }
+        ]
+      },
+      {
+        "line": "Piglin neutral bonuses count from any worn jewelry, in any slot",
+        "proof": [
+          {
+            "file": "io/redspace/ironsjewelry/item/CurioBaseItem.java",
+            "quote": "Utils.getEquippedBonuses(player).stream().map(BonusInstance::bonusType).anyMatch(bonus -> bonus instanceof PiglinNeutralBonusType);"
+          },
+          {
+            "file": "io/redspace/ironsjewelry/utils/Utils.java",
+            "quote": "inv.findCurios(JewelryData::has)"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How a ring gets into a ring slot: the Curios screen or the click that equips it isn't in this code",
+      "Which bonuses each ring pattern has, and what each one does: the pattern and bonus data isn't shown",
+      "Whether an immunity keeps blocking its effect after it's cleared: the code that checks immunity isn't shown",
+      "What makes a ring invalid, since an invalid one shows no bonus tooltip: JewelryData.isValid isn't shown, though the Jewelcrafting Station only makes a valid one",
+      "Whether the ring itself must be worn for piglins to see its bonus: the Curios call that asks makesPiglinsNeutral isn't shown",
+      "How a piece's quality is worked out: only the tooltip reads a material's quality, and the quality of a piece isn't shown",
+      "What the piece count for ring in PIECE_SHAPES of nether_jewelry.js does: the rest of that script isn't shown"
+    ]
+  }
+}

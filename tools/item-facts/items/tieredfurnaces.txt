@@ -1,0 +1,6 @@
+base_to_copper_upgrade
+copper_blast_furnace
+copper_furnace
+copper_kiln
+kiln
+peltier_element

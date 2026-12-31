@@ -1,0 +1,477 @@
+{
+  "notes": [
+    {
+      "items": [
+        "arss:adder"
+      ],
+      "purpose": "Adds its back and side signals, or compares them",
+      "numbers": [
+        "Add mode caps the sum at 15"
+      ],
+      "use": [
+        "When placed, the back input is the side nearest you; output comes out the far side",
+        "Its side input is the stronger of the signals on its left and right",
+        "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
+        "Compare outputs the back signal while the side signal is at least as high, else 0",
+        "Add outputs the back signal plus the side signal, up to 15"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_and"
+      ],
+      "purpose": "Outputs the bits that are on in both its back and side signals",
+      "use": [
+        "When placed, the back input is the side nearest you; output comes out the far side",
+        "Its side input is the stronger of the signals on its left and right",
+        "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
+        "Example: back 12 and side 10 gives 8, as only the 8 bit is on in both"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_button"
+      ],
+      "purpose": "Stone button whose redstone signal strength you can set",
+      "numbers": [
+        "Signal 1 to 15 while pressed"
+      ],
+      "use": [
+        "Right-click it to turn it on for 1 second",
+        "Hold the scroll key and scroll the mouse wheel to set its signal from 1 to 15",
+        "Shift + right-click with a wrench locks its strength, or unlocks it again"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_cell"
+      ],
+      "purpose": "Remembers a signal, updated or cleared by its side input",
+      "use": [
+        "When placed, the back input is the side nearest you; output comes out the far side",
+        "Its side input is the stronger of the signals on its left and right",
+        "Set mode: with a side signal it copies the back signal; with none it holds its value",
+        "Reset mode: a side signal clears it to 0",
+        "Reset mode: with no side signal it copies the back, but holds its value if back is 0",
+        "Right-click with a wrench to cycle its side settings; sneaking cycles the other way"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_jukebox"
+      ],
+      "purpose": "Holds 15 music discs and switches tracks with redstone strength",
+      "numbers": [
+        "15 disc slots, music discs only"
+      ],
+      "use": [
+        "Right-click with a music disc in hand to add it, one per click",
+        "Right-click with an item that isn't a disc or wrench to open its disc inventory",
+        "Right-click with a wrench to hide or show its redstone dot",
+        "Redstone on any side sets the track; a comparator can read the jukebox"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_lever"
+      ],
+      "purpose": "Lever whose redstone signal strength you can set",
+      "numbers": [
+        "Signal 1 to 15 while on"
+      ],
+      "use": [
+        "Right-click to switch it on or off; it stays that way until clicked again",
+        "Hold the scroll key and scroll the mouse wheel to set its signal from 1 to 15",
+        "Shift + right-click with a wrench locks its strength, or unlocks it again"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_nand"
+      ],
+      "purpose": "Outputs 15 minus what Analog And would output",
+      "use": [
+        "When placed, the back input is the side nearest you; output comes out the far side",
+        "Its side input is the stronger of the signals on its left and right",
+        "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
+        "Example: back 12 and side 10 gives 7, which is 15 minus 8"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_nor"
+      ],
+      "purpose": "Outputs 15 minus what Analog Or would output",
+      "use": [
+        "When placed, the back input is the side nearest you; output comes out the far side",
+        "Its side input is the stronger of the signals on its left and right",
+        "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
+        "Example: back 12 and side 10 gives 1, which is 15 minus 14"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_note_block"
+      ],
+      "purpose": "Plays a note whose pitch follows the redstone signal it gets",
+      "numbers": [
+        "Signal 1 to 15 plays notes 0 to 14 on low, or 10 to 24 on high"
+      ],
+      "use": [
+        "Feed it a redstone signal; each change while powered plays a note at that pitch",
+        "Right-click it to switch between high and low pitch",
+        "A head on top sets its instrument, otherwise the block below does",
+        "Needs air above it to play, unless a head on top sets the sound"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_or"
+      ],
+      "purpose": "Outputs the bits that are on in either its back or its side signal",
+      "use": [
+        "When placed, the back input is the side nearest you; output comes out the far side",
+        "Its side input is the stronger of the signals on its left and right",
+        "Right-click with a wrench to cycle its side settings; sneaking cycles the other way",
+        "Example: back 12 and side 10 gives 14, as every bit on in either one counts"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_redstone_block"
+      ],
+      "purpose": "Gives a redstone signal you set from 1 to 15 by scrolling",
+      "numbers": [
+        "Signal 1 to 15, starting at 15"
+      ],
+      "use": [
+        "Scroll on it to change the signal; past 15 it wraps back to 1",
+        "If you've bound a scroll key, hold it while scrolling",
+        "Shift and right-click with the wrench to stop or allow scrolling",
+        "Right-click with the wrench to hide or show its dot"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_redstone_lamp"
+      ],
+      "purpose": "Redstone lamp that glows as bright as the strongest signal reaching it",
+      "numbers": [
+        "Light 1 to 15, matching the signal strength it gets"
+      ],
+      "use": [
+        "Right-click with a wrench, without Shift, to hide or show its dot",
+        "It can't be scrolled or locked, so you can't set its light by hand"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_redstone_torch"
+      ],
+      "purpose": "A redstone torch whose signal strength you can set",
+      "numbers": [
+        "Signal strength 1 to 15; new torches start at 15"
+      ],
+      "use": [
+        "On the ground, it powers the blocks beside it and below, not above",
+        "On a wall, it powers every side except the block in front of it",
+        "Redstone on the block it's attached to turns it off, and it relights when that stops",
+        "Scroll on it to change the strength, wrapping past 15 back to 1",
+        "If the scroll key is bound, hold it while scrolling",
+        "Shift-right-click it with a wrench to stop or allow scrolling; allowed by default"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_xnor"
+      ],
+      "purpose": "Outputs a 1 for each bit where the back and side signals match",
+      "numbers": [
+        "Outputs 0 to 15, 0.1 seconds after an input changes"
+      ],
+      "use": [
+        "Place it with you on its back side: the back faces you and the output points away",
+        "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "The blocks on both sides add a second input: the stronger of the two counts",
+        "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it"
+      ]
+    },
+    {
+      "items": [
+        "arss:analog_xor"
+      ],
+      "purpose": "Outputs a 1 for each bit where the back and side signals differ",
+      "numbers": [
+        "Outputs 0 to 15, 0.1 seconds after an input changes"
+      ],
+      "use": [
+        "Place it with you on its back side: the back faces you and the output points away",
+        "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "The blocks on both sides add a second input: the stronger of the two counts",
+        "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it"
+      ]
+    },
+    {
+      "items": [
+        "arss:better_comparator"
+      ],
+      "purpose": "Passes the back signal on only while it is at least the side signal",
+      "numbers": [
+        "Outputs 0 to 15, 0.1 seconds after an input changes"
+      ],
+      "use": [
+        "Place it with you on its back side: the back faces you and the output points away",
+        "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "The blocks on both sides add a second input: the stronger of the two counts",
+        "Right-click switches between Compare and Subtract; Shift-right-click goes back",
+        "Back 9 with side 4 gives 9 in Compare and 5 in Subtract; a side above the back gives 0",
+        "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it"
+      ]
+    },
+    {
+      "items": [
+        "arss:checker"
+      ],
+      "purpose": "Passes the back signal only when it equals the side signal, or differs from it",
+      "numbers": [
+        "Outputs 0 to 15, 0.1 seconds after an input changes"
+      ],
+      "use": [
+        "Place it with you on its back side: the back faces you and the output points away",
+        "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "The blocks on both sides add a second input: the stronger of the two counts",
+        "Right-click switches between Equal and Different; Shift-right-click goes back",
+        "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it"
+      ]
+    },
+    {
+      "items": [
+        "arss:delayer"
+      ],
+      "purpose": "Delays its back signal by a set time, without changing its strength",
+      "use": [
+        "Put the signal on the back: the side you stood on when placing it",
+        "Output comes out the front, the side opposite the back",
+        "Right-click to cycle its mode, Shift and right-click to go back",
+        "Modes delay by 1 to 4 ticks. Side Controlled uses the side signal plus 1",
+        "Right-click with a wrench to cycle which sides it reads"
+      ]
+    },
+    {
+      "items": [
+        "arss:demuxer"
+      ],
+      "purpose": "Outputs 15 when one chosen bit of the back signal is set, otherwise 0",
+      "numbers": [
+        "Outputs 15 or 0, 0.1 seconds after an input changes"
+      ],
+      "use": [
+        "Place it with you on its back side: the back faces you and the output points away",
+        "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "Right-click steps the mode from Bit 1 to Side Controlled; Shift-right-click goes back",
+        "In Side Controlled, a side signal of 1 to 4 picks bit 1, 2, 4 or 8; others give 0",
+        "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it"
+      ]
+    },
+    {
+      "items": [
+        "arss:edge_detector"
+      ],
+      "purpose": "Sends a short pulse when its back signal changes",
+      "use": [
+        "Put the signal on the back: the side you stood on when placing it",
+        "Output comes out the front, the side opposite the back",
+        "Right-click to cycle its mode, Shift and right-click to go back",
+        "Rising Edge pulses when the signal goes up, Falling Edge when it goes down",
+        "The pulse is as strong as the higher of the old and new signals",
+        "Right-click with a wrench to cycle which sides it reads"
+      ]
+    },
+    {
+      "items": [
+        "arss:enriched_redstone"
+      ],
+      "purpose": "Redstone wire for long runs, losing strength slowly",
+      "numbers": [
+        "Loses one signal strength every 4 blocks, and no signal after 60 blocks"
+      ],
+      "use": [
+        "Hold it and right-click a block to place the wire on it",
+        "Place it next to a power source to start the signal",
+        "The signal also reaches wire one block higher or lower beside it"
+      ]
+    },
+    {
+      "items": [
+        "arss:instrument_swapper"
+      ],
+      "purpose": "Holds 16 blocks or heads for note blocks, redstone picks which one's sound to use",
+      "numbers": [
+        "Signal 0 picks the first slot, signal 15 the sixteenth"
+      ],
+      "use": [
+        "Right-click it with an empty hand to open its 16 slots",
+        "Put blocks, heads or amethyst shards in the slots, other items are refused",
+        "A block gives its own instrument, an empty slot gives the harp",
+        "Heads that carry a note block sound play it, other heads act like blocks",
+        "Give it redstone from a side or below, redstone from above doesn't change the slot",
+        "Breaking it drops everything in its 16 slots"
+      ]
+    },
+    {
+      "items": [
+        "arss:keyboard"
+      ],
+      "purpose": "Powers Resonant Gates across any distance while a bound key is held",
+      "numbers": [
+        "A bound key sets its gates to its power, from 0 to 15"
+      ],
+      "use": [
+        "Give each Resonant Gate the key's frequency name, a key only reaches matching gates",
+        "Right-click a Resonant Gate to open its screen",
+        "Hold the keyboard and shift-right-click to open the key menu",
+        "Click a key in the menu to open its settings",
+        "Closing the menu saves the keys onto the keyboard in the hand you opened it with",
+        "Right-click to turn key catching on or off, above the hotbar says Activated or Stopped",
+        "Logging out turns off every activated keyboard in your inventory",
+        "The red redstone button in the menu's top right opens its settings screen"
+      ]
+    },
+    {
+      "items": [
+        "arss:perfected_redstone"
+      ],
+      "purpose": "Redstone wire that keeps full strength over a run, then cuts out",
+      "numbers": [
+        "From a full-strength source, keeps it for 32 blocks, then no signal"
+      ],
+      "use": [
+        "Hold it and right-click a block to place the wire on it",
+        "Place it next to a power source to start the signal",
+        "The signal also reaches wire one block higher or lower beside it"
+      ]
+    },
+    {
+      "items": [
+        "arss:pixel_block"
+      ],
+      "purpose": "Changes color to match the redstone signal next to it",
+      "numbers": [
+        "Signal 0 is black and 15 is white, with its own color for each step from 1 to 14"
+      ],
+      "use": [
+        "Put a redstone signal next to it; its color changes as the signal changes"
+      ]
+    },
+    {
+      "items": [
+        "arss:programmable_gate"
+      ],
+      "purpose": "Outputs the cell of a 16 by 16 truth table picked by its inputs",
+      "numbers": [
+        "A 16 by 16 table: back and side signals (0 to 15 each) pick a cell"
+      ],
+      "use": [
+        "Put the signal on the back: the side facing you when you place it",
+        "Output comes out the front, the side opposite the back",
+        "Right-click it to open its table",
+        "Shift-right-click it with another logic gate in hand to copy that gate's table",
+        "A cell of 16 keeps the output it already had",
+        "Breaking it drops the item with its table saved on it",
+        "Right-click with a wrench to cycle which sides it reads"
+      ]
+    },
+    {
+      "items": [
+        "arss:redstone_booster"
+      ],
+      "purpose": "Boosts an Analog Note Block so it plays each time a neighbor changes while powered",
+      "numbers": [
+        "Lasts 16 boosts in survival; each reclaimed boost gives one back"
+      ],
+      "use": [
+        "Right-click an Analog Note Block with it in hand to boost it",
+        "Shift-left-click a boosted block to take its boost back, so you can boost it again"
+      ]
+    },
+    {
+      "items": [
+        "arss:resonant_gate"
+      ],
+      "purpose": "Passes the strongest signal from its back or sides on to linked gates",
+      "numbers": [
+        "Signal strength 0 to 15"
+      ],
+      "use": [
+        "Place it with its back toward you, so its front points away",
+        "Right-click it to open its screen",
+        "It reads the strongest signal on its back or either side, not its front"
+      ]
+    },
+    {
+      "items": [
+        "arss:sequencer"
+      ],
+      "purpose": "Plays back or records a sequence of signal strengths on its output",
+      "use": [
+        "Put the signal on the back: the side you stood on when placing it",
+        "Output comes out the front, the side opposite the back",
+        "Right-click it to open its screen",
+        "Its modes are Play Once, Loop and Record",
+        "Right-click with a wrench to cycle which sides it reads"
+      ]
+    },
+    {
+      "items": [
+        "arss:sequencer_memory_disc"
+      ],
+      "purpose": "Stores a Sequencer's recording so you can copy it to another Sequencer",
+      "numbers": [
+        "Holds up to 60 seconds of recording by default, at normal Sequencer speed"
+      ],
+      "use": [
+        "Right-click a Sequencer to copy its recording onto the disc, replacing what's on it",
+        "Copies the recording and limit marks, but not the side bindings",
+        "Shift-right-click a Sequencer to replace its recording with the disc's, if it has one",
+        "Right-click in the air to copy the recording to the clipboard as text",
+        "Shift-right-click in the air to paste a recording from the clipboard onto the disc",
+        "Right-click an Analog Jukebox with it to insert it as a record, if the jukebox accepts it",
+        "Redstone power next to an Analog Jukebox drives its playback"
+      ]
+    },
+    {
+      "items": [
+        "arss:shifter"
+      ],
+      "purpose": "Shifts the back signal's bits up or down by the side signal",
+      "numbers": [
+        "Outputs 0 to 15, 0.1 seconds after an input changes"
+      ],
+      "use": [
+        "Place it with you on its back side: the back faces you and the output points away",
+        "Blocks with an analog output on the back or sides are read as 0 to 15, not on or off",
+        "The blocks on both sides add a second input: the stronger of the two counts",
+        "Right-click switches between Shift Up and Shift Down; Shift-right-click goes back",
+        "Bits shifted past 15 are dropped: back 6 with side 2 gives 8 in Shift Up",
+        "Right-click with a wrench changes which inputs are read; Shift-right-click reverses it"
+      ]
+    },
+    {
+      "items": [
+        "arss:signal_generator"
+      ],
+      "purpose": "Makes a signal from 0 to 15 that follows a chosen wave shape",
+      "numbers": [
+        "Output 0 to 15; one wave takes 0.8 s (Saw) to 18 s (Sine) with no side signal"
+      ],
+      "use": [
+        "Needs a redstone signal on its back to run, and holds its output without one",
+        "Put the signal on the back: the side you stood on when placing it",
+        "Output comes out the front, the side opposite the back",
+        "Right-click to cycle its mode, Shift and right-click to go back",
+        "Side signals set its range (any Saw, Triangle, Random) or speed (Sine, Square)",
+        "Right-click with a wrench to cycle which sides it reads"
+      ]
+    }
+  ]
+}

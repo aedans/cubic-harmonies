@@ -1,0 +1,1164 @@
+{
+  "notes": [
+    {
+      "items": [
+        "justdirethings:blazejet_wand"
+      ],
+      "purpose": "Fires Air Burst when you right-click with it",
+      "numbers": [
+        "The Air Burst slider runs from 1 to 2, and starts at 2"
+      ],
+      "use": [
+        "Right-click in the air to fire Air Burst",
+        "The toggle key switches it on and off, and abilities won't fire while it's off",
+        "Shift-right-click opens its settings",
+        "A bound custom key works from your inventory unless its binding needs the wand held"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:blockbreakert2"
+      ],
+      "purpose": "Breaks the blocks in its set area, nearest the machine first",
+      "numbers": [
+        "Reaches up to 5 blocks each way, centered up to 9 blocks from the machine"
+      ],
+      "use": [
+        "Connect an FE source to any of its sides",
+        "Put a tool in its slot, which it mines with",
+        "Charges a powered tool in that slot from its FE",
+        "Right-click it to open its screen",
+        "Its redstone mode decides when it starts breaking",
+        "Put a block's item in its filter to skip that block",
+        "With allowlist on, only blocks matching its filter are broken"
+      ],
+      "changes": [
+        "Charges FE for each tick it mines, so a faster tool or Efficiency saves FE",
+        "Farther blocks cost more FE, and it pauses until it holds enough for its farthest reach"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:blockplacert2"
+      ],
+      "purpose": "Places blocks from its slot across a set area, paying FE for each one",
+      "numbers": [
+        "Its area can be up to 11 blocks wide, centered up to 9 blocks from it on each axis"
+      ],
+      "use": [
+        "Put a block in its one slot; anything that isn't a block does nothing",
+        "Connect an FE source to any side of it",
+        "Set its area to choose the spots; by default that's the one block in front",
+        "It fills the nearest spots first, one block a second by default",
+        "By default, a spot is skipped if a listed filter item is the block one step beyond it",
+        "Right-click to open its screen; a Ferricore Wrench or Machine Settings Copier won't",
+        "It places as the player who placed it"
+      ],
+      "changes": [
+        "Needs FE for its farthest spot before it places any block, even a near one",
+        "Its FE store holds two of its farthest blocks' worth, not the original 100,000"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:blockswappert2"
+      ],
+      "purpose": "Swaps every block in its area with the same spot in a linked partner's area",
+      "numbers": [
+        "Area: up to 11 blocks across on each axis, centered up to 9 blocks from it"
+      ],
+      "use": [
+        "Pair it with another Advanced Swapper, even one in another dimension",
+        "Right-click to open its screen, except with a Ferricore Wrench or Machine Settings Copier",
+        "Needs FE for its whole area on both sides before each swap, or it does nothing",
+        "Changing its radius also changes a linked partner's radius",
+        "Listed filter blocks are skipped, or with allowlist on, the only ones swapped",
+        "Unbreakable blocks, and blocks inside both areas, stay put",
+        "Entities in its area can swap too, if its settings turn that on"
+      ],
+      "changes": [
+        "FE per block depends on its distance from the swapper on that side",
+        "Its FE buffer is two full-area swaps, not a fixed 100,000 FE"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:bow_ferricore"
+      ],
+      "purpose": "Shoots arrows that carry the potion from a Potion Canister",
+      "numbers": [
+        "A full Potion Canister (1000 mB) makes 40 potion arrows, 25 mB each"
+      ],
+      "use": [
+        "Shift + right-click opens its settings, where you turn Potion Arrow on",
+        "The bow's one slot holds a Potion Canister, and the arrows take its potion",
+        "Only plain arrows take the potion; other arrow types shoot without it",
+        "The potion only loads while the bow is enabled",
+        "Each potion arrow also costs 1 durability",
+        "Harmful effects hit the mob struck, half as long; beneficial ones only reach you"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:celestigem_paxel"
+      ],
+      "purpose": "Pickaxe, shovel and axe in one powered tool, with nine abilities",
+      "numbers": [
+        "Holds 10,000 FE, which mining and abilities use instead of durability"
+      ],
+      "use": [
+        "Each of its nine abilities has its own Upgrade item, which goes in the tool",
+        "Shift-right-click the air to open its settings",
+        "Under 50 FE it mines very slowly and loses its attack damage and speed",
+        "Right-click to use Ore Scanner or Lawnmower, once they're turned on",
+        "Right-click a leaf block to break nearby leaves like it, up to 192 at once",
+        "Right-click a block to strip, flatten or douse it, as an axe or shovel does",
+        "Shift-right-click a block to set the Drop Teleport target",
+        "With Smelter on, mined drops are smelted; Drop Teleport sends them to the bound block"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:clickert2"
+      ],
+      "purpose": "Clicks blocks and mobs in its area with the item in its slot, using FE",
+      "numbers": [
+        "Clicks up to 20 times a second"
+      ],
+      "use": [
+        "Put the item to click with in its slot, like a bucket, food or a sword",
+        "Right-click it to open the screen, where you pick the click type and target",
+        "Left-click mode hits mobs; a sword that can sweep also hits the mobs beside them",
+        "Hold mode keeps the click down for up to 60 seconds, set on the screen",
+        "Redstone mode sets when it clicks: always, powered, unpowered, or on each pulse",
+        "Feed it FE from any side, like a generator or an Energy Transmitter",
+        "A powered tool or armor in its slot gets charged from the clicker's FE",
+        "Filter slots list blocks, buckets, spawn eggs and creature catchers to click or skip"
+      ],
+      "changes": [
+        "It waits for enough FE for its farthest reach before any click, even a block beside it",
+        "Sweep hits on other mobs take FE too, and stop when the Clicker runs out"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:coal_t1"
+      ],
+      "purpose": "Burns twice as fast as plain fuel in a generator or Pocket Generator",
+      "numbers": [
+        "120 FE a tick in a generator or Pocket Generator, against 60 for plain fuel"
+      ],
+      "use": [
+        "Put in a generator's fuel slot. Same total FE per piece as plain fuel, in half the time",
+        "Right-click a Pocket Generator held in your main hand, without crouching, to fuel it",
+        "Primal Coal in a Fuel Canister counts at 2x, averaged by amount with other fuel"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:coalblock_t1"
+      ],
+      "purpose": "Gives FE twice as fast as Minecraft's coal in a generator",
+      "numbers": [
+        "Makes 120 FE/t in a generator; Minecraft's coal makes 60 FE/t"
+      ],
+      "use": [
+        "Put it in a generator's fuel slot. Blocks in the stack burn one at a time",
+        "Right-click a Fuel Canister, then put it in the slot to add fuel",
+        "In a Fuel Canister it counts as burn speed 2, averaged with the fuel already there",
+        "Right-click a Pocket Generator held in your main hand to open its fuel slot",
+        "In a Pocket Generator it also gives FE twice as fast"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:droppert2"
+      ],
+      "purpose": "Drops items from its 9 slots at a spot you choose, for FE per drop",
+      "numbers": [
+        "Sends 1 to 64 items at once, one drop a second by default"
+      ],
+      "use": [
+        "Put the items to drop in its 9 slots",
+        "Connect an FE source to any side. Each drop costs FE, and it waits when short",
+        "The drop spot starts at the block it faces. X, Y and Z move it up to 9 blocks",
+        "The direction button sets which way the items fly out",
+        "Redstone mode: always, while powered, while unpowered, or on each pulse",
+        "Filter items make it drop each one in turn, and wait until all are in its slots",
+        "Compare NBT makes filter slots match the full item data, not just the type"
+      ],
+      "changes": [
+        "Each drop costs more the farther its spot is from the block it faces",
+        "Holds only a small FE buffer, not the original 100,000"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:eclipsealloy_chestplate"
+      ],
+      "purpose": "Wears as armor and runs abilities like Invulnerability, Elytra and Flight",
+      "numbers": [
+        "Holds up to 500,000 FE"
+      ],
+      "use": [
+        "Wear it in the chest slot; its passive abilities only run there",
+        "Each ability stays off until its Upgrade item is installed, like Upgrade: Elytra",
+        "Press the key bound to Invulnerability while the chestplate is in your inventory",
+        "Press the toggle tool key to switch its abilities on or off",
+        "Extinguish and Flight run on their own while it's worn and its abilities are on",
+        "Elytra flight costs FE each second, and stops when FE runs too low"
+      ],
+      "changes": [
+        "Hits drain FE instead of wearing down durability, so hits never break it"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:eclipsegate_wand"
+      ],
+      "purpose": "An FE-powered wand with Air Burst, Void Shift and Eclipse Gate",
+      "numbers": [
+        "The Air Burst slider runs from 1 to 8, and starts at 8"
+      ],
+      "use": [
+        "Right-click in the air to fire Air Burst",
+        "Void Shift fires on the same right-click",
+        "Right-click a block to use Eclipse Gate on it, unless you're sneaking",
+        "Shift-right-click opens its settings",
+        "The toggle key switches it on and off, and abilities won't fire while it's off",
+        "A bound custom key works from your inventory unless its binding needs the wand held",
+        "Its abilities draw FE, so keep it charged"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:eclipsegateblock"
+      ],
+      "purpose": "Hides a block for 5 seconds, then puts it back",
+      "numbers": [
+        "Depth is 1 to 250 blocks, set on the tool's Eclipse Gate slider"
+      ],
+      "use": [
+        "Aim at a block with a tool that has the Eclipse Gate ability",
+        "Covers a 3x3 column that starts at the aimed block and runs away from the face you hit",
+        "Air, unbreakable blocks, and anything with a block entity like chests, is skipped",
+        "Each gated block charges the tool, and it stops when the tool can't pay for the next",
+        "You walk straight through a gate",
+        "Breaking a gate early loses the block it hid",
+        "Placed by hand, it turns into air after 5 seconds"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:ferricore_pickaxe"
+      ],
+      "purpose": "A pickaxe with the Ore Scanner and Ore Miner abilities built in",
+      "numbers": [
+        "Ore Miner breaks up to 64 ore blocks at once, costing 2 durability each"
+      ],
+      "use": [
+        "Right-click to run the Ore Scanner, or bind it to a left-click or custom key",
+        "Shift + right-click opens its settings",
+        "Ore Miner has no key: it works on ore you break, once Upgrade: Ore Miner is installed"
+      ],
+      "changes": [
+        "Ore Miner costs 2 durability per block, where the original mod charges 1"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:ferricore_wrench"
+      ],
+      "purpose": "Turns blocks and machines to a new facing, and links two Swappers",
+      "use": [
+        "Right-click a Simple or Advanced Swapper to store it in the wrench",
+        "Right-click a second swapper of the same kind to link them; this empties the wrench",
+        "A swapper of the other kind empties the wrench without linking",
+        "Store a linked swapper, then right-click its partner to unlink the pair",
+        "Right-click the stored swapper again, or Shift + right-click the air, to clear it",
+        "Right-click a machine to turn it to the next side; its screen won't open",
+        "A machine's area turns with it while the area is still at its default",
+        "Right-click other blocks to rotate them clockwise, where they allow it"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:fluid_canister"
+      ],
+      "purpose": "Scoops up fluid sources and places them back, and can fill your other fluid items",
+      "numbers": [
+        "Holds 8,000 mB; each scoop or placement moves 1,000 mB"
+      ],
+      "use": [
+        "Right-click a fluid source to scoop 1,000 mB, if empty or matching, and there's room",
+        "Right-click a block's face to place 1,000 mB beside it, into empty or replaceable space",
+        "Shift-right-click a fluid source to place beside it rather than scooping it",
+        "Shift-right-click the air to cycle its fill mode: none, Just Dire Things items, or all",
+        "With a fill mode on, it pours into fluid items in your inventory, 2,000 mB a second each"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:fluidplacert2"
+      ],
+      "purpose": "Places fluid from its tank into every free spot in its area, not just in front",
+      "numbers": [
+        "Its area reaches up to 5 blocks out on each side and shifts up to 9 blocks"
+      ],
+      "use": [
+        "By default it places only in the block its front faces, toward you when placed",
+        "Right-click with a filled bucket or canister to pour its fluid into the tank",
+        "Right-click with an empty bucket or canister to fill it from the tank",
+        "It needs at least 1,000 mB in the tank before it places anything",
+        "Feed it FE on any side",
+        "On High, it places while a redstone signal is on; on Pulse, once per signal",
+        "It fills the nearest free spots first, up to 20 blocks a second",
+        "Its filter checks the block just past each spot, in the direction it faces"
+      ],
+      "changes": [
+        "It waits for enough FE for the farthest spot, even when the nearest is next",
+        "Holds two fluid placements' worth of FE at its farthest reach, not 100,000"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:fuel_canister"
+      ],
+      "purpose": "Stores fuel to run a generator or Pocket Generator from one item",
+      "numbers": [
+        "Holds up to 10,000,000 burn ticks of fuel"
+      ],
+      "use": [
+        "Right-click to open its one slot",
+        "The menu checks that it's still in your main hand",
+        "Put in fuel that leaves nothing behind, like Primal Coal",
+        "Primal Coal and its block have 2x burn speed; other fuel has 1x, averaged by amount",
+        "The average is rounded to a whole 1x or 2x when it burns",
+        "At 2x, a generator makes twice the FE a tick and burns the fuel twice as fast",
+        "In a generator or Pocket Generator, each burn takes 200 fuel and the canister stays",
+        "Below 200 fuel it no longer burns"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:gooblock_tier1"
+      ],
+      "purpose": "Turns the blocks touching it into other blocks",
+      "use": [
+        "Placed goo starts dead, so it does nothing until it's revived",
+        "Right-click dead goo holding a Tier 1 revival item to revive it, using up one",
+        "Only living goo starts spreads, and each side it can change has its own timer",
+        "A finished spread can kill the goo, and then it needs reviving again"
+      ],
+      "changes": [
+        "Half of finished spreads kill the goo, where the default is 1 in 10"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:gooblock_tier2"
+      ],
+      "purpose": "Turns the blocks touching it into other blocks",
+      "numbers": [
+        "Finishes each spread in half the time of Primogel Goo"
+      ],
+      "use": [
+        "Placed goo starts dead, so it does nothing until it's revived",
+        "Right-click dead goo holding a Tier 2 revival item to revive it, using up one",
+        "Only living goo starts spreads, and each side it can change has its own timer",
+        "A finished spread can kill the goo, and then it needs reviving again"
+      ],
+      "changes": [
+        "Half of finished spreads kill the goo, where the default is 1 in 10"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:gooblock_tier3"
+      ],
+      "purpose": "Turns the blocks touching it into other blocks, using goo recipes",
+      "numbers": [
+        "Works 5 times as fast as Primogel Goo"
+      ],
+      "use": [
+        "Placed goo starts dead: right-click it with a revival item to revive it",
+        "Each revival uses up one item, except in creative",
+        "Dead goo starts no new conversions until it's revived"
+      ],
+      "changes": [
+        "Each conversion has a 50% chance to kill the goo, up from 10%"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:gooblock_tier4"
+      ],
+      "purpose": "Turns the blocks touching it into other blocks, using goo recipes",
+      "numbers": [
+        "Works 10 times as fast as Primogel Goo"
+      ],
+      "use": [
+        "Placed goo starts dead: right-click it with a revival item to revive it",
+        "Each revival uses up one item, except in creative",
+        "Dead goo starts no new conversions until it's revived"
+      ],
+      "changes": [
+        "Each conversion has a 50% chance to kill the goo, up from 10%"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:inventory_holder"
+      ],
+      "purpose": "Stores items, and keeps them when you pick it up and place it again",
+      "numbers": [
+        "41 slots: a 3x9 grid, one row of 9 below it, and 5 slots for armor and a shield"
+      ],
+      "use": [
+        "Right-click to open it, unless holding a Ferricore Wrench or Machine Settings Copier",
+        "Ctrl-click a slot to copy its item into that filter, or clear an empty one",
+        "Filter Only (right side): your items go only into matching filter slots, not armor",
+        "Compare NBT (right side): filters also match enchantments and names, not just the item",
+        "Compare Counts (right side): a filtered slot holds only as many as its filter",
+        "Automated Filter Only (left): automation puts items only into matching filter slots",
+        "Automated Compare Counts (left): automation fills filtered slots only up to their count",
+        "Automation takes only what's above a filter's count, if Automated Compare Counts is on"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:machinesettingscopier"
+      ],
+      "purpose": "Copies a machine's settings and pastes them onto other machines",
+      "use": [
+        "Shift-right-click it off a machine to pick what's copied. All four start on",
+        "Hold it and Shift-right-click a machine to copy the toggled settings from it",
+        "Hold it and right-click another machine to paste what was copied onto it",
+        "Area and offset paste only onto machines with an area",
+        "Filter and redstone paste only onto machines with a filter or redstone control",
+        "Pasting a filter replaces its items, allowlist mode and NBT setting"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:playeraccessor"
+      ],
+      "purpose": "Gives pipes and hoppers access to the inventory of the player who placed it",
+      "use": [
+        "Place it yourself: without a player placing it, pipes get nothing from it",
+        "Any of its six sides can connect to a pipe or hopper",
+        "Right-click to open its screen",
+        "With a Ferricore Wrench or Machine Settings Copier in hand, right-click won't open it",
+        "Each side starts on the main inventory; its screen can switch it to armor or offhand",
+        "Main inventory and offhand sides accept any item",
+        "Armor side takes only gear that fits each slot: boots, leggings, chestplate, helmet",
+        "Works while its owner is in any dimension"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:polymorphic_wand"
+      ],
+      "purpose": "Holds Polymorphic Fluid and runs Polymorph Random on right-click",
+      "numbers": [
+        "Each pickup takes 1,000 mB, so the tank needs 1,000 mB free"
+      ],
+      "use": [
+        "Right-click a Polymorphic Fluid source to take it in; other fluids aren't taken",
+        "Right-click in the air to run Polymorph Random",
+        "Left-click a mob in your main hand to run Polymorph Random, if bound to left-click",
+        "Right-clicking a mob won't interact with it while the wand is in hand",
+        "Shift-right-click opens its settings",
+        "The toggle key switches it on and off, and abilities won't fire while it's off",
+        "A bound custom key works from your inventory unless its binding needs the wand held"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:polymorphic_wand_v2"
+      ],
+      "purpose": "Polymorphs a mob at random, or into a type you save with Shift-right-click",
+      "numbers": [
+        "Saves a target within 4 blocks"
+      ],
+      "use": [
+        "Right-click a Polymorphic Fluid source to fill 1,000 mB at a time",
+        "With no room for 1,000 mB, a right-click on the fluid runs abilities instead",
+        "Shift-right-click air to open settings, then bind abilities to clicks or keys",
+        "Right-click runs the polymorph abilities; they're bound to right-click by default",
+        "Shift-right-click a mob within 4 blocks to save it as the target",
+        "Only mobs can be saved, and some types are refused, with chat saying so",
+        "Left-click a mob with the wand in your main hand to use abilities bound to left-click",
+        "A bound key works with no screen open, even if the wand is only in your inventory"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:portalgun"
+      ],
+      "purpose": "Fires a pair of linked portals onto surfaces, each one leading to the other",
+      "numbers": [
+        "Holds 100,000 FE, enough for 100 shots"
+      ],
+      "use": [
+        "Hold it in either hand: left-click fires one side's portal, right-click the other",
+        "Fire one of each side: portals only teleport once both are open",
+        "Firing a side again replaces this gun's portal on that side",
+        "Portals stay open until a new shot replaces them",
+        "Players, mobs and dropped items that enter one portal come out of the other",
+        "Shift and right-click closes all your portals, in every dimension",
+        "A shot uses energy even if it misses or can't open a portal"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:portalgun_v2"
+      ],
+      "purpose": "Fires a portal to a saved favorite, or to where you stood on your last shot",
+      "numbers": [
+        "100 mB to another dimension, else 0.25 mB per block between target and aim, max 100"
+      ],
+      "use": [
+        "Hold it in either hand and press the toggle key to open the radial menu",
+        "Choose a favorite in the radial menu, then right-click to fire a portal to it",
+        "An empty favorite slot fires nothing; save a spot in it first",
+        "Shift-right-click fires to where you stood on your last shot; needs one shot first",
+        "Right-click a Portal Fluid source to fill 1,000 mB at a time, instead of firing",
+        "If the tank has no room for 1,000 mB, that click does nothing",
+        "Each shot needs FE and Portal Fluid, and chat says which is short",
+        "Up to 12 favorites; an empty slot in the edit screen starts at where you stand"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:potion_canister"
+      ],
+      "purpose": "Holds potions that tip a bow's arrows",
+      "numbers": [
+        "Holds 1,000 mB: four potions at 250 mB each"
+      ],
+      "use": [
+        "Right-click to open its one slot",
+        "The slot takes only potions",
+        "Put in a potion: it adds 250 mB if the canister is empty or holds that kind, with room",
+        "An accepted potion leaves a glass bottle in the slot to take out",
+        "The menu checks that it's still in your main hand",
+        "Put it in a bow's tool settings, and its potion tips the bow's arrows",
+        "Each arrow takes 25 mB per canister for Potion Arrow, and 25 more for Splash",
+        "A canister short of that amount is skipped for that arrow"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:sensort2"
+      ],
+      "purpose": "Watches an adjustable area for blocks, mobs or items and sends a redstone signal",
+      "numbers": [
+        "Its area can be up to 11 blocks across and shifted up to 9 blocks on each axis"
+      ],
+      "use": [
+        "Right-click it to open its screen. By default it watches the one block in front",
+        "Right-click it with a Ferricore Wrench to turn it; a default area turns too",
+        "Feed it FE from any side. A scan it can't fully pay for is skipped",
+        "A skipped scan still empties the buffer, so FE too slow for one scan may never scan",
+        "Its target: blocks, air, hostile mobs, animals, adult or baby animals, players, items",
+        "Its 9 filter slots take one item each, such as blocks, spawn eggs or creature catchers",
+        "Filter matches are skipped, or only they count with the allowlist on; air ignores filters",
+        "It scans once a second by default, and can be set from every 0.05 to every 60 seconds"
+      ],
+      "changes": [
+        "FE per scan rises with how far the area reaches from the block in front, not its size",
+        "Its FE buffer is sized from a scan's cost, not the mod's 100,000"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:time_crystal"
+      ],
+      "purpose": "Randomly gives you Speed or Slowness while you carry it",
+      "numbers": [
+        "On average every 10 seconds, Speed or Slowness VI for 5 seconds, half each"
+      ],
+      "use": [
+        "Keep it in your inventory to get the rolls",
+        "A worn chestplate with Upgrade: Time Protection turned on blocks a roll, if it can pay",
+        "If a paradox pulls it in, the paradox collapses and the crystal is used up"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:time_crystal_budding_block"
+      ],
+      "purpose": "Grows Time Crystal clusters out of its faces once it reaches stage 3",
+      "numbers": [
+        "Each growth step has a 5% chance to reset it to stage 0, starting over"
+      ],
+      "use": [
+        "Placed, it advances to stage 1 over time in any dimension but the Nether and End",
+        "Stage 1 advances to stage 2 only in the Nether, and stage 2 to stage 3 only in the End",
+        "At stage 3 it grows clusters into empty air or full water on any of its six faces",
+        "Growing on a face with a cluster makes it the next size, up to Time Crystal Cluster",
+        "Blue sparkles mean it can reach stage 1 here, orange stage 2, green stage 3"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:time_wand"
+      ],
+      "purpose": "Speeds up one block, such as a machine or crop, for a while",
+      "numbers": [
+        "Up to 256 times normal speed"
+      ],
+      "use": [
+        "Right-click a Time Fluid source block to take 1000 mB into the wand, if it has room",
+        "Hold it and right-click a block to speed it up for 30 seconds",
+        "Right-click the same block again to double its speed and add more time",
+        "Uses FE and Time Fluid from the wand, more the faster it goes",
+        "Machines get every extra tick; crops and plain blocks get an occasional one"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:totem_of_death_recall"
+      ],
+      "purpose": "Saves where you die, for one teleport back to that spot, from any dimension",
+      "numbers": [
+        "Hold right-click for 1 second before letting go; a shorter hold does nothing"
+      ],
+      "use": [
+        "Keep the unbound one in your main inventory or hotbar, not offhand or armor",
+        "Dying with one uses it up, and you respawn with a bound one for the death spot",
+        "Hold right-click with a bound one in either hand, then let go to teleport",
+        "The teleport uses it up",
+        "If your chestplate's Death Protection is ready, it saves you instead and the totem stays"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_cauterizewounds"
+      ],
+      "purpose": "Lets a sword heal you with a right-click when you're hurt",
+      "numbers": [
+        "Heals 3 hearts, then a 60 second cooldown before the next heal"
+      ],
+      "use": [
+        "Needs to be installed in a Blazegold, Celestigem or Eclipse Alloy Sword",
+        "Right-click while you're below full health to heal",
+        "Each heal costs power or durability from the sword"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_debuffremover"
+      ],
+      "purpose": "Lets the Eclipse Alloy Helmet clear harmful effects from you with a key",
+      "numbers": [
+        "A 20 second cooldown, which starts even if you have no harmful effects"
+      ],
+      "use": [
+        "Needs to be installed in an Eclipse Alloy Helmet",
+        "Its custom key removes each harmful effect on you, and stops when the helmet runs out",
+        "Each effect removed costs power or durability, so it can stop partway through"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_decoy"
+      ],
+      "purpose": "Lets leggings summon a decoy at your position that nearby mobs target",
+      "numbers": [
+        "Lasts 10 seconds, and mobs within 10 blocks of it target it"
+      ],
+      "use": [
+        "Needs to be installed in a Celestigem or Eclipse Alloy Leggings",
+        "Its custom key summons a decoy at your position, named after you",
+        "Each summon costs power or durability from the leggings"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_dropteleport"
+      ],
+      "purpose": "Sends the drops from blocks you break and mobs you kill into a bound container",
+      "use": [
+        "Needs to be installed in a Celestigem or Eclipse Alloy tool or sword",
+        "Sneak and right-click a block that holds items to bind the tool to it",
+        "Sneak and right-click the same block and side again to unbind",
+        "Right-click a Soil with a bound tool to give it the same container",
+        "Kills only send drops if the tool is in your main hand",
+        "Drops that don't fit drop on the ground as normal",
+        "Each stack that fits whole costs power or durability from the tool"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_earthquake"
+      ],
+      "purpose": "Lets the Eclipse Alloy Boots slow mobs around you on the ground with a key",
+      "numbers": [
+        "Slows mobs within 5 blocks of you for 10 seconds"
+      ],
+      "use": [
+        "Needs to be installed in Eclipse Alloy Boots",
+        "Its custom key slows only mobs standing on the ground, not players",
+        "Each mob slowed costs the boots power or durability"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_elytra"
+      ],
+      "purpose": "Lets a Celestigem or Eclipse Alloy Chestplate be used for gliding",
+      "use": [
+        "Needs to be installed in a Celestigem or Eclipse Alloy Chestplate",
+        "Wear the chestplate in the chest slot to glide with it",
+        "Gliding needs FE or durability left in the chestplate",
+        "Each second of gliding costs the chestplate power or durability"
+      ],
+      "changes": [
+        "Gliding costs a tenth of the FE per second that the original mod does"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_homing"
+      ],
+      "purpose": "Makes a bow's plain arrows home in on a mob you aim at",
+      "numbers": [
+        "Picks a mob you're looking at, up to 50 blocks away"
+      ],
+      "use": [
+        "Works on the Celestigem Bow and Eclipse Alloy Bow",
+        "Enable the bow, aim at a mob, and shoot a plain arrow",
+        "By default it homes onto hostile mobs only. Its target setting can change that",
+        "Only plain arrows home. Other arrow types fly without it"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_instabreak"
+      ],
+      "purpose": "Lets Eclipse Alloy tools break blocks instantly while they have enough FE",
+      "use": [
+        "Works on the Eclipse Alloy Axe, Pickaxe, Shovel and Paxel only",
+        "Only the tool in your main hand, and only on blocks it's the right tool for",
+        "An instant break needs FE for the whole break, more for harder blocks and bigger breaks",
+        "Efficiency on the tool lowers that cost",
+        "Short of FE, it mines at normal speed, or very slowly if it can't pay a normal break"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_invulnerability"
+      ],
+      "purpose": "Lets a chestplate make you invulnerable for a short time, then cool down",
+      "numbers": [
+        "Makes you invulnerable for 10 seconds on each use"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy chestplates",
+        "Has to be worn in the chest slot to make you invulnerable",
+        "Each use costs FE on Celestigem and Eclipse Alloy, durability on the others",
+        "It can't be used again until its cooldown has run out"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_jumpboost"
+      ],
+      "purpose": "Gives boots an extra push on each jump, and shortens falls",
+      "numbers": [
+        "Max setting: 1 on Ferricore, 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy"
+      ],
+      "use": [
+        "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy boots",
+        "Worn in the boots slot, each jump gets a push, bigger at a higher setting",
+        "No push in water, or while gliding with an elytra",
+        "Falls count the Jump Boost setting in blocks shorter, unless Negate Fall Damage applies"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_lavaimmunity"
+      ],
+      "purpose": "Lets an Eclipse Alloy Chestplate block lava and fire damage, using FE",
+      "use": [
+        "Only the Eclipse Alloy Chestplate has the Lava Immunity ability",
+        "Worn in the chest slot, it blocks lava and fire damage",
+        "Each damage it blocks takes FE from the chestplate, so standing in lava keeps costing FE"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_lawnmower"
+      ],
+      "purpose": "Gives shovels and paxels a Lawnmower that breaks a patch of blocks at once",
+      "numbers": [
+        "Up to 64 blocks per use, reaching 5 blocks out from each one it finds"
+      ],
+      "use": [
+        "Works on all four shovels and the Celestigem and Eclipse Alloy paxels",
+        "Right-click while holding it to break the lawnmowable blocks near your feet",
+        "About 1 in 10 blocks it breaks costs the tool FE, or durability if unpowered",
+        "It stops once the tool can't pay for the next block",
+        "Drops go through Smelter and Drop Teleport if the tool has them"
+      ],
+      "changes": [
+        "Ferricore and Blazegold shovels lose 2 durability each time it hits, not 1"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_leafbreaker"
+      ],
+      "purpose": "Unlocks Leafbreaker, which breaks many leaves of one kind at once",
+      "numbers": [
+        "Leaves per use: 64 Ferricore, 128 Blazegold, 192 Celestigem, 256 Eclipse Alloy"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
+        "Works on the Celestigem and Eclipse Alloy paxels too",
+        "Right-click a leaf with the tool in hand to break it and the leaves like it nearby",
+        "Or aim at a leaf and press a bound mouse button other than left or right"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_lingering"
+      ],
+      "purpose": "Unlocks lingering potion arrows on a bow that holds a potion canister",
+      "numbers": [
+        "A canister needs 50 potion per arrow, plus 25 each for Potion Arrow and Splash when on"
+      ],
+      "use": [
+        "Works on the Celestigem and Eclipse Alloy bows",
+        "Put a Potion Canister with potion in the bow, or there's nothing to linger",
+        "Only works while the bow is turned on: the toggle key switches it"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_mindfog"
+      ],
+      "purpose": "Unlocks Mind Fog: mobs far away can't target you while the helmet is on your head",
+      "numbers": [
+        "Mobs past 1/2 of their follow range on Ferricore, down to 1/5 on Eclipse Alloy"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy helmets",
+        "Only counts while the helmet is worn on your head"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_mobscanner"
+      ],
+      "purpose": "Unlocks Mob Scanner, which shows the monsters around you",
+      "numbers": [
+        "Monsters within 10 blocks in every direction"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold and Celestigem swords",
+        "Right-click with it in hand to scan for mobs",
+        "Or press a bound mouse button other than left or right to scan"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_negatefalldamage"
+      ],
+      "purpose": "Unlocks Negate Fall Damage: the boots on your feet cancel your fall damage",
+      "use": [
+        "Works on the Celestigem and Eclipse Alloy boots",
+        "Only counts while the boots are on your feet"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_nightvision"
+      ],
+      "purpose": "Unlocks Night Vision: dark places look bright while the helmet is on your head",
+      "use": [
+        "Works on the Celestigem and Eclipse Alloy helmets",
+        "Only counts while the helmet is worn on your head"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_noai"
+      ],
+      "purpose": "Adds Mental Obliteration: turns off the AI of mobs within 5 blocks of you",
+      "numbers": [
+        "Reaches 5 blocks out in every direction from you"
+      ],
+      "use": [
+        "Works on the Eclipse Alloy Helmet, the piece that has Mental Obliteration",
+        "Each mob it reaches costs the helmet one more use, so a crowd drains it fast",
+        "Waits out a cooldown after each use before it works again",
+        "Skips multi-part mobs and the mob types in the NO_AI_DENY tag"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_oreminer"
+      ],
+      "purpose": "Adds Ore Miner: breaking one ore also mines the same ore connected to it",
+      "numbers": [
+        "Mines up to 64 connected blocks with Ferricore, up to 256 with Eclipse Alloy"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy pickaxes",
+        "Also on the Celestigem and Eclipse Alloy paxels",
+        "Nothing to press: it works as you break an ore the tool can harvest"
+      ],
+      "changes": [
+        "Unpowered tools lose 2 durability for each block the Ore Miner mines, not 1"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_orescanner"
+      ],
+      "purpose": "Adds Ore Scanner: shows the ores around you, within 10 blocks",
+      "numbers": [
+        "Scans 10 blocks out in every direction, from the block you stand on"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold and Celestigem pickaxes, and the Celestigem Paxel",
+        "Right-click with the tool to scan",
+        "Only ores the tool can mine show up"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_orexray"
+      ],
+      "purpose": "Adds Ore X-Ray: draws the ores within 10 blocks of you as block models",
+      "numbers": [
+        "Scans 10 blocks out in every direction, from the block you stand on"
+      ],
+      "use": [
+        "Works on the Eclipse Alloy Pickaxe and the Eclipse Alloy Paxel",
+        "Right-click with the tool to scan",
+        "Only ores the tool can mine show up"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_phase"
+      ],
+      "purpose": "Adds Phase to Eclipse Alloy Leggings, and to arrows from the Eclipse Alloy Bow",
+      "use": [
+        "The leggings get the Phase attribute while the ability is usable",
+        "Leggings with less FE than one block break costs lose all their attribute bonuses",
+        "The bow's Phase arrows use the bow's FE or durability for each shot",
+        "A bow that's switched off fires plain arrows, with no Phase"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_potionarrow"
+      ],
+      "purpose": "Adds Potion Arrow: arrows from the bow carry effects from Potion Canisters inside it",
+      "numbers": [
+        "Each arrow takes 25 potion from every canister holding at least 25"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy bows",
+        "Put Potion Canisters in the bow's slots, then shoot as normal",
+        "Arrows fire plain when the bow is switched off, or no canister has enough potion",
+        "Splash and Lingering on the same bow raise the potion each arrow takes"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_runspeed"
+      ],
+      "purpose": "Gives leggings a push forward while you sprint",
+      "numbers": [
+        "Top setting: 1 Ferricore, 2 Blazegold, 3 Celestigem, 5 Eclipse Alloy leggings"
+      ],
+      "use": [
+        "A higher setting pushes harder",
+        "Sprint forward: the push stops in water and while elytra-gliding",
+        "In the air the push is a quarter as strong",
+        "Leggings must be switched on, with Run Speed on, or the push does nothing"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_skysweeper"
+      ],
+      "purpose": "Also breaks falling blocks stacked above what a shovel or paxel mines",
+      "numbers": [
+        "A column stops at 64 on Ferricore, 128 Blazegold, 192 Celestigem, 256 Eclipse Alloy"
+      ],
+      "use": [
+        "Mine the block under a column of falling blocks, and the column breaks too",
+        "Only falling blocks count, such as sand or gravel",
+        "The block you mine must be one the tool is correct for, or nothing above breaks",
+        "Works on all shovels, and on the Celestigem and Eclipse Alloy paxels"
+      ],
+      "changes": [
+        "Ferricore and Blazegold shovels lose 2 durability per block, not 1 as in the original"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_smelter"
+      ],
+      "purpose": "Smelts what the tool breaks, when the drop has a smelting recipe",
+      "use": [
+        "Works on the Blazegold, Celestigem and Eclipse Alloy axes, pickaxes and shovels",
+        "Also on the Celestigem and Eclipse Alloy paxels",
+        "Drops stay as they are when the tool can't pay for smelting them",
+        "When a Block Breaker filters drops, it checks the smelted item if its tool has Smelter"
+      ],
+      "changes": [
+        "Blazegold tools lose 2 durability per item smelted, not 1 as in the original"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_smoker"
+      ],
+      "purpose": "Cooks the drops of mobs a player kills with a sword",
+      "use": [
+        "Works on the Blazegold, Celestigem and Eclipse Alloy swords",
+        "The sword has to be in your main hand when the mob dies",
+        "Drops with no smoking recipe, or a tool that can't pay, stay as they are"
+      ],
+      "changes": [
+        "The Blazegold sword loses 2 durability per item smoked, not 1 as in the original"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_splash"
+      ],
+      "purpose": "Makes arrows from the bow splash the potion they carry",
+      "numbers": [
+        "Each arrow takes 25 from a canister's potion; Potion Arrow adds 25, Lingering 50"
+      ],
+      "use": [
+        "Needs a Potion Canister with potion in the bow, or the arrow carries none",
+        "Works on the Blazegold, Celestigem and Eclipse Alloy bows",
+        "Only plain arrows splash, not other kinds of arrow",
+        "Works only while the bow is switched on"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_stepheight"
+      ],
+      "purpose": "Gives boots a higher step height",
+      "numbers": [
+        "Step height goes from 0.6 to 1.6"
+      ],
+      "use": [
+        "Works on the Ferricore, Blazegold, Celestigem and Eclipse Alloy boots",
+        "Only counts while the boots are worn",
+        "Celestigem and Eclipse Alloy boots lose all bonuses when FE is under one block break"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_stupefy"
+      ],
+      "purpose": "Makes a mob you look at drop you as its target for a while",
+      "numbers": [
+        "Reaches a mob up to 32 blocks away, along your line of sight"
+      ],
+      "use": [
+        "Works from a Blazegold, Celestigem or Eclipse Alloy helmet",
+        "Press the key you bound to it while looking at a mob",
+        "A stupefied mob can't target you while you wear the helmet, for 5 seconds",
+        "Each use costs helmet durability or FE, and can't repeat until the cooldown ends"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_swimspeed"
+      ],
+      "purpose": "Speeds you up while you swim forward in water",
+      "numbers": [
+        "Slider goes up to 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy"
+      ],
+      "use": [
+        "Works on Blazegold, Celestigem and Eclipse Alloy leggings",
+        "Only works in water, while you hold forward and aren't falling"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_time_protection"
+      ],
+      "purpose": "Stops time crystals in your inventory from slowing or speeding you up",
+      "numbers": [
+        "Each crystal stack tries to affect you about once every 10 seconds"
+      ],
+      "use": [
+        "Works from an Eclipse Alloy Chestplate you're wearing, not one in your inventory",
+        "Blocked effects don't land, but each one still costs the chestplate durability or FE"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_treefeller"
+      ],
+      "purpose": "Breaks all the connected logs of a tree when you break one",
+      "numbers": [
+        "Up to 64 logs on Ferricore, 128 Blazegold, 192 Celestigem, 256 Eclipse Alloy"
+      ],
+      "use": [
+        "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
+        "Also works on Celestigem and Eclipse Alloy paxels",
+        "It's a toggle; with it off, breaking a log breaks only that log"
+      ],
+      "changes": [
+        "Unpowered tools lose 2 durability for each log, not 1"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_walkspeed"
+      ],
+      "purpose": "Speeds you up while you walk forward and aren't sprinting",
+      "numbers": [
+        "Slider goes up to 1 on Ferricore, 2 on Blazegold, 3 on Celestigem, 5 on Eclipse Alloy"
+      ],
+      "use": [
+        "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy leggings",
+        "Adds no speed while sprinting or in water",
+        "In the air, it gives a quarter of the speed"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:upgrade_waterbreathing"
+      ],
+      "purpose": "Keeps your air topped up while you're in water",
+      "use": [
+        "Works from a Celestigem or Eclipse Alloy helmet",
+        "Works only while you're in water",
+        "Refills your air to full once it drops below half",
+        "Each refill costs the helmet durability, or FE if it's powered"
+      ]
+    },
+    {
+      "items": [
+        "justdirethings:voidshift_wand"
+      ],
+      "purpose": "Runs the Airburst and Voidshift abilities, paid for in FE",
+      "numbers": [
+        "Stores up to 10,000 FE"
+      ],
+      "use": [
+        "Hold it and right-click to use its abilities",
+        "Shift-right-click opens its settings screen",
+        "Each use costs FE stored in the wand",
+        "A bound key works from anywhere in your inventory unless it needs equipping"
+      ]
+    }
+  ]
+}

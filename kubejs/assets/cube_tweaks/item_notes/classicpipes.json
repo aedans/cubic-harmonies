@@ -1,0 +1,344 @@
+{
+  "notes": [
+    {
+      "items": [
+        "classicpipes:advanced_copper_pipe"
+      ],
+      "purpose": "Pulls up to 64 items at a time from a container, where a Copper Pipe pulls 1",
+      "numbers": [
+        "Pulls every 0.45 seconds, up to 64 items each time"
+      ],
+      "use": [
+        "Place it beside a chest or other inventory, which it pulls from",
+        "Doesn't join other copper pipes, plain or advanced, so leave a gap between them",
+        "Needs a Quartz Pipe beside its pipe group, or it stops pulling",
+        "A Battery Box or The Cube puts FE into that Quartz Pipe",
+        "Pulls only with a redstone signal; the Inverted one only without",
+        "Right-click it to open its filter, which has nine slots",
+        "Put items in the slots to pull only those; leave them all empty to pull anything",
+        "Shift-right-click to switch to the next inventory beside it to pull from"
+      ],
+      "changes": [
+        "Its filter can be set to pull everything except the listed items",
+        "Looks joined to a Quartz Pipe beside it, but items never go into it"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:bone_pipe"
+      ],
+      "purpose": "Sends each item out a random side, so items spread across its branches",
+      "numbers": [
+        "Each side takes 2 items at a time, and items go to the sides with room"
+      ],
+      "use": [
+        "Items go out a random connected side, never the one they came in by",
+        "Connect it by pipes to a Quartz Pipe beside FE storage: the FE pays for its work"
+      ],
+      "changes": [
+        "Skips a side that leads only to a Copper Pipe pulling from it, if others exist",
+        "With no other side to go out, an item waits mid-pipe instead of dropping"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:brick_pipe"
+      ],
+      "purpose": "Shares items between joined pipes in turn, and ignores containers beside it",
+      "use": [
+        "Needs a Quartz Pipe joined to its pipes, with FE storage beside that Quartz Pipe",
+        "Joins item pipes beside it, but never fluid pipes or containers",
+        "Has no filter: items take turns between joined sides, never back the way they came",
+        "A stack is split between those sides one item at a time, in turn"
+      ],
+      "changes": [
+        "Without Quartz Pipe power, its items stop where they are",
+        "With no side to take it, an item waits in the pipe instead of dropping"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:copper_pipe"
+      ],
+      "purpose": "Pulls one item at a time out of the container it faces",
+      "numbers": [
+        "Pulls up to 1 item every 0.45 seconds, about 2 a second"
+      ],
+      "use": [
+        "Needs a Quartz Pipe touching the pipes, with FE storage touching it, or items stop",
+        "Needs a redstone signal to pull. An Inverted Copper Pipe pulls only without one",
+        "Placed beside a container, it faces that container and pulls from it",
+        "Right-click it with no pipe in your main hand to face the next container beside it",
+        "Sends items out each connected side in turn, but not back the way they came"
+      ],
+      "changes": [
+        "A full container backs the line up, and items with nowhere to go stay in the pipe",
+        "Waits for a gap in its pipe before pulling, so a backed-up line stops it"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:diamond_pipe"
+      ],
+      "purpose": "Sends each item out the side whose filter lists it, by item, Tag Label or Mod Label",
+      "use": [
+        "Needs a Quartz Pipe joined to its pipes, with FE storage beside that Quartz Pipe",
+        "Right-click it to open its filter",
+        "Each row of nine is one side, top row first: down, up, north, south, west, east",
+        "Put an item, Tag Label or Mod Label in a side's row to send matches out that side",
+        "Right-click a label with an item in your other hand to set its tag or mod",
+        "If several sides match, exact items beat Tag Labels, which beat Mod Labels",
+        "Leave a side's row empty to take items no other side lists",
+        "If only the side an item came in from lists it, the item goes back that way"
+      ],
+      "changes": [
+        "Without Quartz Pipe power, its items stop where they are",
+        "With no side to take it, an item waits in the pipe instead of dropping"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:golden_pipe"
+      ],
+      "purpose": "Moves items up to 16 times faster than a Copper or Iron Pipe",
+      "numbers": [
+        "Items speed up from 0.6 to 10 blocks a second in about 3 seconds"
+      ],
+      "use": [
+        "Needs a Quartz Pipe touching the pipes, with FE storage touching it, or items stop",
+        "Sends items out each connected side in turn, but not back the way they came"
+      ],
+      "changes": [
+        "A full container backs the line up, and items with nowhere to go stay in the pipe"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:iron_pipe"
+      ],
+      "purpose": "Sends items out only the side it faces, whichever side they came in",
+      "numbers": [
+        "Crosses each Iron Pipe in 1.6 seconds, about 0.6 blocks a second"
+      ],
+      "use": [
+        "Needs a Quartz Pipe touching the pipes, with FE storage touching it, or items stop",
+        "Placed, it faces a side it connects to",
+        "Right-click it with no pipe in your main hand to turn it to the next connected side",
+        "Redstone switching on or off turns it to the opposite side, if that's connected",
+        "Networked pipes don't link across it, so it splits their network"
+      ],
+      "changes": [
+        "A full container backs the line up, and items with nowhere to go stay in the pipe"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:lapis_pipe"
+      ],
+      "purpose": "Sends items from its other sides into the container it's attached to",
+      "use": [
+        "Needs a Quartz Pipe joined to its pipes, with FE storage beside that Quartz Pipe",
+        "Placed beside containers, it attaches to one of them on its own",
+        "Once attached, right-click with no pipe in main hand to switch to the next container",
+        "Items from its other sides go only into the attached container, and wait if it's full",
+        "Items from the attached container take turns going out its other sides"
+      ],
+      "changes": [
+        "Without Quartz Pipe power, its items stop where they are",
+        "With no side to take it, an item waits in the pipe instead of dropping"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:matching_pipe"
+      ],
+      "purpose": "Sends items into the container beside it when it already holds the same kind",
+      "use": [
+        "Place it touching a container, and it turns toward that container by itself",
+        "Sneak-right-click with no pipe in hand to turn it toward another container",
+        "Right-click it to set whether items must also match their components",
+        "A Tag Label or Mod Label in the container matches by tag or mod instead",
+        "Gets only items that no request or Stocking Pipe has taken"
+      ],
+      "changes": [
+        "Redstone from any side but a Stock Sensor Pipe stops it taking items sorted to it",
+        "It takes no more of an item while one it holds has nowhere to go"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:mod_label"
+      ],
+      "purpose": "Makes a filter match every item from the same mod as an item you hold",
+      "use": [
+        "Hold it in one hand and an item in the other, then right-click",
+        "Right-click again with another item to switch to its mod, named in chat",
+        "Networked Provider and Networked Stocking Pipes have filters",
+        "Once it has a mod, pick it up and click a filter slot to copy it in"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:nether_brick_pipe"
+      ],
+      "purpose": "Joins only wooden, brick and nether brick pipes, plus inventories beside it",
+      "numbers": [
+        "Each side it splits into takes two items at most before the rest wait"
+      ],
+      "use": [
+        "Place it beside wooden, brick or nether brick pipes to join them",
+        "It also joins an inventory beside it",
+        "Needs a Quartz Pipe beside its pipe group, or its items stop",
+        "A Battery Box or The Cube puts FE into that Quartz Pipe",
+        "Where it splits, a stack goes whole down one side, and the sides take turns"
+      ],
+      "changes": [
+        "Looks joined to a Quartz Pipe beside it, but items never go into it",
+        "With no way out, an item waits in the pipe instead of dropping"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:obsidian_pipe"
+      ],
+      "purpose": "Destroys every item sent into it, to throw unwanted items away",
+      "use": [
+        "Anything sent in from a connected side is destroyed halfway through the block",
+        "Two Obsidian Pipes next to each other don't connect",
+        "Connect it by pipes to a Quartz Pipe beside FE storage: the FE pays for its work"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:pipe_slicer"
+      ],
+      "purpose": "Opens a network's item list from any networked pipe, with no Request Pipe needed",
+      "use": [
+        "Hold it and right-click a networked pipe that's on a network",
+        "It shows the same item list a Networked Request Pipe shows, for the pipe you clicked",
+        "A pipe with no network opens no list"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:provider_pipe"
+      ],
+      "purpose": "Lets the network use the items in the container beside it, for requests and crafts",
+      "numbers": [
+        "Rechecks its container on average every 5 seconds"
+      ],
+      "use": [
+        "Place it against a container; the side it touches is the one it uses",
+        "Crouch-right-click, not holding a pipe, to turn it to the next side with a container",
+        "Right-click to set its filter: blank means all items",
+        "Connect it by pipes to a network, so a Request Pipe can order what it holds",
+        "With leave one on, one item from each stack stays in the container",
+        "It takes items out of the container only when an order is filled"
+      ],
+      "changes": [
+        "Without a Quartz Pipe with FE beside its connected pipes, items stop moving",
+        "Redstone hides its items from requests and crafts; a Stock Sensor Pipe's signal doesn't"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:recipe_pipe"
+      ],
+      "purpose": "Feeds a crafter the ingredients for a requested item from the network",
+      "numbers": [
+        "A request is given up after 10 minutes without a delivery"
+      ],
+      "use": [
+        "Place it touching a crafting machine, so it connects to it",
+        "Right-click it to open Set recipe",
+        "Use the direction buttons in Set recipe to pick a side for each ingredient",
+        "Breaking it drops the ingredients it holds on the ground"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:request_pipe"
+      ],
+      "purpose": "Opens the network's item list, with what it holds and can craft, to order from",
+      "use": [
+        "Right-click it while it's joined to a network by pipes to open the item list",
+        "The list shows what Provider Pipes offer and what Recipe Pipes can craft",
+        "Type a name, @mod or #tag to narrow the list, like @minecraft"
+      ],
+      "changes": [
+        "Without a Quartz Pipe with FE beside its connected pipes, items stop moving",
+        "An order is dropped after 10 minutes with no delivery, not 20"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:routing_pipe"
+      ],
+      "purpose": "Sends the items its filter lists out of the network, into a container beside it",
+      "use": [
+        "Connect it to other networked pipes, which join into one network",
+        "Right-click it to open its filter, then put the items to route in its 9 slots",
+        "Items leave the network from a side with a container or plain pipe, not a network pipe",
+        "It takes an item only if a side off the network can take it",
+        "A request, Stocking or Matching Pipe that wants an item gets it before routing does",
+        "When several routing pipes match, exact item filters win over tag and mod filters",
+        "Set as the default route, it takes items no other route wants",
+        "Connect it by pipes to a Quartz Pipe beside FE storage: the FE pays for its work"
+      ],
+      "changes": [
+        "An item nothing takes waits mid-pipe until a route opens, instead of dropping",
+        "While it holds an item it can't pass on, the network sends it no more of that item"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:stocking_pipe"
+      ],
+      "purpose": "Keeps the container beside it stocked with its filter items, ordered from the network",
+      "numbers": [
+        "Rechecks its container on average every 5 seconds"
+      ],
+      "use": [
+        "Place it against a container; the side it touches is the one it uses",
+        "Crouch-right-click, not holding a pipe, to turn it to the next side with a container",
+        "Right-click to set its filter, where each item's count is how many to keep",
+        "Turn on active stocking to order what's missing; off, it orders nothing",
+        "Join it by pipes to a network, or it can't order anything"
+      ],
+      "changes": [
+        "Without a Quartz Pipe with FE beside its connected pipes, items stop moving",
+        "A redstone change rechecks its container at once, and orders if active stocking is on"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:storage_pipe"
+      ],
+      "purpose": "Gives items from the container beside it to the network and takes matching ones back",
+      "use": [
+        "Place it touching a container, and it turns toward that container by itself",
+        "Sneak-right-click with no pipe in hand to turn it toward another container",
+        "Right-click it to set default route, match components and leave one",
+        "Leave one keeps one of each item in the container, offering the rest to the network",
+        "Default route takes items no other pipe takes, if it has room for them",
+        "Gets only items that no request or Stocking Pipe has taken"
+      ],
+      "changes": [
+        "Redstone from any side but a Stock Sensor Pipe stops it taking items sorted to it",
+        "It takes no more of an item while one it holds has nowhere to go"
+      ]
+    },
+    {
+      "items": [
+        "classicpipes:tag_label"
+      ],
+      "purpose": "Makes a filter match every item with a chosen tag from an item you hold",
+      "use": [
+        "Hold it in one hand and an item in the other, then right-click",
+        "Right-click again to move to the item's next tag, named in chat",
+        "Networked Provider and Networked Stocking Pipes have filters",
+        "Once it has a tag, pick it up and click a filter slot to copy it in"
+      ]
+    }
+  ]
+}

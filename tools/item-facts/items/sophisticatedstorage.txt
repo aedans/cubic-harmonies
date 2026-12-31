@@ -1,0 +1,16 @@
+barrel
+basic_tier_upgrade
+basic_to_copper_tier_upgrade
+chest
+compression_upgrade
+decoration_table
+limited_barrel_1
+packing_tape
+paintbrush
+shulker_box
+stack_downgrade_tier_1
+stack_upgrade_omega_tier
+stack_upgrade_tier_1
+storage_tool
+super_packing_tape
+tank

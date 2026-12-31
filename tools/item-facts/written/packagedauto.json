@@ -1,0 +1,1290 @@
+{
+  "distributor": {
+    "purpose": {
+      "line": "Delivers each item of a positioned package to its own marked block nearby",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+          "quote": "if (!this.isBusy() && recipeInfo instanceof IPositionedProcessingPackageRecipeInfo recipe) {"
+        },
+        {
+          "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+          "quote": "BlockPos pos = ((DirectionalGlobalPos)this.positions.get(i)).blockPos();"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Reaches targets within 16 blocks on each of the x, y and z axes",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "public static int range = 16;"
+          },
+          {
+            "file": "thelm/packagedauto/config/PackagedAutoConfig.java",
+            "quote": "distributorRange = builder.defineInRange(\"range\", 16, 1, Integer.MAX_VALUE);"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/DistributorItemHandler.java",
+            "quote": "if (dist <= DistributorBlockEntity.range) {"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click it to open its 9x9 grid",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/BaseBlock.java",
+            "quote": "player.openMenu(menuProvider, buf -> buf.writeBlockPos(pos));"
+          },
+          {
+            "file": "thelm/packagedauto/block/DistributorBlock.java",
+            "quote": "return super.useWithoutItem(state, level, pos, player, hitResult);"
+          }
+        ]
+      },
+      {
+        "line": "Right-click a block with a marker to bind that block and the face you clicked",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/MarkerItem.java",
+            "quote": "DirectionalGlobalPos pos = new DirectionalGlobalPos(level.dimension(), context.getClickedPos(), context.getClickedFace());"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "Direction dir = ((DirectionalGlobalPos)this.positions.get(i)).direction();"
+          }
+        ]
+      },
+      {
+        "line": "Put a bound marker in each grid slot you use; each item goes to its slot's target",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/menu/DistributorMenu.java",
+            "quote": "this.addSlot(new SingleStackSlot(this.itemHandler, j + i * 9, 8 + j * 18, 17 + i * 18));"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/DistributorItemHandler.java",
+            "quote": "public int getSlotLimit(int slot) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "BlockPos pos = ((DirectionalGlobalPos)this.positions.get(i)).blockPos();"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click shows its range and targets for 10 seconds, at most every 9 seconds",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/DistributorBlock.java",
+            "quote": "if (player.isShiftKeyDown() && level.getBlockEntity(pos) instanceof DistributorBlockEntity distributor) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "if (cachedTime == null || currentTime - cachedTime > 180L) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "SizedMarkerPacket.sendSizedMarker(player, lowerCorner, size, 65535, 200);"
+          }
+        ]
+      },
+      {
+        "line": "Accepts a positioned package only if every item has a bound target that takes some of it",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "if (!this.positions.keySet().containsAll(matrix.keySet())) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "if (ItemHandlerHelper.insertItem(itemHandler, stack, true).getCount() == stack.getCount()) {"
+          }
+        ]
+      },
+      {
+        "line": "Refuses new packages until every waiting item is delivered or dropped",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "return !this.pending.isEmpty();"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "this.pending.remove(i);"
+          }
+        ]
+      },
+      {
+        "line": "Items a target can't take yet wait and retry every 0.2 seconds",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "if (!this.level.isClientSide && this.level.getGameTime() % refreshInterval == 0L && !this.pending.isEmpty()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "public static int refreshInterval = 4;"
+          }
+        ]
+      },
+      {
+        "line": "If a target with waiting items loses its marker or inventory, they drop above the block",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "if (!this.positions.containsKey(i)) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "if (itemHandler == null) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "this.level.addFreshEntity(itemEntity);"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which input of a positioned package lands in which slot is set by its encoder; that class isn't shown",
+      "Whether the Packaging Settings Cloner copies this layout: the block implements ISettingsCloneable, but SettingsClonerItem isn't shown",
+      "The 200 preview lifetime is read as ticks, so 10 seconds: WorldOverlayRenderer isn't shown to confirm the unit",
+      "With AE2 loaded, dropped items go to the ME network first; whether AE2 is in this pack isn't shown"
+    ]
+  },
+  "distributor_marker": {
+    "purpose": {
+      "line": "Marks one block and face as a target for a Positioned Package Distributor",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/item/MarkerItem.java",
+          "quote": "DirectionalGlobalPos pos = new DirectionalGlobalPos(level.dimension(), context.getClickedPos(), context.getClickedFace());"
+        },
+        {
+          "file": "thelm/packagedauto/inventory/DistributorItemHandler.java",
+          "quote": "this.blockEntity.positions.put(slot, pos);"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Only works if its target is within 16 blocks of the distributor on each axis",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "public static int range = 16;"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/DistributorItemHandler.java",
+            "quote": "if (dist <= DistributorBlockEntity.range) {"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click a block with it to bind that block and the face you clicked",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/MarkerItem.java",
+            "quote": "DirectionalGlobalPos pos = new DirectionalGlobalPos(level.dimension(), context.getClickedPos(), context.getClickedFace());"
+          }
+        ]
+      },
+      {
+        "line": "A bound marker won't rebind; shift-right-click to clear it first",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/MarkerItem.java",
+            "quote": "} else if (stack.has(PackagedAutoDataComponents.MARKER_POS)) {"
+          },
+          {
+            "file": "thelm/packagedauto/item/MarkerItem.java",
+            "quote": "if (!level.isClientSide && player.isShiftKeyDown() && player.getItemInHand(hand).has(PackagedAutoDataComponents.MARKER_POS)) {"
+          }
+        ]
+      },
+      {
+        "line": "On a stack, one marker is bound and sent to your inventory; the rest stay unbound",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/MarkerItem.java",
+            "quote": "ItemStack stack1 = stack.split(1);"
+          },
+          {
+            "file": "thelm/packagedauto/item/MarkerItem.java",
+            "quote": "if (!player.getInventory().add(stack1)) {"
+          }
+        ]
+      },
+      {
+        "line": "Put a bound marker in a distributor's grid; too far or in another dimension, it's ignored",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/DistributorItemHandler.java",
+            "quote": "if (this.blockEntity.getLevel() != null && !this.blockEntity.getLevel().dimension().equals(pos.dimension())) {"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/DistributorItemHandler.java",
+            "quote": "if (dist <= DistributorBlockEntity.range) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Whether the Packaging Settings Cloner takes unbound markers from your inventory: SettingsClonerItem isn't shown"
+    ]
+  },
+  "encoder": {
+    "purpose": {
+      "line": "Builds package recipes and saves or loads them through a Package Recipe Holder",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+          "quote": "IPackageRecipeInfo info = this.recipeType"
+        },
+        {
+          "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+          "quote": "public void saveRecipeList(boolean single) {"
+        },
+        {
+          "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+          "quote": "public void loadRecipeList(boolean single, boolean clear) {"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Holds 20 recipes, each with its own recipe type",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "public static int patternSlots = 20;"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "public IPackageRecipeType recipeType;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Save and load use the Package Recipe Holder in the top left slot; no other item fits",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/EncoderItemHandler.java",
+            "quote": "return stack.is(PackagedAutoItems.RECIPE_HOLDER);"
+          },
+          {
+            "file": "thelm/packagedauto/menu/EncoderMenu.java",
+            "quote": "this.addSlot(new SlotItemHandler(this.itemHandler, 0, 8, 26));"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "if (!stack.isEmpty()) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click the block to open it; Shift-right-click doesn't",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/BaseBlock.java",
+            "quote": "if (player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/BaseBlock.java",
+            "quote": "player.openMenu(menuProvider, buf -> buf.writeBlockPos(pos));"
+          }
+        ]
+      },
+      {
+        "line": "Pick a recipe slot to edit it; the grid shows only that recipe",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/menu/EncoderMenu.java",
+            "quote": "this.patternItemHandler = this.blockEntity.patternItemHandlers[this.blockEntity.patternIndex];"
+          },
+          {
+            "file": "thelm/packagedauto/packet/SetPatternIndexPacket.java",
+            "quote": "menu.blockEntity.setPatternIndex(this.index);"
+          }
+        ]
+      },
+      {
+        "line": "Type buttons empty the slots the new type doesn't use; empty recipes take the type too",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "public void cycleRecipeType(boolean reverse) {"
+          },
+          {
+            "file": "thelm/packagedauto/packet/CycleRecipeTypePacket.java",
+            "quote": "menu.patternItemHandler.cycleRecipeType(this.reverse);"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "if (!enabledSlots.contains(i)) {"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "patternItemHandler.setRecipeTypeIfEmpty(this.recipeType);"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "if (this.stacks.stream().allMatch(ItemStack::isEmpty)) {"
+          }
+        ]
+      },
+      {
+        "line": "Left-click a grid slot with an item to copy it there; an empty hand clears the slot",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/menu/BaseMenu.java",
+            "quote": "ItemStack toPut = this.getCarried().copy();"
+          },
+          {
+            "file": "thelm/packagedauto/menu/BaseMenu.java",
+            "quote": "if (clickSubtype == 0) {"
+          },
+          {
+            "file": "thelm/packagedauto/menu/BaseMenu.java",
+            "quote": "slot.set(toPut);"
+          },
+          {
+            "file": "thelm/packagedauto/slot/FalseCopySlot.java",
+            "quote": "public boolean mayPickup(Player player) {"
+          },
+          {
+            "file": "thelm/packagedauto/menu/EncoderMenu.java",
+            "quote": "slot = new FalseCopySlot(patternItemHandler, index, x, y);"
+          }
+        ]
+      },
+      {
+        "line": "Once a recipe can be packaged, up to 9 bottom right slots show its packages",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "if (info.isPackageable()) {"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/EncoderPatternItemHandler.java",
+            "quote": "this.stacks.set(90 + i, patterns.get(i).getOutput().copy());"
+          },
+          {
+            "file": "thelm/packagedauto/menu/EncoderMenu.java",
+            "quote": "this.addPatternSlot(this.patternItemHandler, 90 + i * 3 + j, 198 + j * 18, 165 + i * 18, init);"
+          }
+        ]
+      },
+      {
+        "line": "Save overwrites the holder's list with the packageable recipes, or clears it if none",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "patch = DataComponentPatch.builder().set((DataComponentType)PackagedAutoDataComponents.RECIPE_LIST.get(), recipeList).build();"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "patch = DataComponentPatch.builder().remove((DataComponentType)PackagedAutoDataComponents.RECIPE_LIST.get()).build();"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "if (inv.recipeInfo != null) {"
+          }
+        ]
+      },
+      {
+        "line": "Load fills recipes from the holder in order; with no list, it clears them",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "if (stack.has(PackagedAutoDataComponents.RECIPE_LIST)) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "if (!clear && i < recipeList.size()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "this.patternItemHandlers[this.patternIndex].setRecipe(null);"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which buttons send CycleRecipeTypePacket, SetPatternIndexPacket, saveRecipeList and loadRecipeList, and whether Shift makes save and load single, isn't shown: EncoderScreen is missing",
+      "Which key or click sends ClickType.QUICK_MOVE, which also empties a grid slot in BaseMenu.clicked, and which button clears every recipe, isn't shown: EncoderScreen is missing",
+      "What the Packager and ME Packaging Provider do with a holder's list isn't shown: their item handlers and pattern code are missing",
+      "BaseBlock doesn't override useItemOn, so right-clicking the encoder while holding an item isn't covered here"
+    ]
+  },
+  "fluid_package_filler": {
+    "purpose": {
+      "line": "Makes Volume Packages of a fluid, drawing the fluid from a tank beside it",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+          "quote": "ItemStack outputStack = MiscHelper.INSTANCE.tryMakeVolumePackage(this.currentFluid);"
+        },
+        {
+          "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+          "quote": "IFluidHandler fluidHandler = (IFluidHandler)this.level"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Each package takes 100 mB by default; its screen can change the amount",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "public int requiredAmount = 100;"
+          },
+          {
+            "file": "thelm/packagedauto/packet/SetFluidAmountPacket.java",
+            "quote": "menu.blockEntity.requiredAmount = this.amount;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click it without Shift to open its screen",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/BaseBlock.java",
+            "quote": "if (player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/BaseBlock.java",
+            "quote": "player.openMenu(menuProvider, buf -> buf.writeBlockPos(pos));"
+          }
+        ]
+      },
+      {
+        "line": "Put a filled bucket or tank in the template slot. It sets the fluid and stays there",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "ItemStack template = this.itemHandler.getStackInSlot(0);"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "FluidUtil.getFluidContained(template).filter(s -> !s.isEmpty())"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/FluidPackageFillerItemHandler.java",
+            "quote": "default -> FluidUtil.getFluidHandler(stack).isPresent();"
+          }
+        ]
+      },
+      {
+        "line": "Put an item that stores FE in the energy slot. Each package uses 1 FE",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/FluidPackageFillerItemHandler.java",
+            "quote": "case 2 -> stack.getCapability(EnergyStorage.ITEM) != null;"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "int energy = this.energyStorage.extractEnergy(Math.min(energyUsage, this.remainingProgress), false);"
+          },
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_req = 1"
+          }
+        ]
+      },
+      {
+        "line": "Place a tank with the template's fluid on any side. Every such tank is drawn from",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "for (Direction direction : Direction.values()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "FluidStack toDrain = this.currentFluid.copy();"
+          }
+        ]
+      },
+      {
+        "line": "A chest beside it takes the packages. Without one, it stops when the output is full",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "if (block != PackagedAutoBlocks.UNPACKAGER.get() && itemHandler != null && fluidHandler == null) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "slotStack.getCount() + 1 <= outputStack.getMaxStackSize()"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "if (!this.canStart()) {"
+          }
+        ]
+      },
+      {
+        "line": "A redstone signal turning on starts it. It keeps going after the signal ends",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "if (this.powered && !this.isWorking) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "} else if (this.activated && this.canStart()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "if (!this.canStart()) {"
+          }
+        ]
+      },
+      {
+        "line": "Hold a Packaging Settings Cloner and sneak-click a filler to copy its amount",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "nbt.putInt(\"amount_req\", this.requiredAmount);"
+          }
+        ]
+      },
+      {
+        "line": "Hold the cloner and right-click another filler to paste the amount",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (stack.has(PackagedAutoDataComponents.CLONER_DATA)) {"
+          },
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (configName.equals(data.type())) {"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Each package needs 1 FE here, where the mod's default is 500 FE",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/FluidPackageFillerBlockEntity.java",
+            "quote": "public static int energyReq = 500;"
+          },
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_req = 1"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Which control in FluidPackageFillerScreen sends the amount change: the screen class isn't shown, only the packet that applies it to an open filler",
+      "Whether cables can push FE in from its sides: the energy capability is registered for every side, but NeoForge's receive rules aren't shown",
+      "Whether a fluid block in the world, such as a water source, can be drained: the capability it would come from isn't shown",
+      "How fast a tank gives up its fluid: the drain rule in the tank's own class isn't shown",
+      "How many Volume Packages fit in the output slot: VolumePackageItem sets no max stack size in the shown code"
+    ]
+  },
+  "package": {
+    "purpose": {
+      "line": "Holds one batch of a recipe's ingredients, which you can unpack by hand",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/item/PackageItem.java",
+          "quote": "if (!level.isClientSide && player.isShiftKeyDown()) {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Shift-right-click while holding it to unpack one into your inventory",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/PackageItem.java",
+            "quote": "ItemStack stack1 = stack.split(1);"
+          },
+          {
+            "file": "thelm/packagedauto/item/PackageItem.java",
+            "quote": "if (!player.getInventory().add(input)) {"
+          }
+        ]
+      },
+      {
+        "line": "Each click unpacks one package, so a stack takes one click per package",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/PackageItem.java",
+            "quote": "return InteractionResultHolder.success(stack);"
+          }
+        ]
+      },
+      {
+        "line": "Items that don't fit in your inventory drop at your feet",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/PackageItem.java",
+            "quote": "ItemEntity item = new ItemEntity(level, player.getX(), player.getY(), player.getZ(), input);"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How packages get made and sent out: the Packager and Unpackager code isn't shown",
+      "Whether a block under the cursor takes the Shift-right-click first: the block's use code isn't shown"
+    ]
+  },
+  "packager": {
+    "purpose": {
+      "line": "Packs grid items into Recipe Packages, using recipes from a Package Recipe Holder",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+          "quote": "int[] matches = RecipeMatcher.findMatches(input, matchers);"
+        },
+        {
+          "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+          "quote": "this.itemHandler.setStackInSlot(9, this.currentPattern.getOutput());"
+        },
+        {
+          "file": "thelm/packagedauto/inventory/PackagerItemHandler.java",
+          "quote": "if (listStack.has(PackagedAutoDataComponents.RECIPE_LIST)) {"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Up to 20 packages a second, using 1 FE each",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "if (this.remainingProgress <= 0 && this.isInputValid()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "int energy = this.energyStorage.extractEnergy(Math.min(energyUsage, this.remainingProgress), false);"
+          },
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_req = 1"
+          },
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_usage = 1"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click it to open its screen",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/BaseBlock.java",
+            "quote": "if (player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/BaseBlock.java",
+            "quote": "player.openMenu(menuProvider, buf -> buf.writeBlockPos(pos));"
+          }
+        ]
+      },
+      {
+        "line": "Put a Package Recipe Holder with recipes in the top-right slot",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/menu/PackagerMenu.java",
+            "quote": "this.addSlot(new SingleStackSlot(this.itemHandler, 10, 134, 17));"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/PackagerItemHandler.java",
+            "quote": "case 10 -> stack.has(PackagedAutoDataComponents.RECIPE_LIST) || MiscHelper.INSTANCE.isPackage(stack);"
+          }
+        ]
+      },
+      {
+        "line": "A single Recipe Package works there too, making only its own recipe",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/PackagerItemHandler.java",
+            "quote": "this.blockEntity.patternList.add(recipe.getPatterns().get(index));"
+          }
+        ]
+      },
+      {
+        "line": "Put the ingredients in the 3x3 grid. Packages collect in the bottom-right slot",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/menu/PackagerMenu.java",
+            "quote": "this.addSlot(new SlotItemHandler(this.itemHandler, j + i * 3, 44 + j * 18, 17 + i * 18));"
+          },
+          {
+            "file": "thelm/packagedauto/menu/PackagerMenu.java",
+            "quote": "this.addSlot(new RemoveOnlySlot(this.itemHandler, 9, 134, 53));"
+          }
+        ]
+      },
+      {
+        "line": "Put a battery in the bottom-left slot to power it",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/menu/PackagerMenu.java",
+            "quote": "this.addSlot(new SlotItemHandler(this.itemHandler, 11, 8, 53));"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/PackagerItemHandler.java",
+            "quote": "case 11 -> stack.getCapability(EnergyStorage.ITEM) != null;"
+          }
+        ]
+      },
+      {
+        "line": "An Unpackager beside it takes finished packages out automatically",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "if (this.level.getBlockEntity(this.worldPosition.relative(direction)) instanceof UnpackagerBlockEntity unpackager) {"
+          }
+        ]
+      },
+      {
+        "line": "A redstone signal stops new packages, but the battery still charges it",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "if (!this.powered) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "this.chargeEnergy();"
+          }
+        ]
+      },
+      {
+        "line": "Cycles the mode: Require Exact, Require Disjoint, then First Match",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "this.mode = PackagerBlockEntity.Mode.values()[(this.mode.ordinal() + 1) % 3];"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "return Component.translatable(\"block.packagedauto.packager.mode.\" + this.name().toLowerCase(Locale.US));"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Stores only 2 FE, so it runs only as fast as the battery feeds it",
+        "proof": [
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_capacity = 2"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "this.setEnergyStorage(new EnergyStorage(this, energyCapacity));"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Which button on the screen cycles the mode (PackagerScreen is not shown)",
+      "How a Package Recipe Holder gets its recipes (its item code and the encoder are not shown)",
+      "Whether AE2 is installed. If it is, AEPackagerBlockEntity draws power from and sends packages to the ME network while it is online",
+      "How fast a battery gives its FE, since the battery's item energy code is not shown. The packager takes up to 2 FE a tick"
+    ]
+  },
+  "recipe_holder": {
+    "purpose": {
+      "line": "Stores package recipes from an Encoder to load into Packagers and other machines",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/inventory/EncoderItemHandler.java",
+          "quote": "return stack.is(PackagedAutoItems.RECIPE_HOLDER);"
+        },
+        {
+          "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+          "quote": "patch = DataComponentPatch.builder().set((DataComponentType)PackagedAutoDataComponents.RECIPE_LIST.get(), recipeList).build();"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Holds up to 20 recipes from an Encoder",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "public static int patternSlots = 20;"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "public final EncoderPatternItemHandler[] patternItemHandlers = new EncoderPatternItemHandler[patternSlots];"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Put it in an Encoder's slot to save recipes onto it or load them back",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/EncoderItemHandler.java",
+            "quote": "return stack.is(PackagedAutoItems.RECIPE_HOLDER);"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "public void saveRecipeList(boolean single) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/EncoderBlockEntity.java",
+            "quote": "public void loadRecipeList(boolean single, boolean clear) {"
+          }
+        ]
+      },
+      {
+        "line": "Put a filled holder in a Packager's recipe slot to give it those recipes",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/PackagerItemHandler.java",
+            "quote": "case 10 -> stack.has(PackagedAutoDataComponents.RECIPE_LIST) || MiscHelper.INSTANCE.isPackage(stack);"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/PackagerItemHandler.java",
+            "quote": "((List)listStack.get(PackagedAutoDataComponents.RECIPE_LIST)).stream().filter(IPackageRecipeInfo::isPackageable).forEach(recipex -> {"
+          }
+        ]
+      },
+      {
+        "line": "A filled holder also fits an Unpackager's or Packaging Provider's recipe slot",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/UnpackagerItemHandler.java",
+            "quote": "case 9 -> stack.has(PackagedAutoDataComponents.RECIPE_LIST);"
+          },
+          {
+            "file": "thelm/packagedauto/inventory/PackagingProviderItemHandler.java",
+            "quote": "return stack.has(PackagedAutoDataComponents.RECIPE_LIST);"
+          }
+        ]
+      },
+      {
+        "line": "A Packaging Settings Cloner pastes recipes into the same kind of machine it copied from",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (configName.equals(data.type())) {"
+          },
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "ISettingsCloneable.Result result = settable.loadConfig(data.data(), level.registryAccess(), player);"
+          }
+        ]
+      },
+      {
+        "line": "Pasting needs an empty holder in your inventory and an empty holder slot on the machine",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "if (this.itemHandler.getStackInSlot(10).isEmpty()) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "if (!stack.isEmpty() && stack.is(PackagedAutoItems.RECIPE_HOLDER) && !stack.has(PackagedAutoDataComponents.RECIPE_LIST)) {"
+          }
+        ]
+      },
+      {
+        "line": "Shift + right-click with it in hand to clear its recipes",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/RecipeHolderItem.java",
+            "quote": "player.isShiftKeyDown() && player.getItemInHand(hand).has(PackagedAutoDataComponents.RECIPE_LIST)"
+          },
+          {
+            "file": "thelm/packagedauto/item/RecipeHolderItem.java",
+            "quote": "DataComponentPatch patch = DataComponentPatch.builder().remove((DataComponentType)PackagedAutoDataComponents.RECIPE_LIST.get()).build();"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which Encoder controls call saveRecipeList and loadRecipeList, and whether each does one recipe or all of them: that code isn't shown",
+      "What an Unpackager or Packaging Provider does with the recipes in its holder slot: the code that reads its recipeList isn't shown",
+      "Whether Shift + right-click on a block also clears the holder: that depends on Minecraft's click handling, which isn't shown"
+    ]
+  },
+  "settings_cloner": {
+    "purpose": {
+      "line": "Copies one machine's settings and pastes them into another machine of the same type",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+          "quote": "ISettingsCloneable.Result result = settable.saveConfig(dataTag, level.registryAccess(), player);"
+        },
+        {
+          "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+          "quote": "ISettingsCloneable.Result result = settable.loadConfig(data.data(), level.registryAccess(), player);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold the cloner and Shift-right-click a machine to save its settings",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "ISettingsCloneable.Result result = settable.saveConfig(dataTag, level.registryAccess(), player);"
+          }
+        ]
+      },
+      {
+        "line": "Hold it and right-click another machine of the same type to paste the settings",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (stack.has(PackagedAutoDataComponents.CLONER_DATA)) {"
+          },
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (configName.equals(data.type())) {"
+          }
+        ]
+      },
+      {
+        "line": "A machine of another type refuses them, and the chat says Incompatible machine",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "Component errorMessage = Component.translatable(\"item.packagedauto.settings_cloner.incompatible\");"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click clears the saved settings. On a machine it saves instead",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (level.getBlockEntity(pos) instanceof ISettingsCloneable settable) {"
+          },
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "if (!level.isClientSide && player.isShiftKeyDown() && player.getItemInHand(hand).has(PackagedAutoDataComponents.CLONER_DATA)) {"
+          },
+          {
+            "file": "thelm/packagedauto/item/SettingsClonerItem.java",
+            "quote": "player.sendSystemMessage(Component.translatable(\"item.packagedauto.settings_cloner.cleared\"));"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which machines accept the cloner: the block entities that implement ISettingsCloneable aren't shown",
+      "What a partial load leaves out: the loadConfig method in those block entities isn't shown",
+      "Whether saving again replaces the stored settings: ItemStack.applyComponents and the DataComponentPatch builder's set aren't shown",
+      "Which spots other than a machine clear the settings: the Minecraft call that reaches SettingsClonerItem.use isn't shown"
+    ]
+  },
+  "unpackager": {
+    "purpose": {
+      "line": "Unpacks packages and passes their contents to a machine or block beside it",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+          "quote": "instanceof IPackageCraftingMachine machine) {"
+        },
+        {
+          "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+          "quote": "IItemHandler itemHandler = (IItemHandler)this.level.getCapability(ItemHandler.BLOCK, offsetPos, directionx.getOpposite());"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Holds 18 FE, and each package it takes uses 1 FE",
+        "proof": [
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_capacity = 18"
+          },
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_usage = 1"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "this.energyStorage.extractEnergy(energyUsage, false);"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Put a Packager beside it; its finished packages are pushed into the 3x3 grid",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "instanceof UnpackagerBlockEntity unpackager) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/PackagerBlockEntity.java",
+            "quote": "ItemStack stackRem = ItemHandlerHelper.insertItem(unpackager.itemHandler, stack, false);"
+          },
+          {
+            "file": "thelm/packagedauto/menu/UnpackagerMenu.java",
+            "quote": "this.addSlot(new SlotItemHandler(this.itemHandler, j + i * 3, 44 + j * 18, 17 + i * 18));"
+          }
+        ]
+      },
+      {
+        "line": "Put an FE item in the bottom-left slot. With AE2, an ME network also supplies FE",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/UnpackagerItemHandler.java",
+            "quote": "case 10 -> stack.getCapability(EnergyStorage.ITEM) != null;"
+          },
+          {
+            "file": "thelm/packagedauto/menu/UnpackagerMenu.java",
+            "quote": "new SlotItemHandler(this.itemHandler, 10, 8, 53)"
+          },
+          {
+            "file": "thelm/packagedauto/integration/appeng/blockentity/AEUnpackagerBlockEntity.java",
+            "quote": "if (drawMEEnergy && !this.level.isClientSide"
+          }
+        ]
+      },
+      {
+        "line": "Only packages fit in the grid, and each tracker takes one recipe until all are in",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/UnpackagerItemHandler.java",
+            "quote": "default -> MiscHelper.INSTANCE.isPackage(stack);"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "if (this.recipe.equals(recipe) && !this.received.getBoolean(index)) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "public boolean isFilled() {"
+          }
+        ]
+      },
+      {
+        "line": "Packages for a crafting machine go to one beside it; others go to a block beside it",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "tracker.recipe.getRecipeType().hasMachine()"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "!t.recipe.getRecipeType().hasMachine())"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "!(blockEntity instanceof UnpackagerBlockEntity);"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/CraftingProxyBlockEntity.java",
+            "quote": "implements IPackageCraftingMachine, ISettingsCloneable {"
+          }
+        ]
+      },
+      {
+        "line": "Redstone stops new packages going to a block beside it, but machines still get them",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "if (!this.powered) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "instanceof IPackageCraftingMachine machine) {"
+          }
+        ]
+      },
+      {
+        "line": "Blocking mode sends a package to a block beside it only if that block is empty",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "if (this.blocking) {"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "itemHandler != null && !MiscHelper.INSTANCE.isEmpty(itemHandler)"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "trackerToEmpty.direction = directionx;"
+          }
+        ]
+      },
+      {
+        "line": "A comparator reads how many trackers are full",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "return Math.min((int)Arrays.stream(this.trackers).filter(t -> t.isFilled()).count(), 15);"
+          }
+        ]
+      },
+      {
+        "line": "With AE2, a filled Package Recipe Holder left of the grid adds its recipes as ME patterns",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/inventory/UnpackagerItemHandler.java",
+            "quote": "case 9 -> stack.has(PackagedAutoDataComponents.RECIPE_LIST);"
+          },
+          {
+            "file": "thelm/packagedauto/integration/appeng/blockentity/AEUnpackagerBlockEntity.java",
+            "quote": "return this.recipeList.stream().filter(IPackageRecipeInfo::isCraftable)"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/PackagedAutoBlockEntities.java",
+            "quote": "of(AE2_LOADED, () -> () -> AEUnpackagerBlockEntity::new"
+          },
+          {
+            "file": "thelm/packagedauto/menu/UnpackagerMenu.java",
+            "quote": "new SingleStackSlot(this.itemHandler, 9, 26, 17)"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Holds 18 FE, not the default 5000, so it stops taking packages until recharged",
+        "proof": [
+          {
+            "file": "pack/config/packagedauto-server.toml",
+            "quote": "energy_capacity = 18"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "public static int energyCapacity = 5000;"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Which blocks are crafting machines besides the Package Crafting Machine Proxy isn't in the code shown, such as the Package Crafter",
+      "What blocking does to a crafting machine isn't shown: the flag is passed to its acceptPackage",
+      "How to turn blocking mode on and set the tracker count: UnpackagerScreen and its buttons aren't shown",
+      "How a Package Recipe Holder first gets its recipes: the Encoder isn't shown"
+    ]
+  },
+  "volume_package": {
+    "purpose": {
+      "line": "Holds one fixed amount of fluid as an item",
+      "proof": [
+        {
+          "file": "thelm/packagedauto/item/VolumePackageItem.java",
+          "quote": "ItemStack stack = PackagedAutoItems.VOLUME_PACKAGE.toStack();"
+        },
+        {
+          "file": "thelm/packagedauto/item/VolumePackageItem.java",
+          "quote": ".set((DataComponentType)PackagedAutoDataComponents.VOLUME_PACKAGE_STACK.get(), volumeStack)"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Fluid-handling items can drain it, but only all at once, which uses up the package",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/event/CommonEventHandler.java",
+            "quote": "new ItemLike[]{PackagedAutoItems.VOLUME_PACKAGE}"
+          },
+          {
+            "file": "thelm/packagedauto/volume/FluidVolumeType.java",
+            "quote": "return FluidHandler.ITEM;"
+          },
+          {
+            "file": "thelm/packagedauto/capability/StackFluidHandlerItem.java",
+            "quote": "if (maxDrain < fluidStack.getAmount()) {"
+          },
+          {
+            "file": "thelm/packagedauto/capability/StackFluidHandlerItem.java",
+            "quote": "this.setContainerToEmpty();"
+          }
+        ]
+      },
+      {
+        "line": "Unpackagers and Positioned Package Distributors empty it into fluid tanks",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/block/entity/UnpackagerBlockEntity.java",
+            "quote": "stackRem = MiscHelper.INSTANCE.fillVolume(this.level, offsetPos, directionxx.getOpposite(), stack, false);"
+          },
+          {
+            "file": "thelm/packagedauto/block/entity/DistributorBlockEntity.java",
+            "quote": "stackRem = MiscHelper.INSTANCE.fillVolume(this.level, pos, dir, stack, false);"
+          },
+          {
+            "file": "thelm/packagedauto/volume/FluidVolumeType.java",
+            "quote": "return level.getCapability(FluidHandler.BLOCK, pos, direction) != null;"
+          }
+        ]
+      },
+      {
+        "line": "A package goes into a tank only if the tank takes all of its fluid",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/util/MiscHelper.java",
+            "quote": "getVolumeType().hasBlockCapability(level, pos, direction)"
+          },
+          {
+            "file": "thelm/packagedauto/util/MiscHelper.java",
+            "quote": "if (simulateFilled != vStack.getAmount()) {"
+          }
+        ]
+      },
+      {
+        "line": "A stack empties one package at a time until a tank refuses one",
+        "proof": [
+          {
+            "file": "thelm/packagedauto/util/MiscHelper.java",
+            "quote": "stack.shrink(1);"
+          },
+          {
+            "file": "thelm/packagedauto/util/MiscHelper.java",
+            "quote": "while (!stack.isEmpty()) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Whether right-clicking a fluid tank with it does anything: VolumePackageItem has no use code, and the base Item's use isn't shown",
+      "How the Fluid Package Filler makes these: FluidPackageFillerBlockEntity's code isn't shown"
+    ]
+  }
+}

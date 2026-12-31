@@ -1,0 +1,689 @@
+{
+  "copper_ladder": {
+    "purpose": {
+      "line": "Climbs slower than the iron ladder, and it weathers over time",
+      "proof": [
+        {
+          "file": "com/nine/ironladders/config/ILConfig.java",
+          "quote": "private static final double COPPER_SPEED = 0.04;"
+        },
+        {
+          "file": "com/nine/ironladders/common/block/CopperLadderBlock.java",
+          "quote": "this.changeOverTime(state, level, pos, random);"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Adds 0.8 blocks/sec while climbing up or down",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/config/ILConfig.java",
+            "quote": "private static final double COPPER_SPEED = 0.04;"
+          },
+          {
+            "file": "com/nine/ironladders/config/ILConfig.java",
+            "quote": "Value = blocks per tick added while climbing (up/down)"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click the side of a solid block to place it",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LadderBlock.java",
+            "quote": "return this.canAttachTo(level, pos.relative(direction.getOpposite()), direction);"
+          }
+        ]
+      },
+      {
+        "line": "Can be placed underwater",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LadderBlock.java",
+            "quote": "return blockstate1.setValue(WATERLOGGED, fluidstate.getType() == Fluids.WATER);"
+          }
+        ]
+      },
+      {
+        "line": "Disappears if the solid block behind it is removed",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LadderBlock.java",
+            "quote": "if (facing.getOpposite() == state.getValue(FACING) && !state.canSurvive(level, currentPos)) {"
+          }
+        ]
+      },
+      {
+        "line": "Changes to exposed, then weathered, then oxidized, and stops at oxidized",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/event/CopperInjector.java",
+            "quote": "builder.put(ILBlocks.COPPER_LADDER.get(), ILBlocks.EXPOSED_COPPER_LADDER.get())"
+          },
+          {
+            "file": "com/nine/ironladders/common/block/CopperLadderBlock.java",
+            "quote": "return WeatheringCopper.getNext(state.getBlock()).isPresent();"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Whether honeycomb waxes it isn't shown: HoneycombItem.useOn reads DataMapHooks.getBlockWaxed, not the WAXABLES map that CopperInjector edits",
+      "Whether it weathers at all isn't shown: WeatheringCopper.getNext reads DataMapHooks.getNextOxidizedStage, not the NEXT_BY_BLOCK map that CopperInjector edits",
+      "How fast it weathers isn't shown: WeatheringCopper.changeOverTime and its timing aren't in the code given",
+      "Whether the narrow-opening slowdown applies to it isn't shown; ILConfig.ENABLE_NARROW_OPENING_DETECTION is on by default",
+      "The pack's config file isn't shown, so the numbers are ILConfig's defaults"
+    ]
+  },
+  "iron_ladder": {
+    "purpose": {
+      "line": "Climbs faster than the copper ladder, with a bigger speed boost",
+      "proof": [
+        {
+          "file": "com/nine/ironladders/config/ILConfig.java",
+          "quote": "public static final ConfigValue<Double> IRON_LADDER_SPEED_MULTIPLIER = speed(0.1, \"iron\");"
+        },
+        {
+          "file": "com/nine/ironladders/config/ILConfig.java",
+          "quote": "private static final double COPPER_SPEED = 0.04;"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Adds 2 blocks/sec while climbing up or down",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/config/ILConfig.java",
+            "quote": "public static final ConfigValue<Double> IRON_LADDER_SPEED_MULTIPLIER = speed(0.1, \"iron\");"
+          },
+          {
+            "file": "com/nine/ironladders/config/ILConfig.java",
+            "quote": "Value = blocks per tick added while climbing (up/down)"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click the side of a solid block to place it",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LadderBlock.java",
+            "quote": "return this.canAttachTo(level, pos.relative(direction.getOpposite()), direction);"
+          }
+        ]
+      },
+      {
+        "line": "Can be placed underwater",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LadderBlock.java",
+            "quote": "return blockstate1.setValue(WATERLOGGED, fluidstate.getType() == Fluids.WATER);"
+          }
+        ]
+      },
+      {
+        "line": "Disappears if the solid block behind it is removed",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LadderBlock.java",
+            "quote": "if (facing.getOpposite() == state.getValue(FACING) && !state.canSurvive(level, currentPos)) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "What it's crafted from: pack/kubejs/server_scripts/ladders.js maps it to justdirethings:ferricore_ingot, but the recipe code that uses that mapping isn't shown",
+      "How the Ladder Morph Tool, Ladder Sensor Tool and Ladder Glow Tool change it isn't shown in the code given",
+      "Whether the narrow-opening slowdown applies to it isn't shown; ILConfig.ENABLE_NARROW_OPENING_DETECTION is on by default",
+      "The pack's config file isn't shown, so the numbers are ILConfig's defaults"
+    ]
+  },
+  "ladder_casing_tool": {
+    "purpose": {
+      "line": "Hides or shows the attachments on metal ladders",
+      "proof": [
+        {
+          "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+          "quote": "be.setHideAttachments(value);"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Reaches up to 255 blocks up and down a column of ladders",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+            "quote": "PositionUtils.walkAndApply(startPos, 256,"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+            "quote": "}, Direction.DOWN, Direction.UP);"
+          },
+          {
+            "file": "com/nine/ironladders/common/util/PositionUtils.java",
+            "quote": "for (int dist = 1; dist < maxDistance; dist++) {"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Connected ladders are stacked in a column facing the same way, with no gap",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+            "quote": "state.getValue(LadderBlock.FACING) == startDir"
+          },
+          {
+            "file": "com/nine/ironladders/common/util/PositionUtils.java",
+            "quote": "if (target == null) {"
+          }
+        ]
+      },
+      {
+        "line": "Only metal ladders react, other blocks ignore it",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+            "quote": "if (block instanceof MetalLadderBlock && player != null"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+            "quote": "if (!(state.getBlock() instanceof MetalLadderBlock)) {"
+          }
+        ]
+      },
+      {
+        "line": "Hidden attachments still work: sensors still read and lit ladders still glow",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "if (!level.isClientSide && (Boolean)state.getValue(HAS_SENSOR)"
+          },
+          {
+            "file": "com/nine/ironladders/common/block/entity/MetalLadderBlockEntity.java",
+            "quote": "if ((Boolean)state.getValue(MetalLadderBlock.LIGHTED)) {"
+          }
+        ]
+      },
+      {
+        "line": "While held in the main hand, left-clicking a metal ladder won't break it",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/mixin/feature/multiselect/common/ServerPlayerGameModeMixin.java",
+            "quote": "ItemStack stack = this.player.getMainHandItem();"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/multiselect/common/ServerPlayerGameModeMixin.java",
+            "quote": "if (action == Action.START_DESTROY_BLOCK) {"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/multiselect/common/ServerPlayerGameModeMixin.java",
+            "quote": "ci.cancel();"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+            "quote": "if (block instanceof MetalLadderBlock && level.getBlockEntity(pos) instanceof MetalLadderBlockEntity be) {"
+          }
+        ]
+      },
+      {
+        "line": "It uses no dust or charges",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/CasingToolItem.java",
+            "quote": "public class CasingToolItem extends Item implements ContextTooltipItem, BlockHitInteractiveItem {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which attachment models are hidden: the rendering code that reads hideAttachments isn't shown"
+    ]
+  },
+  "ladder_light_tool": {
+    "purpose": {
+      "line": "Makes a metal ladder glow, paid for with glowstone dust",
+      "proof": [
+        {
+          "file": "com/nine/ironladders/common/item/LightToolItem.java",
+          "quote": "return MetalLadderBlock.LIGHTED;"
+        },
+        {
+          "file": "com/nine/ironladders/common/item/LightToolItem.java",
+          "quote": "return Items.GLOWSTONE_DUST;"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Light level 13, or more if the ladder already glows brighter",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/block/entity/MetalLadderBlockEntity.java",
+            "quote": "light = Math.max(13, light);"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Click glowstone dust onto the tool: right-click adds 1, left-click adds as much as fits",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
+            "quote": "if (button == 1) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
+            "quote": "Mth.clamp(current + value, 0, this.maxSavedCharges())"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/inventory/common/AbstractContainerMenuMixin.java",
+            "quote": "item.onClickWith(carried, hovered, button, clickType == ClickType.QUICK_MOVE)"
+          }
+        ]
+      },
+      {
+        "line": "Hold it and right-click a metal ladder to light it, using 1 dust (free in creative)",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "ItemStack stack = context.getItemInHand();"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "boolean creative = player.isCreative();"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "this.changeCharges(stack, -1);"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click a lit ladder to turn its light off",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "if (current && !player.isShiftKeyDown())"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "BlockState newState = (BlockState)state.setValue(this.getProperty(), !current);"
+          }
+        ]
+      },
+      {
+        "line": "Turning the light off returns the dust to the tool, or drops it if the tool is full",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "if (currentCharges < this.maxSavedCharges() && !creative) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "this.changeCharges(stack, 1);"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "Block.popResource(level, pos, new ItemStack(this.chargeItem()));"
+          }
+        ]
+      },
+      {
+        "line": "Breaking a lit ladder drops the dust it holds",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "be.addToDrop(this.chargeItem(), 1);"
+          },
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "for (ItemStack stack : be.getStacksToDrop()) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which mouse button sends button 1: the input code that sets the button number isn't shown"
+    ]
+  },
+  "ladder_morph_tool": {
+    "purpose": {
+      "line": "Copies a ladder's look and applies it to other ladders",
+      "proof": [
+        {
+          "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+          "quote": "stack.set(ILComponents.MORPH_TYPE_KEY.get(), typeKey);"
+        },
+        {
+          "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+          "quote": "applyMorph(be, morphToApply);"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Shift-right-click reaches up to 255 ladders each way, once every 0.5 seconds",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "PositionUtils.walkAndApply(startPos, 256, pos -> getMorphTarget(level, pos, startState, morph, startDir), (pos, foundBe) -> {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "player.getCooldowns().addCooldown(this, 10);"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Hold the tool in your main hand, then left-click a ladder without Shift to copy it",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "if (validMorphSource(block) && !player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/multiselect/common/ServerPlayerGameModeMixin.java",
+            "quote": "ItemStack stack = this.player.getMainHandItem();"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/multiselect/common/ServerPlayerGameModeMixin.java",
+            "quote": "if (action == Action.START_DESTROY_BLOCK) {"
+          }
+        ]
+      },
+      {
+        "line": "After copying, right-click one of this mod's ladders to apply the look",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "level.getBlockEntity(pos) instanceof MetalLadderBlockEntity be && tryApplyMorph(stack, level, pos, be, 10)"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click applies it up and down until a gap or a ladder facing another way",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "if (player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "state.getValue(LadderBlock.FACING) == startDir"
+          },
+          {
+            "file": "com/nine/ironladders/common/util/PositionUtils.java",
+            "quote": "if (target == null) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click a ladder already showing the copied look to show its own again",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "return current != null && current.getBlock() == morphState.getBlock() ? be.getBlockState() : morphState;"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/MorphToolItem.java",
+            "quote": "if (state != null && state.getBlock() == be.getBlockState().getBlock()) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": []
+  },
+  "ladder_sensor_tool": {
+    "purpose": {
+      "line": "Adds a sensor to a ladder that sends redstone when something climbs it",
+      "proof": [
+        {
+          "file": "com/nine/ironladders/common/item/SensorToolItem.java",
+          "quote": "return MetalLadderBlock.HAS_SENSOR;"
+        },
+        {
+          "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+          "quote": "if ((Boolean)state.getValue(HAS_SENSOR) && (Boolean)state.getValue(SENSOR_ACTIVE)) {"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Signal strength: 15 for players, 14 hostile mobs, 13 other mobs, 12 other living things",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "if (living instanceof Player) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "} else if (living instanceof Enemy) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "return living instanceof Mob ? 13 : 12;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Hold the tool and right-click a ladder to add a sensor, using 1 stored redstone",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/SensorToolItem.java",
+            "quote": "return Items.REDSTONE;"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "if (current && !player.isShiftKeyDown()) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "this.changeCharges(stack, -1);"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click a sensor ladder to remove it and return its redstone to the tool",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "} else if (be.hasItem(this.chargeItem())) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "this.changeCharges(stack, 1);"
+          }
+        ]
+      },
+      {
+        "line": "If the tool already holds 99, the redstone drops on the ground instead",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "if (currentCharges < this.maxSavedCharges() && !creative) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/PropertySwitchToolItem.java",
+            "quote": "Block.popResource(level, pos, new ItemStack(this.chargeItem()));"
+          }
+        ]
+      },
+      {
+        "line": "Click redstone and the tool together in inventory to store up to 99 redstone",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
+            "quote": "return this.handleClick(self, other, button, shift);"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
+            "quote": "StoredChargeToolItem.ToolChargeMatch match = StoredChargeToolItem.ToolChargeMatch.create(stack, otherStack);"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/base/StoredChargeToolItem.java",
+            "quote": "int toSet = Mth.clamp(current + value, 0, this.maxSavedCharges());"
+          }
+        ]
+      },
+      {
+        "line": "Only things climbing the ladder count; the strongest sets the signal",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "((LivingEntity)entity).onClimbable() && isFeetInsideBlock(entity, pos)"
+          },
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "signal = Math.max(signal, this.getSignalFromEntity(living));"
+          }
+        ]
+      },
+      {
+        "line": "Turns on as something climbs and off within 1 second after the last leaves",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "level.scheduleTick(pos, this, 20);"
+          },
+          {
+            "file": "com/nine/ironladders/common/block/MetalLadderBlock.java",
+            "quote": "boolean shouldBeActive = signal > 0;"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which face the signal comes out of: getSignal checks FACING, but the direction convention in the caller isn't shown",
+      "Which click adds one redstone at a time isn't settled: button 1 is checked, but the caller that passes button isn't shown"
+    ]
+  },
+  "ladder_styler_tool": {
+    "purpose": {
+      "line": "Sets a ladder's model style, or resets it to normal",
+      "proof": [
+        {
+          "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+          "quote": "be.setModelType(type);"
+        },
+        {
+          "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+          "quote": "be.setModelType(null);"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Shift-right-click reaches up to 255 ladders each way, once every 0.5 seconds",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "PositionUtils.walkAndApply(startPos, 256, pos -> getStyleTarget(level, pos, startDir), (pos, foundBe) -> {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "player.getCooldowns().addCooldown(this, 10);"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Shift + scroll switches models; Shift-right-click in the air picks the next one",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "ModelType next = this.nextType(stack, yOffset > 0.0);"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "ModelType next = this.nextType(stack, true);"
+          }
+        ]
+      },
+      {
+        "line": "Right-click a ladder to give it the tool's model, or normal if none is set",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "ModelType type = getType(stack);"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "be.setModelType(type);"
+          }
+        ]
+      },
+      {
+        "line": "Hold the tool in your main hand, then left-click a ladder without Shift to reset it",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "} else if (level.getBlockEntity(pos) instanceof MetalLadderBlockEntity be) {"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "if (be.modelType() != null) {"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/multiselect/common/ServerPlayerGameModeMixin.java",
+            "quote": "ItemStack stack = this.player.getMainHandItem();"
+          },
+          {
+            "file": "com/nine/ironladders/mixin/feature/multiselect/common/ServerPlayerGameModeMixin.java",
+            "quote": "if (action == Action.START_DESTROY_BLOCK) {"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click applies it up and down until a gap or a ladder facing another way",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "applyMultipleStyle(level, pos, getType(stack));"
+          },
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "state.getValue(LadderBlock.FACING) == startDir"
+          },
+          {
+            "file": "com/nine/ironladders/common/util/PositionUtils.java",
+            "quote": "if (target == null) {"
+          }
+        ]
+      },
+      {
+        "line": "Shift-left-click resets those ladders to normal",
+        "proof": [
+          {
+            "file": "com/nine/ironladders/common/item/StylerToolItem.java",
+            "quote": "applyMultipleStyle(level, pos, null);"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "ModelType isn't shown, so the list and order of the models is unknown",
+      "The caller of onHotBarMouseScroll isn't shown, so whether the tool must be held isn't settled"
+    ]
+  }
+}

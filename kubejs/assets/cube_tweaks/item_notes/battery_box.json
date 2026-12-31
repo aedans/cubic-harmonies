@@ -1,0 +1,19 @@
+{
+  "notes": [
+    {
+      "items": ["batterybox:battery_box"],
+      "use": [
+        "Use it to add a battery, set which sides go first, or limit its FE/t",
+        "Sneak-use with an empty hand to take the battery",
+        "Redstone stops it giving FE, but not charging",
+        "A comparator reads its charge",
+        "Takes only batteries, and won't power another Battery Box"
+      ]
+    },
+    {
+      "items": ["justabattery:battery"],
+      "purpose": "Holds FE for your items, or for machines when it's in a Battery Box",
+      "use": ["Its trace width limits how much FE it gives each side of a Battery Box"]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "notes": [
+    {
+      "items": [
+        "packagedauto:distributor"
+      ],
+      "purpose": "Delivers each item of a positioned package to its own marked block nearby",
+      "numbers": [
+        "Reaches targets within 16 blocks on each of the x, y and z axes"
+      ],
+      "use": [
+        "Right-click it to open its 9x9 grid",
+        "Right-click a block with a marker to bind that block and the face you clicked",
+        "Put a bound marker in each grid slot you use; each item goes to its slot's target",
+        "Shift-right-click shows its range and targets for 10 seconds, at most every 9 seconds",
+        "Accepts a positioned package only if every item has a bound target that takes some of it",
+        "Refuses new packages until every waiting item is delivered or dropped",
+        "Items a target can't take yet wait and retry every 0.2 seconds",
+        "If a target with waiting items loses its marker or inventory, they drop above the block"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:distributor_marker"
+      ],
+      "purpose": "Marks one block and face as a target for a Positioned Package Distributor",
+      "numbers": [
+        "Only works if its target is within 16 blocks of the distributor on each axis"
+      ],
+      "use": [
+        "Right-click a block with it to bind that block and the face you clicked",
+        "A bound marker won't rebind; shift-right-click to clear it first",
+        "On a stack, one marker is bound and sent to your inventory; the rest stay unbound",
+        "Put a bound marker in a distributor's grid; too far or in another dimension, it's ignored"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:encoder"
+      ],
+      "purpose": "Builds package recipes and saves or loads them through a Package Recipe Holder",
+      "numbers": [
+        "Holds 20 recipes, each with its own recipe type"
+      ],
+      "use": [
+        "Save and load use the Package Recipe Holder in the top left slot; no other item fits",
+        "Right-click the block to open it; Shift-right-click doesn't",
+        "Pick a recipe slot to edit it; the grid shows only that recipe",
+        "Type buttons empty the slots the new type doesn't use; empty recipes take the type too",
+        "Left-click a grid slot with an item to copy it there; an empty hand clears the slot",
+        "Once a recipe can be packaged, up to 9 bottom right slots show its packages",
+        "Save overwrites the holder's list with the packageable recipes, or clears it if none",
+        "Load fills recipes from the holder in order; with no list, it clears them"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:fluid_package_filler"
+      ],
+      "purpose": "Makes Volume Packages of a fluid, drawing the fluid from a tank beside it",
+      "numbers": [
+        "Each package takes 100 mB by default; its screen can change the amount"
+      ],
+      "use": [
+        "Right-click it without Shift to open its screen",
+        "Put a filled bucket or tank in the template slot. It sets the fluid and stays there",
+        "Put an item that stores FE in the energy slot. Each package uses 1 FE",
+        "Place a tank with the template's fluid on any side. Every such tank is drawn from",
+        "A chest beside it takes the packages. Without one, it stops when the output is full",
+        "A redstone signal turning on starts it. It keeps going after the signal ends",
+        "Hold a Packaging Settings Cloner and sneak-click a filler to copy its amount",
+        "Hold the cloner and right-click another filler to paste the amount"
+      ],
+      "changes": [
+        "Each package needs 1 FE here, where the mod's default is 500 FE"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:package"
+      ],
+      "purpose": "Holds one batch of a recipe's ingredients, which you can unpack by hand",
+      "use": [
+        "Shift-right-click while holding it to unpack one into your inventory",
+        "Each click unpacks one package, so a stack takes one click per package",
+        "Items that don't fit in your inventory drop at your feet"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:packager"
+      ],
+      "purpose": "Packs grid items into Recipe Packages, using recipes from a Package Recipe Holder",
+      "numbers": [
+        "Up to 20 packages a second, using 1 FE each"
+      ],
+      "use": [
+        "Right-click it to open its screen",
+        "Put a Package Recipe Holder with recipes in the top-right slot",
+        "A single Recipe Package works there too, making only its own recipe",
+        "Put the ingredients in the 3x3 grid. Packages collect in the bottom-right slot",
+        "Put a battery in the bottom-left slot to power it",
+        "An Unpackager beside it takes finished packages out automatically",
+        "A redstone signal stops new packages, but the battery still charges it",
+        "Cycles the mode: Require Exact, Require Disjoint, then First Match"
+      ],
+      "changes": [
+        "Stores only 2 FE, so it runs only as fast as the battery feeds it"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:recipe_holder"
+      ],
+      "purpose": "Stores package recipes from an Encoder to load into Packagers and other machines",
+      "numbers": [
+        "Holds up to 20 recipes from an Encoder"
+      ],
+      "use": [
+        "Put it in an Encoder's slot to save recipes onto it or load them back",
+        "Put a filled holder in a Packager's recipe slot to give it those recipes",
+        "A filled holder also fits an Unpackager's or Packaging Provider's recipe slot",
+        "A Packaging Settings Cloner pastes recipes into the same kind of machine it copied from",
+        "Pasting needs an empty holder in your inventory and an empty holder slot on the machine",
+        "Shift + right-click with it in hand to clear its recipes"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:settings_cloner"
+      ],
+      "purpose": "Copies one machine's settings and pastes them into another machine of the same type",
+      "use": [
+        "Hold the cloner and Shift-right-click a machine to save its settings",
+        "Hold it and right-click another machine of the same type to paste the settings",
+        "A machine of another type refuses them, and the chat says Incompatible machine",
+        "Shift-right-click clears the saved settings. On a machine it saves instead"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:unpackager"
+      ],
+      "purpose": "Unpacks packages and passes their contents to a machine or block beside it",
+      "numbers": [
+        "Holds 18 FE, and each package it takes uses 1 FE"
+      ],
+      "use": [
+        "Put a Packager beside it; its finished packages are pushed into the 3x3 grid",
+        "Put an FE item in the bottom-left slot. With AE2, an ME network also supplies FE",
+        "Only packages fit in the grid, and each tracker takes one recipe until all are in",
+        "Packages for a crafting machine go to one beside it; others go to a block beside it",
+        "Redstone stops new packages going to a block beside it, but machines still get them",
+        "Blocking mode sends a package to a block beside it only if that block is empty",
+        "A comparator reads how many trackers are full",
+        "With AE2, a filled Package Recipe Holder left of the grid adds its recipes as ME patterns"
+      ],
+      "changes": [
+        "Holds 18 FE, not the default 5000, so it stops taking packages until recharged"
+      ]
+    },
+    {
+      "items": [
+        "packagedauto:volume_package"
+      ],
+      "purpose": "Holds one fixed amount of fluid as an item",
+      "use": [
+        "Fluid-handling items can drain it, but only all at once, which uses up the package",
+        "Unpackagers and Positioned Package Distributors empty it into fluid tanks",
+        "A package goes into a tank only if the tank takes all of its fluid",
+        "A stack empties one package at a time until a tank refuses one"
+      ]
+    }
+  ]
+}

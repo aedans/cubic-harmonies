@@ -1,0 +1,57 @@
+{
+  "notes": [
+    {
+      "items": [
+        "projectextended:alchemical_barrel"
+      ],
+      "purpose": "Stores items and also holds EMC",
+      "numbers": [
+        "A comparator reads 0 when empty, 1 with any item inside, and rises as slots fill"
+      ],
+      "use": [
+        "Right-click it to open, then move items in and out of its slots",
+        "Opening it angers piglins within 16 blocks that can see you",
+        "Left-click it with a Philosopher's Stone in your main hand to turn its front to face you",
+        "Put a comparator next to it to read how full it is"
+      ]
+    },
+    {
+      "items": [
+        "projectextended:dark_matter_shield"
+      ],
+      "purpose": "Blocks attacks while you hold it raised",
+      "use": [
+        "Hold right-click to raise it, from either hand"
+      ]
+    },
+    {
+      "items": [
+        "projectextended:dark_matter_trident"
+      ],
+      "purpose": "Throws a trident with modes for lightning, a riptide dash and area shockwaves",
+      "numbers": [
+        "Each charge adds 1 to the enchant level, from 1 up to 3"
+      ],
+      "use": [
+        "Hold it in either hand, right-click for at least 0.5 s, then let go to throw",
+        "Normal, Channeling and Shockwave bring it back after it hits or lands",
+        "Channeling strikes lightning where it hits, 1 bolt plus 1 per charge",
+        "Channeling needs open sky at the hit, and a storm unless matter tier is above 0",
+        "Riptide dashes you along your aim on release instead of throwing",
+        "Riptide needs you in water or rain to start, unless matter tier is above 0",
+        "Shockwave only fires while you're in water or rain, unless matter tier is above 0",
+        "Shockwave hits hostile mobs near the hit, 1 block out plus 1 per charge"
+      ]
+    },
+    {
+      "items": [
+        "projectextended:interdiction_lantern"
+      ],
+      "purpose": "Pushes hostile mobs and flying projectiles away from it, within 8 blocks",
+      "use": [
+        "Hold it and place it on a block: look down to stand it, up to hang it",
+        "Standing needs support below it, hanging needs support above, or it breaks off"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2214 @@
+{
+  "advanced_copper_pipe": {
+    "purpose": {
+      "line": "Pulls up to 64 items at a time from a container, where a Copper Pipe pulls 1",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/AdvancedCopperPipeEntity.java",
+          "quote": "protected int extractAmount() {\n      return 64;\n   }"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+          "quote": "protected int extractAmount() {\n      return 1;\n   }"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Pulls every 0.45 seconds, up to 64 items each time",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+            "quote": "this.cooldown-- <= 0"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+            "quote": "this.cooldown = 8;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Place it beside a chest or other inventory, which it pulls from",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, FacingOrNone.with(direction));"
+          }
+        ]
+      },
+      {
+        "line": "Doesn't join other copper pipes, plain or advanced, so leave a gap between them",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "return !(pipeBlock instanceof CopperPipeBlock);"
+          }
+        ]
+      },
+      {
+        "line": "Needs a Quartz Pipe beside its pipe group, or it stops pulling",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "Copper Pipes don't extract"
+          }
+        ]
+      },
+      {
+        "line": "A Battery Box or The Cube puts FE into that Quartz Pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeBilling.java",
+            "quote": "Battery Boxes and The Cube push FE into them"
+          }
+        ]
+      },
+      {
+        "line": "Pulls only with a redstone signal; the Inverted one only without",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "if ((Boolean)state.getValue(ENABLED) && level.hasNeighborSignal(pos) == this.inverted) {"
+          },
+          {
+            "file": "jagm/classicpipes/ClassicPipes.java",
+            "quote": "props -> new AdvancedCopperPipeBlock(props, true)"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it to open its filter, which has nine slots",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/AdvancedCopperPipeBlock.java",
+            "quote": "if (level instanceof ServerLevel && level.getBlockEntity(pos) instanceof AdvancedCopperPipeEntity pipe) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/AdvancedCopperPipeEntity.java",
+            "quote": "new SingleItemFilterContainer(this, 9, false)"
+          }
+        ]
+      },
+      {
+        "line": "Put items in the slots to pull only those; leave them all empty to pull anything",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/AdvancedCopperPipeEntity.java",
+            "quote": "this.filter.isEmpty() || this.filter.matches(stack).matches"
+          }
+        ]
+      },
+      {
+        "line": "Shift-right-click to switch to the next inventory beside it to pull from",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/AdvancedCopperPipeBlock.java",
+            "quote": "if (player.isCrouching() && super.useWithoutItem(state, level, pos, player, hitResult).equals(InteractionResult.SUCCESS)) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "if (player.getAbilities().mayBuild && !MiscUtil.itemIsPipe(player.getMainHandItem()) && state.getValue(FACING) != FacingOrNone.NONE) {"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Its filter can be set to pull everything except the listed items",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesExcludeMixin.java",
+            "quote": "Exclusion.of((BlockEntity) (Object) this) ? stack -> !filter.matches(stack).matches : only"
+          }
+        ]
+      },
+      {
+        "line": "Looks joined to a Quartz Pipe beside it, but items never go into it",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesQuartzPipeConnectionMixin.java",
+            "quote": "reach out to a Quartz Pipe beside them"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeRouteMixin.java",
+            "quote": "the pipe never routes anything into it"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Whether a backed-up line stops it pulling: no Copper Pipe extraction code that checks for it is shown",
+      "Which pipes make up its pipe group for the Quartz Pipe check: PipeGroups isn't shown",
+      "How the filter is set to pull everything except the listed items: Exclusion and AdvancedCopperPipeScreen aren't shown",
+      "What an empty filter pulls when set to exclude: FilterContainer.matches isn't shown",
+      "How an item goes into a filter slot, and what match components does: FilterContainer and FilterSlot aren't shown"
+    ]
+  },
+  "bone_pipe": {
+    "purpose": {
+      "line": "Sends each item out a random side, so items spread across its branches",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/BonePipeEntity.java",
+          "quote": "item.setTargetDirection(validDirections.get(this.getLevel().getRandom().nextInt(validDirections.size())));"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Each side takes 2 items at a time, and items go to the sides with room",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "two items at most, and items in the middle take turns between the branches with space, as at a splitter"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "private static final int BRANCH_ITEMS = 2;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Items go out a random connected side, never the one they came in by",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/BonePipeEntity.java",
+            "quote": "Direction direction = MiscUtil.nextDirection(item.getFromDirection());"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/BonePipeEntity.java",
+            "quote": "if (this.isPipeConnected(state, direction)) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/BonePipeEntity.java",
+            "quote": "validDirections.add(direction);"
+          }
+        ]
+      },
+      {
+        "line": "Connect it by pipes to a Quartz Pipe beside FE storage: the FE pays for its work",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "Quartz Pipes join every pipe beside them and each other, and carry nothing."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "the FE those share to pay for the group's work"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "return nextState.is(POWERS_QUARTZ_PIPES)"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Skips a side that leads only to a Copper Pipe pulling from it, if others exist",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "List<Direction> out = sides.stream().filter(side -> !onlyFeeds(level, pipe, side)).toList();"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeShape.java",
+            "quote": "Whether the side of a pipe leads only to a Copper Pipe pulling items this way, through a line of any length."
+          }
+        ]
+      },
+      {
+        "line": "With no other side to go out, an item waits mid-pipe instead of dropping",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "item.setEjecting(ways.isEmpty());"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Whether BonePipeEntity's routing calls ItemFlow.send is in a mixin that isn't shown, so these rules assume it does"
+    ]
+  },
+  "brick_pipe": {
+    "purpose": {
+      "line": "Shares items between joined pipes in turn, and ignores containers beside it",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/block/BrickPipeBlock.java",
+          "quote": "return level.getBlockState(pipePos.relative(direction)).getBlock() instanceof PipeBlock pipeBlock ? canConnectToPipeBothWays(this, pipeBlock) : false;"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+          "quote": "this.nextDirection = MiscUtil.nextDirection(this.nextDirection);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Needs a Quartz Pipe joined to its pipes, with FE storage beside that Quartz Pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/Pipes.java",
+            "quote": "each group of joined pipes needs a Quartz Pipe joined to it with FE storage beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "the FE storage it can draw on"
+          }
+        ]
+      },
+      {
+        "line": "Joins item pipes beside it, but never fluid pipes or containers",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/BrickPipeBlock.java",
+            "quote": "return level.getBlockState(pipePos.relative(direction)).getBlock() instanceof PipeBlock pipeBlock ? canConnectToPipeBothWays(this, pipeBlock) : false;"
+          },
+          {
+            "file": "jagm/classicpipes/block/FluidPipeBlock.java",
+            "quote": "return pipeBlock instanceof FluidPipeBlock;"
+          }
+        ]
+      },
+      {
+        "line": "Has no filter: items take turns between joined sides, never back the way they came",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/BrickPipeBlock.java",
+            "quote": "return new RoundRobinPipeEntity(pos, state);"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "Direction direction = MiscUtil.nextDirection(item.getFromDirection());"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "for (int i = 0; i < 5; i++) {"
+          }
+        ]
+      },
+      {
+        "line": "A stack is split between those sides one item at a time, in turn",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "Map<Direction, Integer> routeMap = new HashMap<>();"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "for (int i = 0; i < count; i++) {"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Without Quartz Pipe power, its items stop where they are",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it"
+          }
+        ]
+      },
+      {
+        "line": "With no side to take it, an item waits in the pipe instead of dropping",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesBranchingPipeMixin.java",
+            "quote": "With no way out, an item waits for one instead of dropping."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "An item with nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "How a held item leaves once a side opens isn't shown: ItemFlow.hold is missing",
+      "How much FE a Quartz Pipe group spends or holds isn't shown: GroupPower and GroupBuffer are missing",
+      "Which blocks have the powers_quartz_pipes tag isn't shown: the tag file is missing"
+    ]
+  },
+  "copper_pipe": {
+    "purpose": {
+      "line": "Pulls one item at a time out of the container it faces",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+          "quote": ".handleItemExtraction(this, state, level, pos.relative(direction), direction.getOpposite(), this.extractAmount(), this.filterPredicate())) {"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+          "quote": "Direction direction = ((FacingOrNone)state.getValue(CopperPipeBlock.FACING)).getDirection();"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Pulls up to 1 item every 0.45 seconds, about 2 a second",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+            "quote": "private static final byte DEFAULT_COOLDOWN = 8;"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+            "quote": "if ((Boolean)state.getValue(CopperPipeBlock.ENABLED) && state.getValue(CopperPipeBlock.FACING) != FacingOrNone.NONE && this.cooldown-- <= 0) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+            "quote": "this.cooldown = 8;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Needs a Quartz Pipe touching the pipes, with FE storage touching it, or items stop",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "only works while its group has a Quartz Pipe with FE storage beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "to pipes, other Quartz Pipes and the FE storage it can draw on, never the machines beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "return level instanceof Level here && PipeGroup.isSource(here, next, side, nextState);"
+          }
+        ]
+      },
+      {
+        "line": "Needs a redstone signal to pull. An Inverted Copper Pipe pulls only without one",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+            "quote": "if ((Boolean)state.getValue(CopperPipeBlock.ENABLED) && state.getValue(CopperPipeBlock.FACING) != FacingOrNone.NONE && this.cooldown-- <= 0) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "if ((Boolean)state.getValue(ENABLED) && level.hasNeighborSignal(pos) == this.inverted) {"
+          },
+          {
+            "file": "jagm/classicpipes/ClassicPipes.java",
+            "quote": "props -> new CopperPipeBlock(props, true)"
+          }
+        ]
+      },
+      {
+        "line": "Placed beside a container, it faces that container and pulls from it",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "&& Services.LOADER_SERVICE.canAccessContainer(context.getLevel(), context.getClickedPos().relative(direction), direction.getOpposite())) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, FacingOrNone.with(direction));"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it with no pipe in your main hand to face the next container beside it",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "if (player.getAbilities().mayBuild && !MiscUtil.itemIsPipe(player.getMainHandItem()) && state.getValue(FACING) != FacingOrNone.NONE) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/CopperPipeBlock.java",
+            "quote": "&& Services.LOADER_SERVICE.canAccessContainer(level, pipePos.relative(direction), direction.getOpposite())) {"
+          }
+        ]
+      },
+      {
+        "line": "Sends items out each connected side in turn, but not back the way they came",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "Direction direction = MiscUtil.nextDirection(item.getFromDirection());"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "validDirections.add(direction);"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "this.nextDirection = MiscUtil.nextDirection(this.nextDirection);"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "A full container backs the line up, and items with nowhere to go stay in the pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "Items in Classic Pipes' plain pipes queue for room, like items on a belt, where they turned back from a full container."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "An item with nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesItemFlowMixin.java",
+            "quote": "Held items stay in the pipe, and only delivered ones drop out of it."
+          }
+        ]
+      },
+      {
+        "line": "Waits for a gap in its pipe before pulling, so a backed-up line stops it",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesCopperPipeMixin.java",
+            "quote": "Copper Pipes don't pull while they're backed up"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesCopperPipeMixin.java",
+            "quote": "return ItemFlow.hasGap(pipe, face.getOpposite()) && original.call(service, pipe, state, level, container, face, amount, filter);"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "Whether there's a gap at the side of the pipe for another item to come in by."
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "The Quartz Pipe's item name isn't in the item names given; only its class, QuartzPipeBlock, is shown"
+    ]
+  },
+  "diamond_pipe": {
+    "purpose": {
+      "line": "Sends each item out the side whose filter lists it, by item, Tag Label or Mod Label",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/DiamondPipeEntity.java",
+          "quote": "matchPriority.get(result).add(direction);"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/DiamondPipeEntity.java",
+          "quote": "if (!matchPriority.get(Filter.MatchingResult.ITEM).isEmpty()) {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Needs a Quartz Pipe joined to its pipes, with FE storage beside that Quartz Pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/Pipes.java",
+            "quote": "each group of joined pipes needs a Quartz Pipe joined to it with FE storage beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "the FE storage it can draw on"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it to open its filter",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/DiamondPipeBlock.java",
+            "quote": "if (level instanceof ServerLevel && level.getBlockEntity(pos) instanceof DiamondPipeEntity diamondPipe) {"
+          }
+        ]
+      },
+      {
+        "line": "Each row of nine is one side, top row first: down, up, north, south, west, east",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/inventory/container/DirectionalFilterContainer.java",
+            "quote": "return (ItemStack)this.filterMap.get(Direction.from3DDataValue(row)).get(col);"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/menu/DiamondPipeMenu.java",
+            "quote": "this.addSlot(new FilterSlot(filter, j + i * 9, 8 + j * 18, 18 + i * 18));"
+          }
+        ]
+      },
+      {
+        "line": "Put an item, Tag Label or Mod Label in a side's row to send matches out that side",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/inventory/container/DirectionalFilterContainer.java",
+            "quote": "if (filterStack.getItem() instanceof LabelItem labelItem && labelItem.itemMatches(filterStack, stack)) {"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/container/DirectionalFilterContainer.java",
+            "quote": "if (filterStack.is(stack.getItem()) && (!this.shouldMatchComponents() || ItemStack.isSameItemSameComponents(stack, filterStack))) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click a label with an item in your other hand to set its tag or mod",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/item/TagLabelItem.java",
+            "quote": "ItemStack targetStack = player.getItemInHand(hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);"
+          },
+          {
+            "file": "jagm/classicpipes/item/ModLabelItem.java",
+            "quote": "ItemStack targetStack = player.getItemInHand(hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);"
+          }
+        ]
+      },
+      {
+        "line": "If several sides match, exact items beat Tag Labels, which beat Mod Labels",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/DiamondPipeEntity.java",
+            "quote": "if (!matchPriority.get(Filter.MatchingResult.ITEM).isEmpty()) {"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/container/DirectionalFilterContainer.java",
+            "quote": "return labelItem instanceof TagLabelItem ? Filter.MatchingResult.TAG : Filter.MatchingResult.MOD;"
+          }
+        ]
+      },
+      {
+        "line": "Leave a side's row empty to take items no other side lists",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/DiamondPipeEntity.java",
+            "quote": "if (this.isPipeConnected(state, direction) && this.filter.directionEmpty(direction)) {"
+          }
+        ]
+      },
+      {
+        "line": "If only the side an item came in from lists it, the item goes back that way",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/DiamondPipeEntity.java",
+            "quote": "Direction direction = MiscUtil.nextDirection(item.getFromDirection());"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/DiamondPipeEntity.java",
+            "quote": "if (validDirections.isEmpty() && this.filter.directionMatches(item.getStack(), direction).matches) {"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Without Quartz Pipe power, its items stop where they are",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it"
+          }
+        ]
+      },
+      {
+        "line": "With no side to take it, an item waits in the pipe instead of dropping",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesBranchingPipeMixin.java",
+            "quote": "With no way out, an item waits for one instead of dropping."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "An item with nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Where Match Components is switched on isn't shown: the screen code is missing",
+      "How much FE a Quartz Pipe group spends or holds isn't shown: GroupPower and GroupBuffer are missing",
+      "Which blocks have the powers_quartz_pipes tag isn't shown: the tag file is missing",
+      "How a held item leaves once a side opens isn't shown: ItemFlow.hold is missing"
+    ]
+  },
+  "golden_pipe": {
+    "purpose": {
+      "line": "Moves items up to 16 times faster than a Copper or Iron Pipe",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/GoldenPipeEntity.java",
+          "quote": "public short getTargetSpeed() {\n      return 1024;"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+          "quote": "public short getTargetSpeed() {\n      return 64;"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/CopperPipeEntity.java",
+          "quote": "public class CopperPipeEntity extends RoundRobinPipeEntity {"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/IronPipeEntity.java",
+          "quote": "public short getTargetSpeed() {\n      return 64;"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Items speed up from 0.6 to 10 blocks a second in about 3 seconds",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/GoldenPipeEntity.java",
+            "quote": "public short getAcceleration() {\n      return 16;"
+          },
+          {
+            "file": "jagm/classicpipes/util/ItemInPipe.java",
+            "quote": "this(stack, (short)64, (short)0, fromDirection, toDirection, ejecting, (short)0);"
+          },
+          {
+            "file": "jagm/classicpipes/util/ItemInPipe.java",
+            "quote": "this.speed = (short)Math.min(this.speed + acceleration, Math.min(targetSpeed, 1024));"
+          },
+          {
+            "file": "jagm/classicpipes/util/ItemInPipe.java",
+            "quote": "this.progress = (short)(this.progress + this.speed);"
+          },
+          {
+            "file": "jagm/classicpipes/util/ItemInPipe.java",
+            "quote": "public static final short PIPE_LENGTH = 2048;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Needs a Quartz Pipe touching the pipes, with FE storage touching it, or items stop",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "only works while its group has a Quartz Pipe with FE storage beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "to pipes, other Quartz Pipes and the FE storage it can draw on, never the machines beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "return level instanceof Level here && PipeGroup.isSource(here, next, side, nextState);"
+          }
+        ]
+      },
+      {
+        "line": "Sends items out each connected side in turn, but not back the way they came",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "Direction direction = MiscUtil.nextDirection(item.getFromDirection());"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "validDirections.add(direction);"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "this.nextDirection = MiscUtil.nextDirection(this.nextDirection);"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "A full container backs the line up, and items with nowhere to go stay in the pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "Items in Classic Pipes' plain pipes queue for room, like items on a belt, where they turned back from a full container."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "An item with nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesItemFlowMixin.java",
+            "quote": "Held items stay in the pipe, and only delivered ones drop out of it."
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "The Quartz Pipe's item name isn't in the item names given; only its class, QuartzPipeBlock, is shown"
+    ]
+  },
+  "iron_pipe": {
+    "purpose": {
+      "line": "Sends items out only the side it faces, whichever side they came in",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/IronPipeEntity.java",
+          "quote": "item.setTargetDirection((Direction)state.getValue(IronPipeBlock.FACING));"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Crosses each Iron Pipe in 1.6 seconds, about 0.6 blocks a second",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/IronPipeEntity.java",
+            "quote": "public short getTargetSpeed() {\n      return 64;"
+          },
+          {
+            "file": "jagm/classicpipes/util/ItemInPipe.java",
+            "quote": "this.progress = (short)(this.progress + this.speed);"
+          },
+          {
+            "file": "jagm/classicpipes/util/ItemInPipe.java",
+            "quote": "public static final short PIPE_LENGTH = 2048;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Needs a Quartz Pipe touching the pipes, with FE storage touching it, or items stop",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "only works while its group has a Quartz Pipe with FE storage beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "to pipes, other Quartz Pipes and the FE storage it can draw on, never the machines beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "return level instanceof Level here && PipeGroup.isSource(here, next, side, nextState);"
+          }
+        ]
+      },
+      {
+        "line": "Placed, it faces a side it connects to",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/IronPipeBlock.java",
+            "quote": "for (Direction direction : Direction.values()) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/IronPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, direction);"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it with no pipe in your main hand to turn it to the next connected side",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/IronPipeBlock.java",
+            "quote": "if (player.getAbilities().mayBuild && !MiscUtil.itemIsPipe(player.getMainHandItem())) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/IronPipeBlock.java",
+            "quote": "Direction direction = MiscUtil.nextDirection((Direction)state.getValue(FACING));"
+          }
+        ]
+      },
+      {
+        "line": "Redstone switching on or off turns it to the opposite side, if that's connected",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/IronPipeBlock.java",
+            "quote": "if ((Boolean)state.getValue(ENABLED) && !level.hasNeighborSignal(pos)) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/IronPipeBlock.java",
+            "quote": "this.getSecondaryDirection((Direction)state.getValue(FACING), state)"
+          },
+          {
+            "file": "jagm/classicpipes/block/IronPipeBlock.java",
+            "quote": "return this.isPipeConnected(state, primaryDirection.getOpposite()) ? primaryDirection.getOpposite() : primaryDirection;"
+          }
+        ]
+      },
+      {
+        "line": "Networked pipes don't link across it, so it splits their network",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/IronPipeEntity.java",
+            "quote": "protected boolean canJoinNetwork() {\n      return false;"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/ItemPipeEntity.java",
+            "quote": "if (this instanceof NetworkedPipeEntity && nextPipe.canJoinNetwork()) {"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "A full container backs the line up, and items with nowhere to go stay in the pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "Items in Classic Pipes' plain pipes queue for room, like items on a belt, where they turned back from a full container."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "An item with nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesItemFlowMixin.java",
+            "quote": "Held items stay in the pipe, and only delivered ones drop out of it."
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "The Quartz Pipe's item name isn't in the item names given; only its class, QuartzPipeBlock, is shown",
+      "Which side it faces when several connect is set by the order of Direction.values(), which isn't shown"
+    ]
+  },
+  "lapis_pipe": {
+    "purpose": {
+      "line": "Sends items from its other sides into the container it's attached to",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/LapisPipeEntity.java",
+          "quote": "if (attached && !item.getFromDirection().equals(facing) && this.isPipeConnected(state, facing)) {"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/LapisPipeEntity.java",
+          "quote": "validDirections.add(facing);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Needs a Quartz Pipe joined to its pipes, with FE storage beside that Quartz Pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/Pipes.java",
+            "quote": "each group of joined pipes needs a Quartz Pipe joined to it with FE storage beside it"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/QuartzPipeBlock.java",
+            "quote": "the FE storage it can draw on"
+          }
+        ]
+      },
+      {
+        "line": "Placed beside containers, it attaches to one of them on its own",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/LapisPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, FacingOrNone.with(direction));"
+          },
+          {
+            "file": "jagm/classicpipes/block/LapisPipeBlock.java",
+            "quote": "Services.LOADER_SERVICE.canAccessContainer(context.getLevel(), context.getClickedPos().relative(direction), direction.getOpposite())"
+          }
+        ]
+      },
+      {
+        "line": "Once attached, right-click with no pipe in main hand to switch to the next container",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/LapisPipeBlock.java",
+            "quote": "if (player.getAbilities().mayBuild && !MiscUtil.itemIsPipe(player.getMainHandItem()) && state.getValue(FACING) != FacingOrNone.NONE) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/LapisPipeBlock.java",
+            "quote": "MiscUtil.nextDirection(((FacingOrNone)state.getValue(FACING)).getDirection());"
+          }
+        ]
+      },
+      {
+        "line": "Items from its other sides go only into the attached container, and wait if it's full",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/LapisPipeEntity.java",
+            "quote": "if (attached && !item.getFromDirection().equals(facing) && this.isPipeConnected(state, facing)) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/LapisPipeEntity.java",
+            "quote": "validDirections.add(facing);"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "or a container it has reached that won't take it."
+          }
+        ]
+      },
+      {
+        "line": "Items from the attached container take turns going out its other sides",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/LapisPipeEntity.java",
+            "quote": "Direction direction = MiscUtil.nextDirection(item.getFromDirection());"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoundRobinPipeEntity.java",
+            "quote": "this.nextDirection = MiscUtil.nextDirection(this.nextDirection);"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Without Quartz Pipe power, its items stop where they are",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it"
+          }
+        ]
+      },
+      {
+        "line": "With no side to take it, an item waits in the pipe instead of dropping",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesBranchingPipeMixin.java",
+            "quote": "With no way out, an item waits for one instead of dropping."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "An item with nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "How a held item leaves once a side opens isn't shown: ItemFlow.hold is missing",
+      "How much FE a Quartz Pipe group spends or holds isn't shown: GroupPower and GroupBuffer are missing",
+      "Which blocks have the powers_quartz_pipes tag isn't shown: the tag file is missing"
+    ]
+  },
+  "matching_pipe": {
+    "purpose": {
+      "line": "Sends items into the container beside it when it already holds the same kind",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/MatchingPipeEntity.java",
+          "quote": "this.cache.addAll(Services.LOADER_SERVICE.getAllContainerItems(level, pos.relative(facing), facing.getOpposite()));"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/MatchingPipeEntity.java",
+          "quote": "for (ItemStack containerStack : this.cache) {"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+          "quote": "for (MatchingPipe matchingPipe : this.network.getMatchingPipes()) {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Place it touching a container, and it turns toward that container by itself",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, FacingOrNone.with(direction));"
+          }
+        ]
+      },
+      {
+        "line": "Sneak-right-click with no pipe in hand to turn it toward another container",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "player.isCrouching() && !MiscUtil.itemIsPipe(player.getMainHandItem())"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it to set whether items must also match their components",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/MatchingPipeBlock.java",
+            "quote": "new ClientBoundBoolPayload(matchingPipe.shouldMatchComponents()), ClientBoundBoolPayload.STREAM_CODEC"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/menu/MatchingPipeMenu.java",
+            "quote": "public void setMatchComponents(boolean matchComponents) {"
+          }
+        ]
+      },
+      {
+        "line": "A Tag Label or Mod Label in the container matches by tag or mod instead",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/MatchingPipeEntity.java",
+            "quote": "labelItem.itemMatches(containerStack, stack)"
+          }
+        ]
+      },
+      {
+        "line": "Gets only items that no request or Stocking Pipe has taken",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (StockingPipeEntity stockingPipe : this.network.getStockingPipes()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (MatchingPipe matchingPipe : this.network.getMatchingPipes()) {"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Redstone from any side but a Stock Sensor Pipe stops it taking items sorted to it",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeSwitch.java",
+            "quote": "!(level.getBlockState(from).getBlock() instanceof StockSensorPipeBlock)"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesMatchingSwitchMixin.java",
+            "quote": "if (PipeSwitch.stopped((BlockEntity) (Object) this)) {"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeSwitch.java",
+            "quote": "return block instanceof StockingPipeBlock || block instanceof ProviderPipeBlock || block instanceof MatchingPipeBlock"
+          }
+        ]
+      },
+      {
+        "line": "It takes no more of an item while one it holds has nowhere to go",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesFullPipeMixin.java",
+            "quote": "return original && !ItemFlow.holdsSome((ItemPipeEntity) (Object) this, stack);"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "How often the container is read again: the shown code re-reads it on load, on a neighbour change and on a redstone change. Other callers of MatchingPipeEntity.updateCache aren't shown",
+      "Whether it stops for want of FE: ClassicPipesPipeTickMixin only stops pipes that are StoppedPipe, and MatchingPipeEntity isn't shown implementing it"
+    ]
+  },
+  "mod_label": {
+    "purpose": {
+      "line": "Makes a filter match every item from the same mod as an item you hold",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/item/ModLabelItem.java",
+          "quote": "return mod != null && mod.equals(MiscUtil.modFromItem(compareStack));"
+        },
+        {
+          "file": "jagm/classicpipes/inventory/container/FilterContainer.java",
+          "quote": "return labelItem instanceof TagLabelItem ? Filter.MatchingResult.TAG : Filter.MatchingResult.MOD;"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold it in one hand and an item in the other, then right-click",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/item/ModLabelItem.java",
+            "quote": "ItemStack targetStack = player.getItemInHand(hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);"
+          },
+          {
+            "file": "jagm/classicpipes/item/ModLabelItem.java",
+            "quote": "String mod = MiscUtil.modFromItem(targetStack);"
+          }
+        ]
+      },
+      {
+        "line": "Right-click again with another item to switch to its mod, named in chat",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/item/ModLabelItem.java",
+            "quote": "labelStack.set(ClassicPipes.LABEL_COMPONENT, mod);"
+          },
+          {
+            "file": "jagm/classicpipes/item/ModLabelItem.java",
+            "quote": "\"chat.classicpipes.mod_set\", new Object[]{Component.literal(Services.LOADER_SERVICE.getModName(mod)).withStyle(ChatFormatting.LIGHT_PURPLE)}"
+          }
+        ]
+      },
+      {
+        "line": "Networked Provider and Networked Stocking Pipes have filters",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/ProviderPipeEntity.java",
+            "quote": "this.filter = new SingleItemFilterContainer(this, 9, false);"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "this.filter = new FilterContainer(this, 9, true);"
+          }
+        ]
+      },
+      {
+        "line": "Once it has a mod, pick it up and click a filter slot to copy it in",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/inventory/menu/FilterMenu.java",
+            "quote": "if (!this.getCarried().isEmpty() && clickType != ClickType.QUICK_MOVE) {"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/menu/FilterMenu.java",
+            "quote": "slot.set(this.getCarried().copyWithCount(1));"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Whether the filters of Copper, Matching and Storage Pipes take labels: the CopperPipeEntity, MatchingPipeEntity and StoragePipeEntity code isn't shown"
+    ]
+  },
+  "nether_brick_pipe": {
+    "purpose": {
+      "line": "Joins only wooden, brick and nether brick pipes, plus inventories beside it",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/block/NetherBrickPipeBlock.java",
+          "quote": "return pipeBlock instanceof WoodenPipeBlock || pipeBlock instanceof BrickPipeBlock || pipeBlock instanceof NetherBrickPipeBlock;"
+        },
+        {
+          "file": "jagm/classicpipes/block/PipeBlock.java",
+          "quote": "Services.LOADER_SERVICE.canAccessContainer(level, neighbourPos, direction.getOpposite());"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Each side it splits into takes two items at most before the rest wait",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "two items at most, and items in the middle take turns between the branches with space"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "private static final int BRANCH_ITEMS = 2;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Place it beside wooden, brick or nether brick pipes to join them",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/NetherBrickPipeBlock.java",
+            "quote": "return pipeBlock instanceof WoodenPipeBlock || pipeBlock instanceof BrickPipeBlock || pipeBlock instanceof NetherBrickPipeBlock;"
+          }
+        ]
+      },
+      {
+        "line": "It also joins an inventory beside it",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/PipeBlock.java",
+            "quote": "Services.LOADER_SERVICE.canAccessContainer(level, neighbourPos, direction.getOpposite());"
+          }
+        ]
+      },
+      {
+        "line": "Needs a Quartz Pipe beside its pipe group, or its items stop",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it"
+          }
+        ]
+      },
+      {
+        "line": "A Battery Box or The Cube puts FE into that Quartz Pipe",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeBilling.java",
+            "quote": "Battery Boxes and The Cube push FE into them"
+          }
+        ]
+      },
+      {
+        "line": "Where it splits, a stack goes whole down one side, and the sides take turns",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesBranchingPipeMixin.java",
+            "quote": "Items in a queue go whole, as a stack split in two would be in one place"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesBranchingPipeMixin.java",
+            "quote": "The branches take turns in the middle"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Looks joined to a Quartz Pipe beside it, but items never go into it",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesQuartzPipeConnectionMixin.java",
+            "quote": "reach out to a Quartz Pipe beside them"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeRouteMixin.java",
+            "quote": "the pipe never routes anything into it"
+          }
+        ]
+      },
+      {
+        "line": "With no way out, an item waits in the pipe instead of dropping",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesBranchingPipeMixin.java",
+            "quote": "With no way out, an item waits for one instead of dropping"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Whether a line that reaches a network counts as a queue, so stacks go whole: PipeShape.linksNetwork isn't shown",
+      "Which pipes make up its pipe group for the Quartz Pipe check: PipeGroups isn't shown"
+    ]
+  },
+  "obsidian_pipe": {
+    "purpose": {
+      "line": "Destroys every item sent into it, to throw unwanted items away",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/ObsidianPipeEntity.java",
+          "quote": "public void eject(ServerLevel level, BlockPos pos, ItemInPipe item) {"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/ObsidianPipeEntity.java",
+          "quote": "item.setEjecting(true);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Anything sent in from a connected side is destroyed halfway through the block",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/ItemPipeEntity.java",
+            "quote": "} else if (item.getProgress() >= 1024 && item.isEjecting()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/ObsidianPipeEntity.java",
+            "quote": "level.playSound(null, pos, ClassicPipes.OBSIDIAN_PIPE_DESTROY_ITEM, SoundSource.BLOCKS, 0.25F, 4.0F);"
+          }
+        ]
+      },
+      {
+        "line": "Two Obsidian Pipes next to each other don't connect",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ObsidianPipeBlock.java",
+            "quote": "return pipeBlock != this;"
+          }
+        ]
+      },
+      {
+        "line": "Connect it by pipes to a Quartz Pipe beside FE storage: the FE pays for its work",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "Quartz Pipes join every pipe beside them and each other, and carry nothing."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "the FE those share to pay for the group's work"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "return nextState.is(POWERS_QUARTZ_PIPES)"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Which storage counts as FE is set by the cube_tweaks:powers_quartz_pipes tag, whose contents aren't shown",
+      "What a pipe group without FE does to its pipes is in ClassicPipesPipeTickMixin, which isn't shown"
+    ]
+  },
+  "pipe_slicer": {
+    "purpose": {
+      "line": "Opens a network's item list from any networked pipe, with no Request Pipe needed",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/block/NetworkedPipeBlock.java",
+          "quote": "stack.getItem().equals(ClassicPipes.PIPE_SLICER)"
+        },
+        {
+          "file": "jagm/classicpipes/block/NetworkedPipeBlock.java",
+          "quote": "return new RequestMenu(id, inventory, payload);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold it and right-click a networked pipe that's on a network",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/NetworkedPipeBlock.java",
+            "quote": "level.getBlockEntity(pos) instanceof NetworkedPipeEntity networkedPipe"
+          },
+          {
+            "file": "jagm/classicpipes/block/NetworkedPipeBlock.java",
+            "quote": "networkedPipe.hasNetwork()"
+          }
+        ]
+      },
+      {
+        "line": "It shows the same item list a Networked Request Pipe shows, for the pipe you clicked",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/RequestPipeBlock.java",
+            "quote": "requestPipe.getNetwork().requestItemList(pos)"
+          },
+          {
+            "file": "jagm/classicpipes/block/NetworkedPipeBlock.java",
+            "quote": "final ClientBoundItemListPayload payload = networkedPipe.getNetwork().requestItemList(pos);"
+          }
+        ]
+      },
+      {
+        "line": "A pipe with no network opens no list",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/NetworkedPipeBlock.java",
+            "quote": "return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Picking an item in the list: RequestMenu's click handling isn't shown, so I can't tell whether it sends a request to the clicked pipe, or whether the pack's FE check on PipeNetwork.request can block that request",
+      "Whether the list includes craftable items: requestItemList is cut off before it builds the craftable list that RequestMenu reads",
+      "Whether opening the list needs FE: the pack's FE check wraps PipeNetwork.request, not requestItemList, and requestItemList isn't shown in full"
+    ]
+  },
+  "provider_pipe": {
+    "purpose": {
+      "line": "Lets the network use the items in the container beside it, for requests and crafts",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/util/PipeNetwork.java",
+          "quote": "for (ProviderPipe providerPipe : this.providerPipes) {"
+        },
+        {
+          "file": "jagm/classicpipes/util/PipeNetwork.java",
+          "quote": "int amount = this.amountInNetwork(stack, requestPos, requestState, matchComponents);"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Rechecks its container on average every 5 seconds",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "int pipeToUpdate = level.getRandom().nextInt(Math.max(100, updatablePipesCount));"
+          },
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "providerPipe.updateCache();"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Place it against a container; the side it touches is the one it uses",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, FacingOrNone.with(direction));"
+          }
+        ]
+      },
+      {
+        "line": "Crouch-right-click, not holding a pipe, to turn it to the next side with a container",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "if (player.getAbilities().mayBuild && player.isCrouching() && !MiscUtil.itemIsPipe(player.getMainHandItem()) && facing != null) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click to set its filter: blank means all items",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ProviderPipeBlock.java",
+            "quote": "new ClientBoundTwoBoolsPayload(providerPipe.shouldMatchComponents(), providerPipe.shouldLeaveOne()),"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/ProviderPipeEntity.java",
+            "quote": "if (!(stack.getItem() instanceof LabelItem) && (this.filter.isEmpty() || this.filter.matches(stack).matches)) {"
+          }
+        ]
+      },
+      {
+        "line": "Connect it by pipes to a network, so a Request Pipe can order what it holds",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/PipeBlock.java",
+            "quote": "? canConnectToPipeBothWays(this, pipeBlock)"
+          },
+          {
+            "file": "jagm/classicpipes/block/RequestPipeBlock.java",
+            "quote": "requestPipe.hasNetwork()"
+          },
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "int amount = this.amountInNetwork(stack, requestPos, requestState, matchComponents);"
+          }
+        ]
+      },
+      {
+        "line": "With leave one on, one item from each stack stays in the container",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/ProviderPipeEntity.java",
+            "quote": "stack.shrink(1);"
+          }
+        ]
+      },
+      {
+        "line": "It takes items out of the container only when an order is filled",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "withdrawalSuccessful = entry.getKey().extractItem(level, cacheStack.copyWithCount(amountToExtract));"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Without a Quartz Pipe with FE beside its connected pipes, items stop moving",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it: without it, items"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          }
+        ]
+      },
+      {
+        "line": "Redstone hides its items from requests and crafts; a Stock Sensor Pipe's signal doesn't",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeSwitch.java",
+            "quote": "A redstone signal stops Classic Pipes' Stocking, Provider, Matching and Storage Pipes: they don't stock, offer their"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesProviderSwitchMixin.java",
+            "quote": "cir.setReturnValue(List.of());"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeSwitch.java",
+            "quote": "if (!(level.getBlockState(from).getBlock() instanceof StockSensorPipeBlock) && level.getSignal(from, direction) > 0) {"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "How the filter and the leave one switch are set, since the provider pipe's screen and its button code aren't shown",
+      "Whether it still offers its items with no FE in its group, since the classes counted as stopped pipes aren't shown"
+    ]
+  },
+  "recipe_pipe": {
+    "purpose": {
+      "line": "Feeds a crafter the ingredients for a requested item from the network",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/block/RecipePipeBlock.java",
+          "quote": "craftingPipe.dropHeldItems(serverLevel, pos);"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+          "quote": "!(this instanceof RecipePipeEntity)"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "A request is given up after 10 minutes without a delivery",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesRequestTimeoutMixin.java",
+            "quote": "private static final int TIMEOUT_TICKS = 10 * 60 * 20;"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Place it touching a crafting machine, so it connects to it",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/PipeBlock.java",
+            "quote": "Services.LOADER_SERVICE.canAccessContainer(level, neighbourPos, direction.getOpposite());"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it to open Set recipe",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/RecipePipeBlock.java",
+            "quote": "new ClientBoundRecipePipePayload(recipePipe.getSlotDirections(), recipePipe.getDirectionsForButtons(state), pos, recipePipe.isBlockingMode()),"
+          }
+        ]
+      },
+      {
+        "line": "Use the direction buttons in Set recipe to pick a side for each ingredient",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/RecipePipeBlock.java",
+            "quote": "recipePipe.getDirectionsForButtons(state)"
+          }
+        ]
+      },
+      {
+        "line": "Breaking it drops the ingredients it holds on the ground",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/RecipePipeBlock.java",
+            "quote": "craftingPipe.dropHeldItems(serverLevel, pos);"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "What Blocking mode does: the setting is sent to the Set recipe screen, but its effect isn't in the code shown",
+      "Whether a timed-out or cancelled request's ingredients drop on the ground or go back to storage: the PipeNetwork and RecipePipeEntity descriptions disagree, and that code isn't shown",
+      "How ingredients leave the pipe into the crafter: RecipePipeEntity's eject method isn't shown",
+      "Whether a craft needs a Crafter beside the pipe to start: the crafting path in PipeNetwork isn't shown"
+    ]
+  },
+  "request_pipe": {
+    "purpose": {
+      "line": "Opens the network's item list, with what it holds and can craft, to order from",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/block/RequestPipeBlock.java",
+          "quote": "Services.LOADER_SERVICE.openMenu(serverPlayer, requestPipe, requestPipe.getNetwork().requestItemList(pos), ClientBoundItemListPayload.STREAM_CODEC);"
+        },
+        {
+          "file": "jagm/classicpipes/util/PipeNetwork.java",
+          "quote": "return new ClientBoundItemListPayload(existingItems, craftableItems, this.sortingMode, this.pos, requestPos);"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Right-click it while it's joined to a network by pipes to open the item list",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/RequestPipeBlock.java",
+            "quote": "if (player instanceof ServerPlayer serverPlayer && level.getBlockEntity(pos) instanceof RequestPipeEntity requestPipe && requestPipe.hasNetwork()) {"
+          }
+        ]
+      },
+      {
+        "line": "The list shows what Provider Pipes offer and what Recipe Pipes can craft",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "for (ProviderPipe providerPipe : this.providerPipes) {"
+          },
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "craftableItems.add(result.copyWithCount(1));"
+          }
+        ]
+      },
+      {
+        "line": "Type a name, @mod or #tag to narrow the list, like @minecraft",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/inventory/menu/RequestMenu.java",
+            "quote": "String searchedMod = normalise(match.replaceFirst(\"@\", \"\"));"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/menu/RequestMenu.java",
+            "quote": "String searchedTag = normalise(match.replaceFirst(\"#\", \"\"));"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Without a Quartz Pipe with FE beside its connected pipes, items stop moving",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it: without it, items"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          }
+        ]
+      },
+      {
+        "line": "An order is dropped after 10 minutes with no delivery, not 20",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesRequestTimeoutMixin.java",
+            "quote": "private static final int TIMEOUT_TICKS = 10 * 60 * 20;"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesRequestTimeoutMixin.java",
+            "quote": "return TIMEOUT_TICKS;"
+          },
+          {
+            "file": "jagm/classicpipes/util/RequestedItem.java",
+            "quote": "this.age = 0;"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "How to order an item and set its amount, since the list screen and its click handling aren't shown",
+      "Whether orders wait for FE in the group, since the callers of PipeBilling.canPayNow aren't shown"
+    ]
+  },
+  "routing_pipe": {
+    "purpose": {
+      "line": "Sends the items its filter lists out of the network, into a container beside it",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/RoutingPipeEntity.java",
+          "quote": "public Filter.MatchingResult canRouteItemHere(ItemStack stack) {"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/RoutingPipeEntity.java",
+          "quote": "return this.filter.matches(stack);"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+          "quote": "&& !networkedBlock.isLinked(state, direction)"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Connect it to other networked pipes, which join into one network",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/ItemPipeEntity.java",
+            "quote": "if (this instanceof NetworkedPipeEntity && nextPipe.canJoinNetwork()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "network.addPipe(this);"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it to open its filter, then put the items to route in its 9 slots",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/NetworkedPipeBlock.java",
+            "quote": "protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoutingPipeEntity.java",
+            "quote": "private final SingleItemFilterContainer filter = new SingleItemFilterContainer(this, 9, false);"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/menu/RoutingPipeMenu.java",
+            "quote": "this.addSlot(new FilterSlot(filter, j, 8 + j * 18, 18));"
+          }
+        ]
+      },
+      {
+        "line": "Items leave the network from a side with a container or plain pipe, not a network pipe",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "&& !networkedBlock.isLinked(state, direction)"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "item.setTargetDirection(validDirections.get(serverLevel.getRandom().nextInt(validDirections.size())));"
+          }
+        ]
+      },
+      {
+        "line": "It takes an item only if a side off the network can take it",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "if (result.matches && routingPipe.itemCanFit(item.getStack())) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoutingPipeEntity.java",
+            "quote": "public boolean itemCanFit(ItemStack stack) {"
+          }
+        ]
+      },
+      {
+        "line": "A request, Stocking or Matching Pipe that wants an item gets it before routing does",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (RequestedItem requestedItem : this.getNetwork().getRequestedItems()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (StockingPipeEntity stockingPipe : this.network.getStockingPipes()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (MatchingPipe matchingPipe : this.network.getMatchingPipes()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (RoutingPipeEntity routingPipe : this.network.getRoutingPipes()) {"
+          }
+        ]
+      },
+      {
+        "line": "When several routing pipes match, exact item filters win over tag and mod filters",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "if (!matchPriority.get(Filter.MatchingResult.ITEM).isEmpty()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "else if (!matchPriority.get(Filter.MatchingResult.TAG).isEmpty()) {"
+          }
+        ]
+      },
+      {
+        "line": "Set as the default route, it takes items no other route wants",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (NetworkedPipeEntity defaultRoutePipe : this.network.getDefaultRoutes()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/RoutingPipeEntity.java",
+            "quote": "public void setDefaultRoute(boolean defaultRoute) {"
+          }
+        ]
+      },
+      {
+        "line": "Connect it by pipes to a Quartz Pipe beside FE storage: the FE pays for its work",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "Quartz Pipes join every pipe beside them and each other, and carry nothing."
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "the FE those share to pay for the group's work"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeGroup.java",
+            "quote": "return nextState.is(POWERS_QUARTZ_PIPES)"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "An item nothing takes waits mid-pipe until a route opens, instead of dropping",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "nowhere to go is held in the middle of its pipe until it has, where Classic Pipes dropped it"
+          }
+        ]
+      },
+      {
+        "line": "While it holds an item it can't pass on, the network sends it no more of that item",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/ItemFlow.java",
+            "quote": "Whether the pipe holds some of the item with nowhere to go, so more would only wait behind it."
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Which button sets the default route and match components is on the screen, which isn't shown",
+      "What match components changes is in FilterContainer, which isn't shown",
+      "How a Tag Label or Mod Label puts a tag or mod in a filter isn't shown: Filter.matches and FilterContainer aren't shown"
+    ]
+  },
+  "stocking_pipe": {
+    "purpose": {
+      "line": "Keeps the container beside it stocked with its filter items, ordered from the network",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+          "quote": "if (amountFound < filterStack.getCount()) {"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+          "quote": ".request(level, stack.copyWithCount(stack.getCount() - alreadyRequested), this.getBlockPos(), null, true, this.shouldMatchComponents());"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Rechecks its container on average every 5 seconds",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "int pipeToUpdate = level.getRandom().nextInt(Math.max(100, updatablePipesCount));"
+          },
+          {
+            "file": "jagm/classicpipes/util/PipeNetwork.java",
+            "quote": "stockingPipe.updateCache();"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Place it against a container; the side it touches is the one it uses",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, FacingOrNone.with(direction));"
+          }
+        ]
+      },
+      {
+        "line": "Crouch-right-click, not holding a pipe, to turn it to the next side with a container",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "if (player.getAbilities().mayBuild && player.isCrouching() && !MiscUtil.itemIsPipe(player.getMainHandItem()) && facing != null) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click to set its filter, where each item's count is how many to keep",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "if (amountFound < filterStack.getCount()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "this.missingItemsCache.add(filterStack.copyWithCount(filterStack.getCount() - amountFound));"
+          }
+        ]
+      },
+      {
+        "line": "Turn on active stocking to order what's missing; off, it orders nothing",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "if (this.activeStocking) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "this.activeStocking = activeStocking;"
+          }
+        ]
+      },
+      {
+        "line": "Join it by pipes to a network, or it can't order anything",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "if (this.hasNetwork()) {"
+          },
+          {
+            "file": "jagm/classicpipes/block/PipeBlock.java",
+            "quote": "? canConnectToPipeBothWays(this, pipeBlock)"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Without a Quartz Pipe with FE beside its connected pipes, items stop moving",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "A Classic Pipes item pipe only works while its group has a Quartz Pipe with FE storage beside it: without it, items"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesPipeTickMixin.java",
+            "quote": "boolean stopped = !PipeBilling.powered(level, pos);"
+          }
+        ]
+      },
+      {
+        "line": "A redstone change rechecks its container at once, and orders if active stocking is on",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesSwitchMixin.java",
+            "quote": "case StockingPipeEntity stocking -> stocking.updateCache(level);"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesSwitchMixin.java",
+            "quote": "this.uct$signalled = signal;"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "if (this.activeStocking) {"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "How each filter item's count is set, since the stocking pipe's filter screen and slot code aren't shown",
+      "How active stocking is switched on, since the stocking pipe's screen and button code aren't shown",
+      "Whether a redstone signal stops ordering, since PipeSwitch's comment says so but no code shown does it"
+    ]
+  },
+  "storage_pipe": {
+    "purpose": {
+      "line": "Gives items from the container beside it to the network and takes matching ones back",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/blockentity/StoragePipeEntity.java",
+          "quote": "Services.LOADER_SERVICE.getExtractableContainerItems(level, pos.relative(facing), facing.getOpposite());"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/StoragePipeEntity.java",
+          "quote": "this.matchingCache.addAll(Services.LOADER_SERVICE.getAllContainerItems(level, pos.relative(facing), facing.getOpposite()));"
+        },
+        {
+          "file": "jagm/classicpipes/blockentity/StoragePipeEntity.java",
+          "quote": "for (ItemStack containerStack : this.matchingCache) {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Place it touching a container, and it turns toward that container by itself",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "return (BlockState)superState.trySetValue(FACING, FacingOrNone.with(direction));"
+          }
+        ]
+      },
+      {
+        "line": "Sneak-right-click with no pipe in hand to turn it toward another container",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/ContainerAdjacentNetworkedPipeBlock.java",
+            "quote": "player.isCrouching() && !MiscUtil.itemIsPipe(player.getMainHandItem())"
+          }
+        ]
+      },
+      {
+        "line": "Right-click it to set default route, match components and leave one",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/block/StoragePipeBlock.java",
+            "quote": "new ClientBoundThreeBoolsPayload(storagePipe.isDefaultRoute(), storagePipe.shouldMatchComponents(), storagePipe.shouldLeaveOne()),"
+          }
+        ]
+      },
+      {
+        "line": "Leave one keeps one of each item in the container, offering the rest to the network",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/StoragePipeEntity.java",
+            "quote": "} else if (this.shouldLeaveOne()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/StoragePipeEntity.java",
+            "quote": "stack.shrink(1);"
+          }
+        ]
+      },
+      {
+        "line": "Default route takes items no other pipe takes, if it has room for them",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (NetworkedPipeEntity defaultRoutePipe : this.network.getDefaultRoutes()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "!overflowingPipe.itemCanFit(item.getStack())"
+          }
+        ]
+      },
+      {
+        "line": "Gets only items that no request or Stocking Pipe has taken",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (StockingPipeEntity stockingPipe : this.network.getStockingPipes()) {"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/NetworkedPipeEntity.java",
+            "quote": "for (MatchingPipe matchingPipe : this.network.getMatchingPipes()) {"
+          }
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "line": "Redstone from any side but a Stock Sensor Pipe stops it taking items sorted to it",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeSwitch.java",
+            "quote": "!(level.getBlockState(from).getBlock() instanceof StockSensorPipeBlock)"
+          },
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesMatchingSwitchMixin.java",
+            "quote": "if (PipeSwitch.stopped((BlockEntity) (Object) this)) {"
+          },
+          {
+            "file": "pack/java/cubetweaks/pipes/PipeSwitch.java",
+            "quote": "return block instanceof StockingPipeBlock || block instanceof ProviderPipeBlock || block instanceof MatchingPipeBlock"
+          }
+        ]
+      },
+      {
+        "line": "It takes no more of an item while one it holds has nowhere to go",
+        "proof": [
+          {
+            "file": "pack/java/cubetweaks/mixin/ClassicPipesFullPipeMixin.java",
+            "quote": "return original && !ItemFlow.holdsSome((ItemPipeEntity) (Object) this, stack);"
+          }
+        ]
+      }
+    ],
+    "unsure": [
+      "Whether a stopped Storage Pipe still offers its container to the network: the code that reads getCache for the network isn't shown",
+      "How often the container is read again: the shown code re-reads it on load, on a neighbour change and on a redstone change. Other callers of updateCache aren't shown",
+      "Whether it stops for want of FE: ClassicPipesPipeTickMixin only stops pipes that are StoppedPipe, and StoragePipeEntity isn't shown implementing it"
+    ]
+  },
+  "tag_label": {
+    "purpose": {
+      "line": "Makes a filter match every item with a chosen tag from an item you hold",
+      "proof": [
+        {
+          "file": "jagm/classicpipes/inventory/container/FilterContainer.java",
+          "quote": "return labelItem instanceof TagLabelItem ? Filter.MatchingResult.TAG : Filter.MatchingResult.MOD;"
+        },
+        {
+          "file": "jagm/classicpipes/item/TagLabelItem.java",
+          "quote": "for (TagKey<Item> tagKey : compareStack.getTags().toList()) {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold it in one hand and an item in the other, then right-click",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/item/TagLabelItem.java",
+            "quote": "ItemStack targetStack = player.getItemInHand(hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);"
+          },
+          {
+            "file": "jagm/classicpipes/item/TagLabelItem.java",
+            "quote": "if (targetStack.isEmpty()) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click again to move to the item's next tag, named in chat",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/item/TagLabelItem.java",
+            "quote": "String tag = tags.get((i + 1) % tags.size());"
+          },
+          {
+            "file": "jagm/classicpipes/item/TagLabelItem.java",
+            "quote": "player.displayClientMessage(this.tagSetMessage(tag), false);"
+          }
+        ]
+      },
+      {
+        "line": "Networked Provider and Networked Stocking Pipes have filters",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/blockentity/ProviderPipeEntity.java",
+            "quote": "this.filter = new SingleItemFilterContainer(this, 9, false);"
+          },
+          {
+            "file": "jagm/classicpipes/blockentity/StockingPipeEntity.java",
+            "quote": "this.filter = new FilterContainer(this, 9, true);"
+          }
+        ]
+      },
+      {
+        "line": "Once it has a tag, pick it up and click a filter slot to copy it in",
+        "proof": [
+          {
+            "file": "jagm/classicpipes/inventory/menu/FilterMenu.java",
+            "quote": "if (!this.getCarried().isEmpty() && clickType != ClickType.QUICK_MOVE) {"
+          },
+          {
+            "file": "jagm/classicpipes/inventory/menu/FilterMenu.java",
+            "quote": "slot.set(this.getCarried().copyWithCount(1));"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Whether the filters of Copper, Matching and Storage Pipes take labels: the CopperPipeEntity, MatchingPipeEntity and StoragePipeEntity code isn't shown"
+    ]
+  }
+}

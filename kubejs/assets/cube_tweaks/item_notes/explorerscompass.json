@@ -1,0 +1,21 @@
+{
+  "notes": [
+    {
+      "items": [
+        "explorerscompass:explorerscompass"
+      ],
+      "purpose": "Searches for a chosen structure and shows where it is on the HUD",
+      "numbers": [
+        "Most searches stop at 10,000 blocks from where you searched"
+      ],
+      "use": [
+        "Right-click to open the search screen",
+        "Pick a structure, then Search or double-click it; the search starts where you stand",
+        "Search for Group looks for any structure in the selected one's group",
+        "Hold it in either hand to see the search on the HUD, then coordinates and distance",
+        "Teleport on the screen needs cheats on or op rights; creative alone isn't enough",
+        "Sneak-right-click to stop a search or forget the found structure"
+      ]
+    }
+  ]
+}

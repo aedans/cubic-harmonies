@@ -1,0 +1,345 @@
+{
+  "alchemical_barrel": {
+    "purpose": {
+      "line": "Stores items and also holds EMC",
+      "proof": [
+        {
+          "file": "dev/freimer/projectextended/common/registries/ProjectExtendedBlockEntityTypes.java",
+          "quote": ".with(PECapabilities.EMC_STORAGE_CAPABILITY, (be, side) -> be)"
+        },
+        {
+          "file": "dev/freimer/projectextended/common/registries/ProjectExtendedBlockEntityTypes.java",
+          "quote": ".with(ItemHandler.BLOCK, AlchemicalBarrelBlockEntity::getInventory)"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "A comparator reads 0 when empty, 1 with any item inside, and rises as slots fill",
+        "proof": [
+          {
+            "file": "vanilla/net/neoforged/neoforge/items/ItemHandlerHelper.java",
+            "quote": "proportion += (float)itemstack.getCount() / Math.min(inv.getSlotLimit(j), itemstack.getMaxStackSize());"
+          },
+          {
+            "file": "vanilla/net/neoforged/neoforge/items/ItemHandlerHelper.java",
+            "quote": "return Mth.floor(proportion * 14.0F) + (itemsFound > 0 ? 1 : 0);"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Right-click it to open, then move items in and out of its slots",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
+            "quote": "player.openMenu(barrel, pos);"
+          }
+        ]
+      },
+      {
+        "line": "Opening it angers piglins within 16 blocks that can see you",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
+            "quote": "PiglinAi.angerNearbyPiglins(player, true);"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/entity/monster/piglin/PiglinAi.java",
+            "quote": "List<Piglin> list = player.level().getEntitiesOfClass(Piglin.class, player.getBoundingBox().inflate(16.0));"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/entity/monster/piglin/PiglinAi.java",
+            "quote": "filter(p_34881_ -> !angerOnlyIfCanSee || BehaviorUtils.canSee(p_34881_, player))"
+          }
+        ]
+      },
+      {
+        "line": "Left-click it with a Philosopher's Stone in your main hand to turn its front to face you",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
+            "quote": "public void attack(@NotNull BlockState state, Level level, @NotNull BlockPos pos, @NotNull Player player) {"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
+            "quote": "if (!stack.isEmpty() && stack.is(PEItems.PHILOSOPHERS_STONE)) {"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
+            "quote": "level.setBlockAndUpdate(pos, (BlockState)level.getBlockState(pos).setValue(FACING, player.getDirection().getOpposite()));"
+          }
+        ]
+      },
+      {
+        "line": "Put a comparator next to it to read how full it is",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
+            "quote": "public boolean hasAnalogOutputSignal(@NotNull BlockState state) {"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/block/AlchemicalBarrel.java",
+            "quote": "return ItemHandlerHelper.calcRedstoneFromInventory((IItemHandler)WorldHelper.getCapability(level, ItemHandler.BLOCK, pos, null));"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Whether the 1000 given to EmcBlockEntity is the EMC it holds, and how EMC goes in and out, is in EmcBlockEntity, which isn't shown",
+      "Whether breaking it drops the items inside is in WorldHelper.dropInventory, which isn't shown",
+      "Whether pipes and hoppers can move items in and out, and from which sides, is in StackHandler, which isn't shown",
+      "What alchemical chest items stored inside do each tick is in IAlchChestItem.updateInAlchChest, which isn't shown",
+      "The Philosopher's Stone's display name isn't in the code shown"
+    ]
+  },
+  "dark_matter_shield": {
+    "purpose": {
+      "line": "Blocks attacks while you hold it raised",
+      "proof": [
+        {
+          "file": "vanilla/net/minecraft/world/item/ShieldItem.java",
+          "quote": "return UseAnim.BLOCK;"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold right-click to raise it, from either hand",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/item/ShieldItem.java",
+            "quote": "player.startUsingItem(hand);"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How much damage it blocks, and whether blocked hits wear it down: LivingEntity and the NeoForge damageItem path aren't shown",
+      "Whether enchanting and planks repair work on it: isEnchantable and isValidRepairItem return false here, but the enchanting table and anvil code isn't shown"
+    ]
+  },
+  "dark_matter_trident": {
+    "purpose": {
+      "line": "Throws a trident with modes for lightning, a riptide dash and area shockwaves",
+      "proof": [
+        {
+          "file": "dev/freimer/projectextended/common/items/PETrident.java",
+          "quote": "PETridentEntity trident = new PETridentEntity(level, player, stack);"
+        },
+        {
+          "file": "dev/freimer/projectextended/common/items/PETrident.java",
+          "quote": "NORMAL(ProjectExtendedLang.TRIDENT_MODE_NORMAL, true, null)"
+        },
+        {
+          "file": "dev/freimer/projectextended/common/items/PETrident.java",
+          "quote": "CHANNELING(ProjectExtendedLang.TRIDENT_MODE_CHANNELING, true, Enchantments.CHANNELING)"
+        },
+        {
+          "file": "dev/freimer/projectextended/common/items/PETrident.java",
+          "quote": "RIPTIDE(ProjectExtendedLang.TRIDENT_MODE_RIPTIDE, false, Enchantments.RIPTIDE)"
+        },
+        {
+          "file": "dev/freimer/projectextended/common/items/PETrident.java",
+          "quote": "SHOCKWAVE(ProjectExtendedLang.TRIDENT_MODE_SHOCKWAVE, true, null)"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "Each charge adds 1 to the enchant level, from 1 up to 3",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/registries/ProjectExtendedItems.java",
+            "quote": "new PETrident(EnumMatterType.DARK_MATTER, 2, 11.0F, properties)"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "return this.numCharges;"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "int level = this.getCharge(stack) + 1;"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "Math.max(this.getCharge(stack) + 1, super.getEnchantmentLevel(stack, enchantment))"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Hold it in either hand, right-click for at least 0.5 s, then let go to throw",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "player.startUsingItem(hand);"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "if (entity instanceof Player player && this.getUseDuration(stack, entity) - timeLeft >= 10) {"
+          }
+        ]
+      },
+      {
+        "line": "Normal, Channeling and Shockwave bring it back after it hits or lands",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "if (mode.providesLoyalty) {"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/entity/projectile/ThrownTrident.java",
+            "quote": "if (this.inGroundTime > 4) {"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/entity/projectile/ThrownTrident.java",
+            "quote": "if (i > 0 && (this.dealtDamage || this.isNoPhysics()) && entity != null) {"
+          }
+        ]
+      },
+      {
+        "line": "Channeling strikes lightning where it hits, 1 bolt plus 1 per charge",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
+            "quote": "this.trySummonLightning(serverLevel, this.charge + 1, result.getLocation()"
+          }
+        ]
+      },
+      {
+        "line": "Channeling needs open sky at the hit, and a storm unless matter tier is above 0",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
+            "quote": "if (Level.isInSpawnableBounds(hitPos) && level.canSeeSkyFromBelowWater(hitPos)) {"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "CHANNELING -> matterTier > 0 || level.isThundering();"
+          }
+        ]
+      },
+      {
+        "line": "Riptide dashes you along your aim on release instead of throwing",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "player.push(xVelocity * velocityModifier, yVelocity * velocityModifier, zVelocity * velocityModifier);"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "player.startAutoSpinAttack(20, getAttackDamage(stack), stack);"
+          }
+        ]
+      },
+      {
+        "line": "Riptide needs you in water or rain to start, unless matter tier is above 0",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "if (mode == PETrident.TridentMode.RIPTIDE && !mode.canUseSpecialAbility(level, player, this.matterType)) {"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "case RIPTIDE, SHOCKWAVE -> matterTier > 0 || entity != null && entity.isInWaterOrRain();"
+          }
+        ]
+      },
+      {
+        "line": "Shockwave only fires while you're in water or rain, unless matter tier is above 0",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
+            "quote": "if (this.mode.canUseSpecialAbility(serverLevel, thrower, this.getMatterTier())) {"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/items/PETrident.java",
+            "quote": "case RIPTIDE, SHOCKWAVE -> matterTier > 0 || entity != null && entity.isInWaterOrRain();"
+          }
+        ]
+      },
+      {
+        "line": "Shockwave hits hostile mobs near the hit, 1 block out plus 1 per charge",
+        "proof": [
+          {
+            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
+            "quote": "int distance = charge + 1;"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
+            "quote": "for (Entity entity : level.getEntities(thrower, this.getBoundingBox().inflate(distance), SLAY_MOB)) {"
+          },
+          {
+            "file": "dev/freimer/projectextended/common/entity/PETridentEntity.java",
+            "quote": "entity instanceof Enemy;"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How to change the mode: the IItemMode code, and any key or screen that does it, isn't shown",
+      "Dark Matter's matter tier (EnumMatterType) isn't shown, so whether Channeling, Riptide and Shockwave work without water, rain or a storm is unknown",
+      "How charges are gained, and whether 2 is the most: IItemCharge and ToolHelper code isn't shown",
+      "Lightning draws 64 from ItemPE.consumeFuel for each bolt, but what that fuel is and how much you have isn't shown",
+      "How far Riptide launches you: EnchantmentHelper.getTridentSpinAttackStrength isn't shown",
+      "How loyalty brings it back: EnchantmentHelper.getTridentReturnToOwnerAcceleration isn't shown, so the loyalty-to-return step is assumed",
+      "Whether it wears down: damageItem returns 0 here, but the NeoForge hurtAndBreak path isn't shown"
+    ]
+  },
+  "interdiction_lantern": {
+    "purpose": {
+      "line": "Pushes hostile mobs and flying projectiles away from it, within 8 blocks",
+      "proof": [
+        {
+          "file": "dev/freimer/projectextended/common/block_entity/InterdictionLanternBlockEntity.java",
+          "quote": "public class InterdictionLanternBlockEntity extends InterdictionBlockEntity {"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold it and place it on a block: look down to stand it, up to hang it",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LanternBlock.java",
+            "quote": "setValue(HANGING, direction == Direction.UP)"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LanternBlock.java",
+            "quote": "if (direction.getAxis() == Direction.Axis.Y) {"
+          }
+        ]
+      },
+      {
+        "line": "Standing needs support below it, hanging needs support above, or it breaks off",
+        "proof": [
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LanternBlock.java",
+            "quote": "return Block.canSupportCenter(level, pos.relative(direction), direction.getOpposite());"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LanternBlock.java",
+            "quote": "return state.getValue(HANGING) ? Direction.DOWN : Direction.UP;"
+          },
+          {
+            "file": "vanilla/net/minecraft/world/level/block/LanternBlock.java",
+            "quote": "? Blocks.AIR.defaultBlockState()"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "What the interdiction does to mobs or players, and how far it reaches: InterdictionBlockEntity and its tick method are not shown",
+      "Whether it needs FE, EMC or a redstone signal to run: InterdictionBlockEntity.tick is not shown"
+    ]
+  }
+}

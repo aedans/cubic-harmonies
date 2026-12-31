@@ -1,0 +1,8 @@
+gadget_building
+gadget_copy_paste
+gadget_cut_paste
+gadget_destruction
+gadget_exchanging
+redprint
+template
+template_manager

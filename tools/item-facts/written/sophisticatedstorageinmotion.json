@@ -1,0 +1,155 @@
+{
+  "storage_boat": {
+    "purpose": {
+      "line": "Boat that carries a storage block's inventory",
+      "proof": [
+        {
+          "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageBoat.java",
+          "quote": "public class StorageBoat extends ChestBoat implements IMovingStorageEntity {"
+        },
+        {
+          "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageBoat.java",
+          "quote": "return this.getStorageHolder().getStorageWrapper().getInventoryForInputOutput().getSlots();"
+        }
+      ]
+    },
+    "numbers": [
+      {
+        "line": "One passenger at a time",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/vehicle/ChestBoat.java",
+            "quote": "protected int getMaxPassengers() {"
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "line": "Hold it and right-click water or land to set it down in clear space",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/item/StorageBoatItem.java",
+            "quote": "HitResult hitresult = getPlayerPOVHitResult(level, player, Fluid.ANY);"
+          },
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/item/StorageBoatItem.java",
+            "quote": "if (!level.noCollision(boat, boat.getBoundingBox())) {"
+          }
+        ]
+      },
+      {
+        "line": "Sneak-right-click, or right-click with the seat taken, opens the storage",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageBoat.java",
+            "quote": "if (this.canAddPassenger(player) && !player.isSecondaryUseActive()) {"
+          },
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageBoat.java",
+            "quote": "return player instanceof ServerPlayer serverPlayer ? this.getStorageHolder().openContainerMenu(serverPlayer) : InteractionResult.CONSUME;"
+          }
+        ]
+      },
+      {
+        "line": "Tanks taller than one block can't be placed",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/item/StorageBoatItem.java",
+            "quote": "if (!EntityStorageHolder.canInstall(getStorageItem(itemstack))) {"
+          },
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
+            "quote": "(Integer)stack.getOrDefault(net.p3pp3rf1y.sophisticatedstorage.init.ModDataComponents.TANK_HEIGHT, 1) == 1;"
+          }
+        ]
+      },
+      {
+        "line": "Breaking it spills its items unless the storage is packed or a shulker box",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageBoat.java",
+            "quote": "this.getStorageHolder().onDestroy();"
+          },
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
+            "quote": "if (!this.isLinkedStorage() && !this.isShulkerBox() && !(storageItem.getItem() instanceof TankBlockItem) && !this.isPacked(storageItem)) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "Whether a free seat lets a player board: the Boat code that ChestBoat.interact calls isn't shown",
+      "Whether it floats and how it moves on water: the Boat class code isn't shown",
+      "Whether storage gets packed when it breaks: depends on the dropPacked config, whose default isn't shown"
+    ]
+  },
+  "storage_minecart": {
+    "purpose": {
+      "line": "Minecart that carries a storage block's inventory",
+      "proof": [
+        {
+          "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageMinecart.java",
+          "quote": "public class StorageMinecart extends MinecartChest implements IMovingStorageEntity {"
+        },
+        {
+          "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageMinecart.java",
+          "quote": "return this.getStorageHolder().getStorageWrapper().getInventoryForInputOutput().getSlots();"
+        }
+      ]
+    },
+    "numbers": [],
+    "use": [
+      {
+        "line": "Hold it and right-click a rail to set it down",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/item/StorageMinecartItem.java",
+            "quote": "if (!blockstate.is(BlockTags.RAILS)) {"
+          }
+        ]
+      },
+      {
+        "line": "Right-click the placed minecart to open its storage, not to sit in it",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageMinecart.java",
+            "quote": "return player instanceof ServerPlayer serverPlayer ? this.getStorageHolder().openContainerMenu(serverPlayer) : InteractionResult.SUCCESS;"
+          }
+        ]
+      },
+      {
+        "line": "Tanks taller than one block can't be placed",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/item/StorageMinecartItem.java",
+            "quote": "if (!EntityStorageHolder.canInstall(getStorageItem(stack))) {"
+          },
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
+            "quote": "(Integer)stack.getOrDefault(net.p3pp3rf1y.sophisticatedstorage.init.ModDataComponents.TANK_HEIGHT, 1) == 1;"
+          }
+        ]
+      },
+      {
+        "line": "Breaking it spills its items unless the storage is packed or a shulker box",
+        "proof": [
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/StorageMinecart.java",
+            "quote": "this.getStorageHolder().onDestroy();"
+          },
+          {
+            "file": "net/p3pp3rf1y/sophisticatedstorageinmotion/entity/EntityStorageHolder.java",
+            "quote": "if (!this.isLinkedStorage() && !this.isShulkerBox() && !(storageItem.getItem() instanceof TankBlockItem) && !this.isPacked(storageItem)) {"
+          }
+        ]
+      }
+    ],
+    "changes": [],
+    "unsure": [
+      "How fast it rolls and how it handles powered rails: the AbstractMinecart code isn't shown",
+      "Whether storage gets packed when it breaks: depends on the dropPacked config, whose default isn't shown"
+    ]
+  }
+}

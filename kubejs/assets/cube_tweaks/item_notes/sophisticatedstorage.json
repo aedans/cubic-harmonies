@@ -1,0 +1,272 @@
+{
+  "notes": [
+    {
+      "items": [
+        "sophisticatedstorage:barrel"
+      ],
+      "purpose": "Wooden storage block for items, with a Flat Top option",
+      "numbers": [
+        "27 inventory slots and 1 upgrade slot"
+      ],
+      "use": [
+        "Right-click with an empty hand to open the storage screen",
+        "Put it in a Decoration Table's storage slot to re-texture its sides, top and bottom",
+        "Put one barrel alone in a crafting grid to turn its Flat Top on or off"
+      ],
+      "changes": [
+        "Recipes that take a vanilla barrel as an ingredient take this barrel instead"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:basic_tier_upgrade"
+      ],
+      "purpose": "Turns vanilla barrels, chests and shulker boxes into Basic storage",
+      "numbers": [
+        "1 item per barrel, chest or shulker box; 2 per double chest"
+      ],
+      "use": [
+        "Hold it and right-click a vanilla barrel, chest or shulker box",
+        "Items and custom name carry over; a colored shulker box keeps its color",
+        "Close it first: an open barrel, chest or shulker box isn't upgraded"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:basic_to_copper_tier_upgrade"
+      ],
+      "purpose": "Upgrades vanilla or Basic barrels, chests, shulker boxes and Tanks to copper",
+      "numbers": [
+        "1 item per barrel, chest or shulker box; 2 per double chest; 1 per block of Tank height"
+      ],
+      "use": [
+        "Hold it and right-click a vanilla or Basic barrel, chest or shulker box",
+        "Items and custom name carry over to the copper version",
+        "An open barrel, chest or shulker box isn't upgraded, nor is a packed barrel or chest",
+        "Only a linked group's main storage upgrades; the others show a message",
+        "Right-click a Storage Controller to upgrade its connected storages, while the stack lasts",
+        "Right-click a Tank to make it a Copper Tank",
+        "A Tank with upgrades in slots the Copper Tank doesn't have won't upgrade",
+        "Limited Barrel I to IV become their Copper versions"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:chest"
+      ],
+      "purpose": "Stores items, and pairs with a matching chest beside it into one larger chest",
+      "numbers": [
+        "A double chest holds twice the slots of one chest"
+      ],
+      "use": [
+        "Right-click it to open it",
+        "Place beside a same-wood, same-color chest to pair them, unless both have upgrades",
+        "Hold an upgrade in your main hand and right-click its front face to add it",
+        "Right-click it with Packing Tape in your main hand to pack it, then it can't be opened",
+        "A double chest uses one Packing Tape use for each half",
+        "A cat sitting on top, or a solid block above either half, stops it opening",
+        "Paired chests share one storage, opened from either half"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:compression_upgrade"
+      ],
+      "purpose": "Sets aside slots that convert an item between its bigger and smaller forms",
+      "numbers": [
+        "Uses up to 5 slots by default; the config allows 3 to 9"
+      ],
+      "use": [
+        "Install it in an upgrade slot. It needs storage slots no other upgrade uses",
+        "Filters on empty slots in the run count as the item that slot has to hold",
+        "Biggest form first: a glowstone block in the first slot, then glowstone dust after it",
+        "Install fails if items in the run don't step down from biggest to smallest",
+        "Can't be used with a Compacting Upgrade, in either order",
+        "It can't be turned off, so its slots stay reserved while it's installed"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:decoration_table"
+      ],
+      "purpose": "Restyles storage: barrels take block materials or dyes, other storage takes dyes",
+      "use": [
+        "Right-click it, then put the item to restyle in the slot below the dyes",
+        "Barrels take full blocks: left column is trim, right column is top, side and bottom",
+        "Empty slots copy the block they're linked to, so one block can cover several parts",
+        "Once a barrel has block materials it can't be dyed, and a dyed one can't take blocks",
+        "Red, green and blue dye go in the top row, one color per slot",
+        "The result stays locked until every dye it needs is in its slot",
+        "Take the result two slots to the right of the item",
+        "Taking the result uses up the item and its blocks or dyes; a paintbrush keeps them"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:limited_barrel_1"
+      ],
+      "purpose": "One-slot barrel that holds a much bigger stack of a single item type",
+      "use": [
+        "Hold an item in the main hand, right-click the side that faced you when placed",
+        "Placed while looking up or down, its front is the top or bottom instead",
+        "Left-click that side to take one item; Shift-left-click takes up to a normal stack",
+        "Right-click any other side with an empty hand to open the storage screen",
+        "With dye in the main hand, right-click the front to color a slot holding an item",
+        "Right-click twice within half a second to move more items from your inventory"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:packing_tape"
+      ],
+      "purpose": "Packs a barrel or chest so it breaks as one item that keeps its contents",
+      "numbers": [
+        "Lasts 8 packs"
+      ],
+      "use": [
+        "Hold it in your main hand and right-click a barrel or chest to pack it",
+        "Right-click a tank with it to pack it",
+        "A packed barrel or chest won't take items from your hand",
+        "Place the packed item again to get its contents back",
+        "Breaking a barrel or chest with over 200 item drops is blocked unless Shift is held"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:paintbrush"
+      ],
+      "purpose": "Paints storage blocks with the dye colors or block materials set on it",
+      "numbers": [
+        "Each dye or block is worth 24 parts; a new main color uses 18, an accent 6"
+      ],
+      "use": [
+        "Craft it in a Decoration Table: dyes set colors, or blocks set materials, not both",
+        "Right-click a storage block with it in hand to paint just that block",
+        "Right-click a Storage Controller to paint every storage linked to it",
+        "Sneak-right-click a Storage Controller with block materials to paint only it",
+        "On a block with one material, it uses trim blocks first, then top, side and bottom",
+        "Painting takes dyes or blocks from your inventory and the containers in it",
+        "Painting colors removes a storage's block materials, and materials remove its colors",
+        "Looking at a storage with it in either hand shows the items still missing"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:shulker_box"
+      ],
+      "purpose": "Portable storage box that keeps its items when you break it and place it again",
+      "use": [
+        "Place it against a block; its lid opens away from the face you clicked",
+        "Right-click it to open; it won't open while something is in the lid's path",
+        "Pick up the box and right-click an item in a slot to stash what fits of it",
+        "Hold an item and right-click the box in a slot to stash what fits of it",
+        "Right-click the side the lid opens toward with an upgrade to try adding it",
+        "It can't hold other shulker boxes",
+        "Break it and its items go into the dropped box; place that to get them back"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_downgrade_tier_1"
+      ],
+      "purpose": "Divides how many items each storage slot holds by 8",
+      "numbers": [
+        "Each slot holds 1/8 the normal limit, and two of these make 1/64"
+      ],
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Adding one fails while a slot or battery holds more than the new, smaller limit allows",
+        "Scales battery and tank capacity in the same storage by the same factor"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_omega_tier"
+      ],
+      "purpose": "Makes each storage slot hold about two billion items",
+      "numbers": [
+        "Each slot holds 2,147,483,647 items, the largest number the game can store"
+      ],
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Removing one fails while a slot or battery holds more than the smaller limit allows",
+        "Scales battery and tank capacity in the same storage by the same factor"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:stack_upgrade_tier_1"
+      ],
+      "purpose": "Doubles how many items each storage slot holds",
+      "numbers": [
+        "Each slot holds 2× the normal limit, and two of these make 4×"
+      ],
+      "use": [
+        "Put it in a storage's upgrade slot",
+        "By default, chests, barrels and shulker boxes allow two stack upgrades in total",
+        "Removing one fails while a slot or battery holds more than the smaller limit allows",
+        "Scales battery and tank capacity in the same storage by the same factor"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:storage_tool"
+      ],
+      "purpose": "Right-click storages to link them, lock them, or show and hide parts of them",
+      "numbers": [
+        "Off-hand highlights cover Storage Controllers within 15 blocks of you, by default"
+      ],
+      "use": [
+        "Hold it in your main hand and sneak + scroll to change mode, starting on Link",
+        "Right-click a Storage Controller to pick it, then a storage, Storage Link or Storage I/O",
+        "No pick: right-click a linked storage to unlink it; Sneak + right-click clears the pick",
+        "Lock: right-click a storage to lock or unlock it",
+        "On a controller, locks all its storages, or unlocks them if all are locked",
+        "Count, Tier, Upgrades, Fill Level, Lock Display: right-click a storage or controller",
+        "Off hand, placing a Shulker Box or wooden storage: Link mode links it, Lock mode locks it",
+        "Off hand + item in main hand: green holds it, blue holds the same item, yellow has room"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:super_packing_tape"
+      ],
+      "purpose": "Packs a barrel or chest so it breaks as one item that keeps its contents",
+      "numbers": [
+        "Lasts 32 packs"
+      ],
+      "use": [
+        "Hold it in your main hand and right-click a barrel or chest to pack it",
+        "Right-click a tank with it to pack it",
+        "A packed barrel or chest won't take items from your hand",
+        "Place the packed item again to get its contents back",
+        "Breaking a barrel or chest with over 200 item drops is blocked unless Shift is held"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorage:tank"
+      ],
+      "purpose": "Stores fluid, and stacks with matching tanks up to five blocks tall",
+      "numbers": [
+        "Collect Fluid and Dispense Fluid move up to 1000 mB per right-click"
+      ],
+      "use": [
+        "Place it, then right-click with an empty hand to open its fluid screen",
+        "Right-click with a bucket to fill it or take fluid out",
+        "Right-click with an upgrade to add it to the tank",
+        "Place a tank above or below one of the same kind to stack; Shift-place keeps them apart",
+        "Stacking needs the same fluid or an empty tank, and fails if both tanks have upgrades",
+        "Right-click with Packing Tape to pack the whole stack, then it can't be opened or filled",
+        "Scroll it in your main hand to switch mode: Place Tank, Collect Fluid or Dispense Fluid",
+        "Dispense Fluid onto a block with no fluid slot needs 1000 mB in the tank"
+      ],
+      "changes": [
+        "Pipes on any side can put items into its fill and drain slots, but can't pull from them",
+        "A packed tank gives pipes no slots at all"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "notes": [
+    {
+      "items": [
+        "sophisticatedstorageinmotion:storage_boat"
+      ],
+      "purpose": "Boat that carries a storage block's inventory",
+      "numbers": [
+        "One passenger at a time"
+      ],
+      "use": [
+        "Hold it and right-click water or land to set it down in clear space",
+        "Sneak-right-click, or right-click with the seat taken, opens the storage",
+        "Tanks taller than one block can't be placed",
+        "Breaking it spills its items unless the storage is packed or a shulker box"
+      ]
+    },
+    {
+      "items": [
+        "sophisticatedstorageinmotion:storage_minecart"
+      ],
+      "purpose": "Minecart that carries a storage block's inventory",
+      "use": [
+        "Hold it and right-click a rail to set it down",
+        "Right-click the placed minecart to open its storage, not to sit in it",
+        "Tanks taller than one block can't be placed",
+        "Breaking it spills its items unless the storage is packed or a shulker box"
+      ]
+    }
+  ]
+}

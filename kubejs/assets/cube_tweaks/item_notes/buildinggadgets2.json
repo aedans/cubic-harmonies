@@ -1,0 +1,138 @@
+{
+  "notes": [
+    {
+      "items": [
+        "buildinggadgets2:gadget_building"
+      ],
+      "purpose": "Places copies of a block you pick, in a shape, using blocks from your inventory",
+      "numbers": [
+        "Range 1 to 15, starts at 1"
+      ],
+      "use": [
+        "Shift-use on a block to copy its type into the gadget",
+        "{key.buildinggadgets2.settings_menu} opens the mode menu, which sets the shape",
+        "Use while aiming at a block to place it, using FE and blocks from your inventory",
+        "Press {key.buildinggadgets2.anchor} on a block to pin it; the next use builds there once",
+        "{key.buildinggadgets2.undo} removes the last build and gives its blocks back",
+        "{key.buildinggadgets2.range} steps the range up; with Shift it steps down"
+      ]
+    },
+    {
+      "items": [
+        "buildinggadgets2:gadget_copy_paste"
+      ],
+      "purpose": "Copies a block area, then pastes it where you point",
+      "numbers": [
+        "Areas up to 500 blocks along each side and 100,000 blocks in total"
+      ],
+      "use": [
+        "Starts in Copy mode. Change it with {key.buildinggadgets2.settings_menu}",
+        "Right-click one corner, then Shift-right-click the opposite corner to copy",
+        "Set Paste mode, then right-click where the copy should go",
+        "Copying is free. Pasting uses FE, and skips blocks missing from your inventory",
+        "If bound to a chest, it takes blocks from there before your inventory",
+        "Range key {key.buildinggadgets2.range} turns the blocks 90 degrees each press",
+        "Paste replace in the settings menu overwrites blocks that differ from the copy",
+        "Chest contents and other block data aren't copied"
+      ]
+    },
+    {
+      "items": [
+        "buildinggadgets2:gadget_cut_paste"
+      ],
+      "purpose": "Moves a block area by removing it, then pasting it where you point",
+      "numbers": [
+        "Areas up to 500 blocks along each side and 100,000 blocks in total"
+      ],
+      "use": [
+        "Starts in Cut mode. Change it with {key.buildinggadgets2.settings_menu}",
+        "Right-click one corner, then Shift-right-click the opposite corner to select",
+        "Click Cut in the settings menu. A second click confirms if a cut is already stored",
+        "Cutting checks FE for the whole area, and each pasted block uses FE too",
+        "Set Paste mode and right-click to place it, after the cut has finished",
+        "Pasting needs no blocks from your inventory, and each paste ends in Cut mode",
+        "Range key {key.buildinggadgets2.range} turns the blocks 90 degrees after a cut is done",
+        "Paste replace in the settings menu overwrites blocks that differ from the copy"
+      ]
+    },
+    {
+      "items": [
+        "buildinggadgets2:gadget_destruction"
+      ],
+      "purpose": "Breaks a box of blocks you set, starting from the block you aim at",
+      "use": [
+        "Shift-use or {key.buildinggadgets2.settings_menu} sets the box; depth 0 breaks nothing",
+        "Use while aiming at a block to break the box; depth goes into the block",
+        "Press {key.buildinggadgets2.anchor} on a block to start the box there for one use",
+        "Chests and other blocks with tile entities are skipped unless Affect Tiles is on",
+        "Each block broken uses FE, and breaking stops when the FE runs out",
+        "{key.buildinggadgets2.undo} puts back the last area it broke; 10 are remembered"
+      ]
+    },
+    {
+      "items": [
+        "buildinggadgets2:gadget_exchanging"
+      ],
+      "purpose": "Swaps blocks in a shape for the block you pick, using blocks from your inventory",
+      "numbers": [
+        "Range 1 to 15, starts at 1"
+      ],
+      "use": [
+        "Shift-use on a block to copy its type into the gadget",
+        "{key.buildinggadgets2.settings_menu} opens the mode menu, which sets the shape",
+        "Use while aiming at a block to swap, needing FE and the new block in your inventory",
+        "Fuzzy in the settings menu swaps any block; off, only the block you aim at",
+        "Affect Tiles in the same menu also swaps blocks with tile entities, such as chests",
+        "Press {key.buildinggadgets2.anchor} on a block to fix the shape there for one use",
+        "{key.buildinggadgets2.undo} puts back the blocks it swapped; 10 uses are remembered"
+      ]
+    },
+    {
+      "items": [
+        "buildinggadgets2:redprint"
+      ],
+      "purpose": "Holds a named copy of a build for a Cut Paste Gadget to load",
+      "use": [
+        "In a Template Manager, put a Copy Paste or Cut Paste Gadget in the first slot",
+        "That gadget needs a copied build, or Save fails",
+        "Put an empty Redprint in the second slot, type a name, and press Save",
+        "A blank name or a name already in use won't save",
+        "A Redprint that already holds a build can't be saved over",
+        "To load it, put a Cut Paste Gadget in the first slot and the Redprint in the second",
+        "Press Load to copy the build into the gadget; the Redprint is used up",
+        "Operators can give a copy of a saved Redprint to a player, by its name"
+      ]
+    },
+    {
+      "items": [
+        "buildinggadgets2:template"
+      ],
+      "purpose": "Holds a saved build that can be loaded into a Copy Paste Gadget",
+      "use": [
+        "Make one: Paper in a Template Manager's right slot turns into one on Save",
+        "The gadget in the left slot needs a build, or Save fails",
+        "Load copies it into a Copy Paste Gadget in the left slot, then press Load",
+        "Open the mode menu with {key.buildinggadgets2.settings_menu} and pick Paste",
+        "Right-click a block to build the template on top of it",
+        "Shift-right-click it to open its material list",
+        "Copy and Paste on a Template Manager move the build to and from clipboard text"
+      ]
+    },
+    {
+      "items": [
+        "buildinggadgets2:template_manager"
+      ],
+      "purpose": "Saves a gadget's build to a Template or Redprint, and loads one back",
+      "use": [
+        "Place it, then right-click it to open its screen",
+        "Put a Copy Paste Gadget or Cut Paste Gadget in the left slot",
+        "Put Paper, a Template or a Redprint in the right slot",
+        "Save copies the gadget's build into the right slot, and Paper becomes a Template",
+        "With the right slot empty, Save names the gadget instead",
+        "A Redprint needs a name, and each name can only be used once",
+        "Load copies the right slot's build over the gadget's own, and needs both slots filled",
+        "Cut Paste Gadgets load only Redprints, and a loaded Redprint is used up"
+      ]
+    }
+  ]
+}

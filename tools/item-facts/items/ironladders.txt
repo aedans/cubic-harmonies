@@ -1,0 +1,7 @@
+iron_ladder
+copper_ladder
+ladder_morph_tool
+ladder_styler_tool
+ladder_sensor_tool
+ladder_light_tool
+ladder_casing_tool

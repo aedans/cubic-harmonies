@@ -1,0 +1,4 @@
+alchemical_barrel
+dark_matter_shield
+dark_matter_trident
+interdiction_lantern

@@ -1,0 +1,113 @@
+{
+  "notes": [
+    {
+      "items": [
+        "ironladders:copper_ladder"
+      ],
+      "purpose": "Climbs slower than the iron ladder, and it weathers over time",
+      "numbers": [
+        "Adds 0.8 blocks/sec while climbing up or down"
+      ],
+      "use": [
+        "Right-click the side of a solid block to place it",
+        "Can be placed underwater",
+        "Disappears if the solid block behind it is removed",
+        "Changes to exposed, then weathered, then oxidized, and stops at oxidized"
+      ]
+    },
+    {
+      "items": [
+        "ironladders:iron_ladder"
+      ],
+      "purpose": "Climbs faster than the copper ladder, with a bigger speed boost",
+      "numbers": [
+        "Adds 2 blocks/sec while climbing up or down"
+      ],
+      "use": [
+        "Right-click the side of a solid block to place it",
+        "Can be placed underwater",
+        "Disappears if the solid block behind it is removed"
+      ]
+    },
+    {
+      "items": [
+        "ironladders:ladder_casing_tool"
+      ],
+      "purpose": "Hides or shows the attachments on metal ladders",
+      "numbers": [
+        "Reaches up to 255 blocks up and down a column of ladders"
+      ],
+      "use": [
+        "Connected ladders are stacked in a column facing the same way, with no gap",
+        "Only metal ladders react, other blocks ignore it",
+        "Hidden attachments still work: sensors still read and lit ladders still glow",
+        "While held in the main hand, left-clicking a metal ladder won't break it",
+        "It uses no dust or charges"
+      ]
+    },
+    {
+      "items": [
+        "ironladders:ladder_light_tool"
+      ],
+      "purpose": "Makes a metal ladder glow, paid for with glowstone dust",
+      "numbers": [
+        "Light level 13, or more if the ladder already glows brighter"
+      ],
+      "use": [
+        "Click glowstone dust onto the tool: right-click adds 1, left-click adds as much as fits",
+        "Hold it and right-click a metal ladder to light it, using 1 dust (free in creative)",
+        "Shift-right-click a lit ladder to turn its light off",
+        "Turning the light off returns the dust to the tool, or drops it if the tool is full",
+        "Breaking a lit ladder drops the dust it holds"
+      ]
+    },
+    {
+      "items": [
+        "ironladders:ladder_morph_tool"
+      ],
+      "purpose": "Copies a ladder's look and applies it to other ladders",
+      "numbers": [
+        "Shift-right-click reaches up to 255 ladders each way, once every 0.5 seconds"
+      ],
+      "use": [
+        "Hold the tool in your main hand, then left-click a ladder without Shift to copy it",
+        "After copying, right-click one of this mod's ladders to apply the look",
+        "Shift-right-click applies it up and down until a gap or a ladder facing another way",
+        "Right-click a ladder already showing the copied look to show its own again"
+      ]
+    },
+    {
+      "items": [
+        "ironladders:ladder_sensor_tool"
+      ],
+      "purpose": "Adds a sensor to a ladder that sends redstone when something climbs it",
+      "numbers": [
+        "Signal strength: 15 for players, 14 hostile mobs, 13 other mobs, 12 other living things"
+      ],
+      "use": [
+        "Hold the tool and right-click a ladder to add a sensor, using 1 stored redstone",
+        "Shift-right-click a sensor ladder to remove it and return its redstone to the tool",
+        "If the tool already holds 99, the redstone drops on the ground instead",
+        "Click redstone and the tool together in inventory to store up to 99 redstone",
+        "Only things climbing the ladder count; the strongest sets the signal",
+        "Turns on as something climbs and off within 1 second after the last leaves"
+      ]
+    },
+    {
+      "items": [
+        "ironladders:ladder_styler_tool"
+      ],
+      "purpose": "Sets a ladder's model style, or resets it to normal",
+      "numbers": [
+        "Shift-right-click reaches up to 255 ladders each way, once every 0.5 seconds"
+      ],
+      "use": [
+        "Shift + scroll switches models; Shift-right-click in the air picks the next one",
+        "Right-click a ladder to give it the tool's model, or normal if none is set",
+        "Hold the tool in your main hand, then left-click a ladder without Shift to reset it",
+        "Shift-right-click applies it up and down until a gap or a ladder facing another way",
+        "Shift-left-click resets those ladders to normal"
+      ]
+    }
+  ]
+}

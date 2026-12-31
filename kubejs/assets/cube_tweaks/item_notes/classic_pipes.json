@@ -1,0 +1,23 @@
+{
+  "notes": [
+    {
+      "items": ["cube_tweaks:quartz_pipe"],
+      "purpose": "Powers every pipe joined to it from FE storage beside it",
+      "use": ["Joins other Quartz Pipes, so one line can power several groups of pipes. Items don't travel through it"]
+    },
+    {
+      "items": ["classicpipes:copper_fluid_pipe", "classicpipes:advanced_copper_fluid_pipe"],
+      "purpose": "Only extracts while it has a redstone signal",
+      "use": ["Use it with an empty hand to change which side it extracts from"]
+    },
+    {
+      "items": ["classicpipes:inverted_copper_pipe", "classicpipes:inverted_advanced_copper_pipe", "classicpipes:inverted_copper_fluid_pipe", "classicpipes:inverted_advanced_copper_fluid_pipe"],
+      "purpose": "Extracts until it gets a redstone signal",
+      "use": ["Use it with an empty hand to change which side it extracts from"]
+    },
+    {
+      "items": ["classicpipes:iron_fluid_pipe"],
+      "use": ["Use it with an empty hand to change its direction", "A redstone signal switches it to a second direction"]
+    }
+  ]
+}

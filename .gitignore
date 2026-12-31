@@ -1,3 +1,6 @@
 .direnv/
 *.zip
 *.mrpack
+tools/item-facts/out*/
+# Files Syncthing is still copying
+.syncthing.*.tmp
