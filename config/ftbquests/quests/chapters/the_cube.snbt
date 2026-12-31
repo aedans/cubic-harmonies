@@ -244,7 +244,12 @@
 		{
 			dependencies: ["1CBE000000000014"]
 			id: "1CBE000000000016"
-			tasks: [{ id: "1CBE000000001601", item: { count: 1, id: "justdirethings:ferricore_pickaxe" }, type: "item" }]
+			tasks: [
+				{ id: "1CBE000000001601", item: { count: 1, id: "justdirethings:ferricore_pickaxe" }, type: "item" }
+				{ id: "1CBE000000001602", item: { count: 1, id: "justdirethings:upgrade_oreminer" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000001603", item: { count: 1, id: "justdirethings:upgrade_hammer" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000001604", item: { count: 1, id: "justdirethings:upgrade_treefeller" }, optional_task: true, type: "item" }
+			]
 			x: -3.6d
 			y: -1.95d
 		}
@@ -297,7 +302,10 @@
 		{
 			dependencies: ["1CBE000000000043"]
 			id: "1CBE000000000059"
-			tasks: [{ id: "1CBE000000005901", item: { count: 1, id: "justdirethings:celestigem_hoe" }, type: "item" }]
+			tasks: [
+				{ id: "1CBE000000005901", item: { count: 1, id: "justdirethings:celestigem_hoe" }, type: "item" }
+				{ id: "1CBE000000005902", item: { count: 1, id: "justdirethings:upgrade_dropteleport" }, type: "item" }
+			]
 			x: -9.75d
 			y: -1.3d
 		}
@@ -361,6 +369,7 @@
 				{ id: "1CBE000000004501", item: { count: 1, id: "projecte:repair_talisman" }, type: "item" }
 				{ id: "1CBE000000004502", item: { count: 1, id: "projecte:alchemical_chest" }, type: "item" }
 				{ id: "1CBE000000004503", item: { count: 1, id: "cube_tweaks:undamaged_label" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004504", item: { count: 1, id: "classicpipes:advanced_copper_pipe" }, optional_task: true, type: "item" }
 			]
 			x: -10.25d
 			y: -4.0d
@@ -371,6 +380,9 @@
 			tasks: [
 				{ id: "1CBE000000004601", item: { count: 1, id: "cube_tweaks:uncrafting_table" }, type: "item" }
 				{ id: "1CBE000000004602", item: { count: 1, id: "cube_tweaks:precision_uncrafter" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004603", item: { count: 1, id: "cube_tweaks:material_label" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004604", item: { count: 1, id: "cube_tweaks:pattern_label" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000004605", item: { count: 1, id: "cube_tweaks:quality_label" }, optional_task: true, type: "item" }
 			]
 			x: -12.25d
 			y: -4.6d
@@ -582,6 +594,7 @@
 				{ id: "1CBE000000003801", item: { count: 1, id: "oritech:jetpack" }, type: "item" }
 				{ id: "1CBE000000003802", item: { count: 1, id: "justdirethings:eclipsealloy_chestplate" }, optional_task: true, type: "item" }
 				{ id: "1CBE000000003803", item: { count: 1, id: "projecte:swiftwolf_rending_gale" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000003804", item: { count: 1, id: "justdirethings:upgrade_flight" }, optional_task: true, type: "item" }
 			]
 			x: -5.2d
 			y: 6.9d
@@ -699,9 +712,33 @@
 			tasks: [
 				{ id: "1CBE000000002201", item: { count: 1, id: "railcraft:item_loader" }, type: "item" }
 				{ id: "1CBE000000002202", item: { count: 1, id: "railcraft:item_unloader" }, type: "item" }
+				{ id: "1CBE000000002203", item: { count: 1, id: "railcraft:locking_track_kit" }, type: "item" }
+				{ id: "1CBE000000002204", item: { count: 1, id: "railcraft:booster_track_kit" }, type: "item" }
+				{ id: "1CBE000000002205", item: { count: 1, id: "railcraft:iron_crowbar" }, type: "item" }
+				{ id: "1CBE000000002206", item: { components: { "sophisticatedstorageinmotion:storage_item": { components: { "sophisticatedstorage:wood_type": "oak" }, count: 1, id: "sophisticatedstorage:chest" } }, count: 1, id: "sophisticatedstorageinmotion:storage_minecart" }, type: "item" }
+				{ id: "1CBE000000002207", item: { count: 1, id: "railcraft:fluid_loader" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002208", item: { count: 1, id: "railcraft:fluid_unloader" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002209", item: { count: 1, id: "railcraft:tank_minecart" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000002210", item: { count: 1, id: "classicpipes:advanced_copper_pipe" }, optional_task: true, type: "item" }
 			]
 			x: 3.1d
 			y: 2.9d
+		}
+		{
+			dependencies: ["1CBE000000000022"]
+			id: "1CBE000000000094"
+			tasks: [
+				{ id: "1CBE000000009401", item: { count: 1, id: "railcraft:steam_locomotive" }, type: "item" }
+				{ id: "1CBE000000009402", item: { count: 1, id: "railcraft:diesel_locomotive" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009403", item: { count: 1, id: "railcraft:iron_turnout_track" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009404", item: { count: 1, id: "railcraft:switch_track_motor" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009405", item: { count: 1, id: "railcraft:block_signal" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009406", item: { count: 1, id: "railcraft:signal_block_surveyor" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009407", item: { count: 1, id: "railcraft:signal_tuner" }, optional_task: true, type: "item" }
+				{ id: "1CBE000000009408", item: { count: 1, id: "railcraft:signal_receiver_box" }, optional_task: true, type: "item" }
+			]
+			x: 5.0d
+			y: 3.95d
 		}
 		{
 			dependencies: ["1CBE000000000022"]
@@ -736,6 +773,7 @@
 			tasks: [
 				{ id: "1CBE000000002003", item: { count: 1, id: "classicpipes:provider_pipe" }, type: "item" }
 				{ id: "1CBE000000002004", item: { count: 1, id: "classicpipes:stocking_pipe" }, type: "item" }
+				{ id: "1CBE000000002005", item: { count: 1, id: "classicpipes:routing_pipe" }, optional_task: true, type: "item" }
 			]
 			x: 1.0d
 			y: 6.6d

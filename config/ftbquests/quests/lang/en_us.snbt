@@ -195,7 +195,7 @@
 	]
 	"quest.1CBE000000000016.title": "Tool Abilities"
 	"quest.1CBE000000000016.quest_desc": [
-		"Just dire things' tools have abilities like hammer, ore miner and treefeller, which you turn on from the tool's settings."
+		"Just dire things' tools have abilities like hammer, ore miner and treefeller. Install them as upgrades in a smithing table, then turn them on from the tool's settings."
 		""
 		"Tool abilities can be used in JDT machines, and are charged from them."
 		""
@@ -595,11 +595,29 @@
 		""
 		"You can put sophisticated storage containers in a minecart."
 		""
+		"A loader goes over the track and an unloader under it. Pipes fill one and empty the other."
+		""
+		"A track kit turns track you've already placed into that kind. A locking track at the loader or unloader holds the cart until nothing more can move, so a slow pipe can send it off half full."
+		""
+		"Right-click the locking track with a crowbar until it's on boarding, and it pushes the cart off the way its arrow points. With one at each end, a cart goes back and forth by itself."
+		""
+		"Booster tracks keep the cart moving, as long as they have a redstone signal."
+		""
 		"Extended crafting's basic table makes rails, and an auto table automates it."
 		""
 		"A pipe into a nether portal sends its items to a copper pipe pulling from the portal on the other side, for 25 FE a stack."
 		""
 		"Both sides have to be loaded. Use advanced copper pipes, since a copper pipe sends one item at a time."
+	]
+	"quest.1CBE000000000094.title": "Trains"
+	"quest.1CBE000000000094.quest_desc": [
+		"A locomotive pulls carts without booster tracks. Sneak and right-click one cart with a crowbar, then the next, to link them."
+		""
+		"A steam locomotive burns anything a furnace does and needs water. A diesel locomotive burns liquid fuel."
+		""
+		"To run more than one train on a line, split it with block signals, paired with a signal block surveyor. They show whether there's a cart between them."
+		""
+		"A signal tuner links a block signal to one receiver: a switch motor, which picks the way at a turnout, or a receiver box, which can give a locking track redstone when the way is clear."
 	]
 	"quest.1CBE000000000091.title": "Worldspikes"
 	"quest.1CBE000000000091.quest_desc": [

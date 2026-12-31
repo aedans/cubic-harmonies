@@ -293,7 +293,7 @@ Harvested crops disappear after 2 seconds on the ground, so pick them up quickly
 ### Straight to the Chest
 
 Requirements: Farming
-Items: Celestigem Hoe
+Items: Celestigem Hoe, Upgrade: Drops Teleport
 
 A celestigem hoe with the drop teleport upgrade can be bound to a chest, and soil it tills sends crops there.
 
@@ -308,9 +308,9 @@ On normal farmland it also harvests them, but doesn't replant.
 ### Tool Abilities
 
 Requirements: Goo
-Items: Ferricore Pickaxe
+Items: Ferricore Pickaxe, (Optional) Upgrade: Ore Miner, (Optional) Upgrade: Hammer, (Optional) Upgrade: Treefeller
 
-Just dire things' tools have abilities like hammer, ore miner and treefeller, which you turn on from the tool's settings.
+Just dire things' tools have abilities like hammer, ore miner and treefeller. Install them as upgrades in a smithing table, then turn them on from the tool's settings.
 Tool abilities can be used in JDT machines, and are charged from them.
 On tools that don't hold FE, each block or item costs 2 durability.
 Tools that hold FE pay FE instead, 50 FE a block for area mining.
@@ -351,7 +351,7 @@ Networked pipes take a lot of it.
 ### Logistic Pipes
 
 Requirements: Silicon
-Items: Networked Provider Pipe, Networked Stocking Pipe
+Items: Networked Provider Pipe, Networked Stocking Pipe, (Optional) Networked Routing Pipe
 
 Networked pipes send items only where they're needed, instead of filling everything they lead to.
 Put a provider pipe on the chest to take from and a stocking pipe on the machine or chest to fill, with routing pipes at the junctions between them.
@@ -403,14 +403,28 @@ Pipes charge for every stack inside a package.
 ### Long-distance Pipes
 
 Requirements: Pipes
-Items: Item Loader, Item Unloader
+Items: Item Loader, Item Unloader, Locking Track Kit, Booster Track Kit, Iron Crowbar, Storage Minecart, (Optional) Fluid Loader, (Optional) Fluid Unloader, (Optional) Minecart with Tank, (Optional) Advanced Copper Pipe
 
 Pipes cost FE for every block an item moves.
 For moving lots of items long distances, it's significantly more efficient to use rails.
 You can put sophisticated storage containers in a minecart.
+A loader goes over the track and an unloader under it. Pipes fill one and empty the other.
+A track kit turns track you've already placed into that kind. A locking track at the loader or unloader holds the cart until nothing more can move, so a slow pipe can send it off half full.
+Right-click the locking track with a crowbar until it's on boarding, and it pushes the cart off the way its arrow points. With one at each end, a cart goes back and forth by itself.
+Booster tracks keep the cart moving, as long as they have a redstone signal.
 Extended crafting's basic table makes rails, and an auto table automates it.
 A pipe into a nether portal sends its items to a copper pipe pulling from the portal on the other side, for 25 FE a stack.
 Both sides have to be loaded. Use advanced copper pipes, since a copper pipe sends one item at a time.
+
+### Trains
+
+Requirements: Long-distance Pipes
+Items: Steam Locomotive, (Optional) Diesel Locomotive, (Optional) Iron Turnout Track, (Optional) Switch Track Motor, (Optional) Block Signal, (Optional) Signal Block Surveyor, (Optional) Signal Tuner, (Optional) Signal Receiver Box
+
+A locomotive pulls carts without booster tracks. Sneak and right-click one cart with a crowbar, then the next, to link them.
+A steam locomotive burns anything a furnace does and needs water. A diesel locomotive burns liquid fuel.
+To run more than one train on a line, split it with block signals, paired with a signal block surveyor. They show whether there's a cart between them.
+A signal tuner links a block signal to one receiver: a switch motor, which picks the way at a turnout, or a receiver box, which can give a locking track redstone when the way is clear.
 
 ### Worldspikes
 
@@ -520,7 +534,7 @@ Charge them in oritech's charger.
 ### Flight
 
 Requirements: Batteries
-Items: Jetpack, (Optional) Eclipse Alloy Chestplate, (Optional) Swiftwolf's Rending Gale
+Items: Jetpack, (Optional) Eclipse Alloy Chestplate, (Optional) Swiftwolf's Rending Gale, (Optional) Upgrade: Flight
 
 The jetpack burns 5 FE a tick while thrusting and holds 10,000 FE, about 100 seconds of flight.
 Carry batteries to keep it charged: sneak and right-click with a battery to choose how it charges the FE items in your inventory.
@@ -598,7 +612,7 @@ Meat drops cooked, bones can burn into coal dust, and rotten flesh into solid bi
 ### Mob Gear
 
 Requirements: Automatic Slaughter
-Items: Repair Talisman, Alchemical Chest, (Optional) Undamaged Label
+Items: Repair Talisman, Alchemical Chest, (Optional) Undamaged Label, (Optional) Advanced Copper Pipe
 
 Overworld mobs wear and carry gear, and drop it worn when you or a clicker kill them.
 Worn gear gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of.
@@ -609,7 +623,7 @@ Processing gear is optional: gates only ever take plain drops.
 ### Uncrafting
 
 Requirements: Mob Gear
-Items: Uncrafting Table, (Optional) Precision Uncrafter
+Items: Uncrafting Table, (Optional) Precision Uncrafter, (Optional) Material Label, (Optional) Pattern Label, (Optional) Quality Label
 
 Nether mobs drop jewelry, each mob with metals and gems of its own.
 Deeper nethers drop more of it, and add better metals.
