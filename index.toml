@@ -2172,6 +2172,11 @@ hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
+metafile = true
+
+[[files]]
 file = "mods/limlib.pw.toml"
 hash = "1a62d5d796983442c52a769e8ce9a14eef996024338d6e3d913cc07807cfd1c7"
 metafile = true
@@ -2268,6 +2273,11 @@ metafile = true
 [[files]]
 file = "mods/projectfe-0.1.0.jar"
 hash = "3fb40401c9a2536f20cb2c277c630e85620b524289b7e43c1f27352dd23ddc1c"
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
 
 [[files]]
 file = "mods/railcraft-reborn.pw.toml"

@@ -553,3 +553,5 @@ Then go through its items for any that need a purpose or usage line (Tooltips, a
 - Dark and Red Matter tools keep their area abilities for free, as the reward for making them. Just Dire Things' block
   abilities cost 2 durability when unpowered.
 - The Time Wand doesn't work on The Cube.
+- Leaves Be Gone does fast leaf decay. Accelerated Decay would strip healthy ore trees, since it reads vanilla's leaf distance,
+  which Ore Leaves keep at 7.
