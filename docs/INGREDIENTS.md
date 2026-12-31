@@ -96,6 +96,8 @@ Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, com
 Blaze powder, ender pearls, rotten flesh, gunpowder, shulker shells, Wooden Ties and the seven gems of Iron's Gems 'n Jewelry have storage blocks of their own
 (`storage_blocks.js`), so they compress too.
 
+A wheat and a green dye make a slimeball (`slimeball.js`), so it doesn't take finding slimes before the Assembler makes them.
+
 ## Just Dire Things
 
 Goo turns a block into raw ore over time (`goospread`), and the raw ore smelts into the material. Tier 1 Goo is

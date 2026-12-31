@@ -1781,6 +1781,10 @@ file = "kubejs/server_scripts/rolling.js"
 hash = "d45ad02c3ce24ed17def5e692fdeb83a12c4795dd558446ba8bcc0031c4dff26"
 
 [[files]]
+file = "kubejs/server_scripts/slimeball.js"
+hash = "072cf4cd7db5da3d950f1af5616f3a672b9450e464e67ce8c3cf620ce59a1cb3"
+
+[[files]]
 file = "kubejs/server_scripts/sophisticated_tiers.js"
 hash = "ea5ce781dc278e8695e75c6ada42ca540bef36242604ac6978537b607f83b296"
 
