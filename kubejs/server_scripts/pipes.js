@@ -6,7 +6,8 @@
 // is their gate (quartz dust's EMC, data/cube/pe_custom_conversions/cube.json). They also take a honeycomb, few enough to
 // find or condense, since bees have no processing to automate. Classic Pipes'
 // upgrade recipes stay: 8 pipes around a part make 8 fluid, advanced, inverted or networked
-// pipes of another kind. Its other recipes, which made those pipes straight from materials,
+// pipes of another kind. One pipe and the whole part also make 1, for when a player needs just one; eight at a time spend
+// an eighth of the part each, so bulk still takes the ring. Its other recipes, which made those pipes straight from materials,
 // are removed, and so is the Flint Pipe (no_duplicates.js).
 //
 // The Request Pipe's part is an ender pearl. The Recipe Pipe, which crafts on request, comes a step after the pipes that
@@ -54,17 +55,49 @@ const NETWORKED_UPGRADES = [
   { id: 'classicpipes:request_pipe', part: '#c:ender_pearls' },
 ]
 const RECIPE_PIPE = 'classicpipes:recipe_pipe'
+const PIPE_MODS = ['classicpipes', 'cube_tweaks']
 // In place of the removed Crafter
 const RECIPE_PIPE_PART = 'extendedcrafting:basic_auto_table'
 const RECIPE_PIPE_ASSEMBLER_TICKS = 96
 
 const STRENGTHENED_GLASS_METALS = ['iron', 'tin', 'nickel', 'invar', 'brass']
 
+// Upgrades with recipes of their own below
+const OWN_UPGRADES = NETWORKED_UPGRADES.map(upgrade => upgrade.id).concat([RECIPE_PIPE])
+
+const ingredientString = json => json.has('tag') ? `#${json.get('tag').getAsString()}` : String(json.get('item').getAsString())
+
+// The pipe and part of a recipe that makes 8 pipes from 8 around a part, or null for any other recipe
+const pipeUpgradeOf = json => {
+  const result = json.get('result')
+  if (!result.has('count') || result.get('count').getAsInt() !== 8) return null
+  const rows = json.get('pattern')
+  if (rows.size() !== 3) return null
+  const cells = [0, 1, 2].map(row => String(rows.get(row).getAsString())).join('')
+  const pipe = cells.charAt(0)
+  const part = cells.charAt(4)
+  if (pipe === ' ' || part === ' ' || part === pipe || cells !== `${pipe.repeat(4)}${part}${pipe.repeat(4)}`) return null
+  const key = json.get('key')
+  return { id: String(result.get('id').getAsString()), pipe: ingredientString(key.get(pipe)), part: ingredientString(key.get(part)) }
+}
+
 const pipeIngredient = ingredient =>
   ingredient.startsWith('#') ? { tag: ingredient.substring(1) } : { item: ingredient }
 
 ServerEvents.recipes(event => {
   MATERIAL_RECIPES.forEach(id => event.remove({ id: id }))
+
+  const upgrades = NETWORKED_UPGRADES.map(upgrade => ({ id: upgrade.id, pipe: '#classicpipes:pipes/networked', part: upgrade.part }))
+    .concat(ADDED_WOODS.map(wood => ({ id: `cube_tweaks:${wood}_fluid_pipe`, pipe: `cube_tweaks:${wood}_pipe`, part: HONEYCOMB })))
+  PIPE_MODS.forEach(mod => event.forEachRecipe({ mod: mod, type: 'minecraft:crafting_shaped' }, recipe => {
+    const upgrade = pipeUpgradeOf(recipe.json)
+    if (upgrade != null && upgrade.id.endsWith('_pipe') && !OWN_UPGRADES.includes(upgrade.id)) upgrades.push(upgrade)
+  }))
+  upgrades.forEach(upgrade => {
+    const names = [upgrade.id, upgrade.pipe, upgrade.part].map(name => name.replace('#', '').replace(/[:/]/g, '_'))
+    event.shapeless(upgrade.id, [upgrade.pipe, upgrade.part]).id(`cube:pipes/one/${names[0]}_from_${names[1]}_and_${names[2]}`)
+  })
+  console.info(`[pipes] ${upgrades.length} upgrades for one pipe`)
 
   NETWORKED_UPGRADES.forEach(upgrade => {
     event.remove({ output: upgrade.id })

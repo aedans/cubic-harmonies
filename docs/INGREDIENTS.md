@@ -233,7 +233,7 @@ steel replace Railcraft's.
 
 Each base pipe is 2 blocks of its material around a Strengthened Glass (Railcraft), and makes 1, or 2 wooden ones. Extended
 Crafting's Basic Table or Basic Auto Table makes 8 from the same. Classic Pipes' upgrade recipes stay, making 8 pipes of another kind from 8 pipes and a
-part: fluid pipes take a honeycomb, and the other networked pipes their own part. Strengthened Glass takes 6 glass, a
+part: fluid pipes take a honeycomb, and the other networked pipes their own part. One pipe and the whole part make 1. Strengthened Glass takes 6 glass, a
 metal, a quartz and a water bucket for 6 by hand; the Basic Table makes 6 from 2 glass, the quartz and the metal.
 
 | Item | Made from |
