@@ -17,7 +17,8 @@ const DROP_CHANCE = 1
 // Each mob: how often each armor slot is filled and with what (by weight), and how often it holds something and what
 const ZOMBIE_TOOLS = { wooden_sword: 4, stone_sword: 4, iron_sword: 1, wooden_shovel: 4, stone_shovel: 4, iron_shovel: 1, stone_axe: 2 }
 const MOB_GEAR = {
-  zombie: { armor: { leather: 140, chainmail: 30, iron: 20, golden: 8, diamond: 2 }, fills: 0.07, holds: ZOMBIE_TOOLS, holding: 0.06 },
+  // Copper and gold from zombies and iron from skeletons, before a Deep Drill
+  zombie: { armor: { leather: 99, copper: 50, chainmail: 20, iron: 15, golden: 14, diamond: 2 }, fills: 0.07, holds: ZOMBIE_TOOLS, holding: 0.06 },
   husk: { armor: { leather: 160, golden: 30, iron: 10 }, fills: 0.07, holds: ZOMBIE_TOOLS, holding: 0.06 },
   drowned: { armor: { leather: 120, chainmail: 70, iron: 10 }, fills: 0.07 },
   skeleton: { armor: { chainmail: 4, leather: 4, iron: 1 }, fills: 0.08, holds: { bow: 1 }, holding: 1 },

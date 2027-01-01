@@ -5,8 +5,9 @@ export type Gathering = {
   metal: number
   gem: number
   platinum: number
-  // A common mob's drop, with its spawn, kill and move
+  // A common mob's drop, with its spawn, kill and move. The undead have their own, since Smite is an early way to kill them in two hits
   drop: number
+  undead: number
   // A block of terrain, a log and a crop
   block: number
   log: number
@@ -24,7 +25,7 @@ const HARMONICS = [
   'harmonic_noise',
 ].map(name => `kubejs:${name}`)
 
-export const gathered = ({ metal, gem, platinum, drop, block, log, crop, cluster, shard }: Gathering): Record<string, number> => ({
+export const gathered = ({ metal, gem, platinum, drop, undead, block, log, crop, cluster, shard }: Gathering): Record<string, number> => ({
   ...each(['minecraft:raw_iron', 'minecraft:raw_copper', 'minecraft:raw_gold', 'oritech:raw_nickel', 'oritech:raw_uranium'], metal),
   ...each(['minecraft:coal', 'minecraft:diamond', 'minecraft:emerald', 'minecraft:quartz', 'railcraft:coal_coke'], gem),
   // An ore gives several
@@ -33,20 +34,20 @@ export const gathered = ({ metal, gem, platinum, drop, block, log, crop, cluster
   // Found a few at a time
   'minecraft:ancient_debris': metal * 6,
   ...each([
-    'minecraft:rotten_flesh', 'minecraft:gunpowder', 'minecraft:bone', 'minecraft:blaze_powder', 'minecraft:string',
-    'minecraft:slime_ball',
+    'minecraft:gunpowder', 'minecraft:blaze_powder', 'minecraft:string', 'minecraft:slime_ball',
   ], drop),
+  ...each(['minecraft:rotten_flesh', 'minecraft:bone'], undead),
   // One in two kills, and endermen take twice the hits. A wither skeleton drops a skull once in 40.
   'minecraft:ender_pearl': drop * 3,
-  'minecraft:wither_skeleton_skull': drop * 40,
+  'minecraft:wither_skeleton_skull': undead * 40,
   ...each([
     'minecraft:soul_sand', 'minecraft:soul_soil', 'minecraft:glowstone', 'minecraft:sand', 'minecraft:end_stone',
     'minecraft:cobblestone', 'minecraft:stone', 'minecraft:dirt', 'minecraft:sculk',
   ], block),
   'minecraft:glowstone_dust': block / 4,
   'minecraft:oak_log': log,
-  // Soaked in the creosote its own log makes
-  'railcraft:wooden_tie': log + 230,
+  // Half a plank, soaked in the creosote of a log and a third
+  'railcraft:wooden_tie': log * 1.5 + 230,
   ...each(['minecraft:wheat', 'minecraft:sugar', 'minecraft:nether_wart'], crop),
   'minecraft:black_dye': crop * 2,
   'minecraft:amethyst_cluster': cluster,

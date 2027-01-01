@@ -10,7 +10,7 @@ hash = "de0db9d9c1c5db6603beb3de5fb228e51a1875b6ea883b85936174c8539f5b96"
 
 [[files]]
 file = "config/compress-startup.toml"
-hash = "8525da3668ac38325d097c99240d39645b2ab862b0cbd67fdcf8dd53ad2d0de8"
+hash = "900ff8838f1850b71a7166a2cd5a6326279b38099d3d0e3dcf0402fa52b9af68"
 
 [[files]]
 file = "config/explorerscompass-common.toml"
@@ -22,7 +22,7 @@ hash = "af22c97ada46bc6bb41952ff9011e5aed6e8f827e2373a5eef79983b20396985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_cube.snbt"
-hash = "08150bd0dc1d1e95f050387073085e3aeab1abb12cdd818cc893876f9ad5a97f"
+hash = "390b3a01ef1fc6190bd66b40c16dd1ce887976e94781ed4519c1d7d4f988a957"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +30,7 @@ hash = "fde93f863764607826b4cc149555fd41f48635573ea868d775f0cddde24b7086"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "51c2e0c0e07c67336b4e9d459991f033c6c7d83cc3274b19e747f80b34c21915"
+hash = "2bff41e5722390db3b8d321ec4fd3d67a4427c06040de559585afd3b68f0e2aa"
 
 [[files]]
 file = "config/iris.properties"
@@ -90,7 +90,7 @@ hash = "8b5f019561a1ab4d44f0e52a8fe1dc0400a6001b8682bb14b5fbb5b0651fa5ec"
 
 [[files]]
 file = "config/soulshards/tiers.json"
-hash = "950b379c9fef6cfc697e661e3564aaf0fa03626a4cfe20e26f28dbd7a6aa27a9"
+hash = "f5bb6dec580ddc392062602390a389805dd6768493ed129d191231be49351a64"
 
 [[files]]
 file = "config/tieredfurnaces-common.toml"
@@ -170,7 +170,7 @@ hash = "8c90fd922a37c5f0a29dd591d990df11f885b687a47a8bf255857e4fdf9477d9"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/justdirethings.json"
-hash = "b16002eb0d305e401cf7ec460656e33529c53197ebc8e140f945c0b54ea03022"
+hash = "06d70751c7b47e0b7f528594cef45364a5268e0bd381c0fd0abfe90d74b433c2"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/naturescompass.json"
@@ -214,7 +214,7 @@ hash = "ebbd0abd5a9f3e5404aa8f3284113350799abc1c5b1f6f2692cdf31f40255c3e"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/soulshards.json"
-hash = "289485e104be93ed1154f7cd604cb1008cb50f10983f94cbdf11d51d909f6d18"
+hash = "a82dc0ba09e95db0a09dd95d4a04b5c83d64e5564b5c72819283ddc291f54778"
 
 [[files]]
 file = "kubejs/assets/cube_tweaks/item_notes/tieredfurnaces.json"
@@ -411,6 +411,14 @@ hash = "7d9bc684037a61122030938dff09c1917e5bd327870c914902261bdb86cadc4e"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/onyx_block.png"
 hash = "5b30e06d47f5162305eda98032c8894884e0f87b1a668d82b13b0ea5640d9c42"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/packed_goo_tier1.png"
+hash = "a8703141085184109abb05bfffb5c8d8d5179e03e792d0ebebd1b0e1774a4760"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/packed_goo_tier2.png"
+hash = "e049e5c8b225a8cfe66eadffdf2dbb0520dce2977d1fbb83aab5a155afd051b8"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/peridot_block.png"
@@ -1110,7 +1118,7 @@ hash = "3abd259b3b349c20c402136b0fbf5557d24c940304ff20c5ae3948ab9880aa8e"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/cube.json"
-hash = "2286d5ccb9f2f553dd5fa2652a6e03d163a47fb2fa8df7dd0d785a7b6529073e"
+hash = "aea6a1414668cc2685791844a56892a485b83d7775e5b23c874efb25ab6d48c7"
 
 [[files]]
 file = "kubejs/data/cube/pe_custom_conversions/ladders.json"
@@ -1613,6 +1621,10 @@ file = "kubejs/server_scripts/battery_box.js"
 hash = "39997455d8b154582ad80354d63e0df1634334f3c761f75097f582fc5ee36017"
 
 [[files]]
+file = "kubejs/server_scripts/biopolymer.js"
+hash = "09c45b7772fdee0f415322c48fe23ebc759b8bc2164e589d30ded13c319680cb"
+
+[[files]]
 file = "kubejs/server_scripts/budding_amethyst.js"
 hash = "37685c6acab590f38cd87649e877d47a44a8e391e3cdf9dab3ae31673efded41"
 
@@ -1631,6 +1643,10 @@ hash = "fad78d8945f8738af7ec4ad73ba49995a2d00890b96b9af4b39e17424e5343e1"
 [[files]]
 file = "kubejs/server_scripts/compress_tiers.js"
 hash = "2569e264f846afb2b934212201cdd1e8ea9b82d87f50de3997f757e63f9b2ae7"
+
+[[files]]
+file = "kubejs/server_scripts/creosote.js"
+hash = "99318377a1f7ec204e37c3dda30c65d5488c49bc7f6e122d7cfff8a239b07e24"
 
 [[files]]
 file = "kubejs/server_scripts/dump_missing_emc.js"
@@ -1674,7 +1690,7 @@ hash = "9bb3279d567afe03797c4cf2bdd45520bf51e6bccb391c103942da542fdb67d3"
 
 [[files]]
 file = "kubejs/server_scripts/goo.js"
-hash = "a1e162787602869f99a48b1f341c7e6156d056a391dd3bd1801b972cf4814a5d"
+hash = "9a624633c1f7f51e827d250cc355a78ba399ac14dd14c4b9854557d4a757f9aa"
 
 [[files]]
 file = "kubejs/server_scripts/jdt_machines.js"
@@ -1686,7 +1702,7 @@ hash = "0d91e86eba007c8ee50283fcafe2b06adb3200456e8efcd8171b7b66a137b046"
 
 [[files]]
 file = "kubejs/server_scripts/just_a_battery.js"
-hash = "08a20c3a41e78d612fba6936318bde1b7c58d101889074f1e0b2523d5b6374ac"
+hash = "ae92f342af50dff03492272078d86f6d970faa032b57e7ded8c50a4e58c5af15"
 
 [[files]]
 file = "kubejs/server_scripts/ladders.js"
@@ -1710,7 +1726,7 @@ hash = "68aa5c6765ee6a083b6725ec145e2790b68f1b810845ccf8199a031c81332241"
 
 [[files]]
 file = "kubejs/server_scripts/mob_gear.js"
-hash = "24e4021451d3069b6143490385e75c9fb988781508ffa94908bc680a9f7261a4"
+hash = "a392f896c2c421d7ce4be7b8d816b9f55465354535a27d9c64b33ee1ed7dc1ff"
 
 [[files]]
 file = "kubejs/server_scripts/nether_jewelry.js"
@@ -1746,7 +1762,7 @@ hash = "81519aa7f4ae43dcbb98fa6971a1707bd1bbb80b687eba41c63363e101cde00e"
 
 [[files]]
 file = "kubejs/server_scripts/oritech_machines.js"
-hash = "b90951261efc61c0d6d7a4ca6d4148f74be83f4e388932a8465d689ab341d5a1"
+hash = "6082b6347f4c68da029af1a44acae7a1ee74a10e56fccdb0aca39a65194ae0b7"
 
 [[files]]
 file = "kubejs/server_scripts/packaging.js"
@@ -1802,7 +1818,7 @@ hash = "4d41aedeaba39f230b11e57d669d751d2a5061f45b7121acf950d0d57115acfd"
 
 [[files]]
 file = "kubejs/server_scripts/speed_addon.js"
-hash = "f1f546ac40c962836ff49f516d9e44cf58385185fa4bfa26a8a55299d9a6c945"
+hash = "f5766be72026892bf942c5f8f0edf33b3604b8ee27f8494b990d34332178bc70"
 
 [[files]]
 file = "kubejs/server_scripts/storage_blocks.js"
@@ -1918,7 +1934,7 @@ hash = "bc007b7dd3a74d49f6dff82c1355a0461d4958868b1d7d1bb3b53377567a333d"
 
 [[files]]
 file = "kubejs/startup_scripts/storage_blocks.js"
-hash = "26aaa8ac32583a3cc0240a0dcc5259c37674e0223da98701cb3f3e2fe12c3e3d"
+hash = "c60cb600be4a566f19a7f3eb918d0341041f75936a2c416a798e864bcee30d13"
 
 [[files]]
 file = "kubejs/startup_scripts/the_cube.js"
@@ -2039,7 +2055,7 @@ metafile = true
 
 [[files]]
 file = "mods/cube_tweaks-0.1.0.jar"
-hash = "30a6d4b5f7be250780ca50af8f748f62a25d66eeae49689a5b6a9a9209add504"
+hash = "5b1bfecd592835862b42dcfeac61b334c52235210609a9acd45714e52f7636b7"
 
 [[files]]
 file = "mods/cucumber.pw.toml"

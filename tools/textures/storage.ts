@@ -57,6 +57,24 @@ export const rottenFlesh: Texture = (() => {
   }
 })()
 
+// Goo squeezed into a block: glossy lumps in a skin a shade darker, in each goo's own colours.
+const lumps = (shades: Ramp, seed: number): Texture => {
+  const next = random(seed)
+  const centres = Array.from({ length: 9 }, (_, at) => ({
+    x: (at % 3) * 5.3 + 1 + next() * 3, y: Math.floor(at / 3) * 5.3 + 1 + next() * 3, size: 2.4 + next(),
+  }))
+  return (x, y) => {
+    if (x === SIZE - 1 || y === SIZE - 1) return shade(shades, 0)
+    if (x === 0 || y === 0) return shade(shades, 2)
+    const lump = centres.find(({ x: cx, y: cy, size }) => Math.hypot(x - cx, y - cy) < size)
+    if (lump === undefined) return shade(shades, 1)
+    const lit = (lump.x - x) + (lump.y - y)
+    return shade(shades, lit > 2 ? 5 : lit > 0.5 ? 4 : lit > -2 ? 3 : 2)
+  }
+}
+export const packedPrimogel = lumps(ramp('#34323D', '#494348', '#675F5E', '#7D7575', '#968790', '#9F98B7'), 14)
+export const packedBlazebloom = lumps(ramp('#690000', '#9D0000', '#BF0000', '#E63300', '#FA7400', '#FFB600'), 15)
+
 // Shells set in two rows of two, each a ridged dome.
 const SHELL = ramp('#3F2A40', '#5F4060', '#7F5A80', '#9A739A', '#B791B6', '#D6B8D4')
 const DOME = ['01111110', '14444431', '14555331', '13333321', '01111110', '13333321', '12222221', '01111110']

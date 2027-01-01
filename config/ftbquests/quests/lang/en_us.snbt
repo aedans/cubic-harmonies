@@ -232,6 +232,8 @@
 		"Gold blocks on tier 2 goo make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy."
 		""
 		"Tier 2 is revived with nether wart or blaze powder, tier 3 with chorus fruit or ender pearls, and tier 4 with sculk."
+		""
+		"Tier 3 takes a lot of tier 2, which only the assembler makes cheaply."
 	]
 	"quest.1CBE000000000043.title": "Farming"
 	"quest.1CBE000000000043.quest_desc": [
@@ -261,7 +263,7 @@
 		""
 		"You don't have to stay nearby if a worldspike keeps the cage loaded. Higher tiers only make it faster."
 		""
-		"Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo."
+		"Start with zombies. Tier 2 goo takes a lot of rotten flesh, and their farm can sit right beside The Cube."
 	]
 	"task.1CBE000000002704.title": "Enchanted Book - Soul Stealer"
 	"quest.1CBE000000000062.title": "Soul Infuser"
@@ -278,7 +280,7 @@
 		""
 		"It pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so use a sword that kills in few hits."
 		""
-		"A dark matter sword kills most mobs in two and never wears out."
+		"An iron sword with smite II kills zombies and skeletons in two. A dark matter sword does that to most mobs and never wears out."
 	]
 	"quest.1CBE000000000064.title": "Herding"
 	"quest.1CBE000000000064.quest_desc": [
@@ -298,9 +300,9 @@
 	]
 	"quest.1CBE000000000045.title": "Mob Gear"
 	"quest.1CBE000000000045.quest_desc": [
-		"Overworld mobs wear and carry gear, and drop it worn when you or a clicker kill them."
+		"Overworld mobs wear and carry gear, and drop it worn when you or a clicker kill them. Zombies' has the most copper and gold, and skeletons' the most iron, so they're a source of metal before you have a bedrock extractor."
 		""
-		"Worn gear gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of."
+		"Worn gear only gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of, so repair it first."
 		""
 		"Each repair talisman in an alchemical chest mends everything in it by 1 durability a second, for free."
 		""
@@ -441,6 +443,18 @@
 	"quest.1CBE000000000017.quest_desc": [
 		"Tin and zinc are byproducts of pulverizing raw gold and raw copper respectively."
 	]
+	"quest.1CBE000000000095.title": "Tree Farm"
+	"quest.1CBE000000000095.quest_desc": [
+		"An axe with the treefeller upgrade fells a whole tree at once. In a breaker, that costs the same FE as breaking one log."
+		""
+		"A ferricore axe fells up to 64 logs. Four spruce saplings in a square grow a giant one of about 80, which takes a blazegold axe."
+		""
+		"Every log wears the axe, so keep it repaired."
+		""
+		"A coke oven makes creosote from logs, for wooden ties, and leaves charcoal. Coal makes twice as much as a log, and leaves coke for steel."
+		""
+		"Coke ovens are slow but cost no FE, so build several."
+	]
 	"quest.1CBE000000000041.title": "Bedrock Extractor"
 	"quest.1CBE000000000041.quest_desc": [
 		"The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out. There's one for every ore but platinum."
@@ -454,6 +468,8 @@
 	"quest.1CBE000000000075.title": "Centrifuge"
 	"quest.1CBE000000000075.quest_desc": [
 		"The centrifuge makes carbon fibre and plastic, and with a fluid addon it works with fluids too."
+		""
+		"It makes creosote from compressed logs, for FE, hundreds of times faster than a coke oven."
 	]
 	"quest.1CBE000000000040.title": "Foundry"
 	"quest.1CBE000000000040.quest_desc": [

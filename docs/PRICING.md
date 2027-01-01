@@ -29,7 +29,7 @@ Every derived price is built from these.
 | A minute of waiting | 400 FE (200 EMC) | What a Time Wand spends to skip it, below. Counted in 3-second units of 10 EMC, since ProjectE rounds fractions down |
 | A point of durability | about 7 FE | ProjectE's Repair Talisman mends 1 a second on each item, at the waiting rate. There's no XP (No Experience), so no Mending |
 | Moving a farm's drop | 25 FE | An allowance, as much as a Dropper's drop. A stack takes about 8 FE through 40 plain pipes, and drops often travel one to a stack, plus batteries to carry to a cage in another dimension |
-| A kill | what the mob's common drops are worth | ProjectE's own drop values, like Gunpowder at 192 and Bones at 144, so a common mob's kill is worth roughly 150 to 200 EMC |
+| A kill | what the mob's common drops are worth | Rotten Flesh, Gunpowder and Bones at 384, so a common mob's kill is worth roughly 400 EMC |
 
 ### Time
 
@@ -56,6 +56,20 @@ The amounts players see are in tooltips; these are where they're set.
   | Dark Matter, Efficiency V | 20 | 195 |
 
   Anything soft enough to break in a tick, like crops, is 10.
+- Trees: a Breaker pays one log's FE for a whole tree felled with Treefeller (cube-tweaks `Felling`). Just Dire Things makes the break take
+  as long as every log, so paid by time it saved nothing. A Breaker below a trunk pays more for each log higher up, so without Treefeller
+  a tree costs more than its logs are worth. For 5 logs an oak and 80 a giant spruce, with 50 FE a sapling, and 7 FE for each point of wear, 2 a log:
+
+  | Farm | FE a log |
+  |---|---|
+  | Oak, a Breaker with an Iron Axe | 175 |
+  | Oak, Treefeller on a Ferricore Axe (up to 64 logs) | 34 |
+  | Giant spruce, Treefeller on a Blazegold Axe (up to 128) | 17 |
+  | Condensed | 64 |
+
+  The breaking is measured in a GameTest, and the rest worked out. Bone meal adds about 220 FE a tree.
+- Creosote: free from a Coke Oven, 250 mB a log in 15 seconds or 500 mB a coal in 20. The Centrifuge makes 3,600 mB from a compressed
+  log for 1,280 FE in a second (`server_scripts/creosote.js`), about 360 FE a bucket.
 - Those machines' prices are for the block in front, and each step along the axes away from it costs the base price again
   (cube-tweaks `Reach`): a place is 50 FE in front, 100 a step aside, 200 at 3 steps and 350 at 6. A Clicker pays for the
   nearest block a mob is in, at only 5 FE a step, a Sensor for the farthest block it scans, and a Swapper for each block by its distance from
@@ -121,7 +135,7 @@ The amounts players see are in tooltips; these are where they're set.
   the last minute.
   `cube_tweaks-logistics-server.toml`.
 - Soul Shards' cages: 400 FE a mob, about what a common mob's drops are worth, or 50 in its home dimension, a click's
-  price, at twice the speed. That's 7.5 FE/t for a top cage at home and 30 away. `cube_tweaks-mobs-server.toml`; the
+  price, at twice the speed. That's 10 FE/t for a top cage at home and 40 away. `cube_tweaks-mobs-server.toml`; the
   `cube_tweaks:nether_mobs` and `end_mobs` tags set the homes.
 - Mob farms: priced with a Clicker holding a Dark Matter Sword (95,579 EMC, 13 damage, and it never wears out). Before that, an Iron Sword with Smite II also takes two hits for a zombie. A click costs 50 FE
   for each mob it hits in front of it, and 5 FE more for each block away. A mob with 20 health takes two, so at home its kill is 150 FE with its spawn, and an
@@ -131,10 +145,11 @@ The amounts players see are in tooltips; these are where they're set.
   |---|---|---|
   | Blaze Powder, 1 a kill | 175 FE | 1,536 FE |
   | Ender Pearl, 1 in 2 kills | 525 FE | 2,048 FE |
-  | Gunpowder, Bone, Rotten Flesh, 1 a kill | 175 FE | 384 FE |
+  | Gunpowder, Bone, Rotten Flesh, 1 a kill | 175 FE | 768 FE |
 
-  Rotten Flesh (ProjectE's 32) and Bones (144) are raised to Gunpowder's 192 so that farming them is worth it. A cage at home makes
-  0.01, 0.04, 0.06, 0.1 and 0.15 mobs a tick by tier (`config/soulshards/tiers.json`), so a tier 3 blaze cage makes powder
+  Rotten Flesh (ProjectE's 32), Bones (144) and Gunpowder (192) are raised to 384 so that farming them is worth it without Looting, and as
+  worth it as the Nether's drops, since their farms come first. A cage at home makes
+  0.02, 0.067, 0.1, 0.15 and 0.2 mobs a tick by tier (`config/soulshards/tiers.json`), so a tier 3 blaze cage makes powder
   faster than The Cube could condense it, about 0.033 a tick. These are worked out from average drops, not measured.
   The table assumes the mobs are herded against the block in front of the Clicker. Left where a cage scatters them, up to 4 blocks away,
   they average 3 blocks from a Clicker beside the cage, 5 from the room's edge and 7 from its corner. A step costs a hit 5 FE
@@ -144,7 +159,7 @@ The amounts players see are in tooltips; these are where they're set.
   |---|---|---|---|---|---|
   | Blaze Powder | 175 | 205 | 225 | 245 | 1,536 |
   | Ender Pearl | 525 | 645 | 725 | 805 | 2,048 |
-  | Gunpowder, Bone, Rotten Flesh | 175 | 205 | 225 | 245 | 384 |
+  | Gunpowder, Bone, Rotten Flesh | 175 | 205 | 225 | 245 | 768 |
 
 - Enchanted swords: each mob Sweeping Edge hits is 25 FE, half a click, wherever it is (`clickerFePerSweptMob`). Hits on mobs that are
   dying or were just hit are free, since they do nothing. For a Dark Matter Sword at home, herded:
@@ -158,9 +173,9 @@ The amounts players see are in tooltips; these are where they're set.
   | Looting III, for a mob that drops 0 to 2 | 150 | 85 |
   | All three | 79 | 57 |
 
-  A tier 5 cage makes 0.15 mobs a tick, so these take it from 22.5 FE/t to 12. An Enderman is 250 FE plain, 200 with Sharpness V, 150 with
+  A tier 5 cage makes 0.2 mobs a tick, so these take it from 30 FE/t to 16. An Enderman is 250 FE plain, 200 with Sharpness V, 150 with
   Downpour V and 100 with XI. Raising the click's price would make them worth more, but at 100 FE plain gunpowder would cost 275
-  against 384 condensed, and farming should cost about half. Worked out from damage and armor. Tests cover Smite III on zombies and
+  against 768 condensed, and farming should cost at most half before any of these. Worked out from damage and armor. Tests cover Smite III on zombies and
   what a sweep costs.
 - The Soul Infuser: 250 FE a soul to tier 1 and twice as much each tier after, so 4,000 FE fills a shard to tier 1,
   68,000 to tier 3 and 580,000 to tier 5, at up to 100 FE/t. Nether mobs cost twice as much and End mobs four times. It
@@ -186,8 +201,9 @@ The amounts players see are in tooltips; these are where they're set.
   outpost without FE can take its next battery.
 - Goo soil (Just Dire Things' hoes, Blazegold up) harvests and replants crops for free, like a Soul Cage's mobs: 48
   plots make about 11 wheat a minute. A Harvest Goddess Band on a pedestal over it spends 0.32 EMC and 0.32 FE a tick
-  (ProjectFE) and makes about ten times that, so roughly 6 FE a wheat. A Breaker and Placer would pay 60, as much as
-  condensing it as Hay Bales, so crops are only worth farming because of the soil.
+  (ProjectFE) and makes about ten times that, so roughly 6 FE a wheat. A Breaker and Placer would pay 60, and
+  condensing it is 192 (96 EMC, up from ProjectE's 24, so bulk hay isn't seconds of condensing). Crops are meant for the soil, after
+  Blazegold.
 - Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
   paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
   `config/buildinggadgets2-common.toml`.
@@ -260,22 +276,22 @@ What each goal costs in FE, everything in it included, and how long that takes w
 
 | Goal | FE/t by then | Ordinary factory | Experienced player | Best factory | Condensed |
 | --- | --- | --- | --- | --- | --- |
-| Advanced Table | 50 | 3.8M, 1.1 h | 0.7M, 0.2 h | 0.5M, 0.1 h | 22.0M, 6.1 h |
-| Dipoles | 50 | 2.2M, 0.6 h | 0.5M, 0.1 h | 0.4M, 0.1 h | 22.0M, 6.1 h |
-| Elite Table | 150 | 46.1M, 4.3 h | 17.1M, 1.6 h | 10.8M, 1.0 h | 239M, 22.2 h |
-| Quadrupoles | 150 | 26.1M, 2.4 h | 9.9M, 0.9 h | 6.9M, 0.6 h | 163M, 15.1 h |
-| Ultimate Table | 500 | 164M, 4.6 h | 78.0M, 2.2 h | 43.5M, 1.2 h | 792M, 22.0 h |
-| Every harmonic | 500 | 220M, 6.1 h | 117M, 3.3 h | 69.7M, 1.9 h |  |
-| The second Cube | 2,070 | 2796M, 18.8 h | 1144M, 7.7 h | 652M, 4.4 h |  |
+| Advanced Table | 50 | 3.9M, 1.1 h | 0.8M, 0.2 h | 0.5M, 0.1 h | 22.6M, 6.3 h |
+| Dipoles | 50 | 2.3M, 0.6 h | 0.5M, 0.2 h | 0.4M, 0.1 h | 22.3M, 6.2 h |
+| Elite Table | 150 | 50.4M, 4.7 h | 18.7M, 1.7 h | 10.8M, 1.0 h | 253M, 23.4 h |
+| Quadrupoles | 150 | 27.0M, 2.5 h | 10.2M, 0.9 h | 6.8M, 0.6 h | 166M, 15.4 h |
+| Ultimate Table | 500 | 184M, 5.1 h | 83.5M, 2.3 h | 43.1M, 1.2 h | 830M, 23.1 h |
+| Every harmonic | 500 | 239M, 6.6 h | 122M, 3.4 h | 69.6M, 1.9 h |  |
+| The second Cube | 2,070 | 2981M, 20.0 h | 1184M, 7.9 h | 640M, 4.3 h |  |
 
 - The crown should take a player who knows the pack 20 to 40 hours. A playtest took 8 to reach Blazegold, so the Advanced Table comes at
-  about 10 to 12. The goals after it are about 8 hours of FE for that player and 18 for an ordinary factory, and nobody
+  about 10 to 12. The goals after it are about 8.5 hours of FE for that player and 19.5 for an ordinary factory, and nobody
   spends all of The Cube's FE on a goal, so they take about twice that to play.
-- The ordinary factory is automated and nothing more: drills fed by lasers, mobs left where they spawn, an unenchanted Dark
-  Matter Sword, water for molten metal, Peltier Elements, and catalysts from the Advanced Table.
+- The ordinary factory is automated and nothing more: drills fed by lasers, mobs left where they spawn, an Iron Sword with Smite II,
+  which takes four hits for anything that isn't undead, water for molten metal, Peltier Elements, and catalysts from the Advanced Table.
 - The experienced player has every optimization below that comes early, and the best factory has them all.
-- Optimizing has to save more time than it takes to build, or waiting is the better plan. An ordinary factory saves about 11 hours on the way to the
-  crown with the early ones, and 14 with all of them.
+- Optimizing has to save more time than it takes to build, or waiting is the better plan. An ordinary factory saves about 12 hours on the way to the
+  crown with the early ones, and 16 with all of them.
 - Someone can always wait instead. Condensing everything takes five to ten times as long as an ordinary factory, so a night buys
   about one goal.
 - These hours are only FE. Goo is slow too: the Advanced Table takes about 7 hours of one block face, and the Elite and Ultimate
@@ -287,19 +303,20 @@ What there is to build in the meantime, and the hours each saves an ordinary fac
 | Optimization | After | Advanced Table | Dipoles | Elite Table | Quadrupoles | Ultimate Table | Every harmonic | The second Cube |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Batteries at the drills | Early |  |  | 0.2 | 0.2 | 0.1 | 0.1 | 0.2 |
-| Herding mobs | Early |  |  | 0.1 |  | 0.1 | 0.1 | 0.4 |
-| The right sword for each farm | Early |  |  | 0.3 |  | 0.3 | 0.2 | 0.8 |
-| Sweeping Edge | Early |  |  | 0.2 |  | 0.2 | 0.2 | 0.5 |
-| Looting | Early |  |  | 0.4 | 0.1 | 0.4 | 0.4 | 1.2 |
-| Fortune III on goo and amethyst | Early |  | 0.1 |  |  |  |  | 0.1 |
-| Efficiency on Breakers | Early |  |  |  |  |  |  | 0.1 |
-| Crops on goo soil | Early |  |  |  |  |  |  |  |
-| Advanced Compacting Upgrades | Early |  |  | 0.3 | 0.1 | 0.2 | 0.2 | 0.5 |
-| Quenching in the Chiller | Early | 0.3 | 0.2 | 0.8 | 0.4 | 0.8 | 1.2 | 5.9 |
+| Herding mobs | Early |  |  | 0.2 |  | 0.2 | 0.2 | 0.6 |
+| The right sword for each farm | Early |  |  | 0.4 | 0.1 | 0.4 | 0.4 | 1.1 |
+| Sweeping Edge | Early |  |  | 0.3 |  | 0.3 | 0.3 | 0.7 |
+| Looting | Early | 0.1 |  | 0.6 | 0.1 | 0.7 | 0.6 | 1.7 |
+| Fortune III on goo and amethyst | Early |  |  |  |  |  |  | 0.1 |
+| Efficiency on Breakers | Early |  |  |  |  |  |  |  |
+| Crops on goo soil | Early |  |  |  |  |  |  | 0.1 |
+| Advanced Compacting Upgrades | Early |  |  | 0.3 | 0.1 | 0.2 | 0.2 | 0.8 |
+| Quenching in the Chiller | Early | 0.3 | 0.2 | 0.8 | 0.4 | 0.9 | 1.2 | 5.9 |
 | The Foundry in a hot biome | Early | 0.4 | 0.2 | 0.5 | 0.6 | 0.4 | 0.5 | 2.2 |
 | The Chiller in a cold biome | Early |  |  |  |  |  |  |  |
 | Matter furnaces | Early | 0.2 | 0.1 | 0.3 | 0.4 | 0.2 | 0.2 | 0.4 |
 | Efficiency Addons | Advanced Table | 0.3 | 0.2 | 1.0 | 0.5 | 1.3 | 1.8 | 6.5 |
+| Dark Matter Swords | Advanced Table |  |  | 0.4 | 0.1 | 0.5 | 0.5 | 1.1 |
 | Catalysts from turbofuel | Advanced Table |  |  |  |  | 0.1 | 0.1 | 0.1 |
 | Fortune past III | Advanced Table |  |  |  |  |  |  |  |
 | An Orest | Elite Table | 0.1 |  | 0.3 | 0.3 | 0.3 | 0.2 | 0.5 |
@@ -351,18 +368,18 @@ worth more.
 
 | Item | From | EMC |
 |---|---|---|
-| Wither Skeleton Skull | 120 kills: 120 Bones and 40 Coal for 3 skulls | 7,466 |
+| Wither Skeleton Skull | 120 kills: 120 Bones and 40 Coal for 3 skulls | 17,066 |
 | Resin Clump | two hits on a Creaking, for about 5 clumps that are each broken off a log | 35 |
-| Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,024 |
+| Goat Horn | 2 Wheat to breed a goat and 20 minutes to grow it, for 2 horns | 2,096 |
 | Ore Sapling, Nether Ore Sapling | breaking 20 Ore Leaves, which drop one 1 time in 20 | 500 |
 | Filtered Nova Catalyst | a Nova Catalyst; the sample blocks come back | its catalyst |
 
-Solid Biofuel is worth a Packed Wheat, 96, since either makes one Raw Biopolymer. The Assembler's recipe would price it at 6,489, and
+Solid Biofuel is worth a Packed Wheat, 384, the same as the flesh it burns from. The Assembler's recipe would price it at 6,489, and
 Fire Aspect burns flesh into it, so a zombie farm would make EMC. Coal dust, at 1,649, burns from a quarter of skeletons a level.
 
 ### Mob gear and jewelry
 
-What a kill's extra drops are worth, measured over 300 to 1,000 kills each. A common mob's plain drops are worth 150 to 200.
+What a kill's extra drops are worth, measured over 300 to 1,000 kills each. A common mob's plain drops are worth about 400.
 
 - Overworld mobs drop every piece of gear they have, so how many have any sets the rate. In 10 kills, zombies and skeletons drop
   about 3 pieces of armor and tools, creepers and spiders 2 charms, and skeletons also 10 bows. Measured over
@@ -379,7 +396,7 @@ What a kill's extra drops are worth, measured over 300 to 1,000 kills each. A co
 
 | Item | From | EMC |
 |---|---|---|
-| Rejuvenation Catalyst | 9 TNT (964 each) and 16 Repair Talismans (2,226 each) in the Advanced Table | 44,292 |
+| Rejuvenation Catalyst | 9 TNT (1,924 each) and 16 Repair Talismans (2,226 each) in the Advanced Table | 52,932 |
 
 Fixed, so work it out again if TNT or talismans change. Oritech's Centrifuge makes one from a talisman and 500 mB of
 turbofuel, about 26,000 FE with everything it takes counted at 2 FE an EMC and no addons, against about 89,000 in the
@@ -437,7 +454,7 @@ Bred, with the 5 minutes a pair waits before breeding again; feeding and scoopin
 | Item | From | EMC |
 |---|---|---|
 | Bucket of Axolotl | a Water Bucket, 2 Tropical Fish and 3 clicks | 1,971 |
-| Bucket of Sulfur Cube | a killed cube, worth a common mob's drop, splits into two small ones that are each scooped into a Bucket | 889 |
+| Bucket of Sulfur Cube | a killed cube, worth a common mob's drop, splits into two small ones that are each scooped into a Bucket | 985 |
 | Bucket of Tadpole | 7 Water Buckets, 4 Slimeballs and 11 clicks, for the 7 tadpoles two breedings make | 1,111 |
 
 ### Fixed values
@@ -452,7 +469,8 @@ Bred, with the 5 minutes a pair waits before breeding again; feeding and scoopin
 | Tears, Lava Chicken and Bounce discs | The older discs | 2,048 |
 | Banana | From jungle leaves, priced like an Apple | 128 |
 | Ruby, Sapphire, Topaz, Moonstone, Peridot, Onyx, Garnet | ProjectE's value for ruby, sapphire and peridot, given to all seven | 2,048 |
-| Blast Charm, Silk Charm | The 4 gunpowder or 16 wool a repaired one gives | 768 |
+| Blast Charm, Silk Charm | The 4 gunpowder or 16 wool a repaired one gives | 1,536, 768 |
+| Wooden Tie | A third of a bucket of a Coke Oven's creosote and a slab, or the Centrifuge's cheaper creosote would lower it | 369 |
 | Ring, Necklace | Each piece is worth the metal and gems its pattern takes (cube-tweaks). The bare items have 1 so ProjectE asks | 1 |
 
 ### Ores and processing
@@ -531,15 +549,15 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
-  the Assembler is about 1.0M EMC, the Foundry 1.1M, Tier 2 Goo 1.1M, Tier 3 Goo 4.1M, the Advanced Table 11M, the Elite
-  120M and the Ultimate 396M. The Cube makes 3.6M FE an hour, and an EMC takes 2 FE. Amounts are in `INGREDIENTS.md`.
+  the Assembler is about 1.0M EMC, the Foundry 1.2M, the Deep Drill 1.1M, Tier 2 Goo 0.7M, the Advanced Table 11M, the Elite
+  127M and the Ultimate 415M. Tier 3 Goo is 53M, since its EMC is the hand price, and 81 Tier 2 Goo from the Assembler are about 2.3M FE. The Cube makes 3.6M FE an hour, and an EMC takes 2 FE. Amounts are in `INGREDIENTS.md`.
 
 - **Sculk is worth an Ender Pearl**, 1,024, since either makes an Enderic Compound. At ProjectE's 16, Tier 4 Goo was 70,000 EMC more
   than Tier 3. Kills within 8 blocks of a Sculk Catalyst spread it, so any mob farm makes it. The Ultimate Table takes 2
-  level-1 Eclipse Alloy blocks, about 24M EMC, so building Tier 4 Goo (3.1M past Tier 3) is cheaper than condensing them.
+  level-1 Eclipse Alloy blocks, about 24M EMC, so building Tier 4 Goo (about 3M past Tier 3) is cheaper than condensing them.
 
 - **Parts are priced by hand too.** A cheaper recipe in an Extended Crafting table counts as a machine's when a crafting
-  grid makes the same thing (cube-tweaks), so pipes keep their hand price. By hand, a Battery is about 49,000 EMC, a Battery Box
+  grid makes the same thing (cube-tweaks), so pipes keep their hand price. By hand, a Battery is about 49,000 EMC (the Assembler makes one for about 8,000 FE), a Battery Box
   87,000, an Iron Pipe 4,700, and Just Dire Things' Ferricore machines 31,000 to 39,000.
 
 - **Silicon is priced so its line is worth building.** Quartz dust is set to 3,000 EMC, which makes silicon 2,000. Condensing a

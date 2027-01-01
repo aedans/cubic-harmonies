@@ -15,7 +15,7 @@
       ],
       "purpose": "Spawns the mob its Soul Shard is bound to, paying FE for each one",
       "numbers": [
-        "Waves of 2 to 6 mobs, 2 to 10 seconds apart, set by the shard's tier",
+        "Waves of 2 to 6 mobs, 1.5 to 5 seconds apart, set by the shard's tier",
         "Mobs appear up to 4 blocks away sideways, and 1 block up or down"
       ],
       "use": [

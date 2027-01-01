@@ -6,6 +6,11 @@ What doesn't follow `DESIGN.md`'s Progression yet.
 
 - Play the new gates. Their FE is worked out from recipes (`PRICING.md`, Goals), and how long building takes isn't. Note the hours to the
   Energy Condenser, Blazegold, each table and the crown.
+- Watch these in the reworked early game:
+  - Whether players build a blaze farm before the Elite Table. Only Speed Addons ask for one, and each makes its machine cost 20% more FE.
+  - Whether cheap Tier 2 Goo from the Assembler floods Blazegold. If so, raise it from 9 Tier 1 Goo.
+  - Whether one Clicker keeps up with a tier 5 cage at 0.2 mobs a tick, and how several farms run on a server.
+  - Whether the first Deep Drill's 2,916 Wooden Ties, about 2 hours in 8 Coke Ovens on logs, feel like a goal or a wait. If a wait, take 3 blocks.
 - Check that running short of FE late sends players back to optional content they skipped, since little new opens after the Elite
   Table (`DESIGN.md`, Progression). If they wait instead, the late goals need more of what that content makes.
 - Plastic has only Efficiency Addons to improve it, and is a quarter of the Ultimate Table for a player with everything else.

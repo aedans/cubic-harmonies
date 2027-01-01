@@ -2,10 +2,11 @@
 // of Oritech's handful of motors and ingots. By hand, each is a gate that mixes what the tools before
 // it can automate. Players build several, so the Assembler makes each from a couple of materials, to
 // decide what to automate for more of them:
-//   - Deep Drill: Ferricore and steel around a Pulverizer. It comes before anything that takes bulk
-//     ore, which it's there to mine, so it has only level-1 Ferricore (about 210 iron).
-//   - Foundry: Ferricore from goo, steel from the Blast Furnace, and Electrum (Blazegold, so Tier 2
-//     Goo). Copies take Ferricore and steel.
+//   - Deep Drill: Wooden Ties and steel around a Pulverizer, so its farm is trees. It comes before anything that takes bulk
+//     ore, which it's there to mine, so its bulk is wood: 2,916 ties, about 4,250 logs and 16 hours of a Coke Oven. Copies
+//     take a quarter of the ties.
+//   - Foundry: Ferricore from goo, steel from the Blast Furnace, Electrum (Blazegold, so Tier 2
+//     Goo), and hay, since a Blazegold Hoe's soil is what makes wheat worth farming. Copies take Ferricore and steel.
 //   - Centrifuge: steel and bronze, whose tin comes from pulverizing gold. Copies take the same.
 //   - Assembler: tin, zinc, nickel, redstone and Ferricore, and no alloys, so it's level with the Foundry and
 //     doesn't need one: a player picks cheap parts or cheap alloys first. Copies take tin and zinc, which it
@@ -30,14 +31,14 @@ const ORITECH_MACHINES = [
   {
     id: 'oritech:deep_drill_block',
     replaces: ['oritech:crafting/deepdrill'],
-    pattern: ['ISI', 'IPI', 'IFI'],
+    pattern: ['TST', 'IPI', 'TIT'],
     key: {
+      T: 'compress:kubejs/wooden_tie_block/2',
       I: '#c:ingots/steel',
       S: 'oritech:steel_block',
       P: 'oritech:pulverizer_block',
-      F: 'compress:justdirethings/ferricore_block/1',
     },
-    assembler: ['oritech:pulverizer_block', 'justdirethings:ferricore_block', 'oritech:steel_block'],
+    assembler: ['oritech:pulverizer_block', 'compress:kubejs/wooden_tie_block/2', 'oritech:steel_block'],
   },
   {
     id: 'oritech:laser_arm_block',
@@ -53,12 +54,12 @@ const ORITECH_MACHINES = [
   {
     id: 'oritech:foundry_block',
     replaces: ['oritech:crafting/foundry'],
-    pattern: ['SSS', 'EFE', 'SBS'],
+    pattern: ['SSS', 'EFE', 'SHS'],
     key: {
       S: 'oritech:steel_block',
       E: 'oritech:electrum_block',
       F: 'compress:justdirethings/ferricore_block/2',
-      B: 'minecraft:cauldron',
+      H: 'compress:minecraft/hay_block/2',
     },
     assembler: ['compress:justdirethings/ferricore_block/1', 'oritech:steel_block'],
   },

@@ -17,7 +17,7 @@ import { compressor, decompressor } from './presses.ts'
 import { quartzPipe, stockSensorPipe, stockSensorPipeOn, stoppedPipeOverlay } from './pipes.ts'
 import { netherOrestRangefinder, orestRangefinder, tunerBottom, tunerSide, tunerTop } from './rangefinders.ts'
 import { resonator } from './resonators.ts'
-import { blazePowder, cutGem, enderPearls, gunpowder, rottenFlesh, shulkerShells, woodenTies } from './storage.ts'
+import { blazePowder, cutGem, enderPearls, gunpowder, packedBlazebloom, packedPrimogel, rottenFlesh, shulkerShells, woodenTies } from './storage.ts'
 import { SIZE } from './texture.ts'
 import type { Texture } from './texture.ts'
 import { precisionUncrafter, uncraftingTable } from './uncrafters.ts'
@@ -72,6 +72,8 @@ const pack: Record<string, Texture> = {
   'block/rotten_flesh_block': rottenFlesh,
   'block/gunpowder_block': gunpowder,
   'block/shulker_shell_block': shulkerShells,
+  'block/packed_goo_tier1': packedPrimogel,
+  'block/packed_goo_tier2': packedBlazebloom,
   ...colouredPearls,
   'item/blast_charm': blastCharm,
   'item/silk_charm': silkCharm,

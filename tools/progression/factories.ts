@@ -17,11 +17,11 @@ export type Factory = {
   goo: { yield: number; breakFe: number }
 }
 
-// Automated and nothing more: drills fed by lasers, mobs left where they spawn, an unenchanted Dark Matter Sword, Peltier
-// Elements, and catalysts from the Advanced Table
+// Automated and nothing more: drills fed by lasers, mobs left where they spawn, an Iron Sword with Smite II, which takes four hits
+// for a mob that isn't undead, oaks felled by a Ferricore Axe, Peltier Elements, and catalysts from the Advanced Table
 export const ORDINARY: Factory = {
   name: 'Ordinary factory',
-  gathers: { metal: 100, gem: 100, platinum: 3700, drop: 205, block: 65, log: 60, crop: 20, cluster: 2610, shard: 650 },
+  gathers: { metal: 100, gem: 100, platinum: 3700, drop: 335, undead: 205, block: 65, log: 34, crop: 20, cluster: 2610, shard: 650 },
   pays: {
     'auto table': 1, furnace: 1, 'blast furnace': 1, foundry: 1, chiller: 1, assembler: 1, centrifuge: 1, pulverizer: 1,
     'fragment forge': 1, refinery: 1, 'atomic forge': 1, accelerator: 1, 'coke oven': 1, laser: 1, goo: 1, cage: 1,

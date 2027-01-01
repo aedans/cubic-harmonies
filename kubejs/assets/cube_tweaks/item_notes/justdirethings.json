@@ -1188,7 +1188,8 @@
         "Smithing table: gear in the middle, this on the right, template slot empty",
         "It's a toggle; with it off, breaking a log breaks only that log",
         "Works on Ferricore, Blazegold, Celestigem and Eclipse Alloy axes",
-        "Also works on Celestigem and Eclipse Alloy paxels"
+        "Also works on Celestigem and Eclipse Alloy paxels",
+        "In a Block Breaker, a whole tree costs the FE of one log"
       ],
       "changes": [
         "Unpowered tools lose 2 durability for each log, not 1"

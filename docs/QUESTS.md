@@ -194,6 +194,7 @@ Items: Blazegold Ingot, (Optional) Celestigem, (Optional) Eclipse Alloy Ingot
 
 Gold blocks on tier 2 goo make blazegold, diamond blocks on tier 3 make celestigem, and netherite blocks on tier 4 make eclipse alloy.
 Tier 2 is revived with nether wart or blaze powder, tier 3 with chorus fruit or ender pearls, and tier 4 with sculk.
+Tier 3 takes a lot of tier 2, which only the assembler makes cheaply.
 
 ### Sculk
 
@@ -203,9 +204,20 @@ Items: Sculk
 Sculk spreads when mobs die within 8 blocks of a sculk catalyst, so any mob farm can grow it.
 It needs silk touch to pick up.
 
+### Tree Farm
+
+Requirements: Goo
+Items: Upgrade: Treefeller, Wooden Tie, (Optional) Blazegold Axe
+
+An axe with the treefeller upgrade fells a whole tree at once. In a breaker, that costs the same FE as breaking one log.
+A ferricore axe fells up to 64 logs. Four spruce saplings in a square grow a giant one of about 80, which takes a blazegold axe.
+Every log wears the axe, so keep it repaired.
+A coke oven makes creosote from logs, for wooden ties, and leaves charcoal. Coal makes twice as much as a log, and leaves coke for steel.
+Coke ovens are slow but cost no FE, so build several.
+
 ### Bedrock Extractor
 
-Requirements: Goo, Tin and Zinc, Enderic Laser
+Requirements: Tree Farm, Tin and Zinc, Enderic Laser
 Items: Bedrock Extractor
 
 The bedrock extractor mines the resource node of one of oritech's ore boulders, which never runs out. There's one for every ore but platinum.
@@ -222,7 +234,7 @@ The assembler makes batteries, battery boxes and most other parts for a fraction
 
 ### Foundry
 
-Requirements: Bedrock Extractor
+Requirements: Bedrock Extractor, Farming
 Items: Foundry
 
 The foundry makes alloys from one of each ingredient instead of four.
@@ -253,6 +265,7 @@ Requirements: Bedrock Extractor
 Items: Centrifuge, (Optional) Fluid Addon
 
 The centrifuge makes carbon fibre and plastic, and with a fluid addon it works with fluids too.
+It makes creosote from compressed logs, for FE, hundreds of times faster than a coke oven.
 
 ### Just Dire Things Machines
 
@@ -543,7 +556,7 @@ Kill mobs with the shard in your inventory to bind it to a mob and fill it with 
 A filled shard in a soul cage spawns that mob for 50 FE in its home dimension. Anywhere else it costs 400 FE, and the cage is half as fast.
 Mobs only appear where they could spawn: most monsters need the dark, and animals need light and grass.
 You don't have to stay nearby if a worldspike keeps the cage loaded. Higher tiers only make it faster.
-Nothing in a soul cage needs blazegold, so one can farm the blaze powder for tier 2 goo.
+Start with zombies. Tier 2 goo takes a lot of rotten flesh, and their farm can sit right beside The Cube.
 
 ### Soul Infuser
 
@@ -561,7 +574,7 @@ Items: Advanced Clicker
 
 A clicker with a sword kills mobs, and what they drop counts as if you killed them.
 It pays 50 FE for each mob it hits, plus 5 FE for each block away it is, so use a sword that kills in few hits.
-A dark matter sword kills most mobs in two and never wears out.
+An iron sword with smite II kills zombies and skeletons in two. A dark matter sword does that to most mobs and never wears out.
 
 ### Herding
 
@@ -612,8 +625,8 @@ Meat drops cooked, bones can burn into coal dust, and rotten flesh into solid bi
 Requirements: Automatic Slaughter
 Items: Repair Talisman, Alchemical Chest, (Optional) Undamaged Label, (Optional) Advanced Copper Pipe
 
-Overworld mobs wear and carry gear, and drop it worn when you or a clicker kill them.
-Worn gear gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of.
+Overworld mobs wear and carry gear, and drop it worn when you or a clicker kill them. Zombies' has the most copper and gold, and skeletons' the most iron, so they're a source of metal before you have a bedrock extractor.
+Worn gear only gives scraps in the pulverizer, or the centrifuge for charms. Repaired gear gives everything it was made of, so repair it first.
 Each repair talisman in an alchemical chest mends everything in it by 1 durability a second, for free.
 An advanced copper pipe can pull all but what's in its filter, so it can leave the talismans and damaged gear behind.
 Processing gear is optional: gates only ever take plain drops.

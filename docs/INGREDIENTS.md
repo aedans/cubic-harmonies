@@ -19,7 +19,7 @@ nickel, and the Philosopher's Stone makes iron, gold, diamonds and emeralds from
 | Networked pipes (in a Basic Auto Table) | silicon, and a honeycomb to find or condense |
 | Request Pipes | networked pipes, ender pearls |
 | Basic Auto Tables | wood (Wooden Ties), redstone |
-| Deep Drills | Ferricore, steel |
+| Deep Drills | wood (Wooden Ties), steel |
 | Enderic Lasers, Budding Amethyst | amethyst, ender pearls |
 | Foundries (in the Assembler) | Ferricore, steel |
 | Centrifuges (in the Assembler) | steel, bronze |
@@ -65,16 +65,16 @@ and level 2 is 729.
 
 | Gate | Bulk by hand | Assembler |
 | --- | --- | --- |
-| Tier 2 Goo (`goo.js`) | 2 level-2 blaze powder, 4 nether wart blocks, 2 redstone blocks | level-1 blaze powder, a block of each |
-| Tier 3 Goo | 4 level-2 ender pearl and 2 level-2 end stone, 2 dragon's breath | one of each |
+| Tier 2 Goo (`goo.js`) | level-2 Packed Primogel Goo (729 Tier 1 Goo, 1,458 rotten flesh), 4 blaze powder, 2 nether wart, 2 redstone | a Packed Primogel Goo (9), a block of each |
+| Tier 3 Goo | level-1 Packed Blazebloom Goo (81 Tier 2 Goo), 4 ender pearls, 2 end stone, 2 dragon's breath | none, since it would skip the blazes |
 | Tier 4 Goo | 4 level-3 sculk, 2 echo shards, 2 shriekers | one of each |
-| Deep Drill (`oritech_machines.js`) | level-1 Ferricore, a steel block, a Pulverizer | a Ferricore and a steel block, a Pulverizer |
-| Foundry | level-2 Ferricore, 5 steel blocks, 2 electrum blocks | level-1 Ferricore, a steel block |
+| Deep Drill (`oritech_machines.js`) | 4 level-2 Wooden Ties, a steel block, a Pulverizer | level-2 Wooden Ties, a steel block, a Pulverizer |
+| Foundry | level-2 Ferricore and hay, 5 steel blocks, 2 electrum blocks | level-1 Ferricore, a steel block |
 | Centrifuge | level-1 steel, level-1 bronze | a steel and a bronze block |
 | Assembler | level-1 tin, zinc, nickel, Ferricore and redstone, 2 Basic Auto Tables | a tin and a zinc block, a Basic Auto Table |
 | Budding Amethyst (`budding_amethyst.js`) | 4 Blocks of Ender Pearls, an amethyst block | one of each |
 | Efficiency Addon (`efficiency_addon.js`) | 4 Biosteel Blocks, 4 carbon fibre | a Biosteel Block, a carbon fibre |
-| Speed Addon (`speed_addon.js`) | 8 Blocks of Blaze Powder, a Magnetic Coil | 2 Blocks of Blaze Powder, a Magnetic Coil |
+| Speed Addon (`speed_addon.js`) | 8 level-1 blaze powder, a Magnetic Coil | 2 level-1 blaze powder, a Magnetic Coil |
 | Atomic Forge (Advanced Table) | level-1 electrum, 10 Processing Units, 4 Flux Gates, Duratium | an electrum block, a Flux Gate, Duratium |
 | Advanced Table (`table_tiers.js`) | level-2 Ender Ingot, invar, rotten flesh and gunpowder, level-1 bronze and Wooden Tie, a Fluxite Block, a Processing Unit | |
 | Elite Table | 2 level-3 rotten flesh, gunpowder and blaze powder, level-3 ender pearl, bone, nickel, Luminessence and soul sand, level-2 brass, bronze, Biosteel, plastic, silicon, electrum, Blazegold and Dark Matter, level-1 platinum, a Honeycomb Block | |
@@ -91,9 +91,9 @@ Parts have a wider gap between the two, so a factory that uses many needs the ma
 | Battery Box (`battery_box.js`) | 2 tin blocks, 6 copper, a repeater | Assembler: 2 tin, a copper, a repeater |
 | Just Dire Things' machines (`jdt_machines.js`) | 4 Ferricore blocks and their parts | Assembler: a Ferricore and their parts |
 
-Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, comes after it.
+Nothing before the Deep Drill takes bulk ore. The Foundry, about 1,900 iron, comes after it, and until then iron comes from skeletons' armor, about one a kill once it's repaired.
 
-Blaze powder, ender pearls, rotten flesh, gunpowder, shulker shells, Wooden Ties and the seven gems of Iron's Gems 'n Jewelry have storage blocks of their own
+Blaze powder, ender pearls, rotten flesh, gunpowder, shulker shells, Wooden Ties, Tier 1 and 2 Goo and the seven gems of Iron's Gems 'n Jewelry have storage blocks of their own
 (`storage_blocks.js`), so they compress too.
 
 A wheat and a green dye make a slimeball (`slimeball.js`), so it doesn't take finding slimes before the Assembler makes them.
@@ -136,7 +136,7 @@ Railcraft's Blast Furnace makes Oritech's steel too, without FE.
 | Magnetic Coil | 3 steel, 6 nickel for 4; Assembler: steel, 2 nickel, copper for 6 |
 | Motor | Assembler: steel, nickel, 2 Magnetic Coils |
 | Plastic Sheet | Centrifuge: Polymer Resin or Raw Biopolymer, with water |
-| Raw Biopolymer | Centrifuge, with water: Packed Wheat (4 wheat), or a Biomass Block |
+| Raw Biopolymer | Centrifuge, with water: a Hay Bale (9 wheat, `biopolymer.js`), or a Biomass Block |
 | Biomass | Pulverizer: 16 from a Packed Wheat or a Hay Bale, 1 from any other crop, seed, food, kelp, moss and so on |
 | Biosteel Ingot | Foundry: iron and Raw Biopolymer |
 | Machine Plating | Assembler: 2 steel, copper, plastic |
@@ -208,7 +208,7 @@ steel replace Railcraft's.
 | Item | Made from |
 | --- | --- |
 | Coal Coke | Coke Oven: coal (makes creosote too, which quenches molten metal) |
-| Wooden Tie | 3 from 3 wooden slabs and a bucket of creosote, which a Coke Oven makes from 4 logs |
+| Wooden Tie | 3 from 3 wooden slabs and a bucket of creosote, which a Coke Oven makes from 4 logs or 2 coal, or a Centrifuge from about 2.5 logs (`creosote.js`) |
 | Iron and Steel Plate | Basic Table: 4 from 4 ingots |
 | Steel Nugget | 1 steel ingot for 9 |
 | Invar Ingot | Iron and nickel |

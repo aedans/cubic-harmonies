@@ -84,7 +84,7 @@ This order comes only from what things are made of.
   Cube. Mob farms and Soul Cages can come right after, with the Nether at most.
 - **Then the automation toolkit:** Tier 1 Goo and Ferricore, Just Dire Things' machines, the Pulverizer, pipes, batteries and the
   Basic Auto Table. The first few of each are cheap enough to craft by hand. A factory's worth takes a part gate (Recipes, below).
-- **Then bulk:** the Deep Drill ends hand mining, and Tier 2 Goo, the Foundry, the Centrifuge and the Assembler take
+- **Then bulk:** the Deep Drill, made of wood, ends hand mining, and Tier 2 Goo, the Foundry, the Centrifuge and the Assembler take
   compressed blocks. The Assembler then makes more of them for about a quarter as much.
 - **The tables** open deeper compression, and so deeper nethers, and the coils for one degree of harmonics each. The Advanced
   Table also makes Rejuvenation Catalysts. Tier 4 Goo comes after it and is for the Ultimate.
@@ -140,11 +140,26 @@ from what the player carries, all at once, and a carried Cube holds 72,900 FE, 7
   lines that keep parts in stock, with an Auto Table and stocking pipes. It isn't a bulk gate, since autocrafting is how
   players get through those.
 - **A gate costs at least 20 minutes of The Cube to buy with EMC, and a table at least a night**, so waiting for it is never quicker than
-  building its farm. The Deep Drill is the exception, since it comes before bulk ore.
-- **A gate's farm keeps paying off.** Something players build many of takes the same material afterwards: blaze powder goes
-  into Tier 2 Goo and then Speed Addons, and tin and zinc into the Assembler and then batteries and boxes.
-- **Farming should beat condensing** by about twice in FE for what gates take, counting the kills and the moving, not only
-  the spawns (`PRICING.md`, Mob farms).
+  building its farm.
+- **Each goo is made of the one below it, in bulk**, so its farm is one a player already has: rotten flesh for Tier 2, blazes for Tier 3. What a
+  goo eats takes a visit, and can come from further on. Tier 3 needs the Assembler, since by hand each tier would multiply the last.
+- **Three tracks run side by side and meet at the tables**: goo, Oritech's machines and farms. Goo is the only source of its metals, and the other
+  two are soft gates, where doing without costs more. Don't chain progression through Just Dire Things' ores.
+- **A gate's farm keeps paying off.** Something players build many of takes the same material afterwards: Wooden Ties go
+  into every Deep Drill, blaze powder into Speed Addons and Tier 3 Goo, and tin and zinc into the Assembler and then batteries and boxes.
+- **A farm should beat condensing as soon as a player can build it**: at least twice as fast, for at most half the FE, counting the kills and
+  the moving, not only the spawns (`PRICING.md`, Mob farms). For cheap drops that's all the cages The Cube can power, not one. If
+  a farm doesn't, make it more efficient. Looting, better swords and the rest are extra, never what makes it worth building.
+- **Size a gate by how its farm is powered.** Farm FE sets how much hauling it takes, and condensing time decides whether the farm is
+  worth building. These are sizes to aim for, not stages that lock anything. Ore is too cheap in FE to size that way, so size it by condensing alone.
+
+  | | Powered by | Farm FE a main material | Condensing all of it | Such as |
+  | --- | --- | --- | --- | --- |
+  | Manual | The Cube beside it, or nothing | under 20k | a few minutes | Tier 1 Goo, Ferricore, first pipes |
+  | Bulk | one farm, beside The Cube, on a laser or on batteries carried by hand | 100k to 300k | 20 to 60 minutes | Tier 2 Goo, the Deep Drill, the Foundry, the Assembler |
+  | Automatic | several farms at once | 400k into millions | 6 hours or more | the tables and harmonics |
+
+- **No farm beats waiting by much on one small purchase**, since it can't save more than the wait. So gates reuse the same materials.
 - **Custom machines are single blocks** in cube-tweaks. Modular Machinery is gone: only the Compressor and Decompressor used
   it, and a casing, its alloy and 23 buses each were a lot of mod for two machines that only Compress's blocks go through.
 - **Foundries and Assemblers are half gates**: a broad bulk recipe by hand, and an Assembler copy from two materials,
@@ -153,7 +168,15 @@ from what the player carries, all at once, and a carried Cube holds 72,900 FE, 7
   Eclipse Alloy for eight, not the alloys furnaces and storage take, which would cost too much for a shaft. The Ferricore
   one is the big step, four times a vanilla ladder's speed going down, since that's when the Deep Drill comes. The mod's
   other ladders are removed as cheap ways around them.
-- **Bulk ore isn't needed before the Deep Drill**, which comes right after Tier 1 Goo and the Pulverizer.
+- **Bulk ore isn't needed before the Deep Drill**, whose own bulk is wood. Until then metal comes from boulders, which are tiny, and from
+  mob gear: zombies' copper and gold and skeletons' iron. Nickel, tin and zinc come in bulk only from the Drill, for the Assembler after it.
+- **Farms come in the order they're hard to power**: zombies beside The Cube, then skeletons and trees, then drills on a laser, then blazes on
+  batteries, once the Assembler makes those cheaply. Moving batteries between several remote farms is a hard logistics problem, so nothing
+  at the Ferricore tier should ask for it. One farm can be fed by hand, and having several is what makes automating it worthwhile.
+- **Crops wait for goo soil**, from a Blazegold Hoe. The Foundry's hay and Raw Biopolymer are what take them.
+- **Trees have a ladder of their own**: a Breaker alone loses to condensing, Treefeller beats it, and giant spruces need a Blazegold Axe. A felled tree
+  costs the FE of one log, so more logs for each one placed is what pays.
+- **Coke Ovens are free and slow, and the Centrifuge makes creosote fast for FE.** The first Deep Drill comes before the Centrifuge, so it takes ovens.
 - **Rejuvenation Catalysts come after the drill and ore processing**, made in the Advanced Table from TNT and Repair
   Talismans. Late gates keep needing process farms (goo, tin, zinc, coke, creosote, crystals, oil), so the endgame
   improves farms instead of spamming catalysts.
@@ -427,8 +450,8 @@ asks for a different kind of automation, like goo's tiers.
   Worldspike keeps a farm running from anywhere.
 - Soul Cages take FE like a machine with a home climate: an eighth of it, at twice the speed, in the mob's own
   dimension. Every nether counts as the Nether. Going far stays a bonus.
-- The Soul Infuser makes shards from a mob's own drops and FE. Each tier takes many more drops, about 10 minutes of the
-  cage before it and 25 for tier 5, so a farm's output grows it. Every mob has a drop of its own there, and
+- The Soul Infuser makes shards from a mob's own drops and FE. Each tier takes many more drops, 5 to 9 minutes of the
+  cage before it and 17 for tier 5, so a farm's output grows it. Every mob has a drop of its own there, and
   rarer ones count as several (`soul_shards.js`). Combining shards is cheaper than filling one, for more blanks and handling, but starts at tier 2: sixteen tier 1 shards
   would skip almost all the drops.
 - Copper Pipes can leave what's in their filter, so one can empty a repair chest of what's finished.

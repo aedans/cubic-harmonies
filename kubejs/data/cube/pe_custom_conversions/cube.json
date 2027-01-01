@@ -1252,7 +1252,7 @@
             "type": "projecte:item",
             "id": "oritech:solid_biofuel"
           },
-          "comment": "Either makes one Raw Biopolymer, and Fire Aspect burns rotten flesh into biofuel (fire_aspect.js), so at its Assembler price a zombie farm would make EMC"
+          "comment": "Fire Aspect burns rotten flesh into biofuel (fire_aspect.js), so at its Assembler price a zombie farm would make EMC"
         },
         {
           "ingredients": [
@@ -2004,12 +2004,22 @@
       {
         "type": "projecte:item",
         "id": "minecraft:rotten_flesh",
-        "emc_value": 192
+        "emc_value": 384
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:gunpowder",
+        "emc_value": 384
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:wheat",
+        "emc_value": 96
       },
       {
         "type": "projecte:item",
         "id": "minecraft:bone",
-        "emc_value": 192
+        "emc_value": 384
       },
       {
         "type": "projecte:item",
@@ -2025,6 +2035,11 @@
         "type": "projecte:item",
         "tag": "c:ingots/tin",
         "emc_value": 4797
+      },
+      {
+        "type": "projecte:item",
+        "id": "railcraft:wooden_tie",
+        "emc_value": 369
       },
       {
         "type": "projecte:item",
@@ -2054,7 +2069,7 @@
       {
         "type": "projecte:item",
         "id": "cube_tweaks:rejuvenation_catalyst",
-        "emc_value": 44292
+        "emc_value": 52932
       },
       {
         "type": "projecte:item",
@@ -2194,7 +2209,7 @@
       {
         "type": "projecte:item",
         "id": "kubejs:blast_charm",
-        "emc_value": 768
+        "emc_value": 1536
       },
       {
         "type": "projecte:item",
