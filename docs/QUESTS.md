@@ -552,6 +552,7 @@ Creative flight comes later: an eclipse alloy chestplate with the flight upgrade
 Requirements: Easy Obsidian
 Items: Soul Shard, Soul Cage, (Optional) Vile Sword, (Optional) Enchanted Book - Soul Stealer
 
+If you condense the soul sand for a cage, condense it as compressed blocks: the condenser charges 100 FE an item, however much it's worth.
 Kill mobs with the shard in your inventory to bind it to a mob and fill it with souls.
 A filled shard in a soul cage spawns that mob for 50 FE in its home dimension. Anywhere else it costs 400 FE, and the cage is half as fast.
 Mobs only appear where they could spawn: most monsters need the dark, and animals need light and grass.

@@ -18,6 +18,7 @@ The condensing rate is set by how long a player waits on the condenser while bui
 |---|---|---|---|
 | Ferricore: goo, a Breaker, a Placer, a Clicker | 111k | under 1 min | 6 min |
 | Zombies: a Soul Cage, a shard, a Clicker, a sword | 233k | 2 min | 12 min |
+| The same, with the soul sand condensed loose | 233k | 6 min | 16 min |
 | Ore: a Deep Drill and a laser, without the wood | 117k | under 1 min | 6 min |
 | Ore, with the wood | 1.2M | 50 min | 60 min |
 
@@ -26,6 +27,9 @@ The condensing rate is set by how long a player waits on the condenser while bui
   cut its soul sand before the rate.
 - Worked out from recipes, not played, and without the 100 FE for each item burned, 1 to 3 minutes more for zombies. Finding enough to burn may be the real limit.
 - Factories barely notice the rate, since they condense almost nothing.
+- The flat 100 FE an item is what cheap items like cobblestone cost, and compressing gets around it: a double compressed block is 81 items for one
+  fee. Loose, a cage's soul sand pays it 2,592 times, 259k FE, so the Soul Shards quest says to compress it. Raising the fee would mostly hurt
+  players who haven't noticed, and the Philosopher's Stone and the carried Cube's 72,900 FE are priced by it.
 
 ## Base prices
 
