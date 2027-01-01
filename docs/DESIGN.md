@@ -89,7 +89,7 @@ This order comes only from what things are made of.
 - **The tables** open deeper compression, and so deeper nethers, and the coils for one degree of harmonics each. The Advanced
   Table also makes Rejuvenation Catalysts. Tier 4 Goo comes after it and is for the Ultimate.
 
-The Cube comes with the first Energy Condenser, so everyone starts with one, and makes 50 FE/t from then on. Harmonics are the only way to raise that, to about 2,000 with every degree.
+The Cube comes with the first Energy Condenser, so everyone starts with one, and makes 50 FE/t from then on, and holds 10 minutes of it. Harmonics are the only way to raise that, to about 2,000 with every degree.
 
 ProjectE runs alongside all of this and is core, never optional: a feature isn't justified by being "the non-ProjectE
 route". The first condenser fills gaps early, and Dark and Red Matter are ingredients of the later tables.
@@ -100,7 +100,7 @@ The Nether is easy to reach early, and one machine can always run next to The Cu
 ## EMC
 
 EMC lets the player choose what to farm and ties up loose ends in production. Its FE cost makes it impractical for major
-automation.
+automation: an item condensed takes half as much FE again as the work it's priced by (`PRICING.md`, Exchange rates).
 
 An item is worth what making it by hand costs, not its cheapest route. Otherwise condensing would always beat the
 crafting grid, and hand recipes would go dead once an item is learned. Efficient machines are the reward instead, so a
@@ -361,6 +361,12 @@ pipes, without making them pointless.
 | Batteries by pipe or cart | anywhere | about 100% |
 | Batteries by cart through a portal | the next nether | about 100% |
 
+- **The Cube holds 10 minutes of its output, 600,000 FE.** When it held almost none, FE was lost whenever nothing took it, and players kept condensing
+  so as not to waste it. Ten minutes covers a while of building, but it's under a third of the smallest bulk gate condensed, so nobody waits for it to fill
+  and buys one. It makes no FE, and breaking The Cube loses what it holds. It matters before dipoles, which a chest stores far more of for
+  almost nothing.
+- **The Cube gives up to 1,000 FE/t, as a Battery Box does**, so what it holds is quick to spend. Batteries are for moving FE, not storing it beside
+  The Cube: 1M FE of them costs about 8M FE.
 - **Energy Pipes joined to The Cube don't join Battery Boxes.** They never charge one, and the joint looked like they did.
 - **Energy Pipes spread a Battery Box's FE over the machines around it.** They're Oritech's, with the loss added. The free
   blocks are room to breathe, so machines needn't all touch a box. Any more and one box would cover a whole room.

@@ -1,5 +1,5 @@
 // Fills The Cube's buffer every tick. Its energy attachment pushes the buffer out to
-// neighbours on its own, so an unconnected Cube just stays full. An accelerator would run
+// neighbours on its own, so an unconnected Cube fills up and stays full. An accelerator would run
 // extra ticks, so the ticks in each game tick are counted and those past
 // global.theCube.maxTicksPerGameTick make nothing. Each tick records whether it made FE in
 // `madeFe`, so harmonics (the_cube_harmonics.js) run on exactly the same ticks.

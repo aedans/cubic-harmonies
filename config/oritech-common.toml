@@ -429,7 +429,7 @@
 	[equipment.charger]
 		# Default: 500000
 		# Range: 0 ~ 9223372036854775807
-		energyCapacity = 4300
+		energyCapacity = 6200
 		# Default: 10000
 		# Range: 0 ~ 9223372036854775807
 		maxEnergyInsertion = 10000

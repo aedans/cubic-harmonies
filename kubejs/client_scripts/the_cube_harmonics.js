@@ -27,9 +27,10 @@ ClientEvents.generateAssets('after_mods', event => {
       {
         items: [global.theCube.id],
         purpose: 'Powers the blocks beside it, forever',
-        numbers: [`Makes ${global.theCube.fePerTick} FE/t`],
+        numbers: [`Makes ${global.theCube.fePerTick} FE/t, holds ${amount(global.theCube.capacity)} FE and gives up to ${amount(global.theCube.maxOutput)} FE/t`],
         use: [
           'Gives off harmonics, which coils nearby collect for resonators to turn into more FE',
+          'Breaking it loses the FE it holds',
           'Carried, it charges your FE items instead, and holds 72,900 FE for the Philosopher\'s Stone',
         ],
       },

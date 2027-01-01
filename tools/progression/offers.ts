@@ -24,8 +24,8 @@ const GOO: Goo[] = [
 ]
 const PLACE_FE = 50, CLICK_FE = 50
 const PULVERIZE: Work = { machine: 'pulverizer', fe: 3200, ticks: 100 }
-// Condensing burns something for the EMC and spends it again
-const FE_PER_EMC = 2, FE_PER_ITEM = 100
+// Condensing burns something for the EMC and spends it again, at 1.5 FE each way (config/projectfe-server.toml)
+const FE_PER_EMC = 3, FE_PER_ITEM = 100
 const COMPRESSED = /^compress:([^/]+)\/(.+)\/(\d+)$/
 
 const one = (item: string, count = 1): Choice => ({ anyOf: [item], count })

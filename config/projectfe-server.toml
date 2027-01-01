@@ -1,0 +1,21 @@
+#FE charged for every item or block that EMC is turned into, on top of the FE per EMC.
+#Other powers use this too, in their own unit, unless their datapack file has a price.
+# Default: 100
+# Range: 0 ~ 9223372036854775807
+flatFePerItem = 100
+#FE charged for every EMC spent.
+# Default: 1.0
+# Range: 0.0 ~ 1.0E9
+fePerEmc = 1.5
+
+#What EMC costs. Each is the id of a file in data/<namespace>/projectfe/power/.
+#Built in: projectfe:forge_energy, and projectfe:free for no cost.
+[power]
+	#Condensers, collectors, relays, matter furnaces, pedestals and other blocks power is fed into.
+	machines = "projectfe:forge_energy"
+	#Transmutation Tables, from the block they're placed on.
+	tables = "projectfe:forge_energy"
+	#Tablets, rings and other items, from what the player carries.
+	carried = "projectfe:forge_energy"
+	#ProjectE items used by Just Dire Things Clickers, from the clicker. It only holds FE.
+	clickers = "projectfe:forge_energy"

@@ -7,9 +7,25 @@ a price changes, change it here too.
 
 | Unit | Worth | Why |
 |---|---|---|
-| The Cube | 50 FE/t | `startup_scripts/the_cube.js`; nothing can speed it up, the Time Wand included |
-| 1 EMC | about 2 FE | Spending EMC also costs 1 FE per EMC through ProjectFE (`fePerEmc`), so an EMC price is half the FE price of the job it replaces |
+| The Cube | 50 FE/t | `startup_scripts/the_cube.js`; nothing can speed it up, the Time Wand included. It holds 600,000 FE and gives up to 1,000 FE/t |
+| 1 EMC, as what work is worth | 2 FE | Derived EMC values count a recipe's FE at this rate (Derived EMC values, below) |
+| 1 EMC, condensed | 3 FE | ProjectFE charges 1.5 FE per EMC (`fePerEmc`, `config/projectfe-server.toml`) to burn something and again to spend it. That's half as much again as the work it skips, so condensing is always the dear way. It's set by the first farms, below |
 | Each item made from or turned into EMC | 100 FE | ProjectFE's `flatFePerItem` |
+
+The condensing rate is set by how long a player waits on the condenser while building the first farms, with every part condensed and nothing mined:
+
+| First farm | EMC | The Cube full | The Cube empty |
+|---|---|---|---|
+| Ferricore: goo, a Breaker, a Placer, a Clicker | 111k | under 1 min | 6 min |
+| Zombies: a Soul Cage, a shard, a Clicker, a sword | 233k | 2 min | 12 min |
+| Ore: a Deep Drill and a laser, without the wood | 117k | under 1 min | 6 min |
+| Ore, with the wood | 1.2M | 50 min | 60 min |
+
+- At 1 FE, before The Cube held any, zombies took 8 minutes. At 2 FE the drill takes over an hour, past what a bulk gate should (`DESIGN.md`, Recipes).
+- The drill's wood is the tree farm's job. The Soul Cage is most of the zombie farm, in 2,592 soul sand and 64 lapis, so if that farm drags,
+  cut its soul sand before the rate.
+- Worked out from recipes, not played, and without the 100 FE for each item burned, 1 to 3 minutes more for zombies. Finding enough to burn may be the real limit.
+- Factories barely notice the rate, since they condense almost nothing.
 
 ## Base prices
 
@@ -143,23 +159,23 @@ The amounts players see are in tooltips; these are where they're set.
 
   | Drop | Farmed | Condensed |
   |---|---|---|
-  | Blaze Powder, 1 a kill | 175 FE | 1,536 FE |
-  | Ender Pearl, 1 in 2 kills | 525 FE | 2,048 FE |
-  | Gunpowder, Bone, Rotten Flesh, 1 a kill | 175 FE | 768 FE |
+  | Blaze Powder, 1 a kill | 175 FE | 2,304 FE |
+  | Ender Pearl, 1 in 2 kills | 525 FE | 3,072 FE |
+  | Gunpowder, Bone, Rotten Flesh, 1 a kill | 175 FE | 1,152 FE |
 
   Rotten Flesh (ProjectE's 32), Bones (144) and Gunpowder (192) are raised to 384 so that farming them is worth it without Looting, and as
   worth it as the Nether's drops, since their farms come first. A cage at home makes
   0.02, 0.067, 0.1, 0.15 and 0.2 mobs a tick by tier (`config/soulshards/tiers.json`), so a tier 3 blaze cage makes powder
-  faster than The Cube could condense it, about 0.033 a tick. These are worked out from average drops, not measured.
+  faster than The Cube could condense it, about 0.022 a tick. These are worked out from average drops, not measured.
   The table assumes the mobs are herded against the block in front of the Clicker. Left where a cage scatters them, up to 4 blocks away,
   they average 3 blocks from a Clicker beside the cage, 5 from the room's edge and 7 from its corner. A step costs a hit 5 FE
   (`clickerFePerMobStep`), so a farm that doesn't herd at all still beats condensing, and herding saves another 15 to 30%:
 
   | Drop | Herded | 3 blocks | 5 blocks | 7 blocks | Condensed |
   |---|---|---|---|---|---|
-  | Blaze Powder | 175 | 205 | 225 | 245 | 1,536 |
-  | Ender Pearl | 525 | 645 | 725 | 805 | 2,048 |
-  | Gunpowder, Bone, Rotten Flesh | 175 | 205 | 225 | 245 | 768 |
+  | Blaze Powder | 175 | 205 | 225 | 245 | 2,304 |
+  | Ender Pearl | 525 | 645 | 725 | 805 | 3,072 |
+  | Gunpowder, Bone, Rotten Flesh | 175 | 205 | 225 | 245 | 1,152 |
 
 - Enchanted swords: each mob Sweeping Edge hits is 25 FE, half a click, wherever it is (`clickerFePerSweptMob`). Hits on mobs that are
   dying or were just hit are free, since they do nothing. For a Dark Matter Sword at home, herded:
@@ -175,19 +191,19 @@ The amounts players see are in tooltips; these are where they're set.
 
   A tier 5 cage makes 0.2 mobs a tick, so these take it from 30 FE/t to 16. An Enderman is 250 FE plain, 200 with Sharpness V, 150 with
   Downpour V and 100 with XI. Raising the click's price would make them worth more, but at 100 FE plain gunpowder would cost 275
-  against 768 condensed, and farming should cost at most half before any of these. Worked out from damage and armor. Tests cover Smite III on zombies and
+  against 1,152 condensed, and farming should cost at most half before any of these. Worked out from damage and armor. Tests cover Smite III on zombies and
   what a sweep costs.
 - The Soul Infuser: 250 FE a soul to tier 1 and twice as much each tier after, so 4,000 FE fills a shard to tier 1,
   68,000 to tier 3 and 580,000 to tier 5, at up to 100 FE/t. Nether mobs cost twice as much and End mobs four times. It
   takes 1 drop a soul to tier 1, then 4, 8, 16 and 32: 16, 144, 528, 1,552 and 4,624 drops in all. Shards combine from tier
-  2, and with a blank at 14,330 EMC and 2 FE an EMC, a tier 5 zombie shard is about 350,000 FE from six tier 2 shards (864
-  drops), 390,000 from three tier 3 (1,584) and 900,000 filled in one go. `cube_tweaks-mobs-server.toml`.
+  2, and with a blank at 14,330 EMC and 3 FE an EMC, a tier 5 zombie shard is about 435,000 FE from six tier 2 shards (864
+  drops) or three tier 3 (1,584), and 915,000 filled in one go. `cube_tweaks-mobs-server.toml`.
 - The Uncrafting Table: 20,000 FE a piece at up to 100 FE/t, and the Precision Uncrafter 5,000, whatever the piece is
-  worth. Burning a piece and condensing its materials costs about 1 FE an EMC, so the table wins on pieces worth more
-  than 20,000 EMC. `cube_tweaks-mobs-server.toml`.
+  worth. Burning a piece and condensing its materials costs about 1.5 FE an EMC, so the table wins on pieces worth more
+  than about 13,000 EMC. `cube_tweaks-mobs-server.toml`.
 - The Enderic Laser on Budding Amethyst: 128 FE a random tick, and 20 of them a cluster with every side open, so 2,560 FE, and
   50 more for a Breaker with a pickaxe to break it into 4 shards. That's about 650 FE a shard before Fortune, against
-  2,288 to condense one. A piglin's piece with amethyst has 1.9 shards on average, so uncrafting costs 10,700 FE a shard in
+  3,432 to condense one. A piglin's piece with amethyst has 1.9 shards on average, so uncrafting costs 10,700 FE a shard in
   the table and 2,700 in the Precision Uncrafter, before the kills. A third of their pieces have any in the first nethers,
   about one in 150 kills. A diamond and lapis make 2 with the Philosopher's Stone, which is about 800 FE each with its 32 iron from an
   extractor.
@@ -200,9 +216,9 @@ The amounts players see are in tooltips; these are where they're set.
   plain pipes, so rail is cheaper beyond that and its real cost is the track and the trains. Unloading is free, so an
   outpost without FE can take its next battery.
 - Goo soil (Just Dire Things' hoes, Blazegold up) harvests and replants crops for free, like a Soul Cage's mobs: 48
-  plots make about 11 wheat a minute. A Harvest Goddess Band on a pedestal over it spends 0.32 EMC and 0.32 FE a tick
+  plots make about 11 wheat a minute. A Harvest Goddess Band on a pedestal over it spends 0.32 EMC and 0.48 FE a tick
   (ProjectFE) and makes about ten times that, so roughly 6 FE a wheat. A Breaker and Placer would pay 60, and
-  condensing it is 192 (96 EMC, up from ProjectE's 24, so bulk hay isn't seconds of condensing). Crops are meant for the soil, after
+  condensing it is 288 (96 EMC, up from ProjectE's 24, so bulk hay isn't seconds of condensing). Crops are meant for the soil, after
   Blazegold.
 - Building Gadgets 2: the base prices per block. Building, Copy-Paste (copying is free) and Cut-Paste (charged on
   paste) 50 FE, Destruction 50 FE, Exchanging 50 FE like the Swapper (Building Gadgets' default is 100).
@@ -218,17 +234,17 @@ The amounts players see are in tooltips; these are where they're set.
   so delivering power fast takes Oritech's storage and its addons. Transfer rates don't limit ProjectFE: it draws a
   payment from each battery in as many calls as it takes, so a table on a battery can buy anything the battery holds
   the FE for. Gold widens a battery's trace and copper narrows it again (cube-tweaks), a nugget a width.
-- ProjectE items that do an FE machine's job spend half its FE price in EMC, `cube_tweaks-emc-server.toml`:
-  Destruction Catalyst 25 EMC a block, Swiftwolf's Rending Gale 5 EMC/t flying, Volcanite Amulet 25 EMC a lava
-  block, Dark Matter Furnace 10 EMC/t, Red Matter Furnace 34 EMC/t.
+- ProjectE items that do an FE machine's job spend a third of its FE price in EMC, `config/cube_tweaks-emc-server.toml`:
+  Destruction Catalyst 17 EMC a block, Swiftwolf's Rending Gale 3.3 EMC/t flying, Volcanite Amulet 17 EMC a lava
+  block, Dark Matter Furnace 7 EMC/t, Red Matter Furnace 22 EMC/t. Change them with `fePerEmc`.
 
 ## Buffers
 
-Only battery blocks store FE: Just A Battery in a Battery Box (which takes no other item that holds FE, cube-tweaks),
+Only battery blocks and The Cube store FE: Just A Battery in a Battery Box (which takes no other item that holds FE, cube-tweaks),
 Oritech's Large Energy Storage with its addons, and
-Oritech's Schrödinger's Safe. Every other block holds two ticks of the most it can draw in one, so it runs only while
+Oritech's Schrödinger's Safe. The Cube holds 600,000 FE, 10 minutes of its output (`DESIGN.md`, Moving FE). Every other block holds two ticks of the most it can draw in one, so it runs only while
 something feeds it, and a block that spends a whole job in one tick holds two jobs. A block that passes FE on holds two
-ticks of a Cube's peak, 4,300 FE (its own 50 FE/t and every resonator burning, 100 + 400 + 1,600). cube-tweaks
+ticks of a Cube's peak, 6,200 FE (the 1,000 FE/t it gives and every resonator burning, 100 + 400 + 1,600). cube-tweaks
 `Buffers` holds the numbers. A Battery Box pushes up to 1,000 FE/t into each block beside it (a full battery's trace
 width), so it keeps any block here running at full speed that draws no more than that. A Battery Box, The Cube and its
 resonators split their FE evenly between the blocks beside them that still take FE, and full blocks get no share
@@ -259,8 +275,9 @@ resonators split their FE evenly between the blocks beside them that still take 
 | Oritech's Accelerator Motor | 30,000 | a pass at the black hole's speed, 15,000 | `config/oritech-common.toml` |
 | Oritech's Cybernetic Augmentation Center | 1,000,000,000 | its dearest research, 500,000,000 FE at once | `config/oritech-common.toml` |
 | Oritech's Addon Splicer | 100,000,000 | a splice, `addonShrinkerRF` at once | cube-tweaks |
-| Oritech's Charger | 4,300 | it passes FE on | `config/oritech-common.toml` |
-| The Cube, resonators | 2 ticks of their output | | `startup_scripts/the_cube*.js` |
+| Oritech's Charger | 6,200 | it passes FE on | `config/oritech-common.toml` |
+| The Cube | 600,000, 10 minutes of its output | it gives up to 1,000 | `startup_scripts/the_cube.js` |
+| Resonators | 2 ticks of their output | | `startup_scripts/the_cube_harmonics.js` |
 | The Rangefinder Tuner | 1,000 | 500 FE a tick of its 20-minute tuning | cube-tweaks |
 
 The Accelerator Motor at portal and black hole speeds, the Augmentation Center and the Addon Splicer draw more than a
@@ -276,13 +293,13 @@ What each goal costs in FE, everything in it included, and how long that takes w
 
 | Goal | FE/t by then | Ordinary factory | Experienced player | Best factory | Condensed |
 | --- | --- | --- | --- | --- | --- |
-| Advanced Table | 50 | 3.9M, 1.1 h | 0.8M, 0.2 h | 0.5M, 0.1 h | 22.6M, 6.3 h |
-| Dipoles | 50 | 2.3M, 0.6 h | 0.5M, 0.2 h | 0.4M, 0.1 h | 22.3M, 6.2 h |
-| Elite Table | 150 | 50.4M, 4.7 h | 18.7M, 1.7 h | 10.8M, 1.0 h | 253M, 23.4 h |
-| Quadrupoles | 150 | 27.0M, 2.5 h | 10.2M, 0.9 h | 6.8M, 0.6 h | 166M, 15.4 h |
-| Ultimate Table | 500 | 184M, 5.1 h | 83.5M, 2.3 h | 43.1M, 1.2 h | 830M, 23.1 h |
-| Every harmonic | 500 | 239M, 6.6 h | 122M, 3.4 h | 69.6M, 1.9 h |  |
-| The second Cube | 2,070 | 2981M, 20.0 h | 1184M, 7.9 h | 640M, 4.3 h |  |
+| Advanced Table | 50 | 3.9M, 1.1 h | 0.8M, 0.2 h | 0.5M, 0.1 h | 33.9M, 9.4 h |
+| Dipoles | 50 | 2.3M, 0.6 h | 0.5M, 0.2 h | 0.4M, 0.1 h | 33.4M, 9.3 h |
+| Elite Table | 150 | 50.5M, 4.7 h | 18.7M, 1.7 h | 10.8M, 1.0 h | 380M, 35.2 h |
+| Quadrupoles | 150 | 27.0M, 2.5 h | 10.2M, 0.9 h | 6.8M, 0.6 h | 249M, 23.1 h |
+| Ultimate Table | 500 | 184M, 5.1 h | 83.5M, 2.3 h | 43.1M, 1.2 h | 1245M, 34.6 h |
+| Every harmonic | 500 | 239M, 6.7 h | 122M, 3.4 h | 69.6M, 1.9 h |  |
+| The second Cube | 2,070 | 2983M, 20.0 h | 1185M, 7.9 h | 641M, 4.3 h |  |
 
 - The crown should take a player who knows the pack 20 to 40 hours. A playtest took 8 to reach Blazegold, so the Advanced Table comes at
   about 10 to 12. The goals after it are about 8.5 hours of FE for that player and 19.5 for an ordinary factory, and nobody
@@ -292,8 +309,8 @@ What each goal costs in FE, everything in it included, and how long that takes w
 - The experienced player has every optimization below that comes early, and the best factory has them all.
 - Optimizing has to save more time than it takes to build, or waiting is the better plan. An ordinary factory saves about 12 hours on the way to the
   crown with the early ones, and 16 with all of them.
-- Someone can always wait instead. Condensing everything takes five to ten times as long as an ordinary factory, so a night buys
-  about one goal.
+- Someone can always wait instead. Condensing everything takes seven to fifteen times as long as an ordinary factory, so a night
+  buys no goal outright.
 - These hours are only FE. Goo is slow too: the Advanced Table takes about 7 hours of one block face, and the Elite and Ultimate
   21 and 80. Keep goo low in the goals, since more of it only means placing more.
 - Worked out from every recipe on a running server, not played.
@@ -424,7 +441,7 @@ Priced so a player can buy crystals with the Cube's FE instead of running the fa
 
 | Item | From | EMC |
 |---|---|---|
-| Tin Ingot | Raw Gold through Oritech's Pulverizer at 3 nuggets each: 9,600 FE without addons. The gold comes back as dust, so only the FE counts. Each now makes 6, so farming tin takes half the FE of condensing it | 4,797 |
+| Tin Ingot | Raw Gold through Oritech's Pulverizer at 3 nuggets each: 9,600 FE without addons. The gold comes back as dust, so only the FE counts. Each now makes 6, so farming tin takes a third of the FE of condensing it | 4,797 |
 | Zinc Ingot | 3 Raw Copper, the same way | 4,797 |
 | Bronze and Brass Ingots | 4 Tin or Zinc and 4 Copper in a crafting grid, 19,700 (`server_scripts/alloys.js`) | 19,692 |
 | Coal Coke | A Coal (128) and 20 seconds in a Coke Oven (66); the creosote it makes is left out | 194 |
@@ -543,14 +560,14 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
   tables, Compress) makes the item before any machine does, so the Foundry, the particle accelerator and
   Railcraft's Blast Furnace are cheaper than condensing: Steel is 1,800 from its 4 + 4 grid recipe, and Dark Matter
   its 2 + 2. Items only a machine makes, like Energite, Duratium and Processing Units, keep their machine's price. An
-  EMC value above the real cost can't be farmed: burning pays 1 FE per EMC, and spending it another, which is the
-  2 FE per EMC jobs cost anyway.
+  EMC value above the real cost can't be farmed: burning pays 1.5 FE per EMC, and spending it another 1.5, more than the
+  2 FE per EMC jobs cost.
 
 - **Gates take bulk, not rare parts.** Tier 1 Goo, Ferricore and the Basic Auto Table stay cheap, as the
   tools to automate with. Past them, goo tiers, Oritech's machines and the tables take compressed blocks from several
   kinds of farm (ores, goo, mob drops), so a player can buy one with EMC but not comfortably all of them. Bought whole,
   the Assembler is about 1.0M EMC, the Foundry 1.2M, the Deep Drill 1.1M, Tier 2 Goo 0.7M, the Advanced Table 11M, the Elite
-  127M and the Ultimate 415M. Tier 3 Goo is 53M, since its EMC is the hand price, and 81 Tier 2 Goo from the Assembler are about 2.3M FE. The Cube makes 3.6M FE an hour, and an EMC takes 2 FE. Amounts are in `INGREDIENTS.md`.
+  127M and the Ultimate 415M. Tier 3 Goo is 53M, since its EMC is the hand price, and 81 Tier 2 Goo from the Assembler are about 2.3M FE. The Cube makes 3.6M FE an hour, and an EMC takes 3 FE. Amounts are in `INGREDIENTS.md`.
 
 - **Sculk is worth an Ender Pearl**, 1,024, since either makes an Enderic Compound. At ProjectE's 16, Tier 4 Goo was 70,000 EMC more
   than Tier 3. Kills within 8 blocks of a Sculk Catalyst spread it, so any mob farm makes it. The Ultimate Table takes 2
@@ -561,7 +578,7 @@ augment, free flight after 500M FE once, is gone (`server_scripts/flight.js`).
   87,000, an Iron Pipe 4,700, and Just Dire Things' Ferricore machines 31,000 to 39,000.
 
 - **Silicon is priced so its line is worth building.** Quartz dust is set to 3,000 EMC, which makes silicon 2,000. Condensing a
-  silicon costs about 4,000 FE, pulverizing loose quartz about 2,500, and pulverizing quartz blocks, which give 4 dust for the
+  silicon costs about 6,000 FE, pulverizing loose quartz about 2,500, and pulverizing quartz blocks, which give 4 dust for the
   FE of one, about 900. At the recipe's own price, 440 EMC, condensing it was as cheap as the best line.
 
 - **Every wait pays the Time Wand rate**, including passive ones that scale by building more, like goo and budding

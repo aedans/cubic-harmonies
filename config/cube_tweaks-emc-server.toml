@@ -1,0 +1,13 @@
+# An EMC costs 1.5 FE to get and 1.5 to spend here (projectfe-server.toml), so these spend a third of the FE that an FE-powered
+# item pays for the same job. cube-tweaks' defaults are for 1 FE per EMC.
+
+# 50 FE a block, like a Block Breaker
+destructionCatalystEmcPerBlock = 17
+# 10 FE a tick, like Just Dire Things' Flight
+swiftwolfFlightEmcPerTick = 3.3
+# 50 FE a block, like a Fluid Placer
+volcaniteEmcPerLava = 17
+# 10 ticks an item, so about the 200 FE a Tiered Furnace takes on a Peltier Element
+darkMatterFurnaceEmcPerTick = 7
+# 3 ticks an item, so about the same
+redMatterFurnaceEmcPerTick = 22

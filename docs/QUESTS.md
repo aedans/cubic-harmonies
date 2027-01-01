@@ -13,7 +13,7 @@ It asks for nothing in return.
 Make an energy condenser before anything else, and The Cube is yours.
 Give the condenser one of an item and it makes more of it out of whatever else you put in.
 That gets you past almost anything you run short of early on, before you have a farm for it.
-It costs 100 FE an item and 1 FE per EMC, so farms win once you need a lot. It takes FE from blocks next to it, so start it right beside The Cube.
+It costs 100 FE an item and 1.5 FE per EMC, so farms win once you need a lot. It takes FE from blocks next to it, so start it right beside The Cube, which holds 10 minutes of FE for when you need it.
 The philosopher's stone takes FE from items in your inventory, but crafting with it is free.
 It also clears oil spills: sneak and right-click the oil, for 100 FE a block. Charging the stone clears a bigger area at once, and what's left flowing dries up.
 
@@ -315,7 +315,7 @@ A celestigem hoe with the drop teleport upgrade can be bound to a chest, and soi
 Requirements: Farming
 Items: Harvest Goddess Band, Dark Matter Pedestal
 
-A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.32 FE a tick.
+A harvest goddess band on a dark matter pedestal grows crops around it faster, for 0.32 EMC and 0.48 FE a tick.
 On normal farmland it also harvests them, but doesn't replant.
 
 ### Tool Abilities
@@ -545,7 +545,7 @@ Items: Jetpack, (Optional) Eclipse Alloy Chestplate, (Optional) Swiftwolf's Rend
 
 The jetpack burns 5 FE a tick while thrusting and holds 10,000 FE, about 100 seconds of flight.
 Carry batteries to keep it charged: sneak and right-click with a battery to choose how it charges the FE items in your inventory.
-Creative flight comes later: an eclipse alloy chestplate with the flight upgrade costs 10 FE a tick, and swiftwolf's rending gale costs 5 EMC a tick.
+Creative flight comes later: an eclipse alloy chestplate with the flight upgrade costs 10 FE a tick, and swiftwolf's rending gale costs 3.3 EMC a tick.
 
 ### Soul Shards
 
@@ -660,8 +660,8 @@ Requirements: The Cube
 Items: Energy Collector
 
 EMC loops are easy but inefficient: take some items, process them into something worth more, turn that into EMC, and turn the EMC back into the original items.
-You pay FE both ways: 100 FE per item plus 1 FE per EMC, when selling the processed items and again when making the originals.
-Pricier items spread out the 100 FE flat fee, but the per-EMC fee means a loop that doubles value makes at most 1 EMC per 3 FE.
+You pay FE both ways: 100 FE per item plus 1.5 FE per EMC, when selling the processed items and again when making the originals.
+Pricier items spread out the 100 FE flat fee, but the per-EMC fee means a loop that doubles value makes at most 1 EMC per 4.5 FE.
 Energy collectors cost more to set up but generate EMC for free, so you only pay FE when you spend it.
 
 ### Dark and Red Matter
@@ -695,7 +695,7 @@ Requirements: Dark and Red Matter
 Items: Transmutation Tablet
 
 A transmutation tablet is a transmutation table you can use anywhere, so you can sell what fills your inventory and buy what you need.
-It takes FE from items in your inventory, all at once: 100 FE per item plus 1 FE per EMC, both ways.
+It takes FE from items in your inventory, all at once: 100 FE per item plus 1.5 FE per EMC, both ways.
 
 ### Nova Catalyst
 

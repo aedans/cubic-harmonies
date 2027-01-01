@@ -42,6 +42,8 @@ const PERIOD = 20
 // How many of each input every resonator holds: one full stack, at the pack's stack size of 9
 // (max_stack_size.js)
 const RESONATOR_BUFFER = 9
+// Ticks of output a resonator's FE buffer holds. It doesn't store FE as The Cube does, since its items already do.
+const RESONATOR_BUFFER_TICKS = 2
 
 const RESONATOR_SIDES = ['north', 'south', 'east', 'west', 'up', 'down']
 
@@ -84,12 +86,12 @@ global.cubeHarmonics.createCoil = (event, layer, name, displayName) => {
 }
 
 // Registers a layer's resonator: `name` under kubejs, with one slot per face that takes any
-// harmonic, and an FE buffer that holds as many ticks of its output as The Cube's, so a burn's FE
+// harmonic, and an FE buffer that holds RESONATOR_BUFFER_TICKS of its output, so a burn's FE
 // waits in its items until something takes it. Blocks register before items, so inventory filters
 // name the items' tag, not their ids. Its model is assets/kubejs/models/block/<name>.json, whose faces
 // are coloured for the harmonics that go in there.
 global.cubeHarmonics.createResonator = (event, layer, name, displayName, mapColor) => {
-  const bufferFe = layer.resonator.fePerTick * global.theCube.bufferTicks
+  const bufferFe = layer.resonator.fePerTick * RESONATOR_BUFFER_TICKS
   event.create(name)
     .displayName(displayName)
     .soundType('amethyst')
